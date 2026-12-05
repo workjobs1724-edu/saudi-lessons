@@ -1,0 +1,1106 @@
+{
+ "5": [
+  {
+   "id": "g5en_06",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: House Designs",
+   "title": "Unit opener: Sophie moves to a new house",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 22-23 (Unit 2 opener and vocabulary) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can name parts of a house: entrance, gate, basement, and more",
+    "I can read a floor plan with room names and measurements",
+    "I can follow instructions about a new home",
+    "I can talk about my ideal home"
+   ],
+   "hook": {
+    "q": "What does your ideal home look like?",
+    "a": "Sophie finds a lockbox with a key, a big gate, a basement, Wi-Fi next to the TV screen, and an apartment plan with measurements."
+   },
+   "vocab": [
+    [
+     "entrance",
+     "the place where you go into a building"
+    ],
+    [
+     "basement",
+     "the floor under the ground floor of a house"
+    ],
+    [
+     "gate",
+     "a door in a wall or fence outside a house"
+    ],
+    [
+     "layout",
+     "the way the parts of a place are arranged"
+    ],
+    [
+     "measurements",
+     "the size of something in numbers, like 9 feet 3 inches by 10 feet 6 inches"
+    ],
+    [
+     "lockbox",
+     "a small box that keeps a key safe"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Instructions at the new house",
+     "b": [
+      "You will find the key in the lockbox",
+      "There is a basement",
+      "Turn on the Wi-Fi next to the TV screen",
+      "For any problems, call me"
+     ]
+    },
+    {
+     "h": "Apartment 104 floor plan",
+     "b": [
+      "Bedroom 9'-3 x 10'-6",
+      "Living/Dining 18'-1 x 16",
+      "Bedroom 6'-10 x 13'-5",
+      "The architect made the perfect vacation home with strong materials"
+     ]
+    },
+    {
+     "h": "Words to know",
+     "b": [
+      "entrance, gate, basement, layout",
+      "design, architect, measurements",
+      "oven, fridge, screen, Wi-Fi"
+     ]
+    },
+    {
+     "h": "The house chant",
+     "b": [
+      "To get through the entrance, you have to find the key",
+      "Once you are through the gate, you can come and find me",
+      "If you are feeling hungry, see what is in the fridge",
+      "Downstairs is the basement, on the bottom floor",
+      "If you want technology, turn on the Wi-Fi"
+     ]
+    },
+    {
+     "h": "Discuss the house",
+     "steps": [
+      "Is this house like yours?",
+      "What is similar? What is different?",
+      "How can you improve your house?",
+      "Say: My house has a basement, too. My house does not have a gate, but it has a TV screen."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The key is in the:",
+     "o": [
+      "fridge",
+      "lockbox",
+      "oven",
+      "basement"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "A basement is under the ground floor.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The Wi-Fi is next to the:",
+     "o": [
+      "gate",
+      "TV screen",
+      "oven",
+      "entrance"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The ______ designed the vacation home.",
+     "a": "architect",
+     "acc": [
+      "architect"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The living/dining room measures:",
+     "o": [
+      "9'-3 x 10'-6",
+      "18'-1 x 16'",
+      "6'-10 x 13'-5",
+      "20 x 20"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A gate is:",
+     "o": [
+      "a door outside in a wall or fence",
+      "a room",
+      "a screen",
+      "a key"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In the chant, if you are hungry you look in the:",
+     "o": [
+      "oven",
+      "fridge",
+      "basement",
+      "lockbox"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The apartment has two bedrooms on the plan.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Layout means the color of the walls.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The size of a room in numbers is its ______.",
+     "a": "measurements",
+     "acc": [
+      "measurements",
+      "measurement"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "An architect is a person who:",
+     "o": [
+      "cooks food",
+      "designs buildings",
+      "fixes cars",
+      "flies planes"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the chant steps:",
+     "items": [
+      "find me inside",
+      "find the key",
+      "go through the gate"
+     ],
+     "a": [
+      "find the key",
+      "go through the gate",
+      "find me inside"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Strong materials make the home:",
+     "o": [
+      "weak",
+      "safe and lasting",
+      "smaller",
+      "noisy"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The entrance is where you go into a building.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Under the house is the ______.",
+     "a": "basement",
+     "acc": [
+      "basement"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "New home words: entrance, gate, basement, lockbox, layout, measurements",
+    "A floor plan shows room names and sizes",
+    "The chant reviews parts of a house and what to do in them",
+    "We compare the house with our own homes"
+   ],
+   "teacher": {
+    "materials": "the floor plan poster, the chant audio",
+    "flow": "Start with the hook question, then the instructions, then the floor plan, then the chant, then the discussion. Coverage: pages 22-23 complete.",
+    "misconceptions": "mixing up basement and ground floor; reading measurements as prices",
+    "diff": "For support: label a simple plan. For challenge: draw your own room with measurements"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_07",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: House Designs",
+   "title": "Grammar: future plans with will and won't",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 24-25 (Unit 2 grammar) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can use will for decisions made at the moment of speaking",
+    "I can use won't for things we just decided not to do",
+    "I can ask and answer Will you ...?",
+    "I can use will and won't with house words"
+   ],
+   "hook": {
+    "q": "I forgot to call the owner! What do you say next?",
+    "a": "I will call her now: a decision made at the moment of speaking, so we use will."
+   },
+   "vocab": [
+    [
+     "will",
+     "a word we use for future actions and quick decisions: I will call her now"
+    ],
+    [
+     "won't",
+     "will not; for decisions not to do something: we won't come here again"
+    ],
+    [
+     "base form",
+     "the simple form of the verb: go, call, watch"
+    ],
+    [
+     "decision",
+     "a choice you make"
+    ],
+    [
+     "owner",
+     "a person who has a house or thing"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "The chart: Future Plans with Will",
+     "b": [
+      "I forgot to call the owner. I will call her now",
+      "The house is very small. I do not like it. We won't come here again",
+      "Will you be here tomorrow? Yes, I think I will"
+     ]
+    },
+    {
+     "h": "The rules",
+     "b": [
+      "We use will for future actions and decisions made at the moment of speaking",
+      "We use won't for something we just decided not to do",
+      "After will and won't we use the verb in the base form"
+     ]
+    },
+    {
+     "h": "At the new house: will or won't?",
+     "b": [
+      "I can't connect. I will look for the Wi-Fi!",
+      "I found it! I will turn it on",
+      "But I think I won't use it much. There is so much to do here",
+      "Are you hungry? Yes. I will order a pizza",
+      "OK, but get a small one. I won't eat a lot",
+      "Then we will look around the neighborhood"
+     ]
+    },
+    {
+     "h": "Complete with will or won't",
+     "steps": [
+      "This pizza was awful! I won't buy it again",
+      "I can't find the keys! I will look at the entrance",
+      "It's so hot here! I won't wear a coat",
+      "It's dark in the basement. I won't go without a flashlight"
+     ]
+    },
+    {
+     "h": "Game: nouns and verbs",
+     "b": [
+      "Point to a noun: architect, basement, design, door, entrance, fridge, gate, house, key, oven, telephone, TV screen, Wi-Fi",
+      "Say a sentence with the noun",
+      "Your partner responds with will/won't and a verb: be, buy, call, draw, eat, find, go, look"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We use will for decisions made:",
+     "o": [
+      "yesterday",
+      "at the moment of speaking",
+      "last year",
+      "never"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Won't means will not.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "After will we use the verb in the:",
+     "o": [
+      "past form",
+      "base form",
+      "-ing form",
+      "plural"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I forgot to call! I ______ call her now.",
+     "a": "will",
+     "acc": [
+      "will"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "This pizza was awful! I ______ buy it again.",
+     "o": [
+      "will",
+      "won't",
+      "did",
+      "am"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Will you be here tomorrow? Yes, I ______.",
+     "o": [
+      "will",
+      "won't",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "It's dark in the basement. I ______ go without a flashlight.",
+     "o": [
+      "will",
+      "won't",
+      "don't",
+      "didn't"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Will is followed by the -ing form of the verb.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "We won't come here again is a decision not to do something.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I can't find the keys! I ______ look at the entrance.",
+     "a": "will",
+     "acc": [
+      "will"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is a quick decision?",
+     "o": [
+      "I went yesterday",
+      "I will order a pizza",
+      "I am eating now",
+      "I ate an hour ago"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the dialogue:",
+     "items": [
+      "OK, but get a small one",
+      "Are you hungry?",
+      "Yes. I will order a pizza"
+     ],
+     "a": [
+      "Are you hungry?",
+      "Yes. I will order a pizza",
+      "OK, but get a small one"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The owner is the person who:",
+     "o": [
+      "rents the car",
+      "has the house",
+      "designs the game",
+      "sells food"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "We will look around the neighborhood is about the future.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "It's so hot! I ______ wear a coat.",
+     "a": "won't",
+     "acc": [
+      "won't",
+      "will not"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Will shows future actions and quick decisions: I will call her now",
+    "Won't shows a quick decision not to do something",
+    "After will/won't use the base form of the verb",
+    "Short answers: Yes, I will. No, I won't."
+   ],
+   "teacher": {
+    "materials": "situation cards, the dialogue audio",
+    "flow": "Start with the chart, then the rules, then the house dialogue, then the completions, then the noun-verb game. Coverage: pages 24-25 complete.",
+    "misconceptions": "saying will to go or won't went; using will for fixed plans made before",
+    "diff": "For support: two-column will/won't sort. For challenge: five quick decisions about a trip"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_08",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: House Designs",
+   "title": "Story: Sophie's New House + homes for animals on Mars",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 26-27 (Unit 2 story, listening and speaking) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can read a story about moving to a new house",
+    "I can choose a good title for the story",
+    "I can listen about designing homes for animals and answer",
+    "I can role play an architect and a friend"
+   ],
+   "hook": {
+    "q": "Sophie heard strange voices in the basement of her new house. What do you think she found?",
+    "a": "Three raccoons painting the walls! The house was not haunted; it was full of surprises."
+   },
+   "vocab": [
+    [
+     "nervous",
+     "worried and a little afraid"
+    ],
+    [
+     "haunted",
+     "with ghosts; what Sophie's friends said about the house"
+    ],
+    [
+     "explore",
+     "to look around a new place"
+    ],
+    [
+     "raccoon",
+     "a small animal with a striped tail"
+    ],
+    [
+     "slide",
+     "a long smooth thing children go down for fun"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story: Sophie's New House",
+     "b": [
+      "Sophie was moving to a new house; she was nervous about leaving her friends",
+      "Mom said the new house is enormous; the architect designed it thinking about children",
+      "Her friends said the house is haunted! Sophie did not know what to think",
+      "At the house she walked through a big gate in a huge entrance",
+      "She saw a slide coming out of one window down to the yard",
+      "Later she heard voices in the basement: three raccoons painting the walls"
+     ]
+    },
+    {
+     "h": "Think about the story",
+     "b": [
+      "Why was Sophie nervous? A new neighborhood and new friends to make",
+      "What fun parts did the house have? A slide from the window and games in the yard",
+      "What was in the basement? Three raccoons, not ghosts"
+     ]
+    },
+    {
+     "h": "Listening: homes for animals on Mars",
+     "b": [
+      "Emily is an architect who designs houses for animals going to Mars",
+      "The first design needs to be big, with strong materials",
+      "The first animal will not need a car",
+      "The second animal needs a home to sleep in",
+      "One house will be designed in the shape of a tree"
+     ]
+    },
+    {
+     "h": "Role play: the Mars architect",
+     "steps": [
+      "Student A: you are designing a home for an animal on Mars; explain what the house will need and ask for ideas",
+      "Student B: ask What will it need? What materials will you use? How big will it be?",
+      "Share ideas: I think it will need ... but it won't need ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Sophie was nervous about:",
+     "o": [
+      "her new school",
+      "leaving her friends",
+      "the dog",
+      "the weather"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Sophie's friends said the house was haunted.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Sophie found in the basement:",
+     "o": [
+      "ghosts",
+      "three raccoons painting the walls",
+      "a big dog",
+      "old boxes only"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A slide came out of one ______ down to the yard.",
+     "a": "window",
+     "acc": [
+      "window"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Emily designs houses for:",
+     "o": [
+      "astronauts",
+      "animals going to Mars",
+      "pets at home",
+      "zoos"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Emily's job is:",
+     "o": [
+      "an astronaut",
+      "a zookeeper",
+      "an architect",
+      "a pilot"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The first design needs materials that are:",
+     "o": [
+      "strong",
+      "soft",
+      "paper",
+      "cheap"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "One Mars house will be in the shape of a tree.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Sophie hated the new house at the end.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Sophie walked through a big ______ in a huge entrance.",
+     "a": "gate",
+     "acc": [
+      "gate"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A good title for the story is:",
+     "o": [
+      "Sophie's First Day at School",
+      "Sophie's Singing",
+      "Sophie's New House",
+      "Sophie's Lost Key"
+     ],
+     "a": 2,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the events:",
+     "items": [
+      "She finds raccoons in the basement",
+      "Sophie is nervous about moving",
+      "She walks through the big gate"
+     ],
+     "a": [
+      "Sophie is nervous about moving",
+      "She walks through the big gate",
+      "She finds raccoons in the basement"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The second animal needs a home to:",
+     "o": [
+      "fly",
+      "watch TV",
+      "sleep",
+      "cook"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The architect designed the house thinking about children.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The house was not haunted; it was full of ______.",
+     "a": "surprises",
+     "acc": [
+      "surprises",
+      "fun"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Sophie was nervous about moving, but the new house was enormous and fun",
+    "The slide and the painting raccoons made it a happy surprise",
+    "Emily designs homes for animals on Mars with strong materials",
+    "In the role play we ask and answer about what a house will need"
+   ],
+   "teacher": {
+    "materials": "the story audio, animal cards for the role play",
+    "flow": "Start with the hook, then read the story and choose a title, then discuss, then the Mars listening with true/false, then the role play. Coverage: pages 26-27 complete.",
+    "misconceptions": "thinking the raccoons were people; forgetting will in the role play answers",
+    "diff": "For support: answer frames It will need .... For challenge: draw the Mars home and present it"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_09",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: House Designs",
+   "title": "Reading and writing: redesigning a bedroom + buildings of the future",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 28-33 (Unit 2 vocabulary, grammar, reading, writing, integrated learning, review) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can use will for quick decisions and be going to for earlier plans",
+    "I can read about Kai's dream bedroom and answer questions",
+    "I can use words that are both nouns and verbs, like design and call",
+    "I can write an email about changing my bedroom",
+    "I can talk about buildings of the future"
+   ],
+   "hook": {
+    "q": "Builders can change one room or a whole stadium. What will buildings look like in the future?",
+    "a": "Saudi Arabia will host the World Cup in 2034, and Jeddah Tower may become the tallest building in the world, more than 1,000 meters tall."
+   },
+   "vocab": [
+    [
+     "be going to",
+     "a form for plans made before now: I am going to sleep at Luna's house"
+    ],
+    [
+     "cushion",
+     "a soft bag for sitting or resting on"
+    ],
+    [
+     "shelf",
+     "a flat board on a wall or in a bookcase for things"
+    ],
+    [
+     "instead",
+     "in place of something else: can we have chicken instead?"
+    ],
+    [
+     "stadium",
+     "a big sports ground with seats for people"
+    ],
+    [
+     "concrete",
+     "a strong building material"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Will or be going to?",
+     "b": [
+      "Will is for decisions made at the moment: I will tell my dad you don't like fish",
+      "Be going to is for plans made before: She is going to come to my house after school",
+      "Charlotte doesn't like fish, so I will ask for chicken instead (quick decision)",
+      "I am going to sleep at Luna's house tonight (a plan made before)"
+     ]
+    },
+    {
+     "h": "New words in the dialogue",
+     "b": [
+      "The chicken is in the oven. It will take about an hour",
+      "Can we have chicken instead? Do you want fish?",
+      "Put that old chair in the box; I am waiting at the door; the white house on the corner",
+      "Do you want me to put anything on the top bookcase shelf?",
+      "Instead of science we have geography now"
+     ]
+    },
+    {
+     "h": "Reading: Redesigning a Bedroom",
+     "b": [
+      "Kai won the Young Architects competition and is going to design his dream bedroom",
+      "First, he is going to change the measurements; it is going to be much bigger",
+      "They are going to put big cushions in the corner of the room",
+      "He thinks he will have a big screen to watch movies and play video games",
+      "Instead of two small windows, the builders are going to put in one big window",
+      "He won't ask for a slide into the yard because he won't use it"
+     ]
+    },
+    {
+     "h": "Words as nouns and verbs",
+     "b": [
+      "design: he is going to design his bedroom / draw the design he wants",
+      "call: you can call me / give me a call",
+      "screen: the theater will screen my favorite movie / three TV screens",
+      "shelf: a shelf in the corner; corner: the dogs cornered me"
+     ]
+    },
+    {
+     "h": "Buildings of the future",
+     "b": [
+      "For every football World Cup, host countries will update the stadiums",
+      "Saudi Arabia will host the World Cup in 2034; architects will improve designs of existing stadiums and use strong, safe materials",
+      "Jeddah Tower may become the tallest building in the world: more than 1,000 meters tall",
+      "The architect chose strong, modern materials like concrete, steel, and glass"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We use be going to for plans made:",
+     "o": [
+      "right now",
+      "before now",
+      "never",
+      "tomorrow only"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "I am going to sleep at Luna's house is a plan made before.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "I will ask for chicken instead is a decision made:",
+     "o": [
+      "before now",
+      "at the moment",
+      "last week",
+      "next year"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Kai is going to put big ______ in the corner of the room.",
+     "a": "cushions",
+     "acc": [
+      "cushions"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Kai won the competition called:",
+     "o": [
+      "Young Builders",
+      "Young Architects",
+      "Best Bedroom",
+      "Dream House"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Instead of two small windows, the builders will put:",
+     "o": [
+      "one big window",
+      "three doors",
+      "a slide",
+      "a screen"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Saudi Arabia will host the World Cup in:",
+     "o": [
+      "2030",
+      "2034",
+      "2040",
+      "2026"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Jeddah Tower will be more than 1,000 meters tall.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Design can only be a noun, not a verb.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The builders used concrete, steel, and ______.",
+     "a": "glass",
+     "acc": [
+      "glass"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A cushion is:",
+     "o": [
+      "a soft bag for sitting",
+      "a kind of door",
+      "a screen",
+      "a tool"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order Kai's changes:",
+     "items": [
+      "put in one big window",
+      "change the measurements",
+      "put cushions in the corner"
+     ],
+     "a": [
+      "change the measurements",
+      "put cushions in the corner",
+      "put in one big window"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In the email to Young Architects, Kai writes about:",
+     "o": [
+      "selling a house",
+      "changing his bedroom",
+      "moving house",
+      "a new school"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Architects will always build new stadiums for every World Cup.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Instead of fish, we will have ______.",
+     "a": "chicken",
+     "acc": [
+      "chicken"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Will for quick decisions; be going to for plans made before",
+    "Kai will redesign his bedroom: new measurements, cushions, one big window",
+    "Some words work as nouns and verbs: design, call, screen, corner",
+    "The future: World Cup 2034 stadiums and Jeddah Tower over 1,000 meters"
+   ],
+   "teacher": {
+    "materials": "the letter text, the bedroom mind map, photos of stadiums and towers",
+    "flow": "Start with will vs be going to, then the dialogue words, then Kai's letter, then noun/verb words, then the writing task, then buildings of the future and the review project. Coverage: pages 28-33 complete, including the unit review and project.",
+    "misconceptions": "mixing will and be going to; thinking existing stadiums will all be rebuilt",
+    "diff": "For support: sentence frames for the email. For challenge: present a house of the future with measurements and materials"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  }
+ ]
+}
