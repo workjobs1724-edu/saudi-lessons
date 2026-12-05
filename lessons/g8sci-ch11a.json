@@ -116,8 +116,7 @@
        "unit": "°م",
        "start": 20,
        "drives": {
-        "prop": "fill",
-        "target": "main"
+        "prop": "fill"
        }
       }
      ],
