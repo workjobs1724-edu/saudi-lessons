@@ -1136,7 +1136,8 @@
        "unit": "سم",
        "start": 10,
        "drives": {
-        "prop": "shift"
+        "prop": "shift",
+        "target": "main"
        }
       }
      ],
