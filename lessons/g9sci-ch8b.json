@@ -138,8 +138,7 @@
        "unit": "ث",
        "start": 0,
        "drives": {
-        "prop": "color",
-        "target": "main"
+        "prop": "color"
        }
       }
      ],
