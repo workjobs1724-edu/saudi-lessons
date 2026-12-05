@@ -1,0 +1,1003 @@
+{
+ "6": [
+  {
+   "id": "g6en_01_04",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: Lifestyles",
+   "title": "Injuries, Body Parts and Conditionals",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 2 Lifestyles, vocabulary and grammar, pages 22-25, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name body parts and first aid items such as knee, elbow, bandage and medicine",
+    "Describe an injury: I cut my finger and it is sore",
+    "Use the Zero Conditional for facts: If we rest well, we feel better",
+    "Use the First Conditional for specific future results: If you go to the hospital, they will give you an X-ray",
+    "Ask and answer What will happen if ... ?"
+   ],
+   "hook": {
+    "q": "If you cut your finger, what do you do first?",
+    "a": "You wash it with soap and water and put on a bandage. This is a real-life if sentence."
+   },
+   "vocab": [
+    [
+     "knee",
+     "the joint in the middle of your leg"
+    ],
+    [
+     "elbow",
+     "the joint in the middle of your arm"
+    ],
+    [
+     "toe",
+     "one of the five parts at the end of your foot"
+    ],
+    [
+     "bandage",
+     "a strip of cloth you put on a cut"
+    ],
+    [
+     "medicine",
+     "something you take to feel better"
+    ],
+    [
+     "pharmacy",
+     "a shop that sells medicine"
+    ],
+    [
+     "sore",
+     "painful"
+    ],
+    [
+     "X-ray",
+     "a picture of the bones inside your body"
+    ],
+    [
+     "burn",
+     "to hurt the skin with heat"
+    ],
+    [
+     "broken",
+     "cracked or in pieces"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "What happened?",
+     "b": [
+      "I cut my finger and it is really sore.",
+      "I fell over and hurt my knee.",
+      "I burned my hand on the barbecue.",
+      "I think my toe might be broken.",
+      "Go to the pharmacy, buy some medicine and put on a bandage."
+     ]
+    },
+    {
+     "h": "Two conditionals",
+     "head": [
+      "Type",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Zero",
+       "general facts",
+       "If we rest well, we feel better."
+      ],
+      [
+       "First",
+       "a specific future result",
+       "If you go to the hospital, they will give you an X-ray."
+      ]
+     ]
+    },
+    {
+     "h": "Building a conditional",
+     "steps": [
+      "Start with if",
+      "Say the condition in the Simple Present",
+      "Add a comma",
+      "Zero: use the Simple Present for the result",
+      "First: use will + verb for the result"
+     ]
+    },
+    {
+     "h": "Cause and result",
+     "cards": [
+      {
+       "t": "If you eat breakfast",
+       "d": "you will have more energy"
+      },
+      {
+       "t": "If you go to sleep late",
+       "d": "you will be tired"
+      },
+      {
+       "t": "If you eat vegetables",
+       "d": "you will run faster"
+      },
+      {
+       "t": "If we hurt ourselves",
+       "d": "we go to the doctor"
+      }
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is a body part?",
+     "o": [
+      "elbow",
+      "bandage",
+      "soap",
+      "medicine"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A joint."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: If you ___ your arm, you will need to rest.",
+     "o": [
+      "break",
+      "breaks",
+      "broke",
+      "breaking"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Simple Present after if."
+    },
+    {
+     "t": "tf",
+     "q": "The First Conditional uses will in the result.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Specific future result."
+    },
+    {
+     "t": "mc",
+     "q": "Where do you buy medicine?",
+     "o": [
+      "pharmacy",
+      "bakery",
+      "stadium",
+      "garden"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A shop."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Choose the Zero Conditional.",
+     "o": [
+      "If we rest well, we feel better.",
+      "If you rest, you will feel better tomorrow.",
+      "If I rested, I would feel better.",
+      "If I had rested, I felt better."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A general fact."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: If you don't rest, you ___ well.",
+     "o": [
+      "won't get",
+      "don't get",
+      "didn't get",
+      "aren't getting"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "First Conditional."
+    },
+    {
+     "t": "mc",
+     "q": "A picture of the bones inside the body is:",
+     "o": [
+      "an X-ray",
+      "a bandage",
+      "a menu",
+      "a poster"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "fill",
+     "q": "If I ______ (eat) a lot of candy, I will feel sick.",
+     "a": "eat",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Simple Present after if."
+    },
+    {
+     "t": "tf",
+     "q": "Sore means painful.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "mc",
+     "q": "What can you put on a cut?",
+     "o": [
+      "a bandage",
+      "a fork",
+      "a spoon",
+      "a tie"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "First aid."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: If it rains, we ___ at home.",
+     "o": [
+      "will stay",
+      "stayed",
+      "stays",
+      "staying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "First Conditional."
+    },
+    {
+     "t": "mc",
+     "q": "Which is for a general fact?",
+     "o": [
+      "Zero Conditional",
+      "First Conditional",
+      "Past Progressive",
+      "Passive"
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": "Facts that are always true."
+    },
+    {
+     "t": "order",
+     "q": "Order the words.",
+     "items": [
+      "you",
+      "If",
+      "rest",
+      "you",
+      "will",
+      "recover"
+     ],
+     "a": [
+      "If",
+      "you",
+      "rest",
+      "you",
+      "will",
+      "recover"
+     ],
+     "lvl": "متوسط",
+     "hint": "If clause first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "If you hurt your toe, put on a ______.",
+     "a": "bandage",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "First aid."
+    },
+    {
+     "t": "mc",
+     "q": "If you eat well, you ___ healthy.",
+     "o": [
+      "stay",
+      "stays",
+      "stayed",
+      "staying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Zero Conditional."
+    },
+    {
+     "t": "tf",
+     "q": "A pharmacy is a place that sells medicine.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "summary": [
+    "Body parts: knee, elbow, finger, toe, hand",
+    "Zero Conditional: if + Simple Present, Simple Present (facts)",
+    "First Conditional: if + Simple Present, will + verb (future results)",
+    "Ask: What will happen if ... ?"
+   ],
+   "teacher": {
+    "materials": "Student book, injury picture cards, conditional sentence strips",
+    "flow": "Warm-up (5 min), vocabulary and chant (10 min), conditionals chart (10 min), practice (10 min), pair game What will happen if (10 min)",
+    "misconceptions": "Using will inside the if clause; mixing facts and future results",
+    "diff": "Support: matching halves of conditional sentences. Challenge: write five health tips with if"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_05",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: Lifestyles",
+   "title": "Pancakes for Breakfast: Story, Listening and Food Words",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 2 Lifestyles, story, listening, vocabulary and grammar, pages 26-29, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read and understand a story about two brothers making pancakes",
+    "Listen to a nutritionist and choose correct answers",
+    "Discuss healthy diets with If sentences",
+    "Name food and kitchen words such as cereal, bread, jam, fork and spoon",
+    "Use a few with countable nouns and a little with uncountable nouns"
+   ],
+   "hook": {
+    "q": "Which sounds right: a few milk or a little milk?",
+    "a": "A little milk. Milk is not countable, so we use a little. We use a few with things we can count, like olives."
+   },
+   "vocab": [
+    [
+     "cereal",
+     "a breakfast food made from grain"
+    ],
+    [
+     "bread",
+     "a baked food made from flour"
+    ],
+    [
+     "jam",
+     "a sweet spread made from fruit"
+    ],
+    [
+     "olive",
+     "a small green or black fruit"
+    ],
+    [
+     "spoon",
+     "a tool for eating soup or cereal"
+    ],
+    [
+     "fork",
+     "a tool with points for eating"
+    ],
+    [
+     "pepper",
+     "a spice that makes food hot"
+    ],
+    [
+     "salt",
+     "a white seasoning"
+    ],
+    [
+     "strawberry",
+     "a small red fruit"
+    ],
+    [
+     "nutritionist",
+     "an expert on healthy food"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story: Pancakes for Breakfast",
+     "b": [
+      "Fahad and Omar make pancakes in the kitchen",
+      "They add milk, fresh fruit, nuts and spices for flavor and energy for the football match",
+      "Mom and Dad say the pancakes look delicious",
+      "The boys realize they are late and say: If we don't leave now, we'll miss the match"
+     ]
+    },
+    {
+     "h": "A few or a little?",
+     "head": [
+      "Use",
+      "With",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "a few",
+       "countable nouns",
+       "a few olives, a few eggs, a few strawberries"
+      ],
+      [
+       "a little",
+       "uncountable nouns",
+       "a little milk, a little salt, a little jam"
+      ]
+     ]
+    },
+    {
+     "h": "Healthy diet talk",
+     "b": [
+      "A healthy person eats a varied diet.",
+      "Eating pizza can be a problem if it is the only thing you eat.",
+      "It is important to eat well and to exercise.",
+      "Use If sentences: If I only eat vegetables, I will ..."
+     ]
+    },
+    {
+     "h": "Sentence game",
+     "steps": [
+      "Imagine you go to the supermarket",
+      "Say: I bought a few olives",
+      "The next student repeats and adds: a little milk",
+      "Keep adding a few or a little items",
+      "Keep the order right"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose: I need ___ salt.",
+     "o": [
+      "a little",
+      "a few",
+      "many",
+      "two"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Salt is uncountable."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: Add ___ strawberries.",
+     "o": [
+      "a few",
+      "a little",
+      "much",
+      "a"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Strawberries are countable."
+    },
+    {
+     "t": "tf",
+     "q": "Fahad and Omar are brothers.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Read the story slide."
+    },
+    {
+     "t": "mc",
+     "q": "A nutritionist is an expert on:",
+     "o": [
+      "healthy food",
+      "cars",
+      "music",
+      "sports shoes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which noun is uncountable?",
+     "o": [
+      "milk",
+      "olive",
+      "egg",
+      "strawberry"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You cannot count it."
+    },
+    {
+     "t": "mc",
+     "q": "Which noun is countable?",
+     "o": [
+      "egg",
+      "salt",
+      "jam",
+      "cereal"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "One egg, two eggs."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: Add a ___ olives.",
+     "o": [
+      "few",
+      "little",
+      "much",
+      "lot"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Countable."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: Add a ___ pepper.",
+     "o": [
+      "little",
+      "few",
+      "many",
+      "two"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Uncountable."
+    },
+    {
+     "t": "tf",
+     "q": "A varied diet means eating different foods.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Varied."
+    },
+    {
+     "t": "mc",
+     "q": "What do you use to eat cereal?",
+     "o": [
+      "spoon",
+      "fork",
+      "knife",
+      "plate"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Kitchen words."
+    },
+    {
+     "t": "mc",
+     "q": "Why do the boys hurry at the end?",
+     "o": [
+      "They are late for a football match",
+      "They want more milk",
+      "They are tired",
+      "The pan is hot"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Story."
+    },
+    {
+     "t": "fill",
+     "q": "If we don't leave now, we ______ the match.",
+     "a": "will miss",
+     "acc": [
+      "'ll miss",
+      "will not catch"
+     ],
+     "lvl": "متوسط",
+     "hint": "First Conditional."
+    },
+    {
+     "t": "order",
+     "q": "Order the words.",
+     "items": [
+      "I",
+      "a",
+      "bought",
+      "few",
+      "olives"
+     ],
+     "a": [
+      "I",
+      "bought",
+      "a",
+      "few",
+      "olives"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject, verb."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I would like a ______ milk, please. (small quantity)",
+     "a": "little",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Uncountable."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "We have a few eggs.",
+      "We have a little eggs.",
+      "We have a few milk.",
+      "We have a few salt."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Countable."
+    },
+    {
+     "t": "tf",
+     "q": "Salt is countable.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Use a little."
+    }
+   ],
+   "summary": [
+    "The story shows two brothers making healthy pancakes",
+    "A healthy diet is varied and includes exercise",
+    "Use a few with countable nouns",
+    "Use a little with uncountable nouns"
+   ],
+   "teacher": {
+    "materials": "Student book, food picture cards, a shopping list worksheet",
+    "flow": "Warm-up (5 min), story reading (10 min), listening to the nutritionist (8 min), vocabulary (7 min), a few and a little practice (10 min), supermarket game (5 min)",
+    "misconceptions": "Using few with uncountable nouns; saying many milk",
+    "diff": "Support: sort pictures into countable and uncountable. Challenge: describe a healthy menu using a few and a little"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_06",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: Lifestyles",
+   "title": "Food Around the World: Reading, Writing and Culture",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 2 Lifestyles, reading, word work, writing, social studies and review, pages 30-33, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 90,
+   "outcomes": [
+    "Read a blog post about food experiences and answer questions",
+    "Recognize the genre and the tone of a text",
+    "Use word families such as help, helpful and helping",
+    "Write a blog post about food I tried",
+    "Describe popular dishes and ingredients from different countries"
+   ],
+   "hook": {
+    "q": "What is the most interesting food you have tasted, and where?",
+    "a": "Answers differ. A good answer says what it was, where you tried it and what you thought."
+   },
+   "vocab": [
+    [
+     "blog post",
+     "an online text that tells about a person's experiences"
+    ],
+    [
+     "dish",
+     "food prepared in a certain way"
+    ],
+    [
+     "ingredient",
+     "one of the foods used in a dish"
+    ],
+    [
+     "delicious",
+     "very tasty"
+    ],
+    [
+     "waiter",
+     "a person who serves food in a restaurant"
+    ],
+    [
+     "vegetarian",
+     "a person who does not eat meat"
+    ],
+    [
+     "helpful",
+     "ready to help"
+    ],
+    [
+     "experience",
+     "something that you did or that happened to you"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Our Food Adventure",
+     "b": [
+      "Two cousins travel and try different foods and cooking classes",
+      "At a market they eat sweet fried dough with warm chocolate sauce",
+      "At a famous restaurant the soup is mostly water and the place is not clean",
+      "At another restaurant the strawberries with chocolate sauce and ice cream are delicious",
+      "The writer says you can find new flavors in your own city"
+     ]
+    },
+    {
+     "h": "Word families",
+     "head": [
+      "Noun",
+      "Verb",
+      "Adjective"
+     ],
+     "rows": [
+      [
+       "help",
+       "help",
+       "helpful"
+      ],
+      [
+       "writer",
+       "write",
+       "written"
+      ],
+      [
+       "waiter",
+       "wait",
+       "waiting"
+      ],
+      [
+       "vegetable",
+       "-",
+       "vegetarian"
+      ]
+     ]
+    },
+    {
+     "h": "Write a blog post",
+     "steps": [
+      "Choose three food experiences",
+      "Say what it was and where you tried it",
+      "Say what you thought: It tasted like ...",
+      "Give a reason: I liked it because ...",
+      "End with advice: If you want to try ..., you can go to ..."
+     ]
+    },
+    {
+     "h": "Dishes of the world",
+     "cards": [
+      {
+       "t": "Italy",
+       "d": "pasta dishes with garlic and olives"
+      },
+      {
+       "t": "China",
+       "d": "Peking Duck with rice and soy sauce"
+      },
+      {
+       "t": "Japan",
+       "d": "sushi with rice and fish"
+      },
+      {
+       "t": "India",
+       "d": "khichdi with rice and lentils"
+      },
+      {
+       "t": "Morocco",
+       "d": "couscous with vegetables"
+      },
+      {
+       "t": "Mexico",
+       "d": "chicken with chili and spices"
+      }
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What is a blog post?",
+     "o": [
+      "an online text about experiences",
+      "a map",
+      "a recipe only",
+      "a bill"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Genre."
+    },
+    {
+     "t": "mc",
+     "q": "Which word is an adjective?",
+     "o": [
+      "helpful",
+      "help",
+      "helping",
+      "helped"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Word family."
+    },
+    {
+     "t": "tf",
+     "q": "Rice is the main ingredient of dishes in many countries.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Social studies page."
+    },
+    {
+     "t": "mc",
+     "q": "Which useful expression gives an opinion?",
+     "o": [
+      "I liked it because ...",
+      "When I went to ...",
+      "In a minute",
+      "No problem"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Writing frames."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which title fits the text best?",
+     "o": [
+      "Our Food Adventure",
+      "The Worst Restaurants",
+      "Aisha's Pet",
+      "A Big Match"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Main idea."
+    },
+    {
+     "t": "mc",
+     "q": "What did the cousins eat with the fried dough snacks?",
+     "o": [
+      "warm chocolate sauce",
+      "salt",
+      "soup",
+      "jam"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Detail."
+    },
+    {
+     "t": "mc",
+     "q": "Why did the writer dislike the famous restaurant?",
+     "o": [
+      "The soup was mostly water and the kitchen was not clean",
+      "It was too noisy",
+      "It was closed",
+      "They did not order"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Detail."
+    },
+    {
+     "t": "mc",
+     "q": "A person who serves food in a restaurant is a:",
+     "o": [
+      "waiter",
+      "writer",
+      "farmer",
+      "driver"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "tf",
+     "q": "The writer thinks you must travel far to try new flavors.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "End of the text."
+    },
+    {
+     "t": "mc",
+     "q": "A vegetarian does not eat:",
+     "o": [
+      "meat",
+      "bread",
+      "rice",
+      "fruit"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "fill",
+     "q": "If you are looking for Italian flavors, you ______ love pasta.",
+     "a": "will",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "First Conditional."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a countable noun?",
+     "o": [
+      "olive",
+      "salt",
+      "milk",
+      "jam"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Count them."
+    },
+    {
+     "t": "order",
+     "q": "Order a blog post.",
+     "items": [
+      "End with advice",
+      "Say what it was",
+      "Say what you thought",
+      "Choose an experience"
+     ],
+     "a": [
+      "Choose an experience",
+      "Say what it was",
+      "Say what you thought",
+      "End with advice"
+     ],
+     "lvl": "متوسط",
+     "hint": "Beginning to end."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I liked it ______ it was sweet.",
+     "a": "because",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Gives a reason."
+    },
+    {
+     "t": "mc",
+     "q": "The noun for a person who writes is:",
+     "o": [
+      "writer",
+      "write",
+      "written",
+      "writing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Word family."
+    },
+    {
+     "t": "tf",
+     "q": "A dish is food prepared in a certain way.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "summary": [
+    "A blog post tells about experiences",
+    "Word families: help, helpful, helping",
+    "Writing frames help me organize my opinion",
+    "Dishes and ingredients differ between countries"
+   ],
+   "teacher": {
+    "materials": "Student book, world map, ingredient picture cards, blog planning sheet",
+    "flow": "Warm-up (7 min), skim for the title (8 min), read and answer (15 min), word families (10 min), plan the blog (15 min), write (20 min), culture page and review (10 min), exit ticket (5 min)",
+    "misconceptions": "Confusing noun, verb and adjective forms; writing opinions without reasons",
+    "diff": "Support: use the useful expressions as sentence starters. Challenge: add a recommendation paragraph"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
