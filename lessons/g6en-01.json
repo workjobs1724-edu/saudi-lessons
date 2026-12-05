@@ -1,0 +1,991 @@
+{
+ "6": [
+  {
+   "id": "g6en_01_01",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Welcome",
+   "title": "Welcome Back: Friendly Phrases and Revision",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Welcome unit, pages 4-9, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use friendly phrases such as In a minute, No problem and If you want",
+    "Understand and use the words agree, at the moment, glass and last name",
+    "Choose the Simple Present or the Present Progressive correctly",
+    "Choose the Simple Past or the Past Progressive correctly",
+    "Compare people with comparatives and superlatives",
+    "Talk about plans with will, be going to, may and might"
+   ],
+   "hook": {
+    "q": "Your friend asks for help while you are busy. What can you say that is polite instead of Go away?",
+    "a": "You can say In a minute, or I am busy at the moment. These phrases are friendly and honest."
+   },
+   "vocab": [
+    [
+     "agree",
+     "to have the same opinion as someone"
+    ],
+    [
+     "at the moment",
+     "right now"
+    ],
+    [
+     "In a minute.",
+     "very soon"
+    ],
+    [
+     "No problem!",
+     "a friendly way to say it is fine"
+    ],
+    [
+     "If you want",
+     "only when you would like to"
+    ],
+    [
+     "last name",
+     "the family name that comes after your first name"
+    ],
+    [
+     "glass",
+     "an object to keep a drink in"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Friendly phrases",
+     "b": [
+      "Go away! sounds unfriendly. In a minute. is a kinder reply.",
+      "No problem! means it is fine.",
+      "If you want! means only if you would like to.",
+      "I agree means I think the same as you. At the moment means right now."
+     ]
+    },
+    {
+     "h": "Simple Present or Present Progressive?",
+     "head": [
+      "Tense",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Simple Present",
+       "habits and facts",
+       "Sofia usually rides her bike."
+      ],
+      [
+       "Present Progressive",
+       "now or this week",
+       "She is taking the bus this week."
+      ]
+     ]
+    },
+    {
+     "h": "Simple Past or Past Progressive?",
+     "b": [
+      "Simple Past: a finished action. I ate breakfast at seven.",
+      "Past Progressive: an action in progress. I was eating when the phone rang.",
+      "Use both together: I was reading when my friend came in.",
+      "Questions: What did you eat? What were you doing at six?"
+     ]
+    },
+    {
+     "h": "Comparing and planning",
+     "cards": [
+      {
+       "t": "Comparative",
+       "d": "older than, faster than"
+      },
+      {
+       "t": "Superlative",
+       "d": "the oldest, the fastest"
+      },
+      {
+       "t": "be going to",
+       "d": "a plan: I am going to swim on Tuesday"
+      },
+      {
+       "t": "will, may, might",
+       "d": "decisions and maybe: I will buy it. I may go."
+      }
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which phrase means right now?",
+     "o": [
+      "at the moment",
+      "in a minute",
+      "last name",
+      "go away"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Look at the word list."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She usually reads a book every week.",
+      "She usually is reading a book every week.",
+      "She usual reads a book.",
+      "She reading usually."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "usually = a habit."
+    },
+    {
+     "t": "tf",
+     "q": "I was eating when the phone rang uses the Past Progressive for the action in progress.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "was eating is in progress."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is a plan?",
+     "o": [
+      "I am going to swim on Tuesday.",
+      "I swam yesterday.",
+      "I swim every day.",
+      "I was swimming."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "be going to."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What can you say politely instead of Go away?",
+     "o": [
+      "In a minute.",
+      "Be quiet.",
+      "Leave now.",
+      "No way."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A kinder reply."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the best word: My brother is ___ than me.",
+     "o": [
+      "taller",
+      "tallest",
+      "more tall",
+      "the taller"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Compare two people."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the best word: She is the ___ student in class.",
+     "o": [
+      "youngest",
+      "younger",
+      "young",
+      "more young"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Superlative."
+    },
+    {
+     "t": "tf",
+     "q": "Agree means to have a different opinion.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Agree = same opinion."
+    },
+    {
+     "t": "fill",
+     "q": "Right now my friend ___ (take) a photo.",
+     "a": "is taking",
+     "acc": [
+      "'s taking"
+     ],
+     "lvl": "متوسط",
+     "hint": "Present Progressive."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: I ___ the tickets now, I decide.",
+     "o": [
+      "will buy",
+      "bought",
+      "was buying",
+      "buy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A decision at the moment."
+    },
+    {
+     "t": "mc",
+     "q": "Which word shows you are not sure about a plan?",
+     "o": [
+      "may",
+      "am going to",
+      "will",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Maybe."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the Past Progressive: At six p.m. I ___ homework.",
+     "o": [
+      "was doing",
+      "did",
+      "do",
+      "am doing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In progress in the past."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "She",
+      "the",
+      "fastest",
+      "runner"
+     ],
+     "a": [
+      "She",
+      "is",
+      "the",
+      "fastest",
+      "runner"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I can't talk now, I'm busy at the ______.",
+     "a": "moment",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Right now."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence uses the Simple Past?",
+     "o": [
+      "We played football yesterday.",
+      "We are playing football.",
+      "We were playing football.",
+      "We will play football."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Finished action."
+    },
+    {
+     "t": "tf",
+     "q": "May and might show that a plan is not certain.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Maybe."
+    }
+   ],
+   "summary": [
+    "Use In a minute, No problem and If you want to be friendly",
+    "Simple Present is for habits, Present Progressive is for now",
+    "Simple Past is for finished actions, Past Progressive for actions in progress",
+    "Use comparatives, superlatives, will, be going to, may and might"
+   ],
+   "teacher": {
+    "materials": "Student book, phrase cards, a weekly planner worksheet",
+    "flow": "Warm-up (5 min), friendly phrases role play (8 min), present tenses review (8 min), past tenses review (8 min), comparing and planning pairs (10 min), exit ticket (6 min)",
+    "misconceptions": "Using the Simple Present for actions happening now; using Past Progressive for finished single actions",
+    "diff": "Support: sentence frames on cards. Challenge: write a short diary with all four tenses"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_02",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Living Things",
+   "title": "Creatures and the Present Passive",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 1 Living Things, vocabulary, grammar and story, pages 10-14, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name creatures such as beetle, butterfly, dinosaur, tortoise and octopus",
+    "Describe creatures with words like furry, heavy, quiet and wild",
+    "Form the Present Passive: is or are + past participle",
+    "Change an active sentence into the passive",
+    "Read a short story about two children in the park and retell it"
+   ],
+   "hook": {
+    "q": "Say it two ways: Beetles eat insects. Which sentence puts the insects first?",
+    "a": "Insects are eaten by beetles. The passive puts the thing that receives the action first."
+   },
+   "vocab": [
+    [
+     "beetle",
+     "an insect with hard wing covers"
+    ],
+    [
+     "butterfly",
+     "an insect with colorful wings"
+    ],
+    [
+     "creature",
+     "any living thing that moves"
+    ],
+    [
+     "dinosaur",
+     "an animal that lived long ago and is now extinct"
+    ],
+    [
+     "extinct",
+     "no longer alive anywhere"
+    ],
+    [
+     "furry",
+     "covered with soft hair"
+    ],
+    [
+     "tortoise",
+     "a slow animal with a hard shell"
+    ],
+    [
+     "wing",
+     "the part a bird or insect uses to fly"
+    ],
+    [
+     "wild",
+     "living in nature, not at home"
+    ],
+    [
+     "heavy",
+     "weighing a lot"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Unit words",
+     "cards": [
+      {
+       "t": "Insects",
+       "d": "beetle, butterfly, wing"
+      },
+      {
+       "t": "Long ago",
+       "d": "dinosaur, extinct"
+      },
+      {
+       "t": "Animals",
+       "d": "tortoise, furry, wild"
+      },
+      {
+       "t": "Describing",
+       "d": "heavy, quiet, look like"
+      }
+     ]
+    },
+    {
+     "h": "Present Passive",
+     "head": [
+      "Type",
+      "Sentence"
+     ],
+     "rows": [
+      [
+       "Active",
+       "Beetles eat insects."
+      ],
+      [
+       "Passive",
+       "Insects are eaten by beetles."
+      ],
+      [
+       "Negative",
+       "Wild animals aren't seen in houses."
+      ],
+      [
+       "Question",
+       "Are dinosaur bones found on the Moon?"
+      ]
+     ]
+    },
+    {
+     "h": "How to make the passive",
+     "steps": [
+      "Find the object of the active sentence",
+      "Put it first",
+      "Add is or are",
+      "Add the past participle of the verb",
+      "Add by + the doer if it matters"
+     ]
+    },
+    {
+     "h": "Story: Fun in the Park",
+     "b": [
+      "Oli tests his younger sister Amber about creatures in the park",
+      "Oli says there is a dinosaur, but Amber says dinosaurs are extinct",
+      "They mistake a tortoise for a butterfly and a cat for a tiger",
+      "They run home laughing and tell their mom they found all sorts of things"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose the passive sentence.",
+     "o": [
+      "Insects are eaten by beetles.",
+      "Beetles eat insects.",
+      "Beetles are eating.",
+      "Insects eat beetles."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Passive: are + eaten."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the correct form: Dinosaur bones ___ by scientists.",
+     "o": [
+      "are studied",
+      "study",
+      "is studied",
+      "studying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural subject: are."
+    },
+    {
+     "t": "tf",
+     "q": "Dinosaurs are extinct.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "They no longer live."
+    },
+    {
+     "t": "mc",
+     "q": "In the story, what did Oli think the cat was?",
+     "o": [
+      "a tiger",
+      "a beetle",
+      "a swan",
+      "a dinosaur"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Read the story slide."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word means no longer alive anywhere?",
+     "o": [
+      "extinct",
+      "wild",
+      "furry",
+      "quiet"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: Butterflies ___ in cold seasons.",
+     "o": [
+      "aren't seen",
+      "don't see",
+      "isn't seen",
+      "aren't see"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Negative passive."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the question: ___ tortoises found in the mountains?",
+     "o": [
+      "Are",
+      "Is",
+      "Do",
+      "Does"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural: Are."
+    },
+    {
+     "t": "fill",
+     "q": "Wild animals ___ (hunt) by people in some places.",
+     "a": "are hunted",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Plural passive."
+    },
+    {
+     "t": "tf",
+     "q": "The passive focuses on what happens, not on who does it.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Passive focus."
+    },
+    {
+     "t": "mc",
+     "q": "Which animal has a hard shell?",
+     "o": [
+      "tortoise",
+      "butterfly",
+      "eagle",
+      "swan"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Slow animal."
+    },
+    {
+     "t": "mc",
+     "q": "Which animal has wings?",
+     "o": [
+      "butterfly",
+      "tortoise",
+      "octopus",
+      "camel"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It flies."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the active sentence for: Insects are eaten by other animals.",
+     "o": [
+      "Other animals eat insects.",
+      "Insects eat other animals.",
+      "Other animals are eating insects.",
+      "Insects were eaten."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Doer first."
+    },
+    {
+     "t": "order",
+     "q": "Order the words.",
+     "items": [
+      "are",
+      "Insects",
+      "eaten",
+      "by",
+      "beetles"
+     ],
+     "a": [
+      "Insects",
+      "are",
+      "eaten",
+      "by",
+      "beetles"
+     ],
+     "lvl": "متوسط",
+     "hint": "Subject, are, participle."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Choose the passive: Fish ___ by sharks.",
+     "o": [
+      "are eaten",
+      "eat",
+      "is eaten",
+      "eating"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural."
+    },
+    {
+     "t": "fill",
+     "q": "A dinosaur is an ______ animal. (no longer alive)",
+     "a": "extinct",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "tf",
+     "q": "Tortoises are fast animals.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "They are slow."
+    }
+   ],
+   "summary": [
+    "Creature words: beetle, butterfly, dinosaur, tortoise, wing",
+    "Present Passive: is or are + past participle",
+    "Active: Beetles eat insects. Passive: Insects are eaten by beetles.",
+    "The story shows how the children mix up creatures"
+   ],
+   "teacher": {
+    "materials": "Student book, picture cards of creatures, sentence strips for active and passive",
+    "flow": "Warm-up with the picture cards (5 min), vocabulary and chant (10 min), passive chart (10 min), practice sentences (10 min), story reading and acting (10 min)",
+    "misconceptions": "Forgetting the past participle; using is with plural subjects",
+    "diff": "Support: matching active and passive cards. Challenge: write five passive facts about animals"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_03",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Living Things",
+   "title": "Where Clauses, Animal Environments and Traits",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 1 Living Things, listening, vocabulary, grammar, reading, writing, science and review, pages 15-21, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 90,
+   "outcomes": [
+    "Understand a short interview with a zoologist and respond to it",
+    "Use where clauses to describe places: The desert is where camels live",
+    "Describe water-based, desert-based and forest-based environments",
+    "Name animal traits: body parts, body coverings and behavior",
+    "Write passive sentences about animals and present an animal model"
+   ],
+   "hook": {
+    "q": "Where do camels live, and why can they travel far without water?",
+    "a": "Camels live in the desert. They have a furry hump that stores extra food, so they can go a long time without drinking."
+   },
+   "vocab": [
+    [
+     "zoologist",
+     "a scientist who studies animals"
+    ],
+    [
+     "nest",
+     "a home built by a bird to lay eggs"
+    ],
+    [
+     "pond",
+     "a small area of water"
+    ],
+    [
+     "octopus",
+     "a sea animal with eight arms"
+    ],
+    [
+     "desert",
+     "a very dry place with sand"
+    ],
+    [
+     "journey",
+     "a long trip"
+    ],
+    [
+     "trait",
+     "a feature of an animal such as a body part or behavior"
+    ],
+    [
+     "habitat",
+     "the natural home of an animal"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Where clauses",
+     "b": [
+      "Use where to talk about a place.",
+      "The desert is where camels live.",
+      "The trees are where monkeys play.",
+      "A nest is where eagles lay eggs.",
+      "Use is for one place and are for more than one place."
+     ]
+    },
+    {
+     "h": "Three environments",
+     "head": [
+      "Environment",
+      "Animals",
+      "Facts"
+     ],
+     "rows": [
+      [
+       "Water-based",
+       "shark, octopus, fish, swan",
+       "oceans, rivers, ponds and lakes"
+      ],
+      [
+       "Desert-based",
+       "camel, snake, tortoise",
+       "hot sun and little rain"
+      ],
+      [
+       "Forest-based",
+       "birds, insects, tiger",
+       "trees give fresh food and nests"
+      ]
+     ]
+    },
+    {
+     "h": "Animal traits",
+     "cards": [
+      {
+       "t": "Body parts",
+       "d": "A camel's hump keeps extra food. A penguin's wings work as flippers."
+      },
+      {
+       "t": "Body coverings",
+       "d": "A polar bear's thick white fur keeps it warm and hidden."
+      },
+      {
+       "t": "Behavior",
+       "d": "Raccoons eat what people waste. Octopuses use tools and change color."
+      }
+     ]
+    },
+    {
+     "h": "Writing and project",
+     "steps": [
+      "Pick an animal and research it",
+      "Write: This animal lives in a ... environment",
+      "Add: ... is where ... is found",
+      "Add one body part, one covering and one behavior",
+      "Make a model and present it to the class"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose the correct where clause.",
+     "o": [
+      "The jungle is where tigers hunt.",
+      "The jungle is tigers where hunt.",
+      "Where the jungle tigers is hunt.",
+      "Tigers where hunt jungle."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Place + is + where."
+    },
+    {
+     "t": "mc",
+     "q": "What does a camel's hump store?",
+     "o": [
+      "extra food",
+      "water",
+      "sand",
+      "air"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Read the traits slide."
+    },
+    {
+     "t": "tf",
+     "q": "Penguins use their wings like flippers to swim.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Body part trait."
+    },
+    {
+     "t": "mc",
+     "q": "Which animal is desert-based?",
+     "o": [
+      "camel",
+      "shark",
+      "swan",
+      "octopus"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hot and dry."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A zoologist is a scientist who studies:",
+     "o": [
+      "animals",
+      "plants",
+      "rocks",
+      "stars"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "mc",
+     "q": "A nest is where eagles ___ eggs.",
+     "o": [
+      "lay",
+      "lays",
+      "laid",
+      "laying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural subject eagles."
+    },
+    {
+     "t": "mc",
+     "q": "The ocean is where sharks ___.",
+     "o": [
+      "live",
+      "lives",
+      "living",
+      "lived"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural."
+    },
+    {
+     "t": "mc",
+     "q": "What keeps a polar bear warm?",
+     "o": [
+      "thick fur",
+      "a hump",
+      "flippers",
+      "feathers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Body covering."
+    },
+    {
+     "t": "tf",
+     "q": "Raccoons eat only one kind of food.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They eat what they find."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a behavior trait?",
+     "o": [
+      "Octopuses use tools",
+      "A camel's hump",
+      "A polar bear's fur",
+      "A penguin's wing"
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": "What the animal does."
+    },
+    {
+     "t": "fill",
+     "q": "The forest is ______ many birds build nests. (word that shows place)",
+     "a": "where",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "where clause."
+    },
+    {
+     "t": "mc",
+     "q": "Which animal changes color to hide from danger?",
+     "o": [
+      "chameleon",
+      "camel",
+      "tortoise",
+      "swan"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Body covering."
+    },
+    {
+     "t": "order",
+     "q": "Order the words.",
+     "items": [
+      "is",
+      "The",
+      "desert",
+      "where",
+      "camels",
+      "live"
+     ],
+     "a": [
+      "The",
+      "desert",
+      "is",
+      "where",
+      "camels",
+      "live"
+     ],
+     "lvl": "متوسط",
+     "hint": "Place first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The pond is ______ small fish are found.",
+     "a": "where",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Place word."
+    },
+    {
+     "t": "mc",
+     "q": "A trait can be a body part, a body covering or a:",
+     "o": [
+      "behavior",
+      "color only",
+      "name",
+      "map"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Three kinds."
+    },
+    {
+     "t": "tf",
+     "q": "A habitat is the natural home of an animal.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "summary": [
+    "Where clauses describe a place: The desert is where camels live",
+    "Environments: water-based, desert-based, forest-based",
+    "Traits: body parts, body coverings and behavior",
+    "Project: make a model of an animal and describe its traits"
+   ],
+   "teacher": {
+    "materials": "Student book, animal pictures, art materials for the model project",
+    "flow": "Warm-up (7 min), zoologist listening and interview role play (15 min), where clauses practice (15 min), environments reading (15 min), traits text and chart (15 min), writing and project plan (15 min), exit ticket (8 min)",
+    "misconceptions": "Using is with plural places; mixing up body coverings and body parts",
+    "diff": "Support: sentence starters for the where clause. Challenge: compare two animals' traits in a paragraph"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
