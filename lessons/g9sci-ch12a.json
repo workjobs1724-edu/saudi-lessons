@@ -106,7 +106,8 @@
        "unit": "سم",
        "start": 5,
        "drives": {
-        "prop": "shift"
+        "prop": "shift",
+        "target": "main"
        }
       },
       {
@@ -118,7 +119,8 @@
        "unit": "°",
        "start": 0,
        "drives": {
-        "prop": "rotate"
+        "prop": "rotate",
+        "target": "main"
        }
       }
      ],
