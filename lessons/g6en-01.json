@@ -118,9 +118,9 @@
      "q": "Which phrase means right now?",
      "o": [
       "at the moment",
+      "go away",
       "in a minute",
-      "last name",
-      "go away"
+      "last name"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -130,12 +130,12 @@
      "t": "mc",
      "q": "Choose the correct sentence.",
      "o": [
-      "She usually reads a book every week.",
       "She usually is reading a book every week.",
-      "She usual reads a book.",
-      "She reading usually."
+      "She usually reads a book every week.",
+      "She reading usually.",
+      "She usual reads a book."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "usually = a habit."
     },
@@ -150,12 +150,12 @@
      "t": "mc",
      "q": "Which sentence is a plan?",
      "o": [
-      "I am going to swim on Tuesday.",
-      "I swam yesterday.",
       "I swim every day.",
-      "I was swimming."
+      "I was swimming.",
+      "I swam yesterday.",
+      "I am going to swim on Tuesday."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "be going to."
     }
@@ -165,12 +165,12 @@
      "t": "mc",
      "q": "What can you say politely instead of Go away?",
      "o": [
-      "In a minute.",
+      "No way.",
       "Be quiet.",
-      "Leave now.",
-      "No way."
+      "In a minute.",
+      "Leave now."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A kinder reply."
     },
@@ -178,12 +178,12 @@
      "t": "mc",
      "q": "Choose the best word: My brother is ___ than me.",
      "o": [
+      "more tall",
       "taller",
       "tallest",
-      "more tall",
       "the taller"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Compare two people."
     },
@@ -191,12 +191,12 @@
      "t": "mc",
      "q": "Choose the best word: She is the ___ student in class.",
      "o": [
-      "youngest",
-      "younger",
+      "more young",
       "young",
-      "more young"
+      "youngest",
+      "younger"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Superlative."
     },
@@ -222,9 +222,9 @@
      "q": "Choose: I ___ the tickets now, I decide.",
      "o": [
       "will buy",
-      "bought",
       "was buying",
-      "buy"
+      "buy",
+      "bought"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -235,8 +235,8 @@
      "q": "Which word shows you are not sure about a plan?",
      "o": [
       "may",
-      "am going to",
       "will",
+      "am going to",
       "did"
      ],
      "a": 0,
@@ -248,9 +248,9 @@
      "q": "Choose the Past Progressive: At six p.m. I ___ homework.",
      "o": [
       "was doing",
-      "did",
       "do",
-      "am doing"
+      "am doing",
+      "did"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -291,9 +291,9 @@
      "q": "Which sentence uses the Simple Past?",
      "o": [
       "We played football yesterday.",
-      "We are playing football.",
+      "We will play football.",
       "We were playing football.",
-      "We will play football."
+      "We are playing football."
      ],
      "a": 0,
      "lvl": "سهل",
@@ -456,12 +456,12 @@
      "t": "mc",
      "q": "Choose the passive sentence.",
      "o": [
+      "Insects eat beetles.",
       "Insects are eaten by beetles.",
-      "Beetles eat insects.",
       "Beetles are eating.",
-      "Insects eat beetles."
+      "Beetles eat insects."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Passive: are + eaten."
     },
@@ -469,12 +469,12 @@
      "t": "mc",
      "q": "Choose the correct form: Dinosaur bones ___ by scientists.",
      "o": [
-      "are studied",
-      "study",
       "is studied",
-      "studying"
+      "studying",
+      "are studied",
+      "study"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Plural subject: are."
     },
@@ -489,12 +489,12 @@
      "t": "mc",
      "q": "In the story, what did Oli think the cat was?",
      "o": [
-      "a tiger",
       "a beetle",
-      "a swan",
-      "a dinosaur"
+      "a tiger",
+      "a dinosaur",
+      "a swan"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Read the story slide."
     }
@@ -504,12 +504,12 @@
      "t": "mc",
      "q": "Which word means no longer alive anywhere?",
      "o": [
-      "extinct",
-      "wild",
       "furry",
-      "quiet"
+      "extinct",
+      "quiet",
+      "wild"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -517,12 +517,12 @@
      "t": "mc",
      "q": "Choose: Butterflies ___ in cold seasons.",
      "o": [
-      "aren't seen",
       "don't see",
-      "isn't seen",
-      "aren't see"
+      "aren't see",
+      "aren't seen",
+      "isn't seen"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Negative passive."
     },
@@ -530,12 +530,12 @@
      "t": "mc",
      "q": "Choose the question: ___ tortoises found in the mountains?",
      "o": [
-      "Are",
-      "Is",
       "Do",
-      "Does"
+      "Does",
+      "Is",
+      "Are"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Plural: Are."
     },
@@ -559,9 +559,9 @@
      "q": "Which animal has a hard shell?",
      "o": [
       "tortoise",
-      "butterfly",
       "eagle",
-      "swan"
+      "swan",
+      "butterfly"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -571,12 +571,12 @@
      "t": "mc",
      "q": "Which animal has wings?",
      "o": [
-      "butterfly",
       "tortoise",
-      "octopus",
-      "camel"
+      "camel",
+      "butterfly",
+      "octopus"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "It flies."
     },
@@ -584,12 +584,12 @@
      "t": "mc",
      "q": "Choose the active sentence for: Insects are eaten by other animals.",
      "o": [
+      "Insects were eaten.",
       "Other animals eat insects.",
       "Insects eat other animals.",
-      "Other animals are eating insects.",
-      "Insects were eaten."
+      "Other animals are eating insects."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Doer first."
     },
@@ -619,12 +619,12 @@
      "t": "mc",
      "q": "Choose the passive: Fish ___ by sharks.",
      "o": [
-      "are eaten",
       "eat",
+      "are eaten",
       "is eaten",
       "eating"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Plural."
     },
@@ -783,8 +783,8 @@
      "q": "Choose the correct where clause.",
      "o": [
       "The jungle is where tigers hunt.",
-      "The jungle is tigers where hunt.",
       "Where the jungle tigers is hunt.",
+      "The jungle is tigers where hunt.",
       "Tigers where hunt jungle."
      ],
      "a": 0,
@@ -795,12 +795,12 @@
      "t": "mc",
      "q": "What does a camel's hump store?",
      "o": [
-      "extra food",
       "water",
-      "sand",
-      "air"
+      "extra food",
+      "air",
+      "sand"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Read the traits slide."
     },
@@ -815,12 +815,12 @@
      "t": "mc",
      "q": "Which animal is desert-based?",
      "o": [
-      "camel",
-      "shark",
+      "octopus",
       "swan",
-      "octopus"
+      "camel",
+      "shark"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Hot and dry."
     }
@@ -830,12 +830,12 @@
      "t": "mc",
      "q": "A zoologist is a scientist who studies:",
      "o": [
-      "animals",
       "plants",
-      "rocks",
-      "stars"
+      "stars",
+      "animals",
+      "rocks"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -843,12 +843,12 @@
      "t": "mc",
      "q": "A nest is where eagles ___ eggs.",
      "o": [
-      "lay",
       "lays",
-      "laid",
-      "laying"
+      "laying",
+      "lay",
+      "laid"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Plural subject eagles."
     },
@@ -856,12 +856,12 @@
      "t": "mc",
      "q": "The ocean is where sharks ___.",
      "o": [
+      "lived",
       "live",
       "lives",
-      "living",
-      "lived"
+      "living"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Plural."
     },
@@ -869,12 +869,12 @@
      "t": "mc",
      "q": "What keeps a polar bear warm?",
      "o": [
+      "feathers",
       "thick fur",
       "a hump",
-      "flippers",
-      "feathers"
+      "flippers"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Body covering."
     },
@@ -889,12 +889,12 @@
      "t": "mc",
      "q": "Which is a behavior trait?",
      "o": [
-      "Octopuses use tools",
+      "A penguin's wing",
       "A camel's hump",
-      "A polar bear's fur",
-      "A penguin's wing"
+      "Octopuses use tools",
+      "A polar bear's fur"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "صعب",
      "hint": "What the animal does."
     },
@@ -911,9 +911,9 @@
      "q": "Which animal changes color to hide from danger?",
      "o": [
       "chameleon",
-      "camel",
+      "swan",
       "tortoise",
-      "swan"
+      "camel"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -955,12 +955,12 @@
      "t": "mc",
      "q": "A trait can be a body part, a body covering or a:",
      "o": [
-      "behavior",
       "color only",
-      "name",
-      "map"
+      "map",
+      "behavior",
+      "name"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Three kinds."
     },
