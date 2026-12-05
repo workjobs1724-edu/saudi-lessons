@@ -162,8 +162,7 @@
        "unit": "سم",
        "start": 10,
        "drives": {
-        "prop": "shift",
-        "target": "main"
+        "prop": "shift"
        }
       }
      ],
