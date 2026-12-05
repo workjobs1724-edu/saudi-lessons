@@ -1,0 +1,1457 @@
+{
+ "5": [
+  {
+   "id": "g5en_01",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Welcome Unit",
+   "title": "Welcome Back! Review: time, numbers, months, past and superlatives",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 4-9 (Welcome unit) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can name the months and read dates on a calendar",
+    "I can read and say numbers from 101 to 1000",
+    "I can ask and answer with How long and How many",
+    "I can talk about past events and compare things with superlatives"
+   ],
+   "hook": {
+    "q": "The food festival is three months from now. How many hours is that?",
+    "a": "Glo counts it in the story: about seven hundred thirty hours in a month, so it is more than one thousand hours!"
+   },
+   "vocab": [
+    [
+     "calendar",
+     "a chart that shows the days, weeks, and months of the year"
+    ],
+    [
+     "date",
+     "the day and month of an event, like November 16th"
+    ],
+    [
+     "early",
+     "before the expected time"
+    ],
+    [
+     "late",
+     "after the expected time"
+    ],
+    [
+     "how long",
+     "a question about the amount of time something takes"
+    ],
+    [
+     "ago",
+     "before now, like ten minutes ago"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Welcome back song",
+     "b": [
+      "Hello everybody, welcome back to school",
+      "We will learn new songs and games and read new stories",
+      "We will learn and create together, so have no fear"
+     ]
+    },
+    {
+     "h": "The food festival story",
+     "b": [
+      "A-J asks: when is the food festival this year?",
+      "It is not in January, February, or March; the date is on the school calendar",
+      "Look! It is on November 16th, three months from now",
+      "Seven hundred thirty hours in a month, so more than one thousand hours",
+      "It is 1:30 and class started ten minutes ago; the walk takes about two minutes"
+     ]
+    },
+    {
+     "h": "Numbers 101-1000",
+     "head": [
+      "number",
+      "words"
+     ],
+     "rows": [
+      [
+       "132",
+       "one hundred thirty-two"
+      ],
+      [
+       "421",
+       "four hundred twenty-one"
+      ],
+      [
+       "508",
+       "five hundred eight"
+      ],
+      [
+       "795",
+       "seven hundred ninety-five"
+      ],
+      [
+       "1,000",
+       "one thousand"
+      ]
+     ]
+    },
+    {
+     "h": "Months of the year",
+     "b": [
+      "January, February, March, April, May, June",
+      "July, August, September, October, November, December",
+      "We find dates on the calendar by month"
+     ]
+    },
+    {
+     "h": "How long or How many",
+     "head": [
+      "question",
+      "answer"
+     ],
+     "rows": [
+      [
+       "How many classes do you have on Wednesdays?",
+       "five classes"
+      ],
+      [
+       "How long is the lunch break?",
+       "thirty minutes"
+      ],
+      [
+       "How long was your vacation?",
+       "two months"
+      ]
+     ]
+    },
+    {
+     "h": "Simple Past and superlatives",
+     "b": [
+      "Tang woke up at 8 a.m., ate pancakes, drank juice, went for a walk",
+      "He saw a butterfly, met Hob and Bud, read his book, and fell asleep at 8 p.m.",
+      "Superlatives: the tallest student, the biggest classroom, the longest distance, the easiest class, the funniest friend"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The food festival is on:",
+     "o": [
+      "January 16th",
+      "November 16th",
+      "March 16th",
+      "September 16th"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "A month has about seven hundred thirty hours in the story.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "One thousand in numbers is:",
+     "o": [
+      "100",
+      "1,000",
+      "10,000",
+      "100,000"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "November, December, and ______ come at the end of the year.",
+     "a": "October",
+     "acc": [
+      "October"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We ask about an amount of time with:",
+     "o": [
+      "How many",
+      "How long",
+      "How old",
+      "How much"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "We ask about a number of classes with:",
+     "o": [
+      "How long",
+      "How many",
+      "How often",
+      "How far"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Five hundred eight is:",
+     "o": [
+      "580",
+      "508",
+      "5,008",
+      "518"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Tang fell asleep at 8 p.m.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "(Late) means before the expected time.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The opposite of early is ______.",
+     "a": "late",
+     "acc": [
+      "late"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The superlative of big is:",
+     "o": [
+      "bigger",
+      "biggest",
+      "most big",
+      "big"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order these months:",
+     "items": [
+      "November",
+      "December",
+      "September",
+      "October"
+     ],
+     "a": [
+      "September",
+      "October",
+      "November",
+      "December"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "(She is the tallest student.) The adjective is:",
+     "o": [
+      "comparative",
+      "superlative",
+      "past tense",
+      "a number"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "How long is your journey to school? asks about time.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Seven hundred ninety-five is the number ______.",
+     "a": "795",
+     "acc": [
+      "795"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Months and dates help us find events on the calendar",
+    "Numbers 101 to 1000: one hundred thirty-two to one thousand",
+    "How long asks about time; How many asks about countable things",
+    "Simple Past for finished actions; superlatives like tallest and biggest compare everything"
+   ],
+   "teacher": {
+    "materials": "a wall calendar, number cards, the chant audio",
+    "flow": "Start with the chant, then the food festival story, then numbers and months, then How long/How many and the Tang text, then superlatives. Coverage: pages 4-9 complete.",
+    "misconceptions": "mixing How long and How many; saying the numbers with and in the wrong place",
+    "diff": "For support: number-word matching cards. For challenge: three superlative sentences about the class"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_02",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Personal Interests",
+   "title": "Unit opener: at the youth center",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 10-11 (Unit 1 opener and vocabulary) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can name fun activities at a youth center",
+    "I can use new adjectives like amazing, enormous, friendly, popular, tidy",
+    "I can read a webpage about events and comments",
+    "I can talk about my favorite interest in full sentences"
+   ],
+   "hook": {
+    "q": "How are your interests different from your friends' interests?",
+    "a": "Friends can like different things; at the youth center everyone finds an activity they enjoy, from game nights to book club."
+   },
+   "vocab": [
+    [
+     "youth center",
+     "a place where young people meet and do activities"
+    ],
+    [
+     "amazing",
+     "very surprising and good"
+    ],
+    [
+     "enormous",
+     "very, very big"
+    ],
+    [
+     "popular",
+     "liked by many people"
+    ],
+    [
+     "tidy",
+     "clean and in good order"
+    ],
+    [
+     "wonderful",
+     "very good; making you happy"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Join the Most Popular Youth Center Around",
+     "b": [
+      "Funny Fridays: fun movie nights",
+      "Saturday game night: you might be lucky and win a special prize",
+      "You will have a wonderful time"
+     ]
+    },
+    {
+     "h": "Comments about the center",
+     "b": [
+      "The game night was great! The games were amazing and the place is excellent",
+      "Everyone is friendly",
+      "It is important to have a lovely and tidy place to meet people",
+      "The building is enormous, but it gets a little noisy during big events"
+     ]
+    },
+    {
+     "h": "Words to know",
+     "b": [
+      "amazing, enormous, excellent, friendly, funny",
+      "important, interesting, lovely, lucky, noisy",
+      "popular, special, wonderful, tidy"
+     ]
+    },
+    {
+     "h": "Events at the center",
+     "b": [
+      "Friday movie night with funny movies",
+      "Sports days with competitions and a special prize for the lucky winner",
+      "Family day on the first weekend of every month, full of lovely people",
+      "Tuesday book club where we always read something interesting"
+     ]
+    },
+    {
+     "h": "Make a poster about your favorite interest",
+     "steps": [
+      "Draw your favorite interest",
+      "Talk about why you like it",
+      "Use full sentences and new words",
+      "Example: My favorite interest is playing the guitar! You can meet friendly people and make amazing music!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The youth center movie nights are on:",
+     "o": [
+      "Saturdays",
+      "Funny Fridays",
+      "Tuesdays",
+      "Mondays"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Enormous means very big.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A place liked by many people is:",
+     "o": [
+      "noisy",
+      "popular",
+      "tidy",
+      "lucky"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "It is important to keep the place clean and ______.",
+     "a": "tidy",
+     "acc": [
+      "tidy"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The opposite of messy is:",
+     "o": [
+      "tidy",
+      "noisy",
+      "funny",
+      "unusual"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The book club meets on:",
+     "o": [
+      "Fridays",
+      "Tuesdays",
+      "Sundays",
+      "Saturdays"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "If you win a prize at game night, you are:",
+     "o": [
+      "noisy",
+      "lucky",
+      "tidy",
+      "unfriendly"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Family day is on the first weekend of every month.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Excellent means very bad.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The games were great and truly ______!",
+     "a": "amazing",
+     "acc": [
+      "amazing",
+      "wonderful",
+      "excellent"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A synonym of wonderful is:",
+     "o": [
+      "horrible",
+      "lovely",
+      "noisy",
+      "unlucky"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the events in the week:",
+     "items": [
+      "Saturday game night",
+      "Tuesday book club",
+      "Friday movie night"
+     ],
+     "a": [
+      "Tuesday book club",
+      "Friday movie night",
+      "Saturday game night"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "People write comments to say what they think about the:",
+     "o": [
+      "prize",
+      "center",
+      "weather",
+      "exam"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Noisy means quiet and calm.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Everyone at the center is kind and ______.",
+     "a": "friendly",
+     "acc": [
+      "friendly"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "A youth center has fun events every day",
+    "New adjectives: amazing, enormous, excellent, friendly, funny, lovely, lucky, noisy, popular, special, wonderful, tidy",
+    "Comments tell what people think about a place",
+    "We can talk about our favorite interest in full sentences"
+   ],
+   "teacher": {
+    "materials": "poster paper, colors, the center webpage text",
+    "flow": "Start with the hook question, then read the webpage and comments, then the cloze, then the poster task, then the partner discussion. Coverage: pages 10-11 complete.",
+    "misconceptions": "mixing up lucky and lovely; using very before adjectives like enormous",
+    "diff": "For support: sentence frames for the poster. For challenge: write three comments about a real place"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_03",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Personal Interests",
+   "title": "Grammar: Simple Present and Simple Past",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 12-13 (Unit 1 grammar and poem) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can use the Simple Present for routines and facts",
+    "I can use the Simple Past for finished events",
+    "I can ask What days do you go? and What day did you go?",
+    "I can chant the week poem with present and past verbs"
+   ],
+   "hook": {
+    "q": "I loved the game on Saturday. Is the verb about now or before now?",
+    "a": "Before now: loved is Simple Past, a single finished event. I love playing hockey is Simple Present, something always true."
+   },
+   "vocab": [
+    [
+     "Simple Present",
+     "verb form for facts, feelings, and regular routines: I love, she paints"
+    ],
+    [
+     "Simple Past",
+     "verb form for single moments or events before now: loved, won, painted"
+    ],
+    [
+     "routine",
+     "something you do regularly, like going to the youth center every day"
+    ],
+    [
+     "regular verb",
+     "a verb that adds -ed in the past: love/loved, paint/painted"
+    ],
+    [
+     "irregular verb",
+     "a verb that changes in the past: win/won, go/went"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Simple Present and Simple Past",
+     "head": [
+      "verb",
+      "present",
+      "past"
+     ],
+     "rows": [
+      [
+       "love",
+       "I love playing hockey",
+       "I loved the game on Saturday"
+      ],
+      [
+       "win",
+       "I win a lot of games",
+       "My team won last Saturday"
+      ],
+      [
+       "paint",
+       "She paints wonderful pictures",
+       "She painted a landscape yesterday"
+      ],
+      [
+       "watch",
+       "I don't watch movies on Mondays",
+       "I didn't watch the movie because I was busy"
+      ]
+     ]
+    },
+    {
+     "h": "Present or past?",
+     "b": [
+      "We use the present for facts or feelings that are always true",
+      "We use the present for regular routines",
+      "We use the past for single moments or events before now"
+     ]
+    },
+    {
+     "h": "Aurora and Carter",
+     "b": [
+      "Carter goes to the youth center nearly every day",
+      "Aurora goes only three days a week",
+      "Aurora went last Thursday; it was her first time",
+      "Carter was ill, so he didn't go on Thursday"
+     ]
+    },
+    {
+     "h": "The week poem",
+     "b": [
+      "On Mondays we play football; last Monday my team won",
+      "On Tuesdays we dance; last Tuesday we had lots of fun",
+      "On Wednesdays we learn how to have debates",
+      "On Thursdays they teach us how to cook; last week I cooked my favorite dishes",
+      "Friday is movie night; on Saturdays we play games"
+     ]
+    },
+    {
+     "h": "Write sentences about time words",
+     "steps": [
+      "Last week / go / adventure park: Last week I went to an adventure park",
+      "Yesterday, this morning, every morning: choose present or past",
+      "Then discuss your dream youth center with a partner"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "(She painted a picture yesterday.) The verb is:",
+     "o": [
+      "Simple Present",
+      "Simple Past",
+      "future",
+      "a question"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Win becomes won in the past.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "We use the Simple Present for:",
+     "o": [
+      "regular routines",
+      "one finished event",
+      "tomorrow",
+      "never"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I ______ (go) to the center last Thursday.",
+     "a": "went",
+     "acc": [
+      "went"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What days do you go to the youth center? asks about:",
+     "o": [
+      "one past event",
+      "a routine",
+      "a future plan",
+      "a place"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The past of love is:",
+     "o": [
+      "loved",
+      "luved",
+      "loven",
+      "loving"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Aurora went to the center:",
+     "o": [
+      "every day",
+      "three days a week",
+      "never",
+      "only last Thursday"
+     ],
+     "a": 3,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "I didn't watch the movie is Simple Past negative.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "We add -ing to make the Simple Past.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "My team ______ (win) last Saturday.",
+     "a": "won",
+     "acc": [
+      "won"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In the poem, Friday is:",
+     "o": [
+      "cooking day",
+      "movie night",
+      "debate day",
+      "game night"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the days in the poem:",
+     "items": [
+      "Wednesday debates",
+      "Thursday cooking",
+      "Monday football",
+      "Tuesday dancing"
+     ],
+     "a": [
+      "Monday football",
+      "Tuesday dancing",
+      "Wednesday debates",
+      "Thursday cooking"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which is an irregular verb?",
+     "o": [
+      "paint",
+      "win",
+      "love",
+      "watch"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Carter goes to the youth center nearly every day.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "She ______ (not watch) the movie because she was busy.",
+     "a": "didn't watch",
+     "acc": [
+      "didn't watch",
+      "did not watch"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Simple Present: facts, feelings, and routines like I love hockey",
+    "Simple Past: single finished events like my team won last Saturday",
+    "Questions: What days do you go? What day did you go?",
+    "The week poem mixes present routines with past events"
+   ],
+   "teacher": {
+    "materials": "verb cards, the poem audio",
+    "flow": "Start with the chart, then Aurora and Carter, then the rules, then the poem chant, then the sentence writing and dream center talk. Coverage: pages 12-13 complete.",
+    "misconceptions": "using did with a past verb form (did went); adding -ed to irregular verbs",
+    "diff": "For support: verb sort cards. For challenge: four sentences about last week with time words"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_04",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Personal Interests",
+   "title": "Story: Making New Friends + a writer's interview",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 14-15 (Unit 1 story, listening and speaking) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can read a story about friendship and choose a good title",
+    "I can say why Lia felt upset and what happened",
+    "I can listen to an interview with a writer and answer questions",
+    "I can role play an interview with a famous person"
+   ],
+   "hook": {
+    "q": "Your best friend invites a new friend to your special time together. How do you feel?",
+    "a": "Lia felt upset when Chloe invited Ava to their video game time, but new friends can become good friends too."
+   },
+   "vocab": [
+    [
+     "best friends",
+     "friends who like each other very much"
+    ],
+    [
+     "tournament",
+     "a set of games or matches to find a winner"
+    ],
+    [
+     "invite",
+     "to ask someone to come or join"
+    ],
+    [
+     "upset",
+     "sad and a little angry"
+    ],
+    [
+     "interview",
+     "a talk where one person asks another questions about their life or work"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story: Chloe, Lia, and Ava",
+     "b": [
+      "Chloe and Lia are best friends; they play video games together once a week",
+      "They try new sports and sometimes cook together; they have a special friendship",
+      "One day Chloe met a new friend at school, and Lia felt upset",
+      "Chloe invited Ava to play video games with them tomorrow",
+      "Lia was shocked: But that is our time together! We always play on Wednesdays",
+      "Chloe replied: She can join us. I think you are really going to like her"
+     ]
+    },
+    {
+     "h": "Think about the story",
+     "b": [
+      "Why was Lia unhappy? She felt their special time was changing",
+      "Was Chloe unkind? No, she wanted everyone to play together",
+      "What could the girls do? Talk, share, and give the new friend a chance"
+     ]
+    },
+    {
+     "h": "Interview with Autumn Smith",
+     "b": [
+      "Autumn Smith is a writer",
+      "She started writing in school and loved telling her friends stories",
+      "Her parents told her to write her ideas down",
+      "She also likes music: she listens to all kinds of music and sings"
+     ]
+    },
+    {
+     "h": "Role play an interview",
+     "steps": [
+      "Student A is the interviewer: ask What do you do? When did you start? Why did you start? What are you doing now? What interests do you have?",
+      "Student B is a famous person: your profession, when and why you started, what you are working on now, your other interests",
+      "Begin: Hi! Welcome! What do you do?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Chloe and Lia play video games:",
+     "o": [
+      "every day",
+      "once a week",
+      "never",
+      "every month"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Lia felt upset when Chloe met a new friend.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Chloe invited Ava to:",
+     "o": [
+      "cook dinner",
+      "play video games with them",
+      "watch TV alone",
+      "go home"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Lia said: We always play on ______!",
+     "a": "Wednesdays",
+     "acc": [
+      "Wednesdays"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Autumn Smith is a:",
+     "o": [
+      "musician",
+      "writer",
+      "singer",
+      "teacher"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Autumn started writing:",
+     "o": [
+      "last year",
+      "in school",
+      "at college",
+      "yesterday"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Who told Autumn to write her ideas down?",
+     "o": [
+      "her friends",
+      "her parents",
+      "her teacher",
+      "her sister"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Autumn also likes music and sings.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Chloe wanted to stop being Lia's friend.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A set of matches to find a winner is a ______.",
+     "a": "tournament",
+     "acc": [
+      "tournament"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A good title for the story is:",
+     "o": [
+      "Losing a Friend",
+      "Making New Friends",
+      "The Video Game Tournament",
+      "Cooking Together"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the events:",
+     "items": [
+      "Chloe invites Ava to join them",
+      "Chloe and Lia play every Wednesday",
+      "Chloe meets Ava at school"
+     ],
+     "a": [
+      "Chloe and Lia play every Wednesday",
+      "Chloe meets Ava at school",
+      "Chloe invites Ava to join them"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In the role play, the interviewer asks:",
+     "o": [
+      "What do you do?",
+      "Where is the door?",
+      "Can you cook?",
+      "What time is it?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Autumn loved telling her friends stories.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "When we ask someone to join us, we ______ them.",
+     "a": "invite",
+     "acc": [
+      "invite"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Lia and Chloe are best friends with a special time together",
+    "Lia felt upset when Chloe invited Ava, but sharing can make new friends",
+    "Autumn Smith is a writer who started in school and loves music",
+    "An interview asks about work, beginnings, and interests"
+   ],
+   "teacher": {
+    "materials": "the story audio, interview question cards",
+    "flow": "Start with the hook, then read the story and choose a title, then discuss the feelings, then listen to the interview and correct the false sentences, then role play. Coverage: pages 14-15 complete.",
+    "misconceptions": "thinking Lia was angry with Ava herself, not with the change; short one-word answers in the role play",
+    "diff": "For support: question starters on the board. For challenge: write three more interview questions"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_05",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Personal Interests",
+   "title": "Reading and writing: special interests + unusual interests around the world",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 16-21 (Unit 1 vocabulary, grammar, reading, writing, integrated learning, review) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can make opposite adjectives with the prefix un-",
+    "I can tell action verbs from state verbs",
+    "I can read an email about origami and order its topics",
+    "I can write an email about my special interest",
+    "I can talk about unusual interests around the world"
+   ],
+   "hook": {
+    "q": "Can a hobby change your habits?",
+    "a": "Rose's origami did: her room was untidy, but folding paper taught her to focus and be organized, so she became tidy."
+   },
+   "vocab": [
+    [
+     "origami",
+     "the art of folding paper into shapes"
+    ],
+    [
+     "prefix",
+     "letters added to the start of a word to change its meaning, like un-"
+    ],
+    [
+     "unfriendly",
+     "not friendly; the opposite of friendly"
+    ],
+    [
+     "state verb",
+     "a verb for feelings and states: like, love, want, know, need"
+    ],
+    [
+     "action verb",
+     "a verb for things we do: write, walk, buy, talk, go"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "The prefix un-",
+     "b": [
+      "un- makes the opposite: kind/unkind, friendly/unfriendly",
+      "tidy/untidy, usual/unusual, lucky/unlucky",
+      "clean/unclean, happy/unhappy"
+     ]
+    },
+    {
+     "h": "Action verbs and state verbs",
+     "head": [
+      "type",
+      "verbs"
+     ],
+     "rows": [
+      [
+       "state: feelings and states",
+       "like, love, want, need, know, believe, prefer, be, have"
+      ],
+      [
+       "action: things we do",
+       "write, walk, buy, talk, go, do, cook, dance, eat"
+      ]
+     ]
+    },
+    {
+     "h": "Rose's email: My Special Interest",
+     "b": [
+      "Her special interest is origami, an amazing art form with paper",
+      "She started three years ago; some kids were unkind and she had few friends",
+      "After a horrible day, she found a book about origami on the sidewalk; she was lucky that day",
+      "An unusual result: her room was untidy, but origami helped her be tidy",
+      "She goes to an origami club every Thursday and met a lovely group of friends last month",
+      "She recommends: everyone should have a special interest because it makes life better"
+     ]
+    },
+    {
+     "h": "Order the topics in the email",
+     "steps": [
+      "Introducing the interest",
+      "When the interest started",
+      "A result of doing origami",
+      "A place to practice with others",
+      "A recommendation"
+     ]
+    },
+    {
+     "h": "Unusual interests around the world",
+     "b": [
+      "Yarn bombing started in Texas to make messy streets beautiful; people crochet colored yarn around trees",
+      "Toy voyaging: people take photos of their toys in special places; some believe it started with a French movie",
+      "Soap carving in Thailand: amazing art from soap; you must be careful so it is not messy",
+      "Al Sadu in Saudi Arabia: Bedouin women use wool to make clothes, tents, and carpets with beautiful patterns; it needs a lot of skill"
+     ]
+    },
+    {
+     "h": "Write your email",
+     "b": [
+      "Fill the organizer: my interest, what it is, how I started, when and where I do it, why I like it",
+      "Useful expressions: I love it because ..., I started ..., An unusual result of doing ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The prefix un- makes a word mean:",
+     "o": [
+      "the same",
+      "the opposite",
+      "bigger",
+      "a place"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Like, love, and know are state verbs.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Rose's special interest is:",
+     "o": [
+      "soap carving",
+      "origami",
+      "yarn bombing",
+      "painting"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Rose goes to an origami club every ______.",
+     "a": "Thursday",
+     "acc": [
+      "Thursday"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The opposite of tidy is:",
+     "o": [
+      "unhappy",
+      "untidy",
+      "unlucky",
+      "unusual"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which is an action verb?",
+     "o": [
+      "love",
+      "walk",
+      "know",
+      "want"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Rose found the origami book:",
+     "o": [
+      "in the library",
+      "on the sidewalk",
+      "at school",
+      "in a shop"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Al Sadu is one of the oldest art forms in Saudi Arabia.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Yarn bombing started in Thailand.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Bedouin women make Al Sadu from ______.",
+     "a": "wool",
+     "acc": [
+      "wool"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Toy voyaging means taking photos of:",
+     "o": [
+      "cars",
+      "toys in special places",
+      "food",
+      "buildings"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the email topics:",
+     "items": [
+      "A result of doing origami",
+      "A recommendation",
+      "Introducing the interest",
+      "When the interest started"
+     ],
+     "a": [
+      "Introducing the interest",
+      "When the interest started",
+      "A result of doing origami",
+      "A recommendation"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "An unusual result of origami for Rose was becoming:",
+     "o": [
+      "messy",
+      "tidy",
+      "famous",
+      "unkind"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Believe and prefer are state verbs.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Soap carving is popular in ______.",
+     "a": "Thailand",
+     "acc": [
+      "Thailand"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "The prefix un- makes opposites: unkind, unfriendly, untidy, unusual, unlucky",
+    "State verbs are for feelings and states; action verbs are for doing",
+    "Rose's email shows how origami made her happy and tidy",
+    "Unusual interests: yarn bombing, toy voyaging, soap carving, and Al Sadu"
+   ],
+   "teacher": {
+    "materials": "paper for origami, email template, world map",
+    "flow": "Start with un- adjectives, then action/state verbs, then Rose's email and topic ordering, then interests around the world, then the email writing, then the review game. Coverage: pages 16-21 complete, including the unit review.",
+    "misconceptions": "using un- with words that take another prefix; calling state verbs actions",
+    "diff": "For support: word bank for the email. For challenge: present an unusual interest to the class"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  }
+ ]
+}
