@@ -1,0 +1,1121 @@
+{
+ "5": [
+  {
+   "id": "g5en_10",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Jobs in the Community",
+   "title": "Unit opener: meet your community",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 34-35 (Unit 3 opener and vocabulary) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can name many jobs in my community",
+    "I can say what each person does at work",
+    "I can read a community fair poster and find information",
+    "I can describe the people in my neighborhood"
+   ],
+   "hook": {
+    "q": "What jobs do people in your community do?",
+    "a": "At the community fair you can meet a journalist, a pilot, a mechanic, a fashion designer, and many more neighbors and learn about their jobs."
+   },
+   "vocab": [
+    [
+     "community",
+     "the people who live and work near you"
+    ],
+    [
+     "fair",
+     "an event with games, food, and activities"
+    ],
+    [
+     "journalist",
+     "a person who reports the news"
+    ],
+    [
+     "mechanic",
+     "a person who repairs cars"
+    ],
+    [
+     "fashion designer",
+     "a person who designs clothes"
+    ],
+    [
+     "flight attendant",
+     "a person who helps passengers on a plane"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Meet Your Community fair",
+     "b": [
+      "Come to the community fair on Saturday, 10 a.m. to 5 p.m. at City Park",
+      "Meet your neighbors and learn about their jobs",
+      "Drive through the streets with a driver; learn to take photos with a photographer",
+      "Meet a journalist and hear about local news; sing with a famous singer",
+      "Practice teamwork with a manager; plan a building with an engineer",
+      "Help a waiter serve customers; fly with a pilot or watch the flight attendant help passengers",
+      "Meet a mechanic and learn to repair a car; draw with a fashion designer; watch an artist paint"
+     ]
+    },
+    {
+     "h": "The jobs chant",
+     "b": [
+      "I am an actor. I act in films and TV",
+      "I am an artist. I love to draw and paint",
+      "I am a businesswoman. I have a meeting; I can't be late",
+      "I am a fashion designer. I design the clothes that you wear",
+      "I help people build houses. I am an engineer",
+      "I am a journalist. I talk about the news",
+      "I am a manager of business people; don't be confused",
+      "I am a mechanic. I fix your car if it breaks",
+      "I am a photographer and pictures I take",
+      "I am a pilot. I fly airplanes. I am a flight attendant. I will help you relax on the plane",
+      "I am a singer. I sing on TV. I am a waiter and I bring you food"
+     ]
+    },
+    {
+     "h": "Describe the people in your community",
+     "steps": [
+      "My neighbor is a journalist, and he writes articles",
+      "My neighbor is a mechanic, and she can fix cars",
+      "Add one more sentence about a person you know"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The community fair is at:",
+     "o": [
+      "the school",
+      "City Park",
+      "the airport",
+      "the mall"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "A mechanic repairs cars.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A fashion designer designs:",
+     "o": [
+      "buildings",
+      "clothes",
+      "news",
+      "food"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A ______ reports the news.",
+     "a": "journalist",
+     "acc": [
+      "journalist"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The flight attendant helps:",
+     "o": [
+      "drivers",
+      "passengers",
+      "actors",
+      "builders"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "An engineer helps people:",
+     "o": [
+      "build houses",
+      "sing songs",
+      "fix cars",
+      "cook food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In the chant, the businesswoman has a:",
+     "o": [
+      "concert",
+      "meeting",
+      "photo",
+      "plane"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The waiter brings you food.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "A photographer flies airplanes.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A ______ takes pictures.",
+     "a": "photographer",
+     "acc": [
+      "photographer"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The fair is on Saturday from:",
+     "o": [
+      "8 to 10 a.m.",
+      "10 a.m. to 5 p.m.",
+      "5 to 9 p.m.",
+      "all night"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order these chant jobs as they appear:",
+     "items": [
+      "businesswoman",
+      "fashion designer",
+      "actor",
+      "artist"
+     ],
+     "a": [
+      "actor",
+      "artist",
+      "businesswoman",
+      "fashion designer"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A manager practices:",
+     "o": [
+      "teamwork",
+      "singing",
+      "painting",
+      "driving"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "An actor acts in films and TV.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A ______ flies airplanes.",
+     "a": "pilot",
+     "acc": [
+      "pilot"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "A community fair helps neighbors meet and learn about jobs",
+    "Job words: actor, artist, businesswoman, driver, engineer, fashion designer, flight attendant, journalist, manager, mechanic, photographer, pilot, singer, waiter",
+    "The chant tells what each person does",
+    "We can describe people in our own neighborhood"
+   ],
+   "teacher": {
+    "materials": "job cards, the chant audio, the fair poster",
+    "flow": "Start with the hook question, then the fair poster, then the chant, then describe-your-neighbor. Coverage: pages 34-35 complete.",
+    "misconceptions": "mixing mechanic and engineer, pilot and flight attendant",
+    "diff": "For support: job-to-action matching cards. For challenge: interview a family member about their job"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_11",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Jobs in the Community",
+   "title": "Grammar: future plans with going to, may, and might",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 36-37 (Unit 3 grammar) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can use going to for definite future plans",
+    "I can use may and might for possible or unlikely plans",
+    "I can read a dialogue and say how sure each plan is",
+    "I can talk about my future job"
+   ],
+   "hook": {
+    "q": "Are you sure about your future job? How can you show it in English?",
+    "a": "Going to shows you are sure; may and might show a plan is possible but not certain."
+   },
+   "vocab": [
+    [
+     "definite",
+     "sure and certain"
+    ],
+    [
+     "possible",
+     "able to happen, but not sure"
+    ],
+    [
+     "unlikely",
+     "probably not going to happen"
+    ],
+    [
+     "going to",
+     "for plans we are sure about: I am going to be an artist"
+    ],
+    [
+     "may / might",
+     "for plans that are possible: you may fly all over the world; she might become an engineer"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "The chart: how sure are you?",
+     "b": [
+      "Definite (100%): I am going to be an artist",
+      "Possible (50%): you may fly all over the world",
+      "Unlikely (30%): she might become an engineer",
+      "Impossible (0%): he isn't going to act on TV"
+     ]
+    },
+    {
+     "h": "Julian and Maya talk about the future",
+     "b": [
+      "Julian's dad is a pilot, but Julian might not do that because he is scared of planes",
+      "Julian thinks he may be an engineer",
+      "Maya is not going to work in an office; she is sure of that",
+      "Maya might be a journalist"
+     ]
+    },
+    {
+     "h": "The rules",
+     "b": [
+      "We use going to when we are completely sure of a future plan",
+      "We use may when a future plan is likely to happen",
+      "We use might when a future plan is possible or unlikely"
+     ]
+    },
+    {
+     "h": "Complete the dialogue",
+     "steps": [
+      "Do you know what you are going to be, Zoe? No. I don't have a clue",
+      "I may be a pilot. Really? I am sure I am not going to work as a journalist",
+      "My brother is going to graduate as a journalist next year",
+      "I think I may ask him for his opinion",
+      "You might get some answers from the journalist at the fair, too"
+     ]
+    },
+    {
+     "h": "Talk about your future",
+     "b": [
+      "I am going to ... because ...",
+      "I may (not) ... and/but ...",
+      "I might (not) ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "For a definite future plan we use:",
+     "o": [
+      "may",
+      "might",
+      "going to",
+      "will not"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Might shows a plan is possible but not sure.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Julian might not be a pilot because he:",
+     "o": [
+      "is scared of planes",
+      "likes cars",
+      "is too young",
+      "can't fly a kite"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Maya ______ be a journalist.",
+     "a": "might",
+     "acc": [
+      "might",
+      "may"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Maya is sure she will not work:",
+     "o": [
+      "as a journalist",
+      "in an office",
+      "at school",
+      "on TV"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "He isn't going to act on TV means the plan is:",
+     "o": [
+      "definite",
+      "possible",
+      "unlikely",
+      "impossible"
+     ],
+     "a": 3,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Zoe thinks she may be a:",
+     "o": [
+      "pilot",
+      "singer",
+      "teacher",
+      "doctor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "May shows a plan is likely to happen.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Going to is for plans we are not sure about.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I ______ going to be an artist. (100% sure)",
+     "a": "am",
+     "acc": [
+      "am"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Zoe's brother is going to graduate as a:",
+     "o": [
+      "pilot",
+      "journalist",
+      "manager",
+      "mechanic"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order from most sure to least sure:",
+     "items": [
+      "might",
+      "isn't going to",
+      "going to",
+      "may"
+     ],
+     "a": [
+      "going to",
+      "may",
+      "might",
+      "isn't going to"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A plan that probably will not happen is:",
+     "o": [
+      "definite",
+      "unlikely",
+      "certain",
+      "100%"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "You may fly all over the world means it is possible.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "She ______ become an engineer. (possible)",
+     "a": "might",
+     "acc": [
+      "might",
+      "may"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Going to is for plans we are sure about",
+    "May and might are for possible or unlikely plans",
+    "Isn't going to shows the plan is impossible",
+    "We can talk about our future jobs with these words"
+   ],
+   "teacher": {
+    "materials": "certainty line poster (0% to 100%), job cards",
+    "flow": "Start with the chart and the certainty line, then Julian and Maya, then the rules, then the dialogue completion, then talk about your future. Coverage: pages 36-37 complete.",
+    "misconceptions": "using may and might for definite plans; forgetting be in going to",
+    "diff": "For support: sentence sort by certainty. For challenge: five sentences about your future with different certainty"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_12",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Jobs in the Community",
+   "title": "Story: The College Application + moving to another country",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 38-39 (Unit 3 story, listening and speaking) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can read a story about choosing what to study",
+    "I can say what advice Harper gives Emilia",
+    "I can listen about moving to another country and answer",
+    "I can role play telling a friend about moving"
+   ],
+   "hook": {
+    "q": "What is more important: being rich and unhappy or enjoying what you do every day?",
+    "a": "Harper says happiness matters most: you might not be rich, but you are going to be happy, and no money is better than that."
+   },
+   "vocab": [
+    [
+     "college application",
+     "a form you fill to ask to study at a college"
+    ],
+    [
+     "doubtful",
+     "not sure about something"
+    ],
+    [
+     "talent",
+     "something you are very good at"
+    ],
+    [
+     "advice",
+     "words that help someone decide what to do"
+    ],
+    [
+     "hug",
+     "to put your arms around someone kindly"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story: The College Application",
+     "b": [
+      "Emilia is completing her college application form; she looks doubtful and sad",
+      "She does not know what she is going to study in college",
+      "Harper says: You are good at drawing. You may become a great artist, or you might be a fashion designer",
+      "Emilia worries: artists don't make much money; I am not going to have a house and a family as an artist",
+      "Harper answers: what matters is that you are going to be happy, and no money is better than that",
+      "Emilia hugs Harper: You may be right. You are a very smart kid. Thank you for your advice"
+     ]
+    },
+    {
+     "h": "Think about the story",
+     "b": [
+      "Emilia is not excited about college; she is doubtful",
+      "Harper says Emilia might be a good artist",
+      "Harper does not say Emilia is going to be poor",
+      "Harper thinks happiness is more important than money"
+     ]
+    },
+    {
+     "h": "Listening: Ben is moving",
+     "b": [
+      "Ben is going to move to Canada, not just go on vacation",
+      "Ben's mom is going to have a baby",
+      "Bill may visit Ben in Canada",
+      "Ben might not speak French in Canada",
+      "Bill is a good friend"
+     ]
+    },
+    {
+     "h": "Role play: I am going to move",
+     "steps": [
+      "Student A: greet your friend and say you are going to move; say where, when you might travel, why, and what you may do there",
+      "Student B: ask Where are you going to move to? When might you travel? Why are you going to move? What may you do?",
+      "Begin: Hi! I am going to move! Where are you going to move to?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Emilia looks doubtful and:",
+     "o": [
+      "happy",
+      "sad",
+      "angry",
+      "hungry"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Harper thinks Emilia is good at drawing.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Harper says Emilia may become a great:",
+     "o": [
+      "pilot",
+      "artist",
+      "doctor",
+      "singer"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Emilia is completing her college ______ form.",
+     "a": "application",
+     "acc": [
+      "application"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Emilia worries that artists don't make much:",
+     "o": [
+      "art",
+      "money",
+      "family",
+      "fun"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Harper thinks what matters most is being:",
+     "o": [
+      "rich",
+      "famous",
+      "happy",
+      "busy"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Ben is going to:",
+     "o": [
+      "go on vacation",
+      "move to Canada",
+      "visit Bill",
+      "learn French"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Bill may visit Ben in Canada.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Harper says Emilia is going to be poor as an artist.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Emilia ______ Harper and thanks her for the advice.",
+     "a": "hugs",
+     "acc": [
+      "hugs"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In the role play, Student A says they are going to:",
+     "o": [
+      "cook",
+      "move to another country",
+      "sleep",
+      "shop"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the events:",
+     "items": [
+      "Emilia hugs Harper",
+      "Emilia feels doubtful",
+      "Harper gives advice"
+     ],
+     "a": [
+      "Emilia feels doubtful",
+      "Harper gives advice",
+      "Emilia hugs Harper"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A talent is:",
+     "o": [
+      "something you are very good at",
+      "a kind of money",
+      "a school subject",
+      "a game"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Ben's mom is going to have a baby.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Words that help someone decide are called ______.",
+     "a": "advice",
+     "acc": [
+      "advice"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Emilia is doubtful about college; Harper gives kind advice",
+    "Harper: you may be an artist or a fashion designer; happiness matters more than money",
+    "Listening: Ben is going to move to Canada and Bill may visit",
+    "The role play practices telling a friend about moving"
+   ],
+   "teacher": {
+    "materials": "the story audio, role play cards",
+    "flow": "Start with the hook question, then read the story, then the true/false check, then the Ben listening, then the role play. Coverage: pages 38-39 complete.",
+    "misconceptions": "thinking Harper is the older sister; missing may/might in the role play",
+    "diff": "For support: dialogue frames. For challenge: write a short advice letter to Emilia"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_13",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Jobs in the Community",
+   "title": "Reading and writing: jobs in 2040 + the workforce in Saudi Arabia",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 40-45 (Unit 3 vocabulary, grammar, reading, writing, integrated learning, review) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can match jobs to workplaces like office, factory, and airport",
+    "I can use question tags like isn't it and do you",
+    "I can read about jobs in 2040 and answer questions",
+    "I can write about my plans for the future",
+    "I can talk about the workforce in Saudi Arabia"
+   ],
+   "hook": {
+    "q": "Deciding what to do in the future isn't easy, is it?",
+    "a": "Many jobs you might do when you grow up don't even exist now, like robot therapists and food engineers."
+   },
+   "vocab": [
+    [
+     "workplace",
+     "the place where a person works: office, factory, airport"
+    ],
+    [
+     "question tag",
+     "a short question at the end of a sentence: isn't it, do you, can we"
+    ],
+    [
+     "specialist",
+     "someone who is an expert"
+    ],
+    [
+     "archeologist",
+     "someone who studies objects of people who lived in the past"
+    ],
+    [
+     "psychologist",
+     "someone who studies people's minds and behaviors"
+    ],
+    [
+     "workforce",
+     "everyone who has a job or is looking for work"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Where do they work?",
+     "head": [
+      "job",
+      "workplace"
+     ],
+     "rows": [
+      [
+       "actor",
+       "stage or art gallery"
+      ],
+      [
+       "journalist",
+       "news studio"
+      ],
+      [
+       "pilot and flight attendant",
+       "airport"
+      ],
+      [
+       "businessman",
+       "office"
+      ],
+      [
+       "factory worker",
+       "factory"
+      ]
+     ]
+    },
+    {
+     "h": "Question tags",
+     "b": [
+      "If the statement is affirmative, the tag is negative: This is the theater, isn't it?",
+      "If the statement is negative, the tag is affirmative: You don't think he will come, do you?",
+      "You saw a famous actor here, didn't you? We can hope, can't we?",
+      "Practice: That was an office, wasn't it? She enjoys taking photos, doesn't she?"
+     ]
+    },
+    {
+     "h": "Reading: What job are you going to do in 2040?",
+     "b": [
+      "Food engineers are going to be popular; they will create and design the food we might eat",
+      "Robot therapists: we are going to need therapists for robots; they may talk to robots and give them advice",
+      "Software designers: we will need more people to write software",
+      "The article asks: are we going to have archeologists, journalists, or scientists in the future?"
+     ]
+    },
+    {
+     "h": "Word work: the -ist ending",
+     "b": [
+      "specialist: someone who is an expert",
+      "scientist: someone who is trained in science",
+      "journalist: someone who reports the news",
+      "Make new words: cycle/cyclist, art/artist, novel/novelist, tour/tourist, economy/economist, pharmacy/pharmacist"
+     ]
+    },
+    {
+     "h": "The workforce in Saudi Arabia",
+     "b": [
+      "The workforce is everyone who has a job or is looking for work",
+      "Jobs can change because of new technology and what businesses need",
+      "More people are working as doctors, engineers, and managers",
+      "There will be more jobs in technology, like artificial intelligence; about 15,000 new jobs in AI will be created",
+      "People who work in a factory may need to learn new skills; workers need to keep learning to be ready for the future"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A journalist works in a:",
+     "o": [
+      "factory",
+      "news studio",
+      "stage",
+      "shop"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "This is the theater, isn't it? has a negative tag after an affirmative statement.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In 2040, robot therapists will give advice to:",
+     "o": [
+      "children",
+      "robots",
+      "doctors",
+      "pilots"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "An ______ studies objects of people who lived in the past.",
+     "a": "archeologist",
+     "acc": [
+      "archeologist",
+      "archaeologist"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Food engineers are going to design:",
+     "o": [
+      "cars",
+      "the food we might eat",
+      "houses",
+      "clothes"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A psychologist studies people's:",
+     "o": [
+      "cars",
+      "minds and behaviors",
+      "food",
+      "clothes"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The workforce means everyone who:",
+     "o": [
+      "has a job or is looking for work",
+      "is at school",
+      "is retired",
+      "travels"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "About 15,000 new jobs in artificial intelligence will be created.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "You aren't a pilot, is the correct tag are you?",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A person trained in science is a ______.",
+     "a": "scientist",
+     "acc": [
+      "scientist"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Cycle becomes:",
+     "o": [
+      "cyclist",
+      "cyclar",
+      "cyclistt",
+      "cycleist"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the jobs in 2040 as the article presents them:",
+     "items": [
+      "software designer",
+      "food engineer",
+      "robot therapist"
+     ],
+     "a": [
+      "food engineer",
+      "robot therapist",
+      "software designer"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Workers need to keep learning to be ready for the:",
+     "o": [
+      "holidays",
+      "future",
+      "party",
+      "exam"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Actors may perform on a stage or in an art gallery.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "You saw a famous actor here, ______ you?",
+     "a": "didn't",
+     "acc": [
+      "didn't",
+      "did not"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Workplaces: stage, gallery, news studio, airport, office, factory",
+    "Question tags: affirmative statement, negative tag; negative statement, affirmative tag",
+    "Jobs in 2040: food engineers, robot therapists, software designers",
+    "Saudi Arabia's workforce is growing with technology and AI jobs"
+   ],
+   "teacher": {
+    "materials": "workplace cards, the article text, the jobs table",
+    "flow": "Start with workplaces, then question tags, then the 2040 article, then -ist words, then writing Me 15 Years from Now, then the workforce text and the review game. Coverage: pages 40-45 complete, including the unit review.",
+    "misconceptions": "using the same form in the tag as in the statement; confusing archeologist and psychologist",
+    "diff": "For support: tag formula on the board. For challenge: research one future job and present it"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  }
+ ]
+}
