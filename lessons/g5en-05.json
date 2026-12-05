@@ -1,0 +1,1100 @@
+{
+ "5": [
+  {
+   "id": "g5en_18",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Storylines",
+   "title": "Unit opener: movies at the theater",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 58-59 (Unit 5 opener and vocabulary) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can name many kinds of movies and plays",
+    "I can ask What kind of movies do you like?",
+    "I can say how often I go to the movies",
+    "I can name the job of a person who writes movies"
+   ],
+   "hook": {
+    "q": "What kind of movies do you like?",
+    "a": "The unit opener shows a movie theater: comedies, animation, thrillers, and more. Today we learn the words for every kind."
+   },
+   "vocab": [
+    [
+     "movie theater",
+     "the place where you watch movies on a big screen"
+    ],
+    [
+     "comedy",
+     "a funny movie that makes you laugh"
+    ],
+    [
+     "animation",
+     "a movie made with moving drawings"
+    ],
+    [
+     "thriller",
+     "an exciting movie that keeps you on the edge of your seat"
+    ],
+    [
+     "fairy tale",
+     "an old story with magic, like a princess and a castle"
+    ],
+    [
+     "western",
+     "a movie about cowboys in the old American West"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Movie genre words",
+     "b": [
+      "adventure, animation, cartoon, comedy, documentary",
+      "drama, fairy tale, musical, mystery, play",
+      "sci-fi, thriller, western"
+     ]
+    },
+    {
+     "h": "Movie talk",
+     "b": [
+      "We saw a comedy last night. It made me laugh",
+      "My favorite kinds are thrillers and mysteries",
+      "What kind of movies do you like? I like westerns and animated movies",
+      "We always watch movies at home; we go to the movie theater only sometimes",
+      "There are not many good movies to see nowadays"
+     ]
+    },
+    {
+     "h": "Movie genres and people",
+     "b": [
+      "How often do you watch these kinds? always, usually, sometimes, hardly ever, never",
+      "A person who writes movies or plays is a writer or an author",
+      "The people in a movie are actors; the people watching are the audience"
+     ]
+    },
+    {
+     "h": "Ask your classmates",
+     "steps": [
+      "How often do you watch comedies? documentaries? sci-fi movies?",
+      "I always watch animated movies with my family",
+      "I hardly ever watch westerns"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A funny movie is a:",
+     "o": [
+      "thriller",
+      "comedy",
+      "western",
+      "drama"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "A fairy tale is an old story with magic.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A movie made with moving drawings is an:",
+     "o": [
+      "adventure",
+      "animation",
+      "action",
+      "opera"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A movie about cowboys is a ______.",
+     "a": "western",
+     "acc": [
+      "western"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The place where you watch movies on a big screen is the:",
+     "o": [
+      "theater",
+      "stadium",
+      "studio",
+      "library"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "How often means the same as:",
+     "o": [
+      "what kind",
+      "how many times",
+      "how long",
+      "how much"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A person who writes movies or plays is a:",
+     "o": [
+      "director's dog",
+      "writer",
+      "ticket seller",
+      "critic only"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Hardly ever means almost never.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "A documentary tells facts about real life.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "We ______ watch movies at home; we only sometimes go to the theater.",
+     "a": "always",
+     "acc": [
+      "always"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Sci-fi is short for:",
+     "o": [
+      "science fish",
+      "science fiction",
+      "silent film",
+      "single file"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order from most often to least:",
+     "items": [
+      "sometimes",
+      "hardly ever",
+      "never",
+      "always",
+      "usually"
+     ],
+     "a": [
+      "always",
+      "usually",
+      "sometimes",
+      "hardly ever",
+      "never"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "An exciting movie that keeps you guessing is a:",
+     "o": [
+      "mystery or thriller",
+      "musical",
+      "cartoon",
+      "news"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The people in a movie are called actors.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "My favorite ______ of movie is animation.",
+     "a": "kind",
+     "acc": [
+      "kind",
+      "type"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Movie kinds: comedy, animation, thriller, western, fairy tale, and many more",
+    "What kind of movies do you like? How often do you watch them?",
+    "always, usually, sometimes, hardly ever, never",
+    "A writer writes movies; actors act in them"
+   ],
+   "teacher": {
+    "materials": "movie poster pictures, frequency word cards",
+    "flow": "Start with the hook question, then the genre words, then movie talk, then genres and people, then the class survey. Coverage: pages 58-59 complete.",
+    "misconceptions": "mixing comedy and drama; thinking a play is only on TV",
+    "diff": "For support: match genres to picture clues. For challenge: write about the last movie you saw"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_19",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Storylines",
+   "title": "Grammar: Past Progressive",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 60-61 (Unit 5 grammar and chant) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can use the Past Progressive: was or were plus verb-ing",
+    "I can say what was happening at a time in the past",
+    "I can use while with the Past Progressive",
+    "I can ask What were you doing last night?"
+   ],
+   "hook": {
+    "q": "What were you doing at 8 o'clock last night?",
+    "a": "I was watching a movie. The Past Progressive tells what was happening at a moment in the past."
+   },
+   "vocab": [
+    [
+     "past progressive",
+     "was or were plus verb-ing: it was raining; they were watching a musical"
+    ],
+    [
+     "while",
+     "during the time that: while we were watching, my dad arrived"
+    ],
+    [
+     "interrupt",
+     "to stop something that is happening, like a phone call during a movie"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "The chart: Past Progressive",
+     "b": [
+      "It was raining last night; I was sitting on a bench",
+      "They were watching a musical; she was reading a play",
+      "Questions: what were you doing last night? Were you watching a horror movie?",
+      "Short answers: yes, I was; no, they weren't",
+      "While we were watching the movie, my dad arrived"
+     ]
+    },
+    {
+     "h": "At the movie theater last night",
+     "b": [
+      "I was waiting for my friend outside the theater",
+      "The ticket seller was talking to customers",
+      "People were buying popcorn and drinks",
+      "It was raining, so we were hurrying inside"
+     ]
+    },
+    {
+     "h": "The horror movie chant",
+     "b": [
+      "We were watching a horror movie. It was really, really scary",
+      "I was eating my popcorn. There was salt in my hair",
+      "We were having lots of fun, but my friends were so scared",
+      "They were screaming and running, and I was laughing hard",
+      "What were you doing last night? Were you watching a movie too?",
+      "Were you sitting and eating? Were you doing it at the zoo?"
+     ]
+    },
+    {
+     "h": "Sentence practice",
+     "steps": [
+      "We were watching the play when the lights went out",
+      "I was doing my homework while my sister was watching cartoons",
+      "While they were eating, the phone rang",
+      "Were you sleeping when I called you?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Past Progressive is:",
+     "o": [
+      "will plus verb",
+      "was/were plus verb-ing",
+      "have plus past",
+      "verb plus -s"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "While we were watching the movie, my dad arrived is correct.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The Past Progressive tells what:",
+     "o": [
+      "happens every day",
+      "was happening at a moment in the past",
+      "will happen",
+      "happened and finished"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I ______ watching a movie at 8 last night.",
+     "a": "was",
+     "acc": [
+      "was"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In the chant, the friends were:",
+     "o": [
+      "laughing",
+      "screaming and running",
+      "sleeping",
+      "eating"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The speaker was eating:",
+     "o": [
+      "cake",
+      "popcorn",
+      "candy",
+      "chips"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which is correct?",
+     "o": [
+      "They was watching",
+      "They were watching",
+      "They is watching",
+      "They watching"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "We use was with I, he, she, and it.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Was you at home? is correct English.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "______ we were watching, my dad arrived.",
+     "a": "While",
+     "acc": [
+      "While"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A short answer to Were you watching? is:",
+     "o": [
+      "yes, I were",
+      "yes, I was",
+      "yes, I did",
+      "yes, I am"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Make a sentence:",
+     "items": [
+      "the phone",
+      "rang",
+      "while",
+      "I was reading"
+     ],
+     "a": [
+      "while",
+      "I was reading",
+      "the phone",
+      "rang"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "They ______ watching a musical.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "is"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "In the chant, the speaker was laughing hard.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "What ______ you doing last night?",
+     "a": "were",
+     "acc": [
+      "were"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Past Progressive: was/were plus verb-ing for actions happening at a past moment",
+    "While connects a long action and a shorter one: while we were watching, my dad arrived",
+    "Questions: what were you doing? Were you watching?",
+    "The chant tells a funny horror movie story"
+   ],
+   "teacher": {
+    "materials": "the chant audio, timeline drawing of a long action and short action",
+    "flow": "Start with the hook question, then the chart, then the theater scene, then the chant, then sentence practice. Coverage: pages 60-61 complete.",
+    "misconceptions": "using was with plural subjects; dropping the -ing",
+    "diff": "For support: fill-in was/were drill. For challenge: write three sentences about last night using while"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_20",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Storylines",
+   "title": "Story: The Book Presentation + a fairy tale",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 62-63 (Unit 5 story, listening and speaking) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can read a story about a class book presentation",
+    "I can say what James was doing when the class laughed",
+    "I can listen to two students tell a fairy tale",
+    "I can tell a story with a partner"
+   ],
+   "hook": {
+    "q": "Have you ever been nervous in front of the class? James is giving a book presentation today.",
+    "a": "While James was talking about his favorite adventure book, something funny happened."
+   },
+   "vocab": [
+    [
+     "presentation",
+     "a talk you give to a group about a topic"
+    ],
+    [
+     "nervous",
+     "a little worried or afraid, like before speaking in class"
+    ],
+    [
+     "character",
+     "a person in a story"
+    ],
+    [
+     "plot",
+     "the events of a story in order"
+    ],
+    [
+     "scene",
+     "one part of a story or movie in one place"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story: The Book Presentation",
+     "b": [
+      "James was standing in front of the class while the teacher was introducing him",
+      "His hands were shaking a little; he was nervous about his presentation",
+      "He was talking about his favorite adventure book when the class started laughing",
+      "He was not making a joke! He did not know why they were laughing",
+      "Then he saw it: his little brother had drawn on his poster with a red pen",
+      "While everyone was laughing, James smiled too and kept going",
+      "The teacher said it was the best presentation of the day because James stayed calm"
+     ]
+    },
+    {
+     "h": "Think about the story",
+     "b": [
+      "James was nervous at the beginning",
+      "The class was laughing because of the red drawing on the poster",
+      "James kept going; that is why the teacher praised him",
+      "We use Past Progressive for what was happening: was standing, was talking, was shaking"
+     ]
+    },
+    {
+     "h": "Listening: Liliana and Jayden's fairy tale",
+     "b": [
+      "Two students are telling a fairy tale to the class",
+      "A fairy tale has characters like a princess, a king, or a dragon",
+      "Listen for what was happening at the start of the tale",
+      "The students take turns telling the scenes"
+     ]
+    },
+    {
+     "h": "Tell a story with a partner",
+     "steps": [
+      "Choose a kind of story: adventure, fairy tale, or mystery",
+      "Take turns saying sentences; use the Past Progressive",
+      "Your partner asks: and what was happening then?",
+      "Finish with an ending the class will remember"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "James was giving a:",
+     "o": [
+      "party",
+      "presentation",
+      "test",
+      "song"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "James was nervous at the beginning.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The class was laughing because:",
+     "o": [
+      "James told a joke",
+      "of the red drawing on the poster",
+      "the teacher fell",
+      "the lights went out"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "James was talking about his favorite ______ book.",
+     "a": "adventure",
+     "acc": [
+      "adventure"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The teacher praised James because he:",
+     "o": [
+      "ran out",
+      "stayed calm and kept going",
+      "told a joke",
+      "drew on the poster"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "His ______ had drawn on the poster with a red pen.",
+     "o": [
+      "teacher",
+      "little brother",
+      "father",
+      "friend"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A fairy tale often has a:",
+     "o": [
+      "princess",
+      "spaceship",
+      "police car",
+      "computer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Liliana and Jayden take turns telling the scenes.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "James was making a joke when the class laughed.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "His hands were ______ a little because he was nervous.",
+     "a": "shaking",
+     "acc": [
+      "shaking"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Nervous means:",
+     "o": [
+      "very angry",
+      "a little worried",
+      "very tired",
+      "hungry"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the story events:",
+     "items": [
+      "James sees the red drawing",
+      "the teacher praises him",
+      "James stands in front of the class",
+      "the class starts laughing"
+     ],
+     "a": [
+      "James stands in front of the class",
+      "the class starts laughing",
+      "James sees the red drawing",
+      "the teacher praises him"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A character is:",
+     "o": [
+      "a person in a story",
+      "a kind of movie theater",
+      "a ticket",
+      "a song"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Was standing, was talking, and was shaking are Past Progressive.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The teacher said it was the best ______ of the day.",
+     "a": "presentation",
+     "acc": [
+      "presentation"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "James was nervous, but he kept going when the class laughed",
+    "Past Progressive tells what was happening in the story",
+    "A fairy tale has characters like a princess or a dragon",
+    "Partners can tell a story together, scene by scene"
+   ],
+   "teacher": {
+    "materials": "the story audio, a poster prop, story cards",
+    "flow": "Start with the hook question, then read the story, then the questions, then the fairy tale listening, then the partner storytelling. Coverage: pages 62-63 complete.",
+    "misconceptions": "thinking the class laughed at a joke; mixing past simple and past progressive",
+    "diff": "For support: story sequence cards. For challenge: write the fairy tale ending"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_21",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Storylines",
+   "title": "Reading and writing: storyboards and movie blogs",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 64-69 (Unit 5 vocabulary, grammar, reading, writing, integrated learning, review) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can use story words: characters, whisper, wish, decide, act, alone, appear, feel, end",
+    "I can make suggestions with Why don't we, How about, and What about",
+    "I can read a movie blog and take notes",
+    "I can name the three acts of a story"
+   ],
+   "hook": {
+    "q": "How do movie makers plan a story before they film?",
+    "a": "They use a storyboard, and most stories have three parts: beginning, middle, and end. We also call them Act 1, Act 2, and Act 3."
+   },
+   "vocab": [
+    [
+     "storyboard",
+     "drawings that plan the scenes of a movie or story"
+    ],
+    [
+     "whisper",
+     "to speak very quietly"
+    ],
+    [
+     "wish",
+     "to want something to happen: the princess wished for a friend"
+    ],
+    [
+     "appear",
+     "to come into sight: a dragon appeared in the sky"
+    ],
+    [
+     "suggestion",
+     "an idea for what to do: Why don't we watch a comedy?"
+    ],
+    [
+     "act",
+     "a big part of a story or play; most stories have three acts"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story words",
+     "b": [
+      "The characters in the story feel many things",
+      "Do not shout; whisper so the baby can sleep",
+      "The girl wished for a horse, and one appeared in the field",
+      "They decided to act out the story; she acted alone in the last scene",
+      "How does the story end?"
+     ]
+    },
+    {
+     "h": "Making suggestions",
+     "b": [
+      "Why don't we watch a comedy tonight?",
+      "How about watching the new animation?",
+      "What about a thriller? I am not sure; thrillers scare me",
+      "Let's see the movie that everyone is talking about"
+     ]
+    },
+    {
+     "h": "Reading: a movie blog",
+     "b": [
+      "The blog writer watches a movie every week and writes about it",
+      "This week: an adventure movie about a boy who finds a map",
+      "Act 1: the boy finds the map alone at home",
+      "Act 2: he and his friends travel across the sea and face dangers",
+      "Act 3: they find the treasure and decide to share it",
+      "The writer felt the movie was exciting and gives it four stars"
+     ]
+    },
+    {
+     "h": "The three acts of a story",
+     "head": [
+      "act",
+      "what happens"
+     ],
+     "rows": [
+      [
+       "Act 1: beginning",
+       "meet the characters and the problem"
+      ],
+      [
+       "Act 2: middle",
+       "the characters try to solve the problem and face dangers"
+      ],
+      [
+       "Act 3: end",
+       "the problem is solved; the story ends"
+      ]
+     ]
+    },
+    {
+     "h": "Write your blog post",
+     "b": [
+      "Graphic organizer: a movie I watched",
+      "Notes: kind of movie, main characters, what happens in each act, your opinion",
+      "Useful expressions: I felt ..., The characters decide ..., At the end, ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "To speak very quietly is to:",
+     "o": [
+      "shout",
+      "whisper",
+      "sing",
+      "yawn"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Why don't we watch a comedy? is a suggestion.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Drawings that plan a movie's scenes are a:",
+     "o": [
+      "storyboard",
+      "ticket",
+      "poster",
+      "blog"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A dragon ______ in the sky. (came into sight)",
+     "a": "appeared",
+     "acc": [
+      "appeared"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Most stories have how many acts?",
+     "o": [
+      "two",
+      "three",
+      "four",
+      "five"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In Act 2 the characters:",
+     "o": [
+      "meet for the first time",
+      "try to solve the problem",
+      "go home",
+      "sleep"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The blog writer watches a movie:",
+     "o": [
+      "every day",
+      "every week",
+      "every year",
+      "never"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "In the blog movie, the boy finds the map alone at home.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "How about and What about are not suggestions.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The girl ______ for a horse. (wanted one)",
+     "a": "wished",
+     "acc": [
+      "wished"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "At the end of the blog movie, the friends ______ to share the treasure.",
+     "o": [
+      "decided",
+      "whispered",
+      "slept",
+      "forgot"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the story parts:",
+     "items": [
+      "Act 3: they find the treasure",
+      "Act 1: the boy finds a map",
+      "Act 2: the friends face dangers at sea"
+     ],
+     "a": [
+      "Act 1: the boy finds a map",
+      "Act 2: the friends face dangers at sea",
+      "Act 3: they find the treasure"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "She acted ______ in the last scene. (with nobody else)",
+     "o": [
+      "alone",
+      "loudly",
+      "early",
+      "twice"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Act 1 is where we meet the characters and the problem.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Why don't ______ watch a comedy tonight?",
+     "a": "we",
+     "acc": [
+      "we"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Story words: characters, whisper, wish, decide, act, alone, appear, feel, end",
+    "Suggestions: Why don't we, How about, What about",
+    "The movie blog: a boy finds a map, faces dangers at sea, finds the treasure",
+    "Stories have three acts: beginning, middle, end"
+   ],
+   "teacher": {
+    "materials": "story word cards, the blog text, a three-act chart",
+    "flow": "Start with story words, then suggestions, then the blog and notes, then the three acts, then the writing task, then the unit review. Coverage: pages 64-69 complete, including the term review.",
+    "misconceptions": "adding to after How about (how about to watch); mixing the three acts",
+    "diff": "For support: three-act sort of a known story. For challenge: write a short movie blog post in three paragraphs"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  }
+ ]
+}
