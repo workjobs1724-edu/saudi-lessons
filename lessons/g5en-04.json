@@ -1,0 +1,1120 @@
+{
+ "5": [
+  {
+   "id": "g5en_14",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Glorious Food",
+   "title": "Unit opener: quick snacks",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 46-47 (Unit 4 opener and vocabulary) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can name ingredients like flour, butter, sugar, honey, and chocolate",
+    "I can follow a simple cookie recipe",
+    "I can talk about my favorite dish and how to make it",
+    "I can name a popular dish in Saudi Arabia"
+   ],
+   "hook": {
+    "q": "What's in your favorite food?",
+    "a": "Noah Brookes bakes cookies with flour, butter, sugar or honey, and chocolate. First, preheat the oven to 300 degrees!"
+   },
+   "vocab": [
+    [
+     "ingredients",
+     "the foods you use to make a dish"
+    ],
+    [
+     "recipe",
+     "steps that tell you how to make a food"
+    ],
+    [
+     "preheat",
+     "to turn on the oven before you start cooking"
+    ],
+    [
+     "topping",
+     "food you put on top of another food, like yogurt on pancakes"
+    ],
+    [
+     "countertop",
+     "the flat work surface in a kitchen"
+    ],
+    [
+     "dough",
+     "a soft mix of flour and water or butter for baking"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Quick Snacks webpage",
+     "b": [
+      "Bake Cookies with Noah Brookes",
+      "Ingredients: flour, butter, sugar or honey, chocolate",
+      "Recipe step 1: Preheat the oven to 300 degrees",
+      "Next week: pancakes with a banana and yogurt topping",
+      "Fetch your ingredients now!"
+     ]
+    },
+    {
+     "h": "In the kitchen",
+     "b": [
+      "What a wonderful smell!",
+      "Melt the butter in a pan",
+      "Keep the countertop clean while you work",
+      "A recipe tells you the steps in order"
+     ]
+    },
+    {
+     "h": "A dish from Saudi Arabia",
+     "b": [
+      "Mutabbaq is common in Saudi Arabia; it is a dough with filling in it",
+      "First, you make the dough with flour",
+      "You also need salt, and some butter and water to help the ingredients combine",
+      "Common fillings are meat, chicken, or cheese",
+      "Mutabbaq tastes and smells delicious; you can eat it every day"
+     ]
+    },
+    {
+     "h": "Talk about your favorite dish",
+     "steps": [
+      "What is your favorite dish?",
+      "How do you make it?",
+      "Say: My favorite dish is ... I think you mix flour and eggs ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The cookies need flour, butter, chocolate, and:",
+     "o": [
+      "milk",
+      "sugar or honey",
+      "eggs only",
+      "rice"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Recipe step 1 is to preheat the oven.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A topping goes:",
+     "o": [
+      "inside the dough",
+      "on top of the food",
+      "in the oven",
+      "in the pan"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The flat work surface in a kitchen is the ______.",
+     "a": "countertop",
+     "acc": [
+      "countertop"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Mutabbaq is a dish common in:",
+     "o": [
+      "Thailand",
+      "Saudi Arabia",
+      "France",
+      "Texas"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Mutabbaq is a dough with:",
+     "o": [
+      "a filling in it",
+      "nothing in it",
+      "ice cream",
+      "soup"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Common mutabbaq fillings are meat, chicken, or:",
+     "o": [
+      "rice",
+      "cheese",
+      "fish",
+      "beans"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Pancakes come with a banana and yogurt topping next week.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Ingredients are the steps of a recipe.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "You ______ the oven before baking.",
+     "a": "preheat",
+     "acc": [
+      "preheat"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "To melt butter you use a:",
+     "o": [
+      "plate",
+      "pan",
+      "cup",
+      "bag"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the cookie steps:",
+     "items": [
+      "melt the butter",
+      "fetch your ingredients",
+      "preheat the oven"
+     ],
+     "a": [
+      "fetch your ingredients",
+      "preheat the oven",
+      "melt the butter"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Dough is a soft mix of flour and:",
+     "o": [
+      "water or butter",
+      "only sugar",
+      "juice",
+      "oil only"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Mutabbaq tastes and smells delicious.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The foods you use to make a dish are the ______.",
+     "a": "ingredients",
+     "acc": [
+      "ingredients"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Ingredients and recipe are key cooking words",
+    "Noah's cookies: flour, butter, sugar or honey, chocolate; preheat the oven to 300 degrees",
+    "Mutabbaq is a popular Saudi dish: dough with meat, chicken, or cheese filling",
+    "We can talk about our favorite dish and how to make it"
+   ],
+   "teacher": {
+    "materials": "real or picture ingredients, the webpage text",
+    "flow": "Start with the hook question, then the Quick Snacks page, then kitchen words, then the mutabbaq text, then the dish talk. Coverage: pages 46-47 complete.",
+    "misconceptions": "mixing ingredients with recipe; thinking topping goes inside",
+    "diff": "For support: label the ingredients. For challenge: write three steps of your favorite recipe"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_15",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Glorious Food",
+   "title": "Grammar: advice with should and warnings with had better",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 48-49 (Unit 4 grammar and chant) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can give advice with should and shouldn't",
+    "I can give warnings with had better and had better not",
+    "I can ask Should I ...? questions",
+    "I can chant the cake advice song"
+   ],
+   "hook": {
+    "q": "You had better not forget the sugar! Is that advice or a warning?",
+    "a": "It is a warning: something bad will happen if you forget. Should gives friendly advice."
+   },
+   "vocab": [
+    [
+     "advice",
+     "words that say it is a good idea to do something: you should wash your hands"
+    ],
+    [
+     "warning",
+     "words that say to be careful: you had better not leave them in the oven too long"
+    ],
+    [
+     "should",
+     "for advice: we should turn the oven on"
+    ],
+    [
+     "had better",
+     "for warnings: we had better check the recipe again"
+    ],
+    [
+     "mixture",
+     "foods mixed together, like cake mix"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "The chart: should and had better",
+     "b": [
+      "Advice: we should turn the oven on; you shouldn't use too much sugar",
+      "Warnings: we had better check the recipe again; you had better not make a mess",
+      "Questions: Should I use eggs in the mixture?",
+      "After should and had better, use the base form of the verb"
+     ]
+    },
+    {
+     "h": "Good kitchen habits",
+     "b": [
+      "You should get your ingredients ready first",
+      "You had better wash your hands before you begin",
+      "You should turn on the oven before making the cookies",
+      "You had better not leave them in the oven too long"
+     ]
+    },
+    {
+     "h": "The bake-a-cake chant",
+     "b": [
+      "You'd better not forget the sugar to make the cake sweet",
+      "You shouldn't add too much, though, so it's not too sweet to eat",
+      "You should buy all your ingredients before you begin",
+      "You'd better wash your hands. You have dirt on your skin",
+      "You should bake the cake in the oven and watch the mixture rise",
+      "You'd better watch the clock, or you'll get a big surprise"
+     ]
+    },
+    {
+     "h": "Practice sentences",
+     "steps": [
+      "We had better add more water",
+      "You had better turn the oven off when you finish",
+      "You shouldn't mix water and milk",
+      "We had better not forget to add the chocolate"
+     ]
+    },
+    {
+     "h": "Give snack advice",
+     "b": [
+      "Verbs: add, bake, buy, fetch, make, put, smell, wash",
+      "Nouns: butter, chocolate, flour, honey, snack",
+      "You should add honey or sugar to make a sweet snack"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "For advice we use:",
+     "o": [
+      "had better",
+      "should",
+      "must not",
+      "will"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "You had better not make a mess is a warning.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "After should we use the verb in the:",
+     "o": [
+      "past form",
+      "base form",
+      "-ing form",
+      "plural"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "You ______ better wash your hands before cooking.",
+     "a": "had",
+     "acc": [
+      "had"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In the chant, you had better watch the:",
+     "o": [
+      "TV",
+      "clock",
+      "door",
+      "window"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "You shouldn't add too much sugar so the cake is not too:",
+     "o": [
+      "sweet",
+      "cold",
+      "small",
+      "soft"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Should I use eggs in the mixture? is:",
+     "o": [
+      "a warning",
+      "a question",
+      "past tense",
+      "an answer"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Had better not means it is a bad idea to do something.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "You should leave the cookies in the oven too long.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "We ______ better check the recipe again.",
+     "a": "had",
+     "acc": [
+      "had"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which is advice?",
+     "o": [
+      "You had better not forget",
+      "You should buy the ingredients first",
+      "Ouch!",
+      "Yesterday I baked"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the chant advice:",
+     "items": [
+      "bake the cake in the oven",
+      "buy your ingredients",
+      "wash your hands"
+     ],
+     "a": [
+      "buy your ingredients",
+      "wash your hands",
+      "bake the cake in the oven"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A mixture is:",
+     "o": [
+      "foods mixed together",
+      "a kind of oven",
+      "a sweet snack",
+      "a pan"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "You'd better is short for You had better.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "You ______ not leave the cookies in the oven too long.",
+     "a": "had better",
+     "acc": [
+      "had better",
+      "'d better"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Should gives advice; had better gives warnings",
+    "After should and had better, use the base form of the verb",
+    "The chant mixes advice and warnings about baking a cake",
+    "Should I ...? is how we ask for advice"
+   ],
+   "teacher": {
+    "materials": "the chant audio, advice and warning cards",
+    "flow": "Start with the chart, then the kitchen habits, then the chant, then the practice sentences, then give snack advice. Coverage: pages 48-49 complete.",
+    "misconceptions": "using to after should (should to add); mixing advice and warnings",
+    "diff": "For support: sort sentences into advice/warning. For challenge: write a new verse for the chant"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_16",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Glorious Food",
+   "title": "Story: Layla's Experiment Goes Wrong + a doctor's advice",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 50-51 (Unit 4 story, listening and speaking) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can read a story about a cooking class",
+    "I can say what Layla put in her cookies and what happened",
+    "I can listen to a doctor talk about eating habits",
+    "I can role play a doctor and patient"
+   ],
+   "hook": {
+    "q": "Would you put broccoli in cookies? Layla wants to experiment in cooking class!",
+    "a": "First she tries garlic, then onion, and the smells are horrible. Then she remembers carrot cake, and her carrot cookies are a success!"
+   },
+   "vocab": [
+    [
+     "experiment",
+     "trying something new to see what happens"
+    ],
+    [
+     "flavor",
+     "the taste of a food"
+    ],
+    [
+     "garlic",
+     "a strong-smelling plant used in cooking"
+    ],
+    [
+     "onion",
+     "a round vegetable that makes you cry when you cut it"
+    ],
+    [
+     "habit",
+     "something you do often, like eating breakfast every day"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Story: Layla's cooking class",
+     "b": [
+      "Layla arrives at cooking class excited to experiment; she puts her ingredients on the countertop",
+      "Her friend Thelma asks: Why did you bring vegetables to class? We are baking cookies",
+      "You'd better not put any broccoli in your cookies! Thelma says",
+      "First, Layla puts in garlic, but a horrible smell fills the classroom",
+      "She tries flour and butter with onion next. What's that smell? asks the teacher",
+      "The teacher says: You should try carrots. Layla remembers a carrot cake she ate once",
+      "Only 15 minutes left! She puts in some carrot and bakes the cookies",
+      "A sweet smell fills the classroom. You should sell these! says Thelma"
+     ]
+    },
+    {
+     "h": "Think about the story",
+     "b": [
+      "Layla is at school in her cooking class",
+      "Thelma does not want Layla to use broccoli",
+      "Garlic and onion were mistakes; carrot was a success",
+      "Carrots can be in sweet snacks, like carrot cake"
+     ]
+    },
+    {
+     "h": "Listening: Gabriel and Dr. Diaz",
+     "b": [
+      "The conversation is between a boy and a doctor",
+      "Gabriel is tired and his teeth hurt",
+      "Gabriel does not eat breakfast",
+      "Breakfast is important because it gives you energy",
+      "Dr. Diaz says pizza is OK to eat sometimes",
+      "For a balanced diet you should eat a bit of everything"
+     ]
+    },
+    {
+     "h": "Role play: at the doctor",
+     "steps": [
+      "Student A: you feel sick; tell the doctor how you feel and what you normally eat",
+      "Student B: you are the doctor; ask What do you eat? and give advice with should and had better",
+      "Say what they shouldn't eat too much of and what they should eat more of"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Layla brings to cooking class:",
+     "o": [
+      "fruit",
+      "vegetables",
+      "meat",
+      "milk"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Thelma tells Layla not to put broccoli in the cookies.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Layla's first mistake ingredient was:",
+     "o": [
+      "carrot",
+      "garlic",
+      "sugar",
+      "chocolate"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The teacher says: You should try ______.",
+     "a": "carrots",
+     "acc": [
+      "carrots"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "At the end, Layla's cookies smell:",
+     "o": [
+      "horrible",
+      "sweet",
+      "strange",
+      "burnt"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Gabriel does not eat:",
+     "o": [
+      "chocolate",
+      "breakfast",
+      "cake",
+      "pizza"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Breakfast is important because it gives you:",
+     "o": [
+      "energy",
+      "money",
+      "sleep",
+      "homework"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Dr. Diaz says pizza is OK sometimes.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The conversation is between Gabriel and a teacher.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "For a balanced diet, eat a bit of ______.",
+     "a": "everything",
+     "acc": [
+      "everything"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A good title for the story is:",
+     "o": [
+      "Layla Bakes at Home",
+      "An Experiment in Cooking Class",
+      "Layla's Birthday Cake",
+      "The Cooking Teacher"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order Layla's ingredients:",
+     "items": [
+      "carrot",
+      "garlic",
+      "onion"
+     ],
+     "a": [
+      "garlic",
+      "onion",
+      "carrot"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "An experiment means:",
+     "o": [
+      "trying something new",
+      "eating lunch",
+      "reading a recipe",
+      "washing hands"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Gabriel is tired and his teeth hurt.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Thelma says: You should ______ these! (the cookies are great)",
+     "a": "sell",
+     "acc": [
+      "sell"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Layla experiments in cooking class: garlic and onion fail, carrot wins",
+    "A sweet smell fills the classroom; Thelma says: You should sell these",
+    "Dr. Diaz helps Gabriel with his eating habits; breakfast gives you energy",
+    "A balanced diet means eating a bit of everything"
+   ],
+   "teacher": {
+    "materials": "the story audio, role play cards, food pictures",
+    "flow": "Start with the hook question, then read the story, then the questions, then the doctor listening, then the role play. Coverage: pages 50-51 complete.",
+    "misconceptions": "thinking Layla cooked at home; mixing up the order of her ingredients",
+    "diff": "For support: sequence cards of the story. For challenge: write one more piece of doctor's advice"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  },
+  {
+   "id": "g5en_17",
+   "grade": 5,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Glorious Food",
+   "title": "Reading and writing: food and sports + healthy eating",
+   "src": "Self-written based on Top Goal 2 Student Book, grade 5, part 1 (1448H edition), pages 52-57 (Unit 4 vocabulary, grammar, reading, writing, integrated learning, review) as read from a PDF copy on a free unofficial mirror of ministry books, not the official portal; needs a teacher check",
+   "time": 60,
+   "outcomes": [
+    "I can use cooking verbs: measure, pour, stir, mix, cut, roll, taste, smell",
+    "I can use the zero conditional for facts that are always true",
+    "I can read food advice for sports people and take notes",
+    "I can name the food groups of a balanced diet"
+   ],
+   "hook": {
+    "q": "If you want a sweet snack, what do you add?",
+    "a": "If you want a sweet snack, you add sugar. That is the zero conditional: if plus present, then present, for facts that are always true."
+   },
+   "vocab": [
+    [
+     "measure",
+     "to find out how much of something you have"
+    ],
+    [
+     "pour",
+     "to make a liquid flow out of a container"
+    ],
+    [
+     "stir",
+     "to move food around with a spoon"
+    ],
+    [
+     "dough",
+     "a soft mix of flour and liquid for baking"
+    ],
+    [
+     "zero conditional",
+     "if plus Simple Present, then Simple Present, for facts: if you don't have sugar, we use honey"
+    ],
+    [
+     "balanced diet",
+     "eating a bit of every food group to stay healthy"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Cooking verbs",
+     "b": [
+      "There is not enough food! We need to measure, pour, stir, and mix",
+      "Cut the dough and roll it flat",
+      "Taste and smell the food as you cook",
+      "Keep stirring while I pour the sauce"
+     ]
+    },
+    {
+     "h": "Zero conditional",
+     "b": [
+      "If you want a sweet snack, you add sugar",
+      "If we don't have sugar, we use honey",
+      "If it doesn't taste great, I stir in more salt",
+      "We add more water if the sauce is too thick",
+      "Use it for facts that are always true, not only for today"
+     ]
+    },
+    {
+     "h": "Reading: Food and Sports Dos and Don'ts",
+     "b": [
+      "You should drink lots of water; if you don't like the taste, mix in some fruits or herbs",
+      "You shouldn't skip meals; if you can't eat a full meal, make a small snack",
+      "You'd better not eat after 7 p.m. because you won't sleep well",
+      "You should eat enough fruit and vegetables; cut up some carrots or apples for a snack",
+      "You shouldn't eat meat that smells bad; old meat can make you sick",
+      "You should use fresh ingredients; they taste better and are healthier"
+     ]
+    },
+    {
+     "h": "Healthy eating: the food groups",
+     "head": [
+      "group",
+      "examples"
+     ],
+     "rows": [
+      [
+       "energy foods",
+       "potatoes, pasta, rice, bread"
+      ],
+      [
+       "fruits and vegetables",
+       "most of your plate"
+      ],
+      [
+       "proteins",
+       "fish, meat, eggs, beans"
+      ],
+      [
+       "dairy",
+       "milk, yogurt, cheese"
+      ],
+      [
+       "fatty foods",
+       "flour, butter, sugar; only small amounts"
+      ]
+     ]
+    },
+    {
+     "h": "Write your article",
+     "b": [
+      "Graphic organizer: Food Advice for a Local Sports Person",
+      "Dos: what should they do or eat? Don'ts: what shouldn't they do or eat?",
+      "Useful expressions: He/She should/shouldn't ..., He/She had better (not) ..., Don't forget ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "To move food with a spoon is to:",
+     "o": [
+      "pour",
+      "stir",
+      "measure",
+      "roll"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "If we don't have sugar, we use honey is zero conditional.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "In the zero conditional both verbs are in the:",
+     "o": [
+      "past",
+      "Simple Present",
+      "future",
+      "-ing form"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "If the dough is wet, I add more ______.",
+     "a": "flour",
+     "acc": [
+      "flour"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "You shouldn't eat meat that:",
+     "o": [
+      "smells bad",
+      "is fresh",
+      "is cooked",
+      "tastes good"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "You'd better not eat after:",
+     "o": [
+      "5 p.m.",
+      "7 p.m.",
+      "9 a.m.",
+      "noon"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Most of your plate should be:",
+     "o": [
+      "fatty foods",
+      "fruits and vegetables",
+      "dairy",
+      "sweets"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Proteins include fish, meat, eggs, and beans.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "You should skip meals when you are busy.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "If you can't eat a full meal, make a small ______.",
+     "a": "snack",
+     "acc": [
+      "snack"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "If you don't eat meat, eat ______ instead.",
+     "o": [
+      "beans or eggs",
+      "sugar",
+      "butter",
+      "bread"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "Order the cooking actions:",
+     "items": [
+      "stir the mixture",
+      "measure the flour",
+      "pour the sauce"
+     ],
+     "a": [
+      "measure the flour",
+      "pour the sauce",
+      "stir the mixture"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Fresh ingredients taste better and are:",
+     "o": [
+      "cheaper",
+      "healthier",
+      "sweeter",
+      "faster"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Dairy products include milk, yogurt, and cheese.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "If you want a sweet snack, try ______ with fruit.",
+     "a": "yogurt",
+     "acc": [
+      "yogurt"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Cooking verbs: measure, pour, stir, mix, cut, roll, taste, smell",
+    "Zero conditional: if plus present, then present, for facts always true",
+    "Sports advice: drink water, don't skip meals, don't eat after 7 p.m., use fresh ingredients",
+    "A balanced diet has energy foods, fruits and vegetables, proteins, dairy, and little fatty food"
+   ],
+   "teacher": {
+    "materials": "cooking verb cards, the article text, a plate diagram",
+    "flow": "Start with cooking verbs, then the zero conditional, then the sports article and notes, then smell/taste as nouns and verbs, then the writing task, then the food groups and the review project. Coverage: pages 52-57 complete, including the unit review and pancake project.",
+    "misconceptions": "using will in the zero conditional; thinking fatty foods are banned completely",
+    "diff": "For support: food group sort. For challenge: write a pancake recipe with ingredients and steps"
+   },
+   "accent": "#1d4ed8",
+   "pptx": ""
+  }
+ ]
+}
