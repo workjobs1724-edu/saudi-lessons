@@ -1,0 +1,991 @@
+{
+ "6": [
+  {
+   "id": "g6en_01_10",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Professions",
+   "title": "Space Professions and the Past Progressive",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 4 Professions, vocabulary and grammar, pages 46-49, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name professions such as astronaut, AI specialist, robotics engineer and cybersecurity analyst",
+    "Use the Past Progressive for long actions in the past",
+    "Join actions with when and while",
+    "Say what you want to be when you grow up"
+   ],
+   "hook": {
+    "q": "What do you want to be when you grow up?",
+    "a": "Answers differ. Use: I want to be a ... because ..."
+   },
+   "vocab": [
+    [
+     "astronaut",
+     "a person who travels in space"
+    ],
+    [
+     "rocket",
+     "a vehicle that travels into space"
+    ],
+    [
+     "satellite",
+     "an object that circles Earth and sends signals"
+    ],
+    [
+     "planet",
+     "a large round object that moves around a star"
+    ],
+    [
+     "robotics engineer",
+     "a person who designs robots"
+    ],
+    [
+     "AI specialist",
+     "an expert in artificial intelligence"
+    ],
+    [
+     "cybersecurity analyst",
+     "a person who protects computers from attacks"
+    ],
+    [
+     "profession",
+     "a job that needs training"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Simple Past and Past Progressive",
+     "head": [
+      "Tense",
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Simple Past",
+       "verb + ed or irregular",
+       "They watched the video."
+      ],
+      [
+       "Past Progressive",
+       "was or were + verb + ing",
+       "I was watching TV."
+      ]
+     ]
+    },
+    {
+     "h": "When or while?",
+     "b": [
+      "while goes before a long action: While we were waiting, they recorded a message",
+      "when often goes before a short action: They were traveling when we recorded a video",
+      "Both actions can happen at the same time",
+      "Use the Past Progressive for the long action and the Simple Past for the short one"
+     ]
+    },
+    {
+     "h": "Build a sentence",
+     "steps": [
+      "Choose the long action: the robot was working",
+      "Choose the short action: the engineer tested the software",
+      "Join with while",
+      "The robotics engineer tested the software while the robot was working"
+     ]
+    },
+    {
+     "h": "Professions",
+     "cards": [
+      {
+       "t": "Astronaut",
+       "d": "travels in a rocket"
+      },
+      {
+       "t": "AI specialist",
+       "d": "works with artificial intelligence"
+      },
+      {
+       "t": "Robotics engineer",
+       "d": "designs robots"
+      },
+      {
+       "t": "Cybersecurity analyst",
+       "d": "keeps information safe"
+      }
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose: While I ___ TV, the phone rang.",
+     "o": [
+      "was watching",
+      "watched",
+      "watch",
+      "am watching"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Long action."
+    },
+    {
+     "t": "mc",
+     "q": "A person who travels in space is an:",
+     "o": [
+      "astronaut",
+      "analyst",
+      "engineer",
+      "farmer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "tf",
+     "q": "We use was or were with the Past Progressive.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Form."
+    },
+    {
+     "t": "mc",
+     "q": "What does a satellite do?",
+     "o": [
+      "sends signals from space",
+      "grows food",
+      "sells tickets",
+      "cooks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Vocabulary."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Choose: They ___ traveling when we recorded the message.",
+     "o": [
+      "were",
+      "was",
+      "did",
+      "are"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Plural."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: I ___ sleeping when the message arrived.",
+     "o": [
+      "was",
+      "were",
+      "am",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Singular."
+    },
+    {
+     "t": "mc",
+     "q": "Which goes before a long action?",
+     "o": [
+      "while",
+      "then",
+      "so",
+      "but"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rule."
+    },
+    {
+     "t": "fill",
+     "q": "While the team ______ (travel), children recorded videos.",
+     "a": "was traveling",
+     "acc": [
+      "were traveling"
+     ],
+     "lvl": "متوسط",
+     "hint": "Past Progressive."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "The robot was working while the engineer tested it.",
+      "The robot working while the engineer test it.",
+      "The robot is work while tested.",
+      "The robot were work."
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": "Both tenses."
+    },
+    {
+     "t": "mc",
+     "q": "A robotics engineer designs:",
+     "o": [
+      "robots",
+      "boats",
+      "houses",
+      "clothes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "tf",
+     "q": "Past Progressive describes a short finished action.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It describes a longer action."
+    },
+    {
+     "t": "mc",
+     "q": "A cybersecurity analyst protects:",
+     "o": [
+      "computer information",
+      "farm animals",
+      "cars",
+      "books"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "order",
+     "q": "Order the words.",
+     "items": [
+      "was",
+      "I",
+      "eating",
+      "when",
+      "it",
+      "rang"
+     ],
+     "a": [
+      "I",
+      "was",
+      "eating",
+      "when",
+      "it",
+      "rang"
+     ],
+     "lvl": "صعب",
+     "hint": "Long action first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "They ______ (watch) TV when the rocket left.",
+     "a": "were watching",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Past Progressive."
+    },
+    {
+     "t": "mc",
+     "q": "When joins a long action with a:",
+     "o": [
+      "short action",
+      "noun",
+      "number",
+      "name"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rule."
+    },
+    {
+     "t": "tf",
+     "q": "A rocket can take astronauts to space.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "summary": [
+    "Past Progressive: was/were + verb + ing",
+    "while + long action; when + short action",
+    "Professions: astronaut, AI specialist, robotics engineer, cybersecurity analyst",
+    "Ask and say: What do you want to be?"
+   ],
+   "teacher": {
+    "materials": "Student book, profession picture cards",
+    "flow": "Warm-up (5 min), vocabulary (10 min), grammar chart (10 min), practice (10 min), speaking (10 min)",
+    "misconceptions": "Using the Simple Past for both actions; using when for every long action",
+    "diff": "Support: matching clause halves. Challenge: write a poem verse with while"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_11",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Professions",
+   "title": "A Special Visitor, Listening and Relative Clauses",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 4 Professions, story, listening, vocabulary and grammar, pages 50-53, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a story about Future Professions Day",
+    "Understand that all professions are valuable",
+    "Listen to a podcast about unusual jobs",
+    "Name emergency words such as firefighter, fire truck and ambulance",
+    "Use who, that and which in restrictive relative clauses"
+   ],
+   "hook": {
+    "q": "Which jobs help your neighborhood?",
+    "a": "Many do: doctors, police officers, firefighters, teachers, cleaners and more."
+   },
+   "vocab": [
+    [
+     "firefighter",
+     "a person who puts out fires"
+    ],
+    [
+     "police officer",
+     "a person who keeps order and protects people"
+    ],
+    [
+     "ambulance",
+     "a vehicle that takes sick people to hospital"
+    ],
+    [
+     "fire truck",
+     "a large vehicle with water for fires"
+    ],
+    [
+     "fire station",
+     "a building for firefighters"
+    ],
+    [
+     "police station",
+     "a building for police officers"
+    ],
+    [
+     "missing",
+     "lost; not in its place"
+    ],
+    [
+     "valuable",
+     "important and worth a lot"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "A Special Visitor at School",
+     "b": [
+      "It is Future Professions Day and parents visit the class to tell about their jobs",
+      "Amal's mom is an astronaut and comes in a helmet",
+      "Sahar says doctors are more important than astronauts, and looks unhappy",
+      "Other children explain how their parents help: cleaning, digital safety and learning about Earth",
+      "The teacher says all professions are important and valuable"
+     ]
+    },
+    {
+     "h": "Restrictive relative clauses",
+     "head": [
+      "For",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "People",
+       "who or that",
+       "The firefighter who we saw was friendly."
+      ],
+      [
+       "Things",
+       "which or that",
+       "The fire truck which was parked outside didn't move."
+      ]
+     ]
+    },
+    {
+     "h": "Rules",
+     "b": [
+      "We need the clause to know which person or thing",
+      "We do not use commas",
+      "Do not use which for people",
+      "Do not use who for things"
+     ]
+    },
+    {
+     "h": "Make a sentence",
+     "steps": [
+      "Pick the noun: rabbit",
+      "Add that or which",
+      "Add the detail: was missing",
+      "The rabbit that was missing was under a car"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose: The firefighter ___ helped us was kind.",
+     "o": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "People."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: The truck ___ was outside didn't move.",
+     "o": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Things."
+    },
+    {
+     "t": "tf",
+     "q": "We use commas in restrictive relative clauses.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No commas."
+    },
+    {
+     "t": "mc",
+     "q": "What does a police officer do?",
+     "o": [
+      "keeps people safe",
+      "bakes bread",
+      "grows trees",
+      "writes poems"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What was the event at school?",
+     "o": [
+      "Future Professions Day",
+      "Sports Day",
+      "Book Fair",
+      "Math Quiz"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "What is Amal's mom?",
+     "o": [
+      "an astronaut",
+      "a doctor",
+      "a teacher",
+      "a cleaner"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "Why did Sahar look unhappy?",
+     "o": [
+      "She thought doctors are more important",
+      "She lost her bag",
+      "She was hungry",
+      "She was late"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "What did the teacher want Sahar to understand?",
+     "o": [
+      "All professions are valuable",
+      "Astronauts are best",
+      "Doctors are not needed",
+      "Nothing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Theme."
+    },
+    {
+     "t": "fill",
+     "q": "The police officer ______ found the rabbit was called Marco.",
+     "a": "that",
+     "acc": [
+      "who"
+     ],
+     "lvl": "متوسط",
+     "hint": "People."
+    },
+    {
+     "t": "fill",
+     "q": "The truck ______ was parked in front of my house didn't move.",
+     "a": "which",
+     "acc": [
+      "that"
+     ],
+     "lvl": "متوسط",
+     "hint": "Things."
+    },
+    {
+     "t": "tf",
+     "q": "Noura's dad works in digital safety.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "A fire station is a place for:",
+     "o": [
+      "firefighters",
+      "teachers",
+      "pilots",
+      "farmers"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "order",
+     "q": "Order the words.",
+     "items": [
+      "rabbit",
+      "The",
+      "that",
+      "was",
+      "missing",
+      "was",
+      "found"
+     ],
+     "a": [
+      "The",
+      "rabbit",
+      "that",
+      "was",
+      "missing",
+      "was",
+      "found"
+     ],
+     "lvl": "صعب",
+     "hint": "Noun first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word can we NOT use for people?",
+     "o": [
+      "which",
+      "who",
+      "that",
+      "all can be used"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rule."
+    },
+    {
+     "t": "tf",
+     "q": "All professions are important.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Theme."
+    },
+    {
+     "t": "fill",
+     "q": "The woman ______ helped us was a nurse.",
+     "a": "who",
+     "acc": [
+      "that"
+     ],
+     "lvl": "سهل",
+     "hint": "People."
+    }
+   ],
+   "summary": [
+    "All professions help the community and are valuable",
+    "who or that for people",
+    "which or that for things",
+    "No commas in restrictive relative clauses"
+   ],
+   "teacher": {
+    "materials": "Student book, emergency vehicle pictures",
+    "flow": "Predict (5 min), read and discuss (12 min), listening and role play (10 min), vocabulary (8 min), relative clauses (10 min)",
+    "misconceptions": "Using commas; using which for people",
+    "diff": "Support: join two sentences into one with who. Challenge: write about a job in your family"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_12",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Professions",
+   "title": "A Strange Message: Reading, Writing, Math and Review",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 4 Professions, reading, word work, writing, math and review, pages 54-57, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 90,
+   "outcomes": [
+    "Read a text about a phishing message and answer questions",
+    "Build compound words such as website and fire fighter",
+    "Write about an unusual message with while and who",
+    "Read a ratio table about changing job interests",
+    "Review Unit 4 and plan a poster"
+   ],
+   "hook": {
+    "q": "What would you do if a stranger's message asked for your passwords?",
+    "a": "Do not click or answer. Delete it and tell a trusted adult."
+   },
+   "vocab": [
+    [
+     "phishing",
+     "tricking people to give away information"
+    ],
+    [
+     "password",
+     "a secret word that opens an account"
+    ],
+    [
+     "website",
+     "a place on the web"
+    ],
+    [
+     "cyberattack",
+     "an attack on computers or online accounts"
+    ],
+    [
+     "ratio",
+     "a way to compare two numbers"
+    ],
+    [
+     "delete",
+     "to remove"
+    ],
+    [
+     "hacked",
+     "entered by an attacker"
+    ],
+    [
+     "applicant",
+     "a person who asks for a job"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "An Unusual Message",
+     "b": [
+      "Rana gets a video message on her phone while eating breakfast",
+      "She thinks it is from her cousin, but it seems strange and asks her to type personal information",
+      "Her mom is a cybersecurity analyst who says it may be phishing",
+      "She deletes it and does not click the links",
+      "Her cousin's email was hacked, so they both change their passwords"
+     ]
+    },
+    {
+     "h": "Compound words",
+     "head": [
+      "Part 1",
+      "Part 2",
+      "Word"
+     ],
+     "rows": [
+      [
+       "web",
+       "site",
+       "website"
+      ],
+      [
+       "air",
+       "plane",
+       "airplane"
+      ],
+      [
+       "fire",
+       "fighter",
+       "firefighter"
+      ],
+      [
+       "cell",
+       "phone",
+       "cell phone"
+      ]
+     ]
+    },
+    {
+     "h": "Ratio in jobs",
+     "head": [
+      "Profession",
+      "1990s to today",
+      "Ratio"
+     ],
+     "rows": [
+      [
+       "Firefighter",
+       "4,000 to 3,000",
+       "4:3"
+      ],
+      [
+       "Police officer",
+       "5,000 to 4,000",
+       "5:4"
+      ],
+      [
+       "Robotics engineer",
+       "1,000 to 6,000",
+       "1:6"
+      ],
+      [
+       "Astronaut",
+       "4,000 to 7,000",
+       "4:7"
+      ]
+     ]
+    },
+    {
+     "h": "Write your story",
+     "steps": [
+      "Say where you were",
+      "Say what happened using while",
+      "Say who sent it using who",
+      "Say how you felt: I felt so ...",
+      "Say how it ended"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What is phishing?",
+     "o": [
+      "tricking people to give away information",
+      "a kind of fishing",
+      "a computer game",
+      "a gift"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Text."
+    },
+    {
+     "t": "mc",
+     "q": "What should you do with a strange message?",
+     "o": [
+      "Delete it and tell an adult",
+      "Click the link",
+      "Send your password",
+      "Forward it to everyone"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Safety."
+    },
+    {
+     "t": "tf",
+     "q": "Website is a compound word.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Web + site."
+    },
+    {
+     "t": "mc",
+     "q": "The ratio 4:3 for firefighters means:",
+     "o": [
+      "4,000 then and 3,000 now",
+      "3,000 then and 4,000 now",
+      "4 people",
+      "equal"
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": "Table."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What did Rana receive?",
+     "o": [
+      "a video message",
+      "a phone call",
+      "a letter",
+      "a gift"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Text."
+    },
+    {
+     "t": "mc",
+     "q": "Why did the message seem strange?",
+     "o": [
+      "Her name was spelled wrong",
+      "It was too short",
+      "It was in color",
+      "It was from her mom"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Text."
+    },
+    {
+     "t": "mc",
+     "q": "What is Rana's mom?",
+     "o": [
+      "a cybersecurity analyst",
+      "a pilot",
+      "a nurse",
+      "a driver"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Text."
+    },
+    {
+     "t": "mc",
+     "q": "Why was the cousin confused?",
+     "o": [
+      "She did not send the message",
+      "She lost her phone",
+      "She was late",
+      "She was angry at the weather"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Text."
+    },
+    {
+     "t": "mc",
+     "q": "What did both girls change?",
+     "o": [
+      "passwords",
+      "phones",
+      "names",
+      "schools"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Text."
+    },
+    {
+     "t": "fill",
+     "q": "The message ______ looked like it was from my cousin was fake.",
+     "a": "which",
+     "acc": [
+      "that"
+     ],
+     "lvl": "متوسط",
+     "hint": "Things."
+    },
+    {
+     "t": "mc",
+     "q": "Which profession became more popular, by the table?",
+     "o": [
+      "robotics engineer",
+      "firefighter",
+      "police officer",
+      "none"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ratio."
+    },
+    {
+     "t": "tf",
+     "q": "Interest in professions never changes.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Text on the page."
+    },
+    {
+     "t": "order",
+     "q": "Order the writing steps.",
+     "items": [
+      "Say how it ended",
+      "Say where you were",
+      "Say what happened",
+      "Say how you felt"
+     ],
+     "a": [
+      "Say where you were",
+      "Say what happened",
+      "Say how you felt",
+      "Say how it ended"
+     ],
+     "lvl": "متوسط",
+     "hint": "Story order."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A secret word for an account is a:",
+     "o": [
+      "password",
+      "website",
+      "ratio",
+      "rocket"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "fill",
+     "q": "While I ______ (eat), a message arrived.",
+     "a": "was eating",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Past Progressive."
+    },
+    {
+     "t": "tf",
+     "q": "Never click links in strange messages.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Safety."
+    }
+   ],
+   "summary": [
+    "Be careful with strange messages and protect passwords",
+    "Compound words: website, airplane, firefighter",
+    "A ratio compares two numbers",
+    "Use while and who in your writing"
+   ],
+   "teacher": {
+    "materials": "Student book, poster paper, calculator",
+    "flow": "Skim and choose a title (8 min), read and answer (12 min), word work (10 min), notes and writing (20 min), math table (15 min), review game (15 min), project planning (10 min)",
+    "misconceptions": "Reading ratios in the wrong order; thinking all messages from friends are safe",
+    "diff": "Support: use the useful expressions. Challenge: write a safety rules list for the class"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
