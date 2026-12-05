@@ -136,12 +136,12 @@
      "t": "mc",
      "q": "Choose: I have played the drums ___ two years.",
      "o": [
-      "for",
+      "when",
       "since",
-      "ago",
-      "when"
+      "for",
+      "ago"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Amount of time."
     },
@@ -149,12 +149,12 @@
      "t": "mc",
      "q": "Choose: She has liked music ___ February.",
      "o": [
-      "since",
-      "for",
       "during",
+      "for",
+      "since",
       "ago"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Starting point."
     },
@@ -169,12 +169,12 @@
      "t": "mc",
      "q": "Which is a string instrument?",
      "o": [
-      "violin",
       "drums",
-      "bell",
-      "whistle"
+      "whistle",
+      "violin",
+      "bell"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Vocabulary."
     }
@@ -184,12 +184,12 @@
      "t": "mc",
      "q": "Choose: How long ___ you had your violin?",
      "o": [
+      "did",
       "have",
       "has",
-      "did",
       "do"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Present Perfect."
     },
@@ -197,12 +197,12 @@
      "t": "mc",
      "q": "Choose: How long ___ she liked jazz?",
      "o": [
-      "has",
       "have",
+      "does",
       "is",
-      "does"
+      "has"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "She takes has."
     },
@@ -211,9 +211,9 @@
      "q": "Which is an amount of time?",
      "o": [
       "six years",
+      "last week",
       "March",
-      "2010",
-      "last week"
+      "2010"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -223,12 +223,12 @@
      "t": "mc",
      "q": "Which is a starting point?",
      "o": [
-      "2019",
-      "three weeks",
       "ten years",
-      "a long time"
+      "a long time",
+      "2019",
+      "three weeks"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Use since."
     },
@@ -259,12 +259,12 @@
      "t": "mc",
      "q": "An invitation asks you to:",
      "o": [
-      "come to an event",
-      "pay a bill",
       "leave a room",
-      "buy a ticket"
+      "pay a bill",
+      "buy a ticket",
+      "come to an event"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -453,12 +453,12 @@
      "t": "mc",
      "q": "How long has Victor had his violin?",
      "o": [
-      "ten years",
-      "one year",
       "three days",
+      "one year",
+      "ten years",
       "five months"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -466,12 +466,12 @@
      "t": "mc",
      "q": "What problem does Victor have?",
      "o": [
-      "The violin is not popular with his classmates",
-      "He lost his violin",
       "He cannot hear",
-      "He has no time"
+      "He has no time",
+      "He lost his violin",
+      "The violin is not popular with his classmates"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -486,12 +486,12 @@
      "t": "mc",
      "q": "Respecting someone means:",
      "o": [
-      "accepting their interests",
-      "laughing at them",
       "copying them",
+      "laughing at them",
+      "accepting their interests",
       "ignoring them"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "SEL."
     }
@@ -501,12 +501,12 @@
      "t": "mc",
      "q": "Since when has Victor played?",
      "o": [
-      "Since he was three",
-      "Since last year",
       "Since he was ten",
-      "Since this morning"
+      "Since last year",
+      "Since this morning",
+      "Since he was three"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -514,12 +514,12 @@
      "t": "mc",
      "q": "How many years has he been to a festival every year?",
      "o": [
-      "four",
+      "one",
       "ten",
-      "two",
-      "one"
+      "four",
+      "two"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -535,9 +535,9 @@
      "q": "What mixes with Victor's tune?",
      "o": [
       "jazz music",
-      "a drum",
       "rain",
-      "a song about food"
+      "a song about food",
+      "a drum"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -547,12 +547,12 @@
      "t": "mc",
      "q": "Why do kids ask Victor where he learned to play?",
      "o": [
-      "They are impressed",
-      "They are angry",
       "They are sleepy",
+      "They are angry",
+      "They are impressed",
       "They want his violin"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Inference."
     },
@@ -568,12 +568,12 @@
      "t": "mc",
      "q": "Which is a good way to respect others?",
      "o": [
-      "Listen to their ideas",
-      "Tell them their hobby is silly",
+      "Take their things",
       "Never talk",
-      "Take their things"
+      "Listen to their ideas",
+      "Tell them their hobby is silly"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "SEL."
     },
@@ -582,9 +582,9 @@
      "q": "In the listening, interests have:",
      "o": [
       "changed over time",
-      "stayed the same",
+      "been forbidden",
       "disappeared",
-      "been forbidden"
+      "stayed the same"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -614,12 +614,12 @@
      "t": "mc",
      "q": "Victor's passion is:",
      "o": [
-      "the violin",
+      "painting",
       "chess",
-      "football",
-      "painting"
+      "the violin",
+      "football"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -782,9 +782,9 @@
      "q": "Choose: I have ___ been there. (not started)",
      "o": [
       "never",
-      "just",
+      "for",
       "since",
-      "for"
+      "just"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -794,12 +794,12 @@
      "t": "mc",
      "q": "Choose: She has ___ returned from a trip this morning.",
      "o": [
-      "just",
       "never",
       "for",
-      "since"
+      "since",
+      "just"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Recent."
     },
@@ -814,12 +814,12 @@
      "t": "mc",
      "q": "What kind of text is Mona's message?",
      "o": [
-      "an email",
       "a menu",
       "a poem",
-      "a map"
+      "a map",
+      "an email"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Genre."
     }
@@ -829,12 +829,12 @@
      "t": "mc",
      "q": "Who is at the beach?",
      "o": [
-      "Nouf",
-      "Mona",
+      "Victor",
       "Mona's mom",
-      "Victor"
+      "Nouf",
+      "Mona"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Email."
     },
@@ -843,9 +843,9 @@
      "q": "What does Nouf collect?",
      "o": [
       "stamps",
+      "books",
       "coins",
-      "shells",
-      "books"
+      "shells"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -855,12 +855,12 @@
      "t": "mc",
      "q": "How long has Mona been in the band?",
      "o": [
+      "ten months",
       "three weeks",
-      "three years",
       "one day",
-      "ten months"
+      "three years"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Email."
     },
@@ -868,12 +868,12 @@
      "t": "mc",
      "q": "Why does Mona want Nouf to learn chess?",
      "o": [
-      "So they can play together",
+      "To sell the board",
       "To win prizes",
-      "To teach her mom",
-      "To sell the board"
+      "So they can play together",
+      "To teach her mom"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Email."
     },
@@ -902,12 +902,12 @@
      "t": "mc",
      "q": "When was the first Janadriyah festival?",
      "o": [
-      "1985",
       "2005",
       "1885",
-      "1950"
+      "1950",
+      "1985"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Culture."
     },
@@ -915,12 +915,12 @@
      "t": "mc",
      "q": "How long have drums existed?",
      "o": [
-      "more than 8,000 years",
-      "about 50 years",
+      "20 years",
       "100 years",
-      "20 years"
+      "about 50 years",
+      "more than 8,000 years"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Culture."
     },
@@ -946,9 +946,9 @@
      "q": "Choose: Mona ___ taken chess classes.",
      "o": [
       "has",
-      "have",
       "is",
-      "does"
+      "does",
+      "have"
      ],
      "a": 0,
      "lvl": "متوسط",
