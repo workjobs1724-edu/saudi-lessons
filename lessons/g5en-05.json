@@ -86,12 +86,12 @@
      "t": "mc",
      "q": "A funny movie is a:",
      "o": [
-      "thriller",
       "comedy",
       "western",
+      "thriller",
       "drama"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -106,10 +106,10 @@
      "t": "mc",
      "q": "A movie made with moving drawings is an:",
      "o": [
-      "adventure",
+      "opera",
       "animation",
       "action",
-      "opera"
+      "adventure"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -132,9 +132,9 @@
      "q": "The place where you watch movies on a big screen is the:",
      "o": [
       "theater",
+      "library",
       "stadium",
-      "studio",
-      "library"
+      "studio"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -157,12 +157,12 @@
      "t": "mc",
      "q": "A person who writes movies or plays is a:",
      "o": [
-      "director's dog",
       "writer",
+      "critic only",
       "ticket seller",
-      "critic only"
+      "director's dog"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -194,12 +194,12 @@
      "t": "mc",
      "q": "Sci-fi is short for:",
      "o": [
-      "science fish",
-      "science fiction",
+      "single file",
       "silent film",
-      "single file"
+      "science fish",
+      "science fiction"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -351,12 +351,12 @@
      "t": "mc",
      "q": "Past Progressive is:",
      "o": [
-      "will plus verb",
-      "was/were plus verb-ing",
       "have plus past",
-      "verb plus -s"
+      "verb plus -s",
+      "was/were plus verb-ing",
+      "will plus verb"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -371,12 +371,12 @@
      "t": "mc",
      "q": "The Past Progressive tells what:",
      "o": [
+      "happened and finished",
       "happens every day",
       "was happening at a moment in the past",
-      "will happen",
-      "happened and finished"
+      "will happen"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -396,10 +396,10 @@
      "t": "mc",
      "q": "In the chant, the friends were:",
      "o": [
-      "laughing",
-      "screaming and running",
       "sleeping",
-      "eating"
+      "screaming and running",
+      "eating",
+      "laughing"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -409,12 +409,12 @@
      "t": "mc",
      "q": "The speaker was eating:",
      "o": [
-      "cake",
-      "popcorn",
       "candy",
-      "chips"
+      "chips",
+      "cake",
+      "popcorn"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -422,10 +422,10 @@
      "t": "mc",
      "q": "Which is correct?",
      "o": [
-      "They was watching",
+      "They watching",
       "They were watching",
       "They is watching",
-      "They watching"
+      "They was watching"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -459,12 +459,12 @@
      "t": "mc",
      "q": "A short answer to Were you watching? is:",
      "o": [
-      "yes, I were",
       "yes, I was",
-      "yes, I did",
-      "yes, I am"
+      "yes, I were",
+      "yes, I am",
+      "yes, I did"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -492,12 +492,12 @@
      "t": "mc",
      "q": "They ______ watching a musical.",
      "o": [
-      "were",
       "was",
-      "are",
-      "is"
+      "were",
+      "is",
+      "are"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -621,12 +621,12 @@
      "t": "mc",
      "q": "James was giving a:",
      "o": [
-      "party",
       "presentation",
+      "song",
       "test",
-      "song"
+      "party"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -641,12 +641,12 @@
      "t": "mc",
      "q": "The class was laughing because:",
      "o": [
+      "the lights went out",
       "James told a joke",
       "of the red drawing on the poster",
-      "the teacher fell",
-      "the lights went out"
+      "the teacher fell"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -666,12 +666,12 @@
      "t": "mc",
      "q": "The teacher praised James because he:",
      "o": [
-      "ran out",
-      "stayed calm and kept going",
+      "drew on the poster",
       "told a joke",
-      "drew on the poster"
+      "stayed calm and kept going",
+      "ran out"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -679,12 +679,12 @@
      "t": "mc",
      "q": "His ______ had drawn on the poster with a red pen.",
      "o": [
-      "teacher",
-      "little brother",
+      "friend",
       "father",
-      "friend"
+      "teacher",
+      "little brother"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -692,12 +692,12 @@
      "t": "mc",
      "q": "A fairy tale often has a:",
      "o": [
-      "princess",
-      "spaceship",
+      "computer",
       "police car",
-      "computer"
+      "princess",
+      "spaceship"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -729,12 +729,12 @@
      "t": "mc",
      "q": "Nervous means:",
      "o": [
-      "very angry",
-      "a little worried",
+      "hungry",
       "very tired",
-      "hungry"
+      "very angry",
+      "a little worried"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -762,12 +762,12 @@
      "t": "mc",
      "q": "A character is:",
      "o": [
-      "a person in a story",
+      "a song",
       "a kind of movie theater",
-      "a ticket",
-      "a song"
+      "a person in a story",
+      "a ticket"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -916,11 +916,11 @@
      "q": "To speak very quietly is to:",
      "o": [
       "shout",
+      "yawn",
       "whisper",
-      "sing",
-      "yawn"
+      "sing"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -935,12 +935,12 @@
      "t": "mc",
      "q": "Drawings that plan a movie's scenes are a:",
      "o": [
-      "storyboard",
-      "ticket",
+      "blog",
       "poster",
-      "blog"
+      "storyboard",
+      "ticket"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -961,11 +961,11 @@
      "q": "Most stories have how many acts?",
      "o": [
       "two",
-      "three",
       "four",
+      "three",
       "five"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -974,11 +974,11 @@
      "q": "In Act 2 the characters:",
      "o": [
       "meet for the first time",
-      "try to solve the problem",
       "go home",
-      "sleep"
+      "sleep",
+      "try to solve the problem"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -987,11 +987,11 @@
      "q": "The blog writer watches a movie:",
      "o": [
       "every day",
-      "every week",
       "every year",
+      "every week",
       "never"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -1023,12 +1023,12 @@
      "t": "mc",
      "q": "At the end of the blog movie, the friends ______ to share the treasure.",
      "o": [
-      "decided",
       "whispered",
-      "slept",
-      "forgot"
+      "decided",
+      "forgot",
+      "slept"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -1054,12 +1054,12 @@
      "t": "mc",
      "q": "She acted ______ in the last scene. (with nobody else)",
      "o": [
-      "alone",
       "loudly",
+      "twice",
       "early",
-      "twice"
+      "alone"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
