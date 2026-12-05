@@ -130,12 +130,12 @@
      "t": "mc",
      "q": "Which is a body part?",
      "o": [
-      "elbow",
-      "bandage",
       "soap",
-      "medicine"
+      "medicine",
+      "elbow",
+      "bandage"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A joint."
     },
@@ -143,12 +143,12 @@
      "t": "mc",
      "q": "Choose: If you ___ your arm, you will need to rest.",
      "o": [
-      "break",
-      "breaks",
       "broke",
+      "breaks",
+      "break",
       "breaking"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Simple Present after if."
     },
@@ -178,12 +178,12 @@
      "t": "mc",
      "q": "Choose the Zero Conditional.",
      "o": [
-      "If we rest well, we feel better.",
       "If you rest, you will feel better tomorrow.",
-      "If I rested, I would feel better.",
-      "If I had rested, I felt better."
+      "If I had rested, I felt better.",
+      "If we rest well, we feel better.",
+      "If I rested, I would feel better."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A general fact."
     },
@@ -191,12 +191,12 @@
      "t": "mc",
      "q": "Choose: If you don't rest, you ___ well.",
      "o": [
-      "won't get",
       "don't get",
-      "didn't get",
-      "aren't getting"
+      "aren't getting",
+      "won't get",
+      "didn't get"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "First Conditional."
     },
@@ -204,12 +204,12 @@
      "t": "mc",
      "q": "A picture of the bones inside the body is:",
      "o": [
-      "an X-ray",
+      "a poster",
       "a bandage",
-      "a menu",
-      "a poster"
+      "an X-ray",
+      "a menu"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -232,12 +232,12 @@
      "t": "mc",
      "q": "What can you put on a cut?",
      "o": [
-      "a bandage",
-      "a fork",
       "a spoon",
-      "a tie"
+      "a fork",
+      "a tie",
+      "a bandage"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "First aid."
     },
@@ -245,12 +245,12 @@
      "t": "mc",
      "q": "Choose: If it rains, we ___ at home.",
      "o": [
-      "will stay",
-      "stayed",
       "stays",
-      "staying"
+      "staying",
+      "will stay",
+      "stayed"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "First Conditional."
     },
@@ -304,9 +304,9 @@
      "q": "If you eat well, you ___ healthy.",
      "o": [
       "stay",
-      "stays",
+      "staying",
       "stayed",
-      "staying"
+      "stays"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -452,12 +452,12 @@
      "t": "mc",
      "q": "Choose: I need ___ salt.",
      "o": [
-      "a little",
-      "a few",
       "many",
-      "two"
+      "two",
+      "a few",
+      "a little"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Salt is uncountable."
     },
@@ -465,12 +465,12 @@
      "t": "mc",
      "q": "Choose: Add ___ strawberries.",
      "o": [
-      "a few",
-      "a little",
       "much",
-      "a"
+      "a",
+      "a little",
+      "a few"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Strawberries are countable."
     },
@@ -486,9 +486,9 @@
      "q": "A nutritionist is an expert on:",
      "o": [
       "healthy food",
+      "sports shoes",
       "cars",
-      "music",
-      "sports shoes"
+      "music"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -500,12 +500,12 @@
      "t": "mc",
      "q": "Which noun is uncountable?",
      "o": [
+      "egg",
       "milk",
       "olive",
-      "egg",
       "strawberry"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "You cannot count it."
     },
@@ -515,8 +515,8 @@
      "o": [
       "egg",
       "salt",
-      "jam",
-      "cereal"
+      "cereal",
+      "jam"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -526,12 +526,12 @@
      "t": "mc",
      "q": "Choose: Add a ___ olives.",
      "o": [
-      "few",
-      "little",
       "much",
-      "lot"
+      "little",
+      "lot",
+      "few"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Countable."
     },
@@ -540,8 +540,8 @@
      "q": "Choose: Add a ___ pepper.",
      "o": [
       "little",
-      "few",
       "many",
+      "few",
       "two"
      ],
      "a": 0,
@@ -559,12 +559,12 @@
      "t": "mc",
      "q": "What do you use to eat cereal?",
      "o": [
-      "spoon",
-      "fork",
       "knife",
-      "plate"
+      "fork",
+      "plate",
+      "spoon"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Kitchen words."
     },
@@ -572,12 +572,12 @@
      "t": "mc",
      "q": "Why do the boys hurry at the end?",
      "o": [
+      "They are tired",
       "They are late for a football match",
       "They want more milk",
-      "They are tired",
       "The pan is hot"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Story."
     },
@@ -626,12 +626,12 @@
      "t": "mc",
      "q": "Which sentence is correct?",
      "o": [
+      "We have a few salt.",
       "We have a few eggs.",
       "We have a little eggs.",
-      "We have a few milk.",
-      "We have a few salt."
+      "We have a few milk."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Countable."
     },
@@ -798,12 +798,12 @@
      "t": "mc",
      "q": "What is a blog post?",
      "o": [
-      "an online text about experiences",
       "a map",
-      "a recipe only",
-      "a bill"
+      "an online text about experiences",
+      "a bill",
+      "a recipe only"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Genre."
     },
@@ -811,12 +811,12 @@
      "t": "mc",
      "q": "Which word is an adjective?",
      "o": [
-      "helpful",
       "help",
       "helping",
+      "helpful",
       "helped"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Word family."
     },
@@ -846,12 +846,12 @@
      "t": "mc",
      "q": "Which title fits the text best?",
      "o": [
-      "Our Food Adventure",
-      "The Worst Restaurants",
       "Aisha's Pet",
-      "A Big Match"
+      "A Big Match",
+      "The Worst Restaurants",
+      "Our Food Adventure"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Main idea."
     },
@@ -859,12 +859,12 @@
      "t": "mc",
      "q": "What did the cousins eat with the fried dough snacks?",
      "o": [
+      "jam",
       "warm chocolate sauce",
-      "salt",
       "soup",
-      "jam"
+      "salt"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Detail."
     },
@@ -872,12 +872,12 @@
      "t": "mc",
      "q": "Why did the writer dislike the famous restaurant?",
      "o": [
-      "The soup was mostly water and the kitchen was not clean",
-      "It was too noisy",
       "It was closed",
+      "It was too noisy",
+      "The soup was mostly water and the kitchen was not clean",
       "They did not order"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Detail."
     },
@@ -885,12 +885,12 @@
      "t": "mc",
      "q": "A person who serves food in a restaurant is a:",
      "o": [
-      "waiter",
-      "writer",
+      "driver",
       "farmer",
-      "driver"
+      "waiter",
+      "writer"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -927,9 +927,9 @@
      "q": "Which is a countable noun?",
      "o": [
       "olive",
-      "salt",
       "milk",
-      "jam"
+      "jam",
+      "salt"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -968,9 +968,9 @@
      "q": "The noun for a person who writes is:",
      "o": [
       "writer",
-      "write",
+      "writing",
       "written",
-      "writing"
+      "write"
      ],
      "a": 0,
      "lvl": "سهل",
