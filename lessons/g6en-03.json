@@ -1,0 +1,981 @@
+{
+ "6": [
+  {
+   "id": "g6en_01_07",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Interests",
+   "title": "Music Interests and Present Perfect Questions",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 3 Interests, vocabulary and grammar, pages 34-36, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about music, instruments and festivals",
+    "Ask How long have you ...? with the Present Perfect",
+    "Use for with an amount of time and since with a starting point",
+    "Answer questions about how long someone has had an interest"
+   ],
+   "hook": {
+    "q": "How long have you liked your favorite activity?",
+    "a": "For example: I have liked football for four years. Or: I have liked it since I was six."
+   },
+   "vocab": [
+    [
+     "instrument",
+     "a thing you play to make music"
+    ],
+    [
+     "drums",
+     "instruments you hit"
+    ],
+    [
+     "violin",
+     "a string instrument played with a bow"
+    ],
+    [
+     "oud",
+     "a traditional string instrument"
+    ],
+    [
+     "jazz",
+     "a style of music with lively rhythm"
+    ],
+    [
+     "classical",
+     "serious music from a long tradition"
+    ],
+    [
+     "traditional",
+     "from the old customs of a place"
+    ],
+    [
+     "concert",
+     "a live music show"
+    ],
+    [
+     "festival",
+     "a big event with music and activities"
+    ],
+    [
+     "invitation",
+     "a request to come to an event"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Present Perfect questions",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "How long have you played the drums?",
+       "I have played the drums for two years."
+      ],
+      [
+       "How long has she liked music?",
+       "She has liked music since February."
+      ]
+     ]
+    },
+    {
+     "h": "For or since?",
+     "head": [
+      "Word",
+      "Use with",
+      "Example"
+     ],
+     "rows": [
+      [
+       "for",
+       "an amount of time",
+       "for six years, for two weeks"
+      ],
+      [
+       "since",
+       "the time it started",
+       "since 2019, since I was seven"
+      ]
+     ]
+    },
+    {
+     "h": "Make the question",
+     "steps": [
+      "Start with How long",
+      "Add have or has",
+      "Add the subject",
+      "Add the past participle",
+      "Add the rest: How long have you played the piano?"
+     ]
+    },
+    {
+     "h": "Music words",
+     "cards": [
+      {
+       "t": "Drums",
+       "d": "played with hands or sticks"
+      },
+      {
+       "t": "Violin",
+       "d": "played with a bow"
+      },
+      {
+       "t": "Oud",
+       "d": "a traditional instrument"
+      },
+      {
+       "t": "Festival",
+       "d": "a place to play and listen"
+      }
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose: I have played the drums ___ two years.",
+     "o": [
+      "for",
+      "since",
+      "ago",
+      "when"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Amount of time."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: She has liked music ___ February.",
+     "o": [
+      "since",
+      "for",
+      "during",
+      "ago"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Starting point."
+    },
+    {
+     "t": "tf",
+     "q": "How long asks about the length of time.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Chart."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a string instrument?",
+     "o": [
+      "violin",
+      "drums",
+      "bell",
+      "whistle"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Choose: How long ___ you had your violin?",
+     "o": [
+      "have",
+      "has",
+      "did",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Present Perfect."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: How long ___ she liked jazz?",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "does"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "She takes has."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an amount of time?",
+     "o": [
+      "six years",
+      "March",
+      "2010",
+      "last week"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Use for."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a starting point?",
+     "o": [
+      "2019",
+      "three weeks",
+      "ten years",
+      "a long time"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Use since."
+    },
+    {
+     "t": "fill",
+     "q": "I have lived here ______ 2018.",
+     "a": "since",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Starting year."
+    },
+    {
+     "t": "fill",
+     "q": "He has played the oud ______ three years.",
+     "a": "for",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Amount of time."
+    },
+    {
+     "t": "tf",
+     "q": "The Present Perfect talks about the past and the present.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Activity still continues."
+    },
+    {
+     "t": "mc",
+     "q": "An invitation asks you to:",
+     "o": [
+      "come to an event",
+      "pay a bill",
+      "leave a room",
+      "buy a ticket"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vocabulary."
+    },
+    {
+     "t": "order",
+     "q": "Order the question.",
+     "items": [
+      "long",
+      "you",
+      "How",
+      "have",
+      "played",
+      "drums",
+      "the"
+     ],
+     "a": [
+      "How",
+      "long",
+      "have",
+      "you",
+      "played",
+      "the",
+      "drums"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "She has liked drawing ______ she was five.",
+     "a": "since",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "Starting point."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the correct question.",
+     "o": [
+      "How long have you played the piano?",
+      "How long you have played the piano?",
+      "How long did you has played?",
+      "How long are you play?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Word order."
+    },
+    {
+     "t": "tf",
+     "q": "We use for with a date.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Use since."
+    }
+   ],
+   "summary": [
+    "How long + have/has + subject + past participle",
+    "for + an amount of time",
+    "since + the time something started",
+    "Music words: oud, violin, drums, concert, festival"
+   ],
+   "teacher": {
+    "materials": "Student book, music pictures, for and since sorting cards",
+    "flow": "Warm-up (5 min), vocabulary (10 min), chart (10 min), practice (10 min), pair interview (10 min)",
+    "misconceptions": "Mixing up for and since; using the Simple Past for situations that continue",
+    "diff": "Support: gap-fill dialogues. Challenge: interview three classmates and report"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_08",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Interests",
+   "title": "Victor's Violin: Story and Listening",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 3 Interests, story and listening and speaking, pages 37-38, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a story about a boy and his violin",
+    "Decide whether statements are true or false",
+    "Respect other people's interests",
+    "Listen to a conversation about interests that change over time",
+    "Role-play: What were your interests two years ago?"
+   ],
+   "hook": {
+    "q": "Do all your friends like the same things as you?",
+    "a": "Usually not. Friends often have different interests and we can still respect each other."
+   },
+   "vocab": [
+    [
+     "violin",
+     "a string instrument"
+    ],
+    [
+     "popular",
+     "liked by many people"
+    ],
+    [
+     "passion",
+     "a very strong interest"
+    ],
+    [
+     "famous",
+     "known by many people"
+    ],
+    [
+     "alive",
+     "living"
+    ],
+    [
+     "practice",
+     "to do again and again to improve"
+    ],
+    [
+     "respect",
+     "to accept and value someone"
+    ],
+    [
+     "interest",
+     "something you like to do or learn about"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Victor's Violin",
+     "b": [
+      "Victor has played the violin since he was three",
+      "He has gone to a music festival every year for four years",
+      "His classmates do not listen to classical music, so nobody understands his passion",
+      "His violin begins to speak and says it can make him famous",
+      "At school the violin sings a mix of jazz and Victor's tune, and everyone wants more",
+      "After that the face never appears again"
+     ]
+    },
+    {
+     "h": "Check the details",
+     "head": [
+      "Statement",
+      "True or false"
+     ],
+     "rows": [
+      [
+       "Victor has had the violin for ten years",
+       "True"
+      ],
+      [
+       "Victor's friends share his interests",
+       "False"
+      ],
+      [
+       "People like the violin singing",
+       "True"
+      ],
+      [
+       "Victor speaks to the violin years later",
+       "False"
+      ]
+     ]
+    },
+    {
+     "h": "Respecting interests",
+     "b": [
+      "What interests do your friends have that you do not?",
+      "Do your friends respect your interests?",
+      "How can you respect someone else's interests?"
+     ]
+    },
+    {
+     "h": "Role play",
+     "steps": [
+      "Student A: Your interests have changed",
+      "Say what you liked two years ago",
+      "Say what you prefer now",
+      "Student B asks: How long have you ...?",
+      "Swap roles"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How long has Victor had his violin?",
+     "o": [
+      "ten years",
+      "one year",
+      "three days",
+      "five months"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "What problem does Victor have?",
+     "o": [
+      "The violin is not popular with his classmates",
+      "He lost his violin",
+      "He cannot hear",
+      "He has no time"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "tf",
+     "q": "Victor became famous.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story ending."
+    },
+    {
+     "t": "mc",
+     "q": "Respecting someone means:",
+     "o": [
+      "accepting their interests",
+      "laughing at them",
+      "copying them",
+      "ignoring them"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "SEL."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Since when has Victor played?",
+     "o": [
+      "Since he was three",
+      "Since last year",
+      "Since he was ten",
+      "Since this morning"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "How many years has he been to a festival every year?",
+     "o": [
+      "four",
+      "ten",
+      "two",
+      "one"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "tf",
+     "q": "The violin is new.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He has had it ten years."
+    },
+    {
+     "t": "mc",
+     "q": "What mixes with Victor's tune?",
+     "o": [
+      "jazz music",
+      "a drum",
+      "rain",
+      "a song about food"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Story."
+    },
+    {
+     "t": "mc",
+     "q": "Why do kids ask Victor where he learned to play?",
+     "o": [
+      "They are impressed",
+      "They are angry",
+      "They are sleepy",
+      "They want his violin"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Inference."
+    },
+    {
+     "t": "fill",
+     "q": "Victor has played ______ he was three.",
+     "a": "since",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Starting point."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a good way to respect others?",
+     "o": [
+      "Listen to their ideas",
+      "Tell them their hobby is silly",
+      "Never talk",
+      "Take their things"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "SEL."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening, interests have:",
+     "o": [
+      "changed over time",
+      "stayed the same",
+      "disappeared",
+      "been forbidden"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Topic."
+    },
+    {
+     "t": "order",
+     "q": "Order the events.",
+     "items": [
+      "The violin sings",
+      "Victor hears a voice",
+      "Everyone wants more",
+      "Victor practices"
+     ],
+     "a": [
+      "Victor practices",
+      "Victor hears a voice",
+      "The violin sings",
+      "Everyone wants more"
+     ],
+     "lvl": "متوسط",
+     "hint": "Story order."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Victor's passion is:",
+     "o": [
+      "the violin",
+      "chess",
+      "football",
+      "painting"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Story."
+    },
+    {
+     "t": "tf",
+     "q": "The violin appears again every day.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It never does."
+    },
+    {
+     "t": "fill",
+     "q": "I should ______ my friends' interests.",
+     "a": "respect",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "SEL."
+    }
+   ],
+   "summary": [
+    "Victor loves his violin and wants others to share his passion",
+    "The violin helps him become famous",
+    "Interests can change over time",
+    "We should respect each other's interests"
+   ],
+   "teacher": {
+    "materials": "Student book, role-play cards",
+    "flow": "Predict from pictures (5 min), read and listen (12 min), check statements (8 min), SEL discussion (8 min), listening and role play (12 min)",
+    "misconceptions": "Reading the story as only a fantasy; the message is about respect",
+    "diff": "Support: sentence starters. Challenge: write a new ending"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g6en_01_09",
+   "grade": 6,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Interests",
+   "title": "Collections, Present Perfect with just and never, Emails",
+   "src": "Own wording, based on the Grade 6 English book Top Goal Student Book 3 (Ministry of Education edition, 1448 AH, Part 1), Unit 3 Interests, vocabulary, grammar, reading, writing, culture and review, pages 39-45, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 90,
+   "outcomes": [
+    "Name hobbies such as collecting coins, collecting stamps and playing chess",
+    "Use the Present Perfect with every, never and just",
+    "Read an email and answer questions",
+    "Write an email about changing interests",
+    "Learn about festivals, drums and pyramids and make a poster"
+   ],
+   "hook": {
+    "q": "What would you like to collect, and why?",
+    "a": "Answers differ. A good answer gives a reason."
+   },
+   "vocab": [
+    [
+     "collect",
+     "to gather things of one kind"
+    ],
+    [
+     "stamp",
+     "a small paper label on a letter"
+    ],
+    [
+     "coin",
+     "a small round piece of metal money"
+    ],
+    [
+     "chess",
+     "a board game for two players"
+    ],
+    [
+     "poetry",
+     "writing in verse"
+    ],
+    [
+     "regularly",
+     "often and at set times"
+    ],
+    [
+     "recently",
+     "not long ago"
+    ],
+    [
+     "invite",
+     "to ask someone to come"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Present Perfect uses",
+     "head": [
+      "Word",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "have + every summer",
+       "a routine that is not finished",
+       "I have visited the pyramids every summer."
+      ],
+      [
+       "never",
+       "something not started",
+       "I have never been there."
+      ],
+      [
+       "just",
+       "very recent",
+       "She has just returned."
+      ]
+     ]
+    },
+    {
+     "h": "Mona's email",
+     "b": [
+      "The email is from Mona to her friend Nouf",
+      "Nouf is on holiday at the beach and collects stamps",
+      "Mona is not interested in stamps anymore and plays in a traditional band",
+      "She has been in the band for three weeks and has taken chess classes",
+      "She invites Nouf to a concert and attaches an invitation and a photo of her new oud"
+     ]
+    },
+    {
+     "h": "Write an email",
+     "steps": [
+      "Greet your friend",
+      "Say what you liked before",
+      "Say what you prefer now: Before I liked ... but now I prefer ...",
+      "Say how long: I have been interested in ... since ...",
+      "Close and sign"
+     ]
+    },
+    {
+     "h": "Culture and project",
+     "cards": [
+      {
+       "t": "Janadriyah",
+       "d": "a Saudi festival first celebrated in 1985"
+      },
+      {
+       "t": "Drums",
+       "d": "have existed for more than 8,000 years"
+      },
+      {
+       "t": "Pyramids",
+       "d": "built for almost 5,000 years; around 2,500 in the world"
+      },
+      {
+       "t": "Project",
+       "d": "a poster about changing interests in our community"
+      }
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose: I have ___ been there. (not started)",
+     "o": [
+      "never",
+      "just",
+      "since",
+      "for"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Never."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: She has ___ returned from a trip this morning.",
+     "o": [
+      "just",
+      "never",
+      "for",
+      "since"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Recent."
+    },
+    {
+     "t": "tf",
+     "q": "Mona still collects stamps.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Email."
+    },
+    {
+     "t": "mc",
+     "q": "What kind of text is Mona's message?",
+     "o": [
+      "an email",
+      "a menu",
+      "a poem",
+      "a map"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Genre."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who is at the beach?",
+     "o": [
+      "Nouf",
+      "Mona",
+      "Mona's mom",
+      "Victor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Email."
+    },
+    {
+     "t": "mc",
+     "q": "What does Nouf collect?",
+     "o": [
+      "stamps",
+      "coins",
+      "shells",
+      "books"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Email."
+    },
+    {
+     "t": "mc",
+     "q": "How long has Mona been in the band?",
+     "o": [
+      "three weeks",
+      "three years",
+      "one day",
+      "ten months"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Email."
+    },
+    {
+     "t": "mc",
+     "q": "Why does Mona want Nouf to learn chess?",
+     "o": [
+      "So they can play together",
+      "To win prizes",
+      "To teach her mom",
+      "To sell the board"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Email."
+    },
+    {
+     "t": "mc",
+     "q": "What is attached to the message?",
+     "o": [
+      "an invitation",
+      "a recipe",
+      "a bill",
+      "a map"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Email."
+    },
+    {
+     "t": "fill",
+     "q": "I have ______ finished my homework. (very recently)",
+     "a": "just",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Recent."
+    },
+    {
+     "t": "mc",
+     "q": "When was the first Janadriyah festival?",
+     "o": [
+      "1985",
+      "2005",
+      "1885",
+      "1950"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Culture."
+    },
+    {
+     "t": "mc",
+     "q": "How long have drums existed?",
+     "o": [
+      "more than 8,000 years",
+      "about 50 years",
+      "100 years",
+      "20 years"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Culture."
+    },
+    {
+     "t": "tf",
+     "q": "There are pyramids in every country.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Culture page."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I have ______ seen that film. (not started)",
+     "a": "never",
+     "acc": [],
+     "lvl": "سهل",
+     "hint": "Never."
+    },
+    {
+     "t": "mc",
+     "q": "Choose: Mona ___ taken chess classes.",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "does"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present Perfect."
+    },
+    {
+     "t": "tf",
+     "q": "An email can have an attachment.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Email."
+    }
+   ],
+   "summary": [
+    "Present Perfect: have + every summer, never, just",
+    "An email has From, To, Subject and a greeting",
+    "Useful: Before I liked ... but now I prefer ...",
+    "Festivals, drums and pyramids are part of culture"
+   ],
+   "teacher": {
+    "materials": "Student book, poster paper, collection pictures",
+    "flow": "Vocabulary (10 min), grammar (15 min), reading (15 min), word work (10 min), email writing (20 min), culture page (10 min), review game and project (10 min)",
+    "misconceptions": "Using just with the Simple Past form wrongly; mixing action and thing words",
+    "diff": "Support: email frame with gaps. Challenge: add a final line with an invitation"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
