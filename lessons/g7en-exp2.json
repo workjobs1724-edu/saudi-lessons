@@ -1,0 +1,953 @@
+{
+ "7": [
+  {
+   "id": "g7en_exp2_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 5-8",
+   "title": "Language Review: Units 5-8",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 5-8, pages 72-73, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Review conversations about where you live and what your house is like",
+    "Write where things are in your house",
+    "Give directions using a map",
+    "Compare two houses: what people are doing and what things they have"
+   ],
+   "hook": {
+    "q": "What is your house like?",
+    "a": "Our house is small, but it is comfortable, and it has a nice view."
+   },
+   "vocab": [
+    [
+     "review",
+     "to look again at things you learned"
+    ],
+    [
+     "difference",
+     "something that is not the same"
+    ],
+    [
+     "map",
+     "a drawing of streets and places"
+    ],
+    [
+     "yard",
+     "the area around a house"
+    ],
+    [
+     "view",
+     "what you can see from a window"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Complete the conversations",
+     "b": [
+      "A: Where do you live? B: I live on Baker Street.",
+      "A: Is it a good neighborhood? B: Yes, I like everything. I am very happy there.",
+      "A: What is your house like? B: It is very big. There are ten rooms, and there is a big yard.",
+      "A: Our house is small, but it is comfortable, and it has a nice view."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Write where things are",
+     "b": [
+      "There are flowers in the garden.",
+      "There is a television in the living room.",
+      "There are photos of the family on the wall.",
+      "There is a sofa in the living room.",
+      "There is a shelf in the bedroom."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Give directions from the map",
+     "steps": [
+      "Say where you are starting: I am at City Bank.",
+      "Ask: Is there a good French restaurant near here?",
+      "Answer: Yes, there is. There's a French restaurant on the corner of Bank Street and B Avenue.",
+      "Take turns asking about other places."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "fill",
+     "q": "Where do you ____? I live on Baker Street.",
+     "a": "live",
+     "acc": [
+      "Live"
+     ],
+     "lvl": "سهل",
+     "hint": "Your home."
+    },
+    {
+     "t": "mc",
+     "q": "What is your house like? It is very big. There ____ ten rooms.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Plural."
+    },
+    {
+     "t": "mc",
+     "q": "Our house is small, ____ it is comfortable.",
+     "o": [
+      "but",
+      "and",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Contrast."
+    },
+    {
+     "t": "mc",
+     "q": "There's a French restaurant on the ____ of Bank Street and B Avenue.",
+     "o": [
+      "corner",
+      "middle",
+      "top",
+      "end"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Where streets meet."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The father in house A is ____ on the phone.",
+     "o": [
+      "talking",
+      "talk",
+      "talks",
+      "talked"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Present progressive."
+    },
+    {
+     "t": "mc",
+     "q": "In house B, there is a shower in the ____.",
+     "o": [
+      "bathroom",
+      "kitchen",
+      "bedroom",
+      "garden"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You wash there."
+    },
+    {
+     "t": "fill",
+     "q": "There are photos of the family on the ____.",
+     "a": "wall",
+     "acc": [
+      "Wall"
+     ],
+     "lvl": "سهل",
+     "hint": "Not the floor."
+    },
+    {
+     "t": "mc",
+     "q": "In house A, they have a mirror in the bedroom. In house B, they have a ____ on the wall.",
+     "o": [
+      "poster",
+      "mirror",
+      "shelf",
+      "shower"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A difference."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "are",
+      "There",
+      "garden",
+      "flowers",
+      "the",
+      "in"
+     ],
+     "a": [
+      "There",
+      "are",
+      "flowers",
+      "in",
+      "the",
+      "garden"
+     ],
+     "lvl": "سهل",
+     "hint": "There are first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I am at City Bank. Is there a good restaurant ____ here?",
+     "a": "near",
+     "acc": [
+      "Near"
+     ],
+     "lvl": "سهل",
+     "hint": "Close."
+    },
+    {
+     "t": "mc",
+     "q": "A difference between houses means ____.",
+     "o": [
+      "something not the same",
+      "something the same",
+      "a big house",
+      "a small house"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not the same."
+    },
+    {
+     "t": "tf",
+     "q": "There is ten rooms is correct.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "There are."
+    }
+   ],
+   "summary": [
+    "Where do you live? I live on Baker Street.",
+    "There are ten rooms, and there is a big yard",
+    "Describe houses: small but comfortable, a nice view",
+    "Compare house A and house B: actions and things"
+   ],
+   "teacher": {
+    "materials": "Student book, map from the book",
+    "flow": "Warm-up (5 min), conversations (10 min), where things are (8 min), map directions (10 min), house A/B differences (12 min)",
+    "misconceptions": "There is with plural; like meaning love vs description",
+    "diff": "Support: sentence frames. Challenge: write eight differences between the houses"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp2_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 5-8",
+   "title": "Reading: Email Pals",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 5-8, page 74, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read Mark's email to his email pal Omar",
+    "Answer questions about Mark's family, town and interests",
+    "Talk about what you write to friends",
+    "Answer yes/no questions about the email"
+   ],
+   "hook": {
+    "q": "Do you send emails to friends? What do you write about?",
+    "a": "I write about my family, my town, and my hobbies."
+   },
+   "vocab": [
+    [
+     "email pal",
+     "a friend you write emails to"
+    ],
+    [
+     "college",
+     "school after high school"
+    ],
+    [
+     "local team",
+     "a sports team from your town"
+    ],
+    [
+     "pet",
+     "an animal at home"
+    ],
+    [
+     "interest",
+     "something you like doing"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Mark's email",
+     "b": [
+      "Hi Omar, Thanks for your email. Here are some answers to your questions about me.",
+      "I have a small family. There's just my father, my mother, and my sister. My sister's name is Kate, and she's nineteen years old. She's at college. She is studying to be a doctor. My dad's a doctor, too.",
+      "I live in a small town about one hour from New York City by train. My neighborhood is nice and quiet, and we have everything we need right here.",
+      "My school is only a couple of blocks from my house, and there's an enormous shopping mall near here. My friends and I hang out there often.",
+      "I have a parrot. His name is Gabby. Do you have a pet? I play football on the local team. The name of the team is Square United. What's your favorite sport?",
+      "Tell me more about your family, your town, and your interests. Take care. Mark"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Mark's family is ____.",
+     "o": [
+      "small",
+      "big",
+      "enormous",
+      "new"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Just four people."
+    },
+    {
+     "t": "mc",
+     "q": "Mark's sister is studying to be a ____.",
+     "o": [
+      "doctor",
+      "nurse",
+      "teacher",
+      "driver"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like her dad."
+    },
+    {
+     "t": "tf",
+     "q": "Mark lives in an apartment.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "A small town, the email doesn't say apartment."
+    },
+    {
+     "t": "mc",
+     "q": "Mark's school is only a couple of ____ from his house.",
+     "o": [
+      "blocks",
+      "hours",
+      "miles",
+      "days"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very close."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Mark's town is about one hour from New York City by ____.",
+     "o": [
+      "train",
+      "car",
+      "bus",
+      "plane"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the email."
+    },
+    {
+     "t": "mc",
+     "q": "Mark's pet is a ____.",
+     "o": [
+      "parrot",
+      "cat",
+      "dog",
+      "rabbit"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Gabby."
+    },
+    {
+     "t": "mc",
+     "q": "Mark plays football on the local team called ____.",
+     "o": [
+      "Square United",
+      "New York City",
+      "Gabby's Team",
+      "The Parrots"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the email."
+    },
+    {
+     "t": "tf",
+     "q": "The neighborhood doesn't have many stores.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They have everything they need."
+    },
+    {
+     "t": "fill",
+     "q": "Mark's friends and he hang out at the enormous shopping ____.",
+     "a": "mall",
+     "acc": [
+      "Mall"
+     ],
+     "lvl": "سهل",
+     "hint": "Big shopping place."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Mark's sister's name is ____.",
+     "a": "Kate",
+     "acc": [
+      "kate"
+     ],
+     "lvl": "متوسط",
+     "hint": "She's nineteen."
+    },
+    {
+     "t": "mc",
+     "q": "Mark plays football in his ____.",
+     "o": [
+      "free time",
+      "school",
+      "job",
+      "dreams"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "After school."
+    },
+    {
+     "t": "tf",
+     "q": "Mark's dad is a doctor.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the email."
+    }
+   ],
+   "summary": [
+    "Mark: small family, sister Kate at college, dad a doctor",
+    "He lives in a small town one hour from New York City",
+    "His pet is a parrot named Gabby; he plays football for Square United",
+    "He asks Omar about his family, town, and interests"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the email (10 min), yes/no questions (12 min), discuss email pals (8 min), wrap-up (10 min)",
+    "misconceptions": "Reading local as national; missing that Kate is at college",
+    "diff": "Support: read paragraph by paragraph. Challenge: answer Mark's three questions about yourself"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp2_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 5-8",
+   "title": "Writing: An Email to a New Friend",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 5-8, page 75, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Choose information to include in an email to a new friend",
+    "Use Mark's email as a model",
+    "Write about your family, town, pets, sports and hobbies",
+    "Answer About You questions about your life"
+   ],
+   "hook": {
+    "q": "What information can you include in an email to a new friend?",
+    "a": "Family, pets, sports, town, hobbies, school, favorite food, and favorite films."
+   },
+   "vocab": [
+    [
+     "to include",
+     "to put in"
+    ],
+    [
+     "hobby",
+     "something you like doing in free time"
+    ],
+    [
+     "subject",
+     "a school class: English, math"
+    ],
+    [
+     "to collect",
+     "to keep many of one thing: stamps, coins"
+    ],
+    [
+     "model",
+     "an example to follow"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Information to include",
+     "b": [
+      "family, pets, sports, weather",
+      "town, teachers, hobbies, school",
+      "neighborhood, friends, house",
+      "favorite food, favorite films, school subjects, holidays"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your email",
+     "steps": [
+      "Circle the information you want to include.",
+      "Add your own ideas.",
+      "Write your email. Use Mark's email to help you.",
+      "Start: Hi ..., Thanks for your email.",
+      "End: Take care, and your name."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Do you live in a quiet or busy neighborhood?",
+      "What's your favorite hangout place?",
+      "Do you have any pets? What kind? What are their names?",
+      "What hobbies do you have? Do you collect anything?",
+      "Do you play a sport? What?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is good information for an email to a new friend?",
+     "o": [
+      "My family and hobbies",
+      "My passwords",
+      "Only my name",
+      "Nothing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the list."
+    },
+    {
+     "t": "mc",
+     "q": "A hobby is ____.",
+     "o": [
+      "something you like doing in free time",
+      "a school subject",
+      "a job",
+      "a place"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Free time."
+    },
+    {
+     "t": "fill",
+     "q": "Mark's email starts: Hi Omar, ____ for your email.",
+     "a": "Thanks",
+     "acc": [
+      "thanks"
+     ],
+     "lvl": "سهل",
+     "hint": "Polite start."
+    },
+    {
+     "t": "mc",
+     "q": "Mark's email ends with ____.",
+     "o": [
+      "Take care",
+      "Good night",
+      "See you tomorrow",
+      "Goodbye forever"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the email."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Do you collect anything? Yes, I collect ____.",
+     "o": [
+      "stamps",
+      "houses",
+      "trains",
+      "emails"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Small things you keep."
+    },
+    {
+     "t": "mc",
+     "q": "A school subject is ____.",
+     "o": [
+      "English",
+      "the mall",
+      "football",
+      "a parrot"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A class."
+    },
+    {
+     "t": "tf",
+     "q": "You can write about your favorite films in the email.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the list."
+    },
+    {
+     "t": "mc",
+     "q": "What's your favorite hangout place? I like the ____.",
+     "o": [
+      "mall",
+      "subject",
+      "email",
+      "name"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A place."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A friend you write emails to is an email ____.",
+     "a": "pal",
+     "acc": [
+      "Pal"
+     ],
+     "lvl": "سهل",
+     "hint": "From the reading."
+    },
+    {
+     "t": "mc",
+     "q": "Which question asks about animals?",
+     "o": [
+      "Do you have any pets?",
+      "Do you play a sport?",
+      "What hobbies do you have?",
+      "Where do you live?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Pets."
+    },
+    {
+     "t": "tf",
+     "q": "An email to a friend needs a greeting and an ending.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hi Omar... Take care."
+    }
+   ],
+   "summary": [
+    "Choose information: family, pets, sports, hobbies, favorites",
+    "Use Mark's email as a model",
+    "Start with a greeting, end with Take care",
+    "About You: pets, hobbies, sports, hangouts"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), circle information (5 min), About You questions (10 min), write the email (20 min), share (5 min)",
+    "misconceptions": "Writing a list instead of sentences; missing the greeting",
+    "diff": "Support: the sentence frames from Mark's email. Challenge: ask your friend three questions in the email"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp2_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 5-8",
+   "title": "Chant: My Neighborhood",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 5-8, pages 76-77, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Chant My Neighborhood",
+    "Ask and answer about people in the chant: Who is that running in the park?",
+    "Learn words: mailman, bench, backpack, loud",
+    "Describe what people in a photo are doing"
+   ],
+   "hook": {
+    "q": "Who is that running in the park?",
+    "a": "That is my teacher running in the park."
+   },
+   "vocab": [
+    [
+     "mailman",
+     "a person who delivers mail"
+    ],
+    [
+     "bench",
+     "a long seat in a park"
+    ],
+    [
+     "backpack",
+     "a bag you carry on your back"
+    ],
+    [
+     "loud",
+     "making lots of noise"
+    ],
+    [
+     "neighbor",
+     "a person who lives near you"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The chant",
+     "b": [
+      "Who is that walking down the street? That is me walking down the street.",
+      "Who is that getting on the bus? That is Ali getting on the bus.",
+      "Who is that running in the park? That is my teacher running in the park.",
+      "Who is that sitting on the bench? That is my neighbor sitting on the bench.",
+      "Who is that talking on the phone? That is Mr. Faisal talking on the phone.",
+      "Who is that holding all this mail? That is the mailman delivering the mail.",
+      "Who is that laughing so loud? That is my brother who is laughing so loud.",
+      "Who is carrying a backpack? And that is me walking to school!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Chorus",
+     "b": [
+      "This is the neighborhood I live in.",
+      "There are so many people I know.",
+      "Everywhere I look, 2, 3, 4, 7, 9, 10.",
+      "Let me show you some more."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Vocabulary from the chant",
+     "head": [
+      "Meaning",
+      "Word"
+     ],
+     "rows": [
+      [
+       "making lots of noise",
+       "loud"
+      ],
+      [
+       "something to sit on",
+       "bench"
+      ],
+      [
+       "a place with a lot of grass and trees",
+       "park"
+      ],
+      [
+       "something to put your books in",
+       "backpack"
+      ],
+      [
+       "a person who delivers mail",
+       "mailman"
+      ],
+      [
+       "a place we learn new things",
+       "school"
+      ],
+      [
+       "there are cars on it",
+       "street"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Who is that getting on the bus?",
+     "o": [
+      "Ali",
+      "The teacher",
+      "Mr. Faisal",
+      "The mailman"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "The mailman is ____ the mail.",
+     "o": [
+      "delivering",
+      "reading",
+      "buying",
+      "eating"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His job."
+    },
+    {
+     "t": "mc",
+     "q": "Something to put your books in is a ____.",
+     "o": [
+      "backpack",
+      "bench",
+      "park",
+      "street"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On your back."
+    },
+    {
+     "t": "mc",
+     "q": "The boy's neighbor is sitting on the ____.",
+     "o": [
+      "bench",
+      "bus",
+      "phone",
+      "street"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who is talking on the phone?",
+     "o": [
+      "Mr. Faisal",
+      "Ali",
+      "The teacher",
+      "The brother"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "Who is laughing so loud?",
+     "o": [
+      "The boy's brother",
+      "The mailman",
+      "The neighbor",
+      "Mr. Faisal"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "fill",
+     "q": "A place with a lot of grass and trees is a ____.",
+     "a": "park",
+     "acc": [
+      "Park"
+     ],
+     "lvl": "سهل",
+     "hint": "Green place."
+    },
+    {
+     "t": "mc",
+     "q": "The teacher is ____ in the park.",
+     "o": [
+      "running",
+      "shopping",
+      "driving",
+      "sleeping"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "that",
+      "is",
+      "Who",
+      "running"
+     ],
+     "a": [
+      "Who",
+      "is",
+      "that",
+      "running"
+     ],
+     "lvl": "سهل",
+     "hint": "Who first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A person who delivers mail is the ____.",
+     "a": "mailman",
+     "acc": [
+      "Mailman"
+     ],
+     "lvl": "سهل",
+     "hint": "Mail."
+    },
+    {
+     "t": "mc",
+     "q": "The boy is walking to ____.",
+     "o": [
+      "school",
+      "the mall",
+      "the park",
+      "the bus"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With his backpack."
+    },
+    {
+     "t": "tf",
+     "q": "The mailman is drinking coffee in the chant.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "He's delivering mail."
+    }
+   ],
+   "summary": [
+    "Chant: people in the neighborhood and what they are doing",
+    "Who is that + verb-ing? That is my teacher running in the park.",
+    "Words: mailman, bench, backpack, loud",
+    "Describe photos: Where is the boy sitting? He is sitting in the middle."
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), chant along (12 min), vocabulary (10 min), comprehension (8 min), describe the photo in pairs (10 min)",
+    "misconceptions": "Answering Who with a place",
+    "diff": "Support: the vocabulary table. Challenge: write four new chant lines about your own neighborhood"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
