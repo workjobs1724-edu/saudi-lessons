@@ -1,0 +1,1700 @@
+{
+ "8": [
+  {
+   "id": "g8en_04_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Young People's Leisure Preferences",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, pages 26-27, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about what young people do in their free time",
+    "Read the chart about what Saudi youth do online",
+    "Compare the Saudi chart with the U.S. teens chart",
+    "Ask and answer: How often do you play basketball?"
+   ],
+   "hook": {
+    "q": "What do Saudi youth do online most, from the chart?",
+    "a": "Participate in social networks or professional networks through social media: 94.5%."
+   },
+   "vocab": [
+    [
+     "pastime",
+     "a free-time activity, a hobby"
+    ],
+    [
+     "leisure",
+     "free time"
+    ],
+    [
+     "to work out",
+     "to exercise"
+    ],
+    [
+     "similarity",
+     "something that is the same"
+    ],
+    [
+     "difference",
+     "something that is not the same"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "What youth do in their free time",
+     "b": [
+      "They hang out with friends. They just meet and talk.",
+      "They exercise. They play sports or work out.",
+      "They eat in food courts or restaurants.",
+      "They travel and meet people.",
+      "They play video games or board games.",
+      "They have a hobby. For example, they cook, paint, read, or make things."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "What Saudi youth do online (ages 15-34)",
+     "head": [
+      "Activity",
+      "Percent"
+     ],
+     "rows": [
+      [
+       "Participate in social networks through social media",
+       "94.5%"
+      ],
+      [
+       "Play or download games, download films, pictures, or videos",
+       "90.7%"
+      ],
+      [
+       "Download software and apps",
+       "84%"
+      ],
+      [
+       "Make telephone calls via the Internet",
+       "57.7%"
+      ],
+      [
+       "Send and receive emails",
+       "57.1%"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "What U.S. teens do online (ages 12-17)",
+     "head": [
+      "Activity",
+      "Percent"
+     ],
+     "rows": [
+      [
+       "Send and receive emails",
+       "89%"
+      ],
+      [
+       "Play online games",
+       "81%"
+      ],
+      [
+       "Get news or information about current events",
+       "76%"
+      ],
+      [
+       "Buy things online",
+       "43%"
+      ],
+      [
+       "Look for information on health, diets, or physical fitness",
+       "31%"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Two pastimes",
+     "b": [
+      "How often do you play basketball, Ali? I usually practice three times a week. It's my favorite thing to do in my free time.",
+      "What's your favorite pastime, Josh? I like to play hockey. I know how to ice-skate very well. I usually go to the rink on weekends."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Ali plays basketball ____ a week.",
+     "o": [
+      "three times",
+      "once",
+      "twice",
+      "every day"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "Josh's favorite pastime is ____.",
+     "o": [
+      "hockey",
+      "basketball",
+      "cooking",
+      "painting"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He ice-skates."
+    },
+    {
+     "t": "mc",
+     "q": "Most Saudi youth use the Internet for ____.",
+     "o": [
+      "social media",
+      "emails",
+      "buying things",
+      "health information"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "94.5%."
+    },
+    {
+     "t": "tf",
+     "q": "Josh knows how to ice-skate.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Most U.S. teens use the Internet to ____.",
+     "o": [
+      "send and receive emails",
+      "buy things",
+      "look at health information",
+      "download apps"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "89%."
+    },
+    {
+     "t": "mc",
+     "q": "Teens seldom buy things online. Seldom means ____.",
+     "o": [
+      "not often",
+      "always",
+      "every day",
+      "usually"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rarely."
+    },
+    {
+     "t": "mc",
+     "q": "A similarity between the two charts is that young people in both countries ____.",
+     "o": [
+      "play games online",
+      "buy most things online",
+      "never send emails",
+      "don't use social media"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Both high in games."
+    },
+    {
+     "t": "fill",
+     "q": "They hang ____ with friends.",
+     "a": "out",
+     "acc": [
+      "Out"
+     ],
+     "lvl": "سهل",
+     "hint": "Spend time."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "often",
+      "How",
+      "you",
+      "exercise",
+      "do"
+     ],
+     "a": [
+      "How",
+      "often",
+      "do",
+      "you",
+      "exercise"
+     ],
+     "lvl": "سهل",
+     "hint": "How often first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A free-time activity is a ____.",
+     "a": "pastime",
+     "acc": [
+      "Pastime",
+      "hobby"
+     ],
+     "lvl": "سهل",
+     "hint": "Leisure."
+    },
+    {
+     "t": "mc",
+     "q": "Teens means people aged between ____.",
+     "o": [
+      "13 and 19",
+      "5 and 12",
+      "20 and 30",
+      "1 and 10"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the note."
+    },
+    {
+     "t": "tf",
+     "q": "Most U.S. teens are not interested in current events.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "76% get news."
+    }
+   ],
+   "summary": [
+    "Free time: hang out, exercise, eat out, travel, play games, hobbies",
+    "Saudi youth online: social media 94.5%, games 90.7%",
+    "U.S. teens online: emails 89%, games 81%",
+    "How often do you play? Three times a week."
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), leisure preferences (10 min), the two charts (12 min), compare charts (8 min), pair work (10 min)",
+    "misconceptions": "Reading the percentages as numbers of people; teens vs youth age ranges",
+    "diff": "Support: read the charts together. Challenge: give two similarities and two differences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_04_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Grammar: How often + Adverbs of Frequency",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, pages 28-29, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Ask questions with How often",
+    "Use frequency expressions: once a week, twice a week, three times a week",
+    "Use adverbs of frequency: always, often, usually, sometimes, seldom, never",
+    "Use know how to = can"
+   ],
+   "hook": {
+    "q": "I know how to ski. What does this mean?",
+    "a": "I can ski."
+   },
+   "vocab": [
+    [
+     "frequency",
+     "how often something happens"
+    ],
+    [
+     "adverb of frequency",
+     "always, usually, sometimes, never"
+    ],
+    [
+     "once",
+     "one time"
+    ],
+    [
+     "twice",
+     "two times"
+    ],
+    [
+     "seldom",
+     "not often, rarely"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "How often?",
+     "b": [
+      "How often do you work out?",
+      "I work out every day / once a week / twice a week / three times a week."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Adverbs of frequency",
+     "b": [
+      "always, often, usually, sometimes, seldom, never.",
+      "What does she usually do on Thursdays? She usually goes shopping.",
+      "What do you sometimes do at night? I sometimes go out.",
+      "Adverbs of frequency usually come after the verb be or before other verbs.",
+      "You can say Sometimes I go out or I sometimes go out."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Know how to",
+     "b": [
+      "I know how to ski. = I can ski.",
+      "I don't know how to ski. = I can't ski."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How often do you work out? I work out ____.",
+     "o": [
+      "three times a week",
+      "very good",
+      "at school",
+      "with friends"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A frequency."
+    },
+    {
+     "t": "mc",
+     "q": "Sabah always takes a shower in the morning. Always means ____.",
+     "o": [
+      "every day",
+      "sometimes",
+      "never",
+      "once a week"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "100%."
+    },
+    {
+     "t": "mc",
+     "q": "She ____ goes shopping on Thursdays.",
+     "o": [
+      "usually",
+      "usual",
+      "use",
+      "used"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Adverb."
+    },
+    {
+     "t": "fill",
+     "q": "I know how to ski. This means I ____ ski.",
+     "a": "can",
+     "acc": [
+      "Can"
+     ],
+     "lvl": "سهل",
+     "hint": "The same meaning."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Adverbs of frequency usually come ____ other verbs.",
+     "o": [
+      "before",
+      "after",
+      "inside",
+      "without"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "She usually goes."
+    },
+    {
+     "t": "mc",
+     "q": "Which is correct?",
+     "o": [
+      "Sometimes I go out.",
+      "I go sometimes out.",
+      "I sometimes out go.",
+      "Go I sometimes out."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Both Sometimes I and I sometimes are OK."
+    },
+    {
+     "t": "mc",
+     "q": "Seldom means ____.",
+     "o": [
+      "not often",
+      "always",
+      "every day",
+      "twice a week"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rarely."
+    },
+    {
+     "t": "mc",
+     "q": "I don't know how to cook. This means I ____ cook.",
+     "o": [
+      "can't",
+      "can",
+      "cook",
+      "don't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Know how to = can."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "week",
+      "twice",
+      "a",
+      "cooks",
+      "She"
+     ],
+     "a": [
+      "She",
+      "cooks",
+      "twice",
+      "a",
+      "week"
+     ],
+     "lvl": "سهل",
+     "hint": "She first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "He ____ watches TV. (100% of the time)",
+     "a": "always",
+     "acc": [
+      "Always"
+     ],
+     "lvl": "سهل",
+     "hint": "Every time."
+    },
+    {
+     "t": "mc",
+     "q": "Once a week means ____.",
+     "o": [
+      "one time a week",
+      "two times",
+      "every day",
+      "never"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Once."
+    },
+    {
+     "t": "tf",
+     "q": "Never means always.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "0%."
+    }
+   ],
+   "summary": [
+    "How often...? Once a week, twice a week, three times a week",
+    "Adverbs: always, often, usually, sometimes, seldom, never",
+    "Adverbs come after be and before other verbs",
+    "know how to = can"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), How often questions (10 min), adverbs of frequency (10 min), know how to (5 min), Sabah's chart activities (15 min)",
+    "misconceptions": "Adverb after the main verb: She goes usually",
+    "diff": "Support: the frequency line on the board. Challenge: write about your usual activities in five columns"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_04_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Listening: Qassim and Fatima + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, pages 29-30, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to what Qassim and Fatima do in their free time",
+    "Practice the reduction of do + you",
+    "Talk about your favorite pastime and how often you do it",
+    "Talk about your skills: I know how to use a computer"
+   ],
+   "hook": {
+    "q": "What do you do in your free time?",
+    "a": "I like to paint. It's very relaxing."
+   },
+   "vocab": [
+    [
+     "indoor climbing",
+     "climbing walls inside a building"
+    ],
+    [
+     "creative",
+     "making new things"
+    ],
+    [
+     "skill",
+     "something you know how to do"
+    ],
+    [
+     "survey",
+     "questions you ask many people"
+    ],
+    [
+     "preference",
+     "the thing you like more"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Qassim and Fatima",
+     "b": [
+      "Listen to what Qassim and Fatima like to do in their free time. Answer yes or no.",
+      "Qassim: He goes indoor climbing every day. He knows how to climb very well. Qassim never climbs mountains.",
+      "Fatima: Fatima usually cooks with Noura. She can cook well. Fatima's friends think that cooking is a creative hobby."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: do + you",
+     "b": [
+      "Do you exercise? Do you play tennis? Do you know how to cook?",
+      "When do you exercise? Where do you play? What do you cook?",
+      "Do you sounds like d'you in fast speech."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Talk about your favorite pastime: How often do you do it? Where do you do it?",
+      "Talk about your skills: I know how to use a computer."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Do you sounds like ____ in fast speech.",
+     "o": [
+      "d'you",
+      "do",
+      "does",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Reduction."
+    },
+    {
+     "t": "mc",
+     "q": "Indoor climbing happens ____.",
+     "o": [
+      "inside a building",
+      "on mountains",
+      "in the sea",
+      "in the air"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Indoor."
+    },
+    {
+     "t": "mc",
+     "q": "A creative hobby makes ____.",
+     "o": [
+      "new things",
+      "money",
+      "noise",
+      "problems"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Create."
+    },
+    {
+     "t": "fill",
+     "q": "How often do you do your hobby? I do it ____ a week.",
+     "a": "twice",
+     "acc": [
+      "once",
+      "three times"
+     ],
+     "lvl": "سهل",
+     "hint": "A frequency."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I know how to use a computer. This means I ____ use a computer.",
+     "o": [
+      "can",
+      "can't",
+      "don't",
+      "never"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Know how to = can."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a skill?",
+     "o": [
+      "Swimming",
+      "The pool",
+      "Water",
+      "Summer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Something you can do."
+    },
+    {
+     "t": "mc",
+     "q": "Where do you do your hobby? I do it ____.",
+     "o": [
+      "at the club",
+      "twice a week",
+      "very well",
+      "with paint"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A place."
+    },
+    {
+     "t": "tf",
+     "q": "A survey asks many people questions.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the unit."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I don't know how to cook. This means I ____ cook.",
+     "a": "can't",
+     "acc": [
+      "cannot",
+      "can not"
+     ],
+     "lvl": "سهل",
+     "hint": "The same meaning."
+    },
+    {
+     "t": "mc",
+     "q": "Which question asks about frequency?",
+     "o": [
+      "How often do you do it?",
+      "Where do you do it?",
+      "What do you do?",
+      "Who do you do it with?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How often."
+    },
+    {
+     "t": "tf",
+     "q": "Fatima's friends think cooking is boring.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They think it's creative."
+    }
+   ],
+   "summary": [
+    "Listening: Qassim climbs, Fatima cooks",
+    "do + you reduces to d'you",
+    "Talk about your pastime: how often, where",
+    "Skills: I know how to use a computer"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening yes/no (15 min), pronunciation (8 min), About You: pastimes and skills (12 min), wrap-up (5 min)",
+    "misconceptions": "Answering Where with a frequency",
+    "diff": "Support: the question list. Challenge: do a group survey and list activities in order of preference"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_04_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Conversation: An Unusual Hobby",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, page 30, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about an unusual hobby",
+    "Talk about flying model airplanes and aerobatics",
+    "Use Real Talk: You mean, stuff like that, I see",
+    "Invite someone: You should come along sometime"
+   ],
+   "hook": {
+    "q": "What does Jason think Rick's hobby is at first?",
+    "a": "He thinks Rick flies real planes. But Rick flies model airplanes."
+   },
+   "vocab": [
+    [
+     "unusual",
+     "not common"
+    ],
+    [
+     "model airplane",
+     "a small plane that is not real"
+    ],
+    [
+     "aerobatics",
+     "stunts in the air"
+    ],
+    [
+     "to perform stunts",
+     "to do tricks"
+    ],
+    [
+     "flying club",
+     "a club for people who fly"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Jason: What do you usually do in your free time?",
+      "Rick: I have an unusual hobby. I fly planes.",
+      "Jason: That sounds exciting. How often do you do it?",
+      "Rick: I normally do it on the weekend. I really like to do aerobatics.",
+      "Jason: You mean, you perform stunts and stuff like that?",
+      "Rick: Yeah.",
+      "Jason: Wow! But isn't it dangerous?",
+      "Rick: No, not at all. It's really very safe. You should come along to the flying club sometime.",
+      "Jason: Sure. I'd love to go up in the air with you.",
+      "Rick: Up in the air? I fly model airplanes.",
+      "Jason: Oh, I see. That is an unusual hobby."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "You mean, + statement = a way to confirm you understand correctly.",
+      "stuff like that = that kind of thing.",
+      "You should come along... sometime = a way to make an invitation.",
+      "I see = I understand."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What's Rick's pastime?",
+     "o": [
+      "Flying model airplanes",
+      "Playing basketball",
+      "Cooking",
+      "Painting"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "An unusual hobby."
+    },
+    {
+     "t": "mc",
+     "q": "How often does he do it?",
+     "o": [
+      "On the weekend",
+      "Every day",
+      "Once a month",
+      "Never"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Normally on the weekend."
+    },
+    {
+     "t": "mc",
+     "q": "Does he perform stunts?",
+     "o": [
+      "Yes, he does aerobatics",
+      "No, never",
+      "Only on Mondays",
+      "Only in films"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He likes aerobatics."
+    },
+    {
+     "t": "mc",
+     "q": "I see means ____.",
+     "o": [
+      "I understand",
+      "I watch TV",
+      "I agree",
+      "I go"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What does Rick invite Jason to do?",
+     "o": [
+      "Come along to the flying club",
+      "Buy a plane",
+      "Watch TV",
+      "Play basketball"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You should come along."
+    },
+    {
+     "t": "mc",
+     "q": "You mean, you perform stunts? You mean is used to ____.",
+     "o": [
+      "confirm you understand correctly",
+      "ask a new question",
+      "say goodbye",
+      "invite someone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Stuff like that means ____.",
+     "o": [
+      "that kind of thing",
+      "nothing",
+      "everything",
+      "new things"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Is it dangerous? Rick says ____.",
+     "o": [
+      "No, not at all. It's really very safe.",
+      "Yes, very.",
+      "Maybe.",
+      "Always."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "hobby",
+      "unusual",
+      "an",
+      "have",
+      "I"
+     ],
+     "a": [
+      "I",
+      "have",
+      "an",
+      "unusual",
+      "hobby"
+     ],
+     "lvl": "سهل",
+     "hint": "I first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I'd love to go up in the ____ with you.",
+     "a": "air",
+     "acc": [
+      "Air"
+     ],
+     "lvl": "سهل",
+     "hint": "Planes fly in it."
+    },
+    {
+     "t": "mc",
+     "q": "Aerobatics are ____.",
+     "o": [
+      "stunts in the air",
+      "games on the ground",
+      "water sports",
+      "board games"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the sky."
+    },
+    {
+     "t": "tf",
+     "q": "Rick flies real passenger planes.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Model airplanes."
+    }
+   ],
+   "summary": [
+    "Rick's unusual hobby: flying model airplanes",
+    "He does aerobatics on the weekend",
+    "You mean = confirm understanding; I see = I understand",
+    "You should come along sometime = an invitation"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), role-play and survey (14 min)",
+    "misconceptions": "Thinking model planes are real; reading I see as watching",
+    "diff": "Support: the conversation frames. Challenge: make your own unusual-hobby conversation"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_04_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Reading: Sky High!",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, page 31, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about aeromodelling as a hobby",
+    "Describe radio-controlled airplanes: sizes, prices, engines, speeds",
+    "Complete a chart with information from the article",
+    "Talk about aeromodelling around the world"
+   ],
+   "hook": {
+    "q": "What do you know about aeromodelling?",
+    "a": "It is the hobby of flying small model airplanes, and today the big thing is radio-controlled airplanes."
+   },
+   "vocab": [
+    [
+     "aeromodelling",
+     "the hobby of flying model airplanes"
+    ],
+    [
+     "radio-controlled",
+     "moved by radio signals"
+    ],
+    [
+     "wingspan",
+     "the width from one wing tip to the other"
+    ],
+    [
+     "propulsion",
+     "the way something is powered"
+    ],
+    [
+     "maneuver",
+     "a controlled movement in the air"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "Aeromodelling is an exciting hobby. It attracts people of all ages. They all have one common interest: the love of flying small-sized airplanes.",
+      "Nowadays, with the advances in technology, the big thing is radio-controlled airplanes. People control the movement of the planes through radio signals. Aeromodels can even perform aerobatics in the sky!",
+      "Radio-controlled airplanes come in all shapes and sizes: from the Mini Flyer-plane with a wingspan of 9 inches (23 centimeters), to the huge passenger jet models with a 29 1/2-foot (9-meter) wingspan. The price varies from $30 to several thousand dollars.",
+      "There are different methods of propulsion: from electric motors to expensive jet turbines. Jet models can travel at speeds of 236 miles (380 kilometers) per hour, more than the top speed of a Formula 1 race car.",
+      "Jet models always attract large crowds at aeromodelling competitions. Fliers do a series of actions with their planes, including launchings, landings, and maneuvers in the air.",
+      "In the United States, the Academy of Model Aeronautics has more than 170,000 members in 250 model airplane clubs."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Nowadays, the big thing in aeromodelling is ____.",
+     "o": [
+      "radio-controlled airplanes",
+      "elastic-propelled planes",
+      "cable planes",
+      "paper planes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "New technology."
+    },
+    {
+     "t": "mc",
+     "q": "The Mini Flyer-plane has a wingspan of ____.",
+     "o": [
+      "9 inches (23 cm)",
+      "9 meters",
+      "29 feet",
+      "236 miles"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The smallest."
+    },
+    {
+     "t": "mc",
+     "q": "Prices vary from $30 to ____.",
+     "o": [
+      "several thousand dollars",
+      "$100",
+      "$500",
+      "a million"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "People control the planes through ____.",
+     "o": [
+      "radio signals",
+      "cables",
+      "wires",
+      "hands"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Radio-controlled."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Jet models can travel at speeds of ____ kilometers per hour.",
+     "o": [
+      "380",
+      "100",
+      "50",
+      "1000"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "236 miles."
+    },
+    {
+     "t": "mc",
+     "q": "That's more than the top speed of a ____ race car.",
+     "o": [
+      "Formula 1",
+      "school bus",
+      "taxi",
+      "bicycle"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Fast cars."
+    },
+    {
+     "t": "mc",
+     "q": "At competitions, fliers do launchings, landings, and ____ in the air.",
+     "o": [
+      "maneuvers",
+      "swimming",
+      "running",
+      "dancing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Controlled movements."
+    },
+    {
+     "t": "mc",
+     "q": "The Academy of Model Aeronautics has more than ____ members.",
+     "o": [
+      "170,000",
+      "1,700",
+      "17,000",
+      "250"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "The width from one wing tip to the other is the ____.",
+     "a": "wingspan",
+     "acc": [
+      "Wingspan"
+     ],
+     "lvl": "متوسط",
+     "hint": "Wing + span."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Methods of propulsion range from electric motors to jet ____.",
+     "a": "turbines",
+     "acc": [
+      "Turbines"
+     ],
+     "lvl": "متوسط",
+     "hint": "Jet engines."
+    },
+    {
+     "t": "mc",
+     "q": "The Academy of Model Aeronautics is in ____.",
+     "o": [
+      "the United States",
+      "Saudi Arabia",
+      "France",
+      "Japan"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Aeromodels can't perform aerobatics.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They can."
+    }
+   ],
+   "summary": [
+    "Aeromodelling: flying small model airplanes, all ages",
+    "Radio-controlled planes: from 9 inches to 9-meter wingspans",
+    "Prices from $30 to thousands; engines from electric to jet turbines",
+    "Jet models: 380 km/h; competitions with launchings, landings, maneuvers"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), complete the chart (12 min), discussion (8 min), wrap-up (8 min)",
+    "misconceptions": "Mixing inches and meters; thinking all models are cheap",
+    "diff": "Support: the chart columns. Challenge: compare the smallest and largest models"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_04_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Writing: My Hobby + Gerunds",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, page 32, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Write notes about your hobby in a chart",
+    "Use the gerund (-ing form) as a subject: Painting is a relaxing hobby.",
+    "Use the gerund after enjoy, feel like, like, love, prefer, spend time",
+    "Write about your hobby or pastime"
+   ],
+   "hook": {
+    "q": "Which is correct: I enjoy to paint or I enjoy painting?",
+    "a": "I enjoy painting. Enjoy takes the gerund."
+   },
+   "vocab": [
+    [
+     "gerund",
+     "the -ing form used as a noun: painting"
+    ],
+    [
+     "equipment",
+     "the things you need for an activity"
+    ],
+    [
+     "imagination",
+     "pictures you make in your mind"
+    ],
+    [
+     "relaxing",
+     "making you calm"
+    ],
+    [
+     "ethnic food",
+     "food from a country or culture"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner: gerunds",
+     "b": [
+      "Use the gerund (-ing form) as a subject or noun: Painting is a relaxing hobby. Playing football is a lot of fun.",
+      "Use the gerund as an object with: enjoy, feel like, like, love, prefer, and spend (time).",
+      "Do you like playing sports? Or do you prefer watching TV?",
+      "He spends his free time working out at the gym.",
+      "The verbs like, love, and prefer can also go with the infinitive: She likes to cook. She prefers to make ethnic foods."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model text: Noura's hobby",
+     "b": [
+      "Painting is my hobby. I enjoy drawing and painting pictures in my free time.",
+      "I just need some paper, my paints and brushes, and my imagination.",
+      "I usually paint on weekends. I often spend two or three hours creating a picture.",
+      "I paint in my room or in the garden because I like painting flowers and trees.",
+      "I usually feel like painting alone, but sometimes my friend and I paint together.",
+      "I love painting because it's a relaxing and creative pastime."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write about your hobby",
+     "steps": [
+      "Write notes in the chart: What's your hobby? What equipment do you need? How often do you do it? Where? With who? Why do you like it?",
+      "Circle the gerund as a subject and underline the gerund as an object in Noura's text.",
+      "Write about your hobby using your notes and ideas from this unit."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ is a relaxing hobby. (as a subject)",
+     "o": [
+      "Painting",
+      "Paint",
+      "To paint",
+      "Paints"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Gerund as subject."
+    },
+    {
+     "t": "mc",
+     "q": "I enjoy ____ pictures in my free time.",
+     "o": [
+      "drawing",
+      "to draw",
+      "draw",
+      "draws"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "enjoy + gerund."
+    },
+    {
+     "t": "mc",
+     "q": "She likes ____ in her free time.",
+     "o": [
+      "to cook",
+      "cook",
+      "cooks",
+      "cooked"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "like can take the infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "He spends his free time ____ at the gym.",
+     "o": [
+      "working out",
+      "to work out",
+      "work out",
+      "works out"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "spend time + gerund."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In Noura's text, she usually paints on ____.",
+     "o": [
+      "weekends",
+      "Mondays",
+      "mornings",
+      "Fridays only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Noura paints in her room or in the garden because she likes painting ____.",
+     "o": [
+      "flowers and trees",
+      "people",
+      "cars",
+      "houses"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "I usually feel like painting ____. (not with others)",
+     "a": "alone",
+     "acc": [
+      "Alone"
+     ],
+     "lvl": "متوسط",
+     "hint": "By herself."
+    },
+    {
+     "t": "mc",
+     "q": "Which verb takes a gerund?",
+     "o": [
+      "enjoy",
+      "must",
+      "will",
+      "can"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "enjoy + -ing."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "football",
+      "Playing",
+      "fun",
+      "is"
+     ],
+     "a": [
+      "Playing",
+      "football",
+      "is",
+      "fun"
+     ],
+     "lvl": "سهل",
+     "hint": "Playing first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I love painting because it's a relaxing and ____ pastime.",
+     "a": "creative",
+     "acc": [
+      "Creative"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Equipment for painting: paper, paints, brushes and ____.",
+     "o": [
+      "imagination",
+      "a ball",
+      "a racket",
+      "a bike"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Prefer can go with a gerund or an infinitive.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the Writing Corner."
+    }
+   ],
+   "summary": [
+    "Gerund as subject: Painting is a relaxing hobby.",
+    "Gerund after enjoy, feel like, like, love, prefer, spend time",
+    "like, love, prefer can also take the infinitive",
+    "Write about your hobby from the chart notes"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), gerund rules (12 min), model text analysis (10 min), chart notes (6 min), write the paragraph (12 min)",
+    "misconceptions": "enjoy + to; spend time + infinitive",
+    "diff": "Support: the verb list. Challenge: use three gerunds in your text"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_04_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 4: Favorite Pastimes",
+   "title": "Project: Unusual Hobbies + Gerunds and Infinitives",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, page 33, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use gerunds after can't stand, feel like, love, spend time, dislike, hate, prefer, suggest, enjoy, like, recommend",
+    "Use infinitives after hate, like, prefer, would like, hope, love, want, would love",
+    "Know that like, love, hate, prefer can go with either",
+    "Research an unusual hobby and present it"
+   ],
+   "hook": {
+    "q": "Which is correct: I can't stand losing or I can't stand to lose?",
+    "a": "I can't stand losing. Can't stand takes the gerund."
+   },
+   "vocab": [
+    [
+     "to recommend",
+     "to say something is good to do"
+    ],
+    [
+     "to suggest",
+     "to give an idea"
+    ],
+    [
+     "can't stand",
+     "to hate very much"
+    ],
+    [
+     "professional",
+     "doing something as a job"
+    ],
+    [
+     "teammate",
+     "a person on your team"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Gerunds after verbs",
+     "b": [
+      "Gerunds are the -ing form of a verb. They act like nouns and answer the question what.",
+      "I recommend playing basketball as a hobby. He enjoys skateboarding in the park.",
+      "Gerunds after: can't stand, feel like, love, spend time, dislike, hate, prefer, suggest, enjoy, like, recommend."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Infinitives after verbs",
+     "b": [
+      "An infinitive is to + the base form of a verb.",
+      "The verbs like, love, hate, and prefer can go with either a gerund or an infinitive: I like to watch TV, but I prefer to play games online.",
+      "Infinitives after: hate, like, prefer, would like, hope, love, want, would love."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: an unusual hobby",
+     "steps": [
+      "Research an unusual hobby or pastime.",
+      "Make notes: what it is, equipment, where people do it, why it's unusual.",
+      "Present it to the class.",
+      "The class votes on the most unusual hobby or pastime."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "I spend a lot of time ____. (practice)",
+     "o": [
+      "practicing",
+      "to practice",
+      "practice",
+      "practices"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "spend time + gerund."
+    },
+    {
+     "t": "mc",
+     "q": "I'd like ____ a professional football player one day. (be)",
+     "o": [
+      "to be",
+      "being",
+      "be",
+      "been"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "would like + infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "Our coach recommends ____ at the gym. (work out)",
+     "o": [
+      "working out",
+      "to work out",
+      "work out",
+      "works out"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "recommend + gerund."
+    },
+    {
+     "t": "mc",
+     "q": "We can't stand ____. (lose)",
+     "o": [
+      "losing",
+      "to lose",
+      "lose",
+      "lost"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "can't stand + gerund."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We hope ____ the cup this year. (win)",
+     "o": [
+      "to win",
+      "winning",
+      "win",
+      "won"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "hope + infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "In my free time, I enjoy ____ with my friends. (hang out)",
+     "o": [
+      "hanging out",
+      "to hang out",
+      "hang out",
+      "hanged out"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "enjoy + gerund."
+    },
+    {
+     "t": "mc",
+     "q": "When it's raining, we prefer ____ to the mall. (go)",
+     "o": [
+      "to go",
+      "going",
+      "go",
+      "went"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "prefer + either; here infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "Sometimes we want ____ things like magazines. (buy)",
+     "o": [
+      "to buy",
+      "buying",
+      "buy",
+      "bought"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "want + infinitive."
+    },
+    {
+     "t": "fill",
+     "q": "When we don't feel like ____, we eat lunch in the food court. (shop)",
+     "a": "shopping",
+     "acc": [
+      "Shopping"
+     ],
+     "lvl": "متوسط",
+     "hint": "feel like + gerund."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "My teammates and I love ____. (win)",
+     "a": "winning",
+     "acc": [
+      "to win",
+      "Winning"
+     ],
+     "lvl": "متوسط",
+     "hint": "love + either."
+    },
+    {
+     "t": "mc",
+     "q": "On Saturdays, we like ____ our bikes in the park. (ride)",
+     "o": [
+      "riding",
+      "rides",
+      "rode",
+      "ridden"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "like + gerund."
+    },
+    {
+     "t": "tf",
+     "q": "Hate can go with a gerund or an infinitive.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the grammar box."
+    }
+   ],
+   "summary": [
+    "Gerunds after: enjoy, can't stand, feel like, recommend, spend time, suggest",
+    "Infinitives after: want, hope, would like, would love",
+    "like, love, hate, prefer: gerund or infinitive",
+    "Project: research and present an unusual hobby"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), gerund list (10 min), infinitive list (8 min), exercise A (12 min), project planning (10 min)",
+    "misconceptions": "want + gerund; can't stand + infinitive",
+    "diff": "Support: the two verb lists. Challenge: write the eight likes and dislikes sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
