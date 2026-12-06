@@ -1,0 +1,1701 @@
+{
+ "8": [
+  {
+   "id": "g8en_07_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "The Scene of the Accident",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, pages 56-57, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read what people said at the scene of an accident",
+    "Talk about feelings: happy, sad, tired, sleepy, angry, worried, nervous, scared",
+    "Read a police report about the accident",
+    "Say what causes traffic accidents in your country"
+   ],
+   "hook": {
+    "q": "The accident happened 10 minutes ago. How do we know when it happened?",
+    "a": "We use ago with a past time: 10 minutes ago, two days ago."
+   },
+   "vocab": [
+    [
+     "witness",
+     "someone who saw an event"
+    ],
+    [
+     "insurance",
+     "payment for costs of an accident"
+    ],
+    [
+     "intersection",
+     "where two roads cross"
+    ],
+    [
+     "injury",
+     "hurt from an accident"
+    ],
+    [
+     "relieved",
+     "happy because a worry is gone"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "At the scene",
+     "b": [
+      "The accident happened 10 minutes ago.",
+      "Witness 1: I'm relieved that no one was hurt.",
+      "SUV driver: I was sleepy, and I didn't see the car coming.",
+      "Witness 2: The car driver was on his cell phone. He didn't see the stop sign.",
+      "Car driver: I saw nothing. I'm really worried because I don't have any car insurance.",
+      "Passenger: I'm always nervous when I ride with him.",
+      "Police officer: I'm not surprised. This is the third accident here this week. Someone needs to put a traffic light at this intersection."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The police report",
+     "b": [
+      "There was an accident at the corner of Lake and Willow.",
+      "The accident happened around 3:15 p.m. An SUV crashed into a car.",
+      "Fortunately, there were no injuries.",
+      "It was the car driver's fault because he didn't stop at the stop sign. He was talking on his cell phone."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Feelings",
+     "b": [
+      "happy, sad, tired, sleepy",
+      "angry, worried, nervous, scared",
+      "Why are you so happy? Because I just got my driver's license."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Why was the witness relieved? Because no one was hurt.",
+      "What happened? An SUV hit a car.",
+      "When were you last worried? About a month ago. I lost my cell phone."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "When did the accident happen?",
+     "o": [
+      "Around 3:15 p.m.",
+      "At 10 a.m.",
+      "At midnight",
+      "Last week"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the police report."
+    },
+    {
+     "t": "mc",
+     "q": "Did the car stop at the stop sign?",
+     "o": [
+      "No, it didn't",
+      "Yes, it did",
+      "It stopped slowly",
+      "The sign was hidden"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The driver's fault."
+    },
+    {
+     "t": "mc",
+     "q": "Were there any injuries?",
+     "o": [
+      "No, fortunately there were no injuries",
+      "Yes, two people",
+      "Yes, the driver",
+      "Yes, a passenger"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Fortunately."
+    },
+    {
+     "t": "mc",
+     "q": "How many accidents happened at this corner this week?",
+     "o": [
+      "Three",
+      "One",
+      "Two",
+      "Five"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The police officer says."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A witness is someone who ____.",
+     "o": [
+      "saw an event",
+      "was hurt",
+      "drives a car",
+      "writes reports"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Saw it."
+    },
+    {
+     "t": "mc",
+     "q": "An intersection is ____.",
+     "o": [
+      "where two roads cross",
+      "a traffic light",
+      "a parking lot",
+      "a highway"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two roads."
+    },
+    {
+     "t": "mc",
+     "q": "Why was the car driver worried?",
+     "o": [
+      "He doesn't have car insurance",
+      "He was sleepy",
+      "He lost his phone",
+      "He was late"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the scene."
+    },
+    {
+     "t": "mc",
+     "q": "Why was the witness relieved?",
+     "o": [
+      "Because no one was hurt",
+      "Because the car was fine",
+      "Because the police came",
+      "Because it was sunny"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Relieved = a worry is gone."
+    },
+    {
+     "t": "fill",
+     "q": "The accident happened 10 minutes ____.",
+     "a": "ago",
+     "acc": [
+      "Ago"
+     ],
+     "lvl": "سهل",
+     "hint": "Past time word."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "An injury is ____ from an accident.",
+     "a": "hurt",
+     "acc": [
+      "Hurt"
+     ],
+     "lvl": "متوسط",
+     "hint": "The meaning."
+    },
+    {
+     "t": "mc",
+     "q": "Insurance pays for ____.",
+     "o": [
+      "costs of an accident",
+      "a new car",
+      "gas",
+      "licenses"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The meaning."
+    },
+    {
+     "t": "tf",
+     "q": "It was the SUV driver's fault.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "The car driver didn't stop."
+    }
+   ],
+   "summary": [
+    "An SUV crashed into a car at Lake and Willow, around 3:15 p.m.",
+    "The car driver didn't stop at the stop sign; he was on his cell phone",
+    "Fortunately, no injuries",
+    "Feelings: happy, worried, nervous, relieved, scared"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read the scene (12 min), the police report (8 min), Quick Check (8 min), pair work (12 min)",
+    "misconceptions": "ago goes after the time: 10 minutes ago",
+    "diff": "Support: the report. Challenge: say three causes of accidents in your country"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_07_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "Grammar: There Was/Were, Why/Because, Someone/No One",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, pages 58-59, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use there was and there were in the past",
+    "Answer Why? questions with because",
+    "Use ago for past time",
+    "Use someone, no one, nothing, anything"
+   ],
+   "hook": {
+    "q": "Why are you worried?",
+    "a": "Because I have a test tomorrow."
+   },
+   "vocab": [
+    [
+     "fault",
+     "responsibility for a mistake"
+    ],
+    [
+     "newsstand",
+     "a small shop that sells newspapers"
+    ],
+    [
+     "seat belt",
+     "the safety strap in a car"
+    ],
+    [
+     "emergency services",
+     "police, ambulance, fire"
+    ],
+    [
+     "control",
+     "power over something: lose control"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "There was / There were",
+     "head": [
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "There was an accident.",
+       "There were three accidents this week."
+      ],
+      [
+       "There wasn't a traffic light.",
+       "There weren't many cars in the street."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Why / Because and ago",
+     "b": [
+      "Why are you worried? Because I have a test tomorrow.",
+      "Why did the driver start to shout? Because he was angry.",
+      "They saw Ahmed in his office 10 minutes ago.",
+      "I last read a good book two weeks ago on vacation."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Someone, no one, nothing, anything",
+     "b": [
+      "Someone helped the driver get out of the car.",
+      "Fortunately, no one was hurt in the accident.",
+      "And nothing was wrong with the car.",
+      "Did you hear anything? I didn't hear anything. I was asleep."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ three accidents this week.",
+     "o": [
+      "There were",
+      "There was",
+      "There is",
+      "It was"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Three = plural."
+    },
+    {
+     "t": "mc",
+     "q": "____ a traffic light at the corner, so accidents happen.",
+     "o": [
+      "There wasn't",
+      "There weren't",
+      "There was",
+      "It wasn't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A light = singular."
+    },
+    {
+     "t": "mc",
+     "q": "Why are the fans happy? ____ their team won the game.",
+     "o": [
+      "Because",
+      "So",
+      "But",
+      "When"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A reason."
+    },
+    {
+     "t": "mc",
+     "q": "I saw Ahmed in his office 10 minutes ____.",
+     "o": [
+      "ago",
+      "before",
+      "last",
+      "past"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The past time word."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I was there, but I didn't see ____.",
+     "o": [
+      "anything",
+      "something",
+      "nothing",
+      "no one"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Negative + anything."
+    },
+    {
+     "t": "mc",
+     "q": "Fortunately, ____ was hurt in the accident.",
+     "o": [
+      "no one",
+      "someone",
+      "anyone",
+      "nothing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Zero people."
+    },
+    {
+     "t": "mc",
+     "q": "____ helped the driver get out of the car.",
+     "o": [
+      "Someone",
+      "Anyone",
+      "No one",
+      "Anything"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A person, affirmative."
+    },
+    {
+     "t": "mc",
+     "q": "The children are bored because there's ____ to do here.",
+     "o": [
+      "nothing",
+      "anything",
+      "something",
+      "no one"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Zero things."
+    },
+    {
+     "t": "fill",
+     "q": "Two weeks ____, there was another accident in the same place.",
+     "a": "ago",
+     "acc": [
+      "Ago"
+     ],
+     "lvl": "سهل",
+     "hint": "Past time."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I did ____ wrong. Why are you angry?",
+     "a": "nothing",
+     "acc": [
+      "Nothing"
+     ],
+     "lvl": "متوسط",
+     "hint": "Zero wrong things."
+    },
+    {
+     "t": "mc",
+     "q": "I'm surprised ____ heard the loud crash. It was very quiet here.",
+     "o": [
+      "no one",
+      "someone",
+      "anyone",
+      "everyone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Quiet = no one heard? Actually 'I'm surprised no one heard' means shock. Read again: the crash was loud, so surprise that no one heard it.",
+     "exp": "The crash was loud, so it is surprising that no one heard it."
+    },
+    {
+     "t": "tf",
+     "q": "There weren't many cars in the street is plural negative.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Cars = plural."
+    }
+   ],
+   "summary": [
+    "There was an accident; there were three accidents",
+    "Why? Because...",
+    "10 minutes ago, two weeks ago",
+    "Someone helped; no one was hurt; nothing was wrong"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), there was/were (10 min), why/because + ago (8 min), someone/no one/nothing/anything (10 min), witness report exercise (12 min)",
+    "misconceptions": "didn't see nothing (double negative); there was with plural",
+    "diff": "Support: the tables. Challenge: complete the witness report with the past tense"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_07_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "Listening: Two Accident Reports + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, pages 59-60, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to two people describe an accident and answer yes/no",
+    "Practice the h sound: happy, hurt, hungry",
+    "Talk about an accident you saw or know about",
+    "Say how people felt after"
+   ],
+   "hook": {
+    "q": "Were you ever in an accident? How did you feel after?",
+    "a": "Yes, I was in a small accident last year. I was scared, but no one was hurt."
+   },
+   "vocab": [
+    [
+     "truck",
+     "a big road vehicle"
+    ],
+    [
+     "bus",
+     "a big vehicle for many people"
+    ],
+    [
+     "injured",
+     "hurt"
+    ],
+    [
+     "crash",
+     "an accident where vehicles hit"
+    ],
+    [
+     "survey",
+     "questions you ask many people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: answer yes or no",
+     "b": [
+      "Harry Skinner: The light was green for the truck. The truck hit the bus. No one was injured. In the end, everyone was OK.",
+      "Jill Black: The light was green for the truck. The truck hit the bus. No one was injured. In the end, Jill is worried.",
+      "Listen and decide: which things are true for each speaker?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: the h sound",
+     "b": [
+      "I'm happy for you.",
+      "Are you hurt?",
+      "Is he hungry?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Were you ever in an accident? Or do you know anyone who was in an accident?",
+      "How long ago was it?",
+      "What happened? Was anyone hurt?",
+      "How did you or the person you know feel after?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "In Harry's report, the truck hit ____.",
+     "o": [
+      "the bus",
+      "a car",
+      "a tree",
+      "a wall"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the listening."
+    },
+    {
+     "t": "mc",
+     "q": "The h sound is in ____.",
+     "o": [
+      "happy",
+      "apple",
+      "orange",
+      "water"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "First sound."
+    },
+    {
+     "t": "mc",
+     "q": "Injured means ____.",
+     "o": [
+      "hurt",
+      "sleepy",
+      "angry",
+      "lost"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From an accident."
+    },
+    {
+     "t": "fill",
+     "q": "A few minutes ____, I heard a loud explosion.",
+     "a": "later",
+     "acc": [
+      "Later"
+     ],
+     "lvl": "سهل",
+     "hint": "After that."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A crash is ____.",
+     "o": [
+      "an accident where vehicles hit",
+      "a loud TV show",
+      "a traffic light",
+      "a road sign"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vehicles hit."
+    },
+    {
+     "t": "mc",
+     "q": "How long ago was it? It was two years ____.",
+     "o": [
+      "ago",
+      "before",
+      "last",
+      "after"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Past time."
+    },
+    {
+     "t": "mc",
+     "q": "After the accident, Jill is ____.",
+     "o": [
+      "worried",
+      "happy",
+      "hungry",
+      "sleepy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the listening."
+    },
+    {
+     "t": "tf",
+     "q": "Was anyone hurt? asks about injuries.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hurt = injured."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "No one was ____. Everyone was OK.",
+     "a": "injured",
+     "acc": [
+      "Injured",
+      "hurt"
+     ],
+     "lvl": "متوسط",
+     "hint": "Hurt."
+    },
+    {
+     "t": "mc",
+     "q": "A survey asks questions to ____.",
+     "o": [
+      "many people",
+      "one friend",
+      "the police",
+      "a doctor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Many answers."
+    },
+    {
+     "t": "tf",
+     "q": "The h sound is silent in happy.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "We say it."
+    }
+   ],
+   "summary": [
+    "Listening: Harry and Jill describe a truck and bus accident",
+    "Pronunciation: h in happy, hurt, hungry",
+    "Talk about accidents: when, what happened, feelings after",
+    "Fortunately no one was injured"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening yes/no (15 min), pronunciation (8 min), About You discussion (17 min)",
+    "misconceptions": "Dropping the h sound",
+    "diff": "Support: the question frames. Challenge: tell a full accident story in the past"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_07_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "Conversation: Good News and Bad News",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, page 60, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about good news and bad news",
+    "Use Real Talk: What's up? Don't lose your cool",
+    "Choose your own ending to the conversation",
+    "Role-play giving bad news to a friend"
+   ],
+   "hook": {
+    "q": "Don't lose your cool. What does the daughter want?",
+    "a": "She wants her mom not to get angry."
+   },
+   "vocab": [
+    [
+     "washing machine",
+     "a machine that washes clothes"
+    ],
+    [
+     "soap",
+     "what you use to wash"
+    ],
+    [
+     "mess",
+     "a dirty, untidy state"
+    ],
+    [
+     "fault",
+     "your mistake, your responsibility"
+    ],
+    [
+     "borrow",
+     "take and give back"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Daughter: Mom, can I talk to you? Mother: I'm busy right now.",
+      "Daughter: It'll only take a minute. Mother: OK. What's up?",
+      "Daughter: Well, I have some good news and some bad news. Which one do you want to hear first?",
+      "Mother: Give me the good news. Daughter: I got an A on my history report.",
+      "Mother: That's great. And what's the bad news?",
+      "Daughter: Now don't be angry, Mom. Don't lose your cool, please. The thing is, I broke the washing machine. There's soap and water everywhere!",
+      "Mother: You did what?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "It'll only take a minute. = It's going to be very quick.",
+      "What's up? = What's happening?",
+      "Don't lose your cool = Don't get angry.",
+      "The thing is = The problem is."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending",
+     "b": [
+      "What is the daughter's reply? Choose or make your own.",
+      "1. Don't worry. I'll clean up the mess.",
+      "2. It wasn't my fault.",
+      "3. You need a new one, don't you?",
+      "4. Your idea."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What is the good news?",
+     "o": [
+      "The daughter got an A on her history report",
+      "She won a prize",
+      "She bought a new machine",
+      "She passed her driving test"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What is the bad news?",
+     "o": [
+      "She broke the washing machine",
+      "She lost her phone",
+      "She failed a test",
+      "She crashed the car"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Soap and water everywhere."
+    },
+    {
+     "t": "mc",
+     "q": "Why can't her mom talk at first?",
+     "o": [
+      "She is busy",
+      "She is angry",
+      "She is asleep",
+      "She is out"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "I'm busy right now."
+    },
+    {
+     "t": "mc",
+     "q": "What's up? means ____.",
+     "o": [
+      "What's happening?",
+      "What's that?",
+      "Who is it?",
+      "Where are you?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Don't lose your cool means ____.",
+     "o": [
+      "don't get angry",
+      "don't be cold",
+      "don't leave",
+      "don't cry"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "The thing is means ____.",
+     "o": [
+      "the problem is",
+      "the thing is here",
+      "I like it",
+      "it's new"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "It'll only take a minute means ____.",
+     "o": [
+      "it's going to be very quick",
+      "one minute late",
+      "a minute ago",
+      "wait a minute"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "You did what? shows the mother is ____.",
+     "o": [
+      "surprised and shocked",
+      "happy",
+      "sleepy",
+      "bored"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The bad news."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "the",
+      "Give",
+      "news",
+      "me",
+      "good"
+     ],
+     "a": [
+      "Give",
+      "me",
+      "the",
+      "good",
+      "news"
+     ],
+     "lvl": "متوسط",
+     "hint": "Give first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I broke the washing machine. There's soap and water ____.",
+     "a": "everywhere",
+     "acc": [
+      "Everywhere"
+     ],
+     "lvl": "متوسط",
+     "hint": "In all places."
+    },
+    {
+     "t": "mc",
+     "q": "A mess is ____.",
+     "o": [
+      "a dirty, untidy state",
+      "a machine",
+      "a meal",
+      "a message"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Untidy."
+    },
+    {
+     "t": "tf",
+     "q": "It wasn't my fault means I am responsible.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Fault = responsibility."
+    }
+   ],
+   "summary": [
+    "Good news: an A on the history report",
+    "Bad news: she broke the washing machine",
+    "Real Talk: What's up? Don't lose your cool. The thing is.",
+    "Role-play: give bad news about a borrowed thing"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), role-play with your own ending (14 min)",
+    "misconceptions": "You did what? as a real question",
+    "diff": "Support: the conversation. Challenge: invent a new ending and act it"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_07_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "Reading: So You Want to Be Cool",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, page 61, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read magazine advice about being cool",
+    "List your good qualities and be proud of them",
+    "Know that cool is a matter of attitude, not fashion",
+    "Discuss: what things did you do in the past to be cool?"
+   ],
+   "hook": {
+    "q": "Being cool means wearing the latest fashion. Yes or no?",
+    "a": "No. Clothes just have to look nice. Sometimes a comfortable, classic look is better."
+   },
+   "vocab": [
+    [
+     "quality",
+     "a good part of your character"
+    ],
+    [
+     "appearance",
+     "how you look"
+    ],
+    [
+     "compliment",
+     "say something nice"
+    ],
+    [
+     "confident",
+     "sure of yourself"
+    ],
+    [
+     "attitude",
+     "your way of thinking"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Are you worried?",
+     "b": [
+      "Are you worried about your clothes?",
+      "Are you nervous because you have to speak in front of the class?",
+      "Are you sad because someone said something bad about you?",
+      "Are you unhappy because you don't have many friends?",
+      "Teenage Express magazine offers some ideas on how to be cool."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "How to be cool (part 1)",
+     "b": [
+      "Think of your good qualities. List them. You're going to find that you have a lot of them!",
+      "Take care of your appearance and your clothes. Keep your hair clean and well-groomed. Your clothes don't have to be expensive. They just have to look nice.",
+      "Compliment people and smile a lot. Meet new people and be friendly to them. Don't be shy. If you want to meet someone, go ahead and introduce yourself.",
+      "Be very nice to everyone. But if someone bothers you, defend yourself and say what you think. Never let anyone bring you down. Stand up for yourself."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "How to be cool (part 2)",
+     "b": [
+      "Ignore negative things people say about you. Be confident in who you are.",
+      "Be yourself at all times, because trying to be someone else is not good.",
+      "Being cool does not mean being silly or stupid. So study hard and be smart. Learn useful information about a lot of topics.",
+      "Be proud of your qualities and who you are. Being cool is mostly a matter of attitude."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The ideas come from ____.",
+     "o": [
+      "Teenage Express magazine",
+      "a police report",
+      "the news",
+      "a story book"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Your clothes ____.",
+     "o": [
+      "just have to look nice",
+      "must be expensive",
+      "must be the latest style",
+      "don't matter at all"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not expensive."
+    },
+    {
+     "t": "mc",
+     "q": "If someone bothers you, ____.",
+     "o": [
+      "defend yourself and say what you think",
+      "cry",
+      "stay silent always",
+      "hit them"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Stand up for yourself."
+    },
+    {
+     "t": "mc",
+     "q": "People usually like an ____ person.",
+     "o": [
+      "outgoing",
+      "angry",
+      "quiet and shy",
+      "expensive"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Meet new people."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Ignore ____ things people say about you.",
+     "o": [
+      "negative",
+      "nice",
+      "all",
+      "funny"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Bad things."
+    },
+    {
+     "t": "mc",
+     "q": "Being cool does not mean being ____.",
+     "o": [
+      "silly or stupid",
+      "smart",
+      "friendly",
+      "yourself"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Study hard."
+    },
+    {
+     "t": "mc",
+     "q": "Your friends will respect you if you ____.",
+     "o": [
+      "study hard and learn about many topics",
+      "buy expensive clothes",
+      "copy others",
+      "stay home"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Be smart."
+    },
+    {
+     "t": "mc",
+     "q": "Being cool is mostly a matter of ____.",
+     "o": [
+      "attitude",
+      "money",
+      "fashion",
+      "luck"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "Be ____ at all times, because trying to be someone else is not good.",
+     "a": "yourself",
+     "acc": [
+      "Yourself"
+     ],
+     "lvl": "متوسط",
+     "hint": "Who you are."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Be ____ in who you are.",
+     "a": "confident",
+     "acc": [
+      "Confident"
+     ],
+     "lvl": "متوسط",
+     "hint": "Sure of yourself."
+    },
+    {
+     "t": "mc",
+     "q": "A compliment is ____.",
+     "o": [
+      "saying something nice",
+      "a criticism",
+      "a question",
+      "a joke"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Nice words."
+    },
+    {
+     "t": "tf",
+     "q": "Being cool means not saying what you think.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Say what you think."
+    }
+   ],
+   "summary": [
+    "Cool is not expensive clothes or the latest fashion",
+    "List your good qualities; take care of your appearance",
+    "Compliment people, smile, be friendly; stand up for yourself",
+    "Study hard, be smart, be yourself; cool is attitude"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), the ideas list (10 min), After Reading yes/no (10 min), discussion (8 min)",
+    "misconceptions": "Cool = fashion and money",
+    "diff": "Support: the list of ideas. Challenge: give three more cool tips of your own"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_07_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "Writing: A Witness Report",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, page 62, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Answer the five W's: who, what, where, when, why, and how",
+    "Use connecting words: and, but, because, so, when",
+    "Read a model witness report about an explosion",
+    "Write your own witness report about an accident"
+   ],
+   "hook": {
+    "q": "A witness report answers the five W's. What are they?",
+    "a": "Who, what, where, when, why, and how."
+   },
+   "vocab": [
+    [
+     "explosion",
+     "a very loud burst, like a bomb"
+    ],
+    [
+     "fence",
+     "a wall of wood or metal around a yard"
+    ],
+    [
+     "gas tank",
+     "the part that holds fuel"
+    ],
+    [
+     "stuck",
+     "unable to move"
+    ],
+    [
+     "balcony",
+     "a platform outside an upstairs window"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "A witness report describes the events of an incident in the order they happened.",
+      "It answers the five W's (who, what, where, when, why) and explains how the incident happened.",
+      "Use connecting words such as: and, but, because, so, and when.",
+      "I was in the park when the accident happened. There was ice on the road, so the driver lost control and hit a tree."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model: the explosion",
+     "b": [
+      "I was in my living room when I saw smoke outside. I was worried, so I went out onto the balcony to have a look.",
+      "I saw my neighbor, Mr. Dooley, in his yard. The smoke was from his barbecue. He waved to me, and I went back into the house to watch the six o'clock news.",
+      "A few minutes later, I heard a loud explosion. This time I ran outside because I was really scared.",
+      "There was a lot of smoke, and I couldn't see anything. Then I heard a cry for help: Over here! I'm stuck in the fence. The gas tank caught fire, and the explosion threw me across the yard.",
+      "Mr. Dooley was quite upset, but fortunately he wasn't badly hurt."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your report",
+     "steps": [
+      "Think about an accident that you saw or heard about.",
+      "Draw the diagram: What? How? Where? Why? When? Who?",
+      "Write notes about the accident from your diagram.",
+      "Write your witness report in the order things happened. Use and, but, because, so, when."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The smoke was from ____.",
+     "o": [
+      "Mr. Dooley's barbecue",
+      "a house fire",
+      "a car",
+      "a factory"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The witness heard the explosion while ____.",
+     "o": [
+      "watching the six o'clock news",
+      "sleeping",
+      "cooking",
+      "driving"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "What caught fire?",
+     "o": [
+      "The gas tank",
+      "The fence",
+      "The house",
+      "The tree"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Mr. Dooley was stuck in ____.",
+     "o": [
+      "the fence",
+      "the car",
+      "the house",
+      "the yard door"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I was in the park when the accident happened. The connecting word is ____.",
+     "o": [
+      "when",
+      "but",
+      "so",
+      "because"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Time connector."
+    },
+    {
+     "t": "mc",
+     "q": "There was ice on the road, so the driver lost control. So shows ____.",
+     "o": [
+      "a result",
+      "a reason",
+      "a time",
+      "a place"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Result."
+    },
+    {
+     "t": "fill",
+     "q": "He wasn't badly hurt. Badly means ____.",
+     "a": "seriously",
+     "acc": [
+      "Seriously",
+      "very much"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not serious."
+    },
+    {
+     "t": "mc",
+     "q": "The five W's are who, what, where, when, why and ____.",
+     "o": [
+      "how",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The sixth question."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "was",
+      "I",
+      "scared",
+      "really",
+      "because",
+      "outside",
+      "ran",
+      "I"
+     ],
+     "a": [
+      "I",
+      "ran",
+      "outside",
+      "because",
+      "I",
+      "was",
+      "really",
+      "scared"
+     ],
+     "lvl": "متوسط",
+     "hint": "I ran outside first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A few minutes later, I heard a loud ____.",
+     "a": "explosion",
+     "acc": [
+      "Explosion"
+     ],
+     "lvl": "متوسط",
+     "hint": "A loud burst."
+    },
+    {
+     "t": "mc",
+     "q": "A witness report describes events ____.",
+     "o": [
+      "in the order they happened",
+      "in any order",
+      "only at the end",
+      "with no details"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Order."
+    },
+    {
+     "t": "tf",
+     "q": "Fortunately, Mr. Dooley was badly hurt.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He wasn't badly hurt."
+    }
+   ],
+   "summary": [
+    "Witness report: the five W's + how, in order",
+    "Connectors: and, but, because, so, when",
+    "Model: smoke, barbecue, explosion, stuck in the fence",
+    "Write about an accident you saw or heard about"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), model report and questions (12 min), diagram notes (6 min), write the report (12 min)",
+    "misconceptions": "Writing results before reasons; missing how",
+    "diff": "Support: the W diagram. Challenge: use all five connectors"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_07_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: What Happened?",
+   "title": "Project: Feelings Survey + Because versus So",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 7 What Happened?, page 63, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use because for a reason and so for a result",
+    "Show agreement with so and neither: So am I, Neither do I",
+    "Join sentences with so and because",
+    "Take a survey about what makes classmates happy, sad or scared"
+   ],
+   "hook": {
+    "q": "I always wear a seat belt. Show agreement.",
+    "a": "So do I."
+   },
+   "vocab": [
+    [
+     "reason",
+     "why something happens: because"
+    ],
+    [
+     "result",
+     "what happens next: so"
+    ],
+    [
+     "agreement",
+     "saying you are the same"
+    ],
+    [
+     "affirmative",
+     "a yes sentence"
+    ],
+    [
+     "negative",
+     "a no sentence"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Because versus so",
+     "b": [
+      "The subordinate conjunction because introduces a reason, it tells why.",
+      "The conjunction so introduces a consequence or a result.",
+      "Most accidents happen because people don't pay attention.",
+      "He didn't see the stop sign, so he caused an accident."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "So and neither",
+     "b": [
+      "So and Neither both show agreement with the speaker.",
+      "So shows agreement with an affirmative statement. I'm a careful driver. So am I.",
+      "Neither shows agreement with a negative statement. I'm not tired right now. Neither am I.",
+      "I have some good news. So do I. I never lose my cool. Neither do I.",
+      "I just heard a crash. So did I. I didn't watch the news last night. Neither did I."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a feelings survey",
+     "steps": [
+      "Ask your classmates or friends: what things make you happy, sad, scared, nervous?",
+      "Write their answers in a list.",
+      "Count the answers for each feeling.",
+      "Which things come at the top of the list? Tell the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The driver was sleepy, ____ he didn't see the stop sign.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "when"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Result."
+    },
+    {
+     "t": "mc",
+     "q": "I was scared ____ he was driving too fast, said the witness.",
+     "o": [
+      "because",
+      "so",
+      "but",
+      "and"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Reason."
+    },
+    {
+     "t": "mc",
+     "q": "He doesn't have car insurance, ____ he is extremely worried.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "when"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Result."
+    },
+    {
+     "t": "mc",
+     "q": "She wasn't injured in the crash ____ she was wearing a seat belt.",
+     "o": [
+      "because",
+      "so",
+      "but",
+      "when"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Reason."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I don't have a driver's license. Agree: ____.",
+     "o": [
+      "Neither do I",
+      "So do I",
+      "So am I",
+      "Neither am I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Negative + do."
+    },
+    {
+     "t": "mc",
+     "q": "I always wear a seat belt in the car. Agree: ____.",
+     "o": [
+      "So do I",
+      "Neither do I",
+      "So am I",
+      "Neither am I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Affirmative + do."
+    },
+    {
+     "t": "mc",
+     "q": "There's nothing to do. I'm bored. Agree: ____.",
+     "o": [
+      "So am I",
+      "Neither am I",
+      "So do I",
+      "Neither do I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Affirmative + be."
+    },
+    {
+     "t": "mc",
+     "q": "I didn't see anything. Agree: ____.",
+     "o": [
+      "Neither did I",
+      "So did I",
+      "So do I",
+      "Neither do I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Negative past."
+    },
+    {
+     "t": "fill",
+     "q": "Ahmed fell off his bike ____ he was riding too fast.",
+     "a": "because",
+     "acc": [
+      "Because"
+     ],
+     "lvl": "متوسط",
+     "hint": "Reason."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I got injured in an accident. Agree: So ____ I.",
+     "a": "did",
+     "acc": [
+      "Did"
+     ],
+     "lvl": "متوسط",
+     "hint": "Past agreement."
+    },
+    {
+     "t": "mc",
+     "q": "No one was hurt, ____ I'm extremely relieved.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "when"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Result."
+    },
+    {
+     "t": "tf",
+     "q": "Neither do I agrees with an affirmative sentence.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Negative."
+    }
+   ],
+   "summary": [
+    "Because = reason; so = result",
+    "So am I / So do I / So did I agree with affirmative",
+    "Neither am I / Neither do I / Neither did I agree with negative",
+    "Project: survey what makes classmates happy, sad, scared"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for the survey",
+    "flow": "Warm-up (5 min), because vs so (10 min), so and neither (10 min), join sentences (8 min), feelings survey (12 min)",
+    "misconceptions": "so for a reason; So am I after do-verbs",
+    "diff": "Support: the agreement table. Challenge: survey five classmates and report the top three"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
