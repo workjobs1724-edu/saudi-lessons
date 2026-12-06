@@ -1,0 +1,699 @@
+{
+  "9": [
+    {
+      "id": "g9en_exp4_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 10-12",
+      "title": "Language Review: Units 10-12",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 10-12, pages 140-141, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Review gerunds, infinitives, and already/yet",
+        "Write if-sentences about goals",
+        "Use will and might for results",
+        "Describe rules with gerund subjects"
+      ],
+      "hook": {
+        "q": "What have you already done this year? What haven't you done yet?",
+        "a": "For example: I've already passed my exams; I haven't visited my cousins yet."
+      },
+      "vocab": [
+        [
+          "gerund",
+          "the -ing form: waiting, cooking"
+        ],
+        [
+          "infinitive",
+          "to + verb: to get, to pay"
+        ],
+        [
+          "vaccination",
+          "a medicine injection before travel"
+        ],
+        [
+          "assignment",
+          "school work given by a teacher"
+        ],
+        [
+          "fine",
+          "money paid for breaking a rule"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Gerund or infinitive?",
+          "b": [
+            "I hope to get a good grade on my English test.",
+            "The thief avoided looking the police officer straight in the eye.",
+            "The students expect to finish their assignments before Friday.",
+            "My friend offered to pay for my meal.",
+            "Our neighbors promised to water our plants when we're away.",
+            "I hate washing the pots and pans after I finish cooking.",
+            "My co-workers refuse to work on weekends.",
+            "We stopped playing tennis in the winter because of the weather."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "If Adnan wants to be a doctor...",
+          "steps": [
+            "If Adnan wants to be a doctor, he'll have to go to medical school.",
+            "If he wants to get into medical school, he'll need to get good grades.",
+            "If he's accepted, he'll have to study hard for many years."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Gerund subjects: rules",
+          "b": [
+            "Talking on a cell phone while driving is not allowed.",
+            "Throwing litter in the street is subject to a fine.",
+            "Talking loudly in the library disturbs others.",
+            "Exercising regularly keeps you healthy.",
+            "Eating vegetables is good for your health."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "I hope ____ a good grade.",
+          "o": [
+            "to get",
+            "getting",
+            "get",
+            "got"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "hope + infinitive."
+        },
+        {
+          "t": "fill",
+          "q": "The thief avoided ____ the officer in the eye.",
+          "a": "looking",
+          "acc": [
+            "Looking"
+          ],
+          "lvl": "متوسط",
+          "hint": "avoid + gerund."
+        },
+        {
+          "t": "mc",
+          "q": "Our neighbors promised ____ our plants.",
+          "o": [
+            "to water",
+            "watering",
+            "water",
+            "watered"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "promise + infinitive."
+        },
+        {
+          "t": "mc",
+          "q": "We stopped ____ tennis in the winter.",
+          "o": [
+            "playing",
+            "to play",
+            "play",
+            "played"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "stop + gerund here."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Talking on a cell phone while driving is:",
+          "o": [
+            "not allowed",
+            "healthy",
+            "advised",
+            "required"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the rules."
+        },
+        {
+          "t": "tf",
+          "q": "Exercising regularly keeps you healthy.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "A gerund subject."
+        },
+        {
+          "t": "fill",
+          "q": "If Adnan wants to be a doctor, he'll have to go to medical ____.",
+          "a": "school",
+          "acc": [
+            "School"
+          ],
+          "lvl": "سهل",
+          "hint": "The chain."
+        },
+        {
+          "t": "mc",
+          "q": "My co-workers refuse ____ on weekends.",
+          "o": [
+            "to work",
+            "working",
+            "work",
+            "worked"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "refuse + infinitive."
+        },
+        {
+          "t": "tf",
+          "q": "'Already' is used in questions.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Yet is; already in affirmatives."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Throwing litter in the street is subject to a ____.",
+          "a": "fine",
+          "acc": [
+            "Fine"
+          ],
+          "lvl": "متوسط",
+          "hint": "A rule."
+        },
+        {
+          "t": "mc",
+          "q": "If I study hard this year, I ____ pass. (certain)",
+          "o": [
+            "will",
+            "would",
+            "had",
+            "am"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "will for certain results."
+        },
+        {
+          "t": "tf",
+          "q": "I hate washing the pots and pans uses a gerund.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "hate + gerund."
+        }
+      ],
+      "summary": "Review Units 10-12: gerunds after avoid, hate, stop, miss, enjoy (The thief avoided looking at the officer) and infinitives after hope, expect, offer, promise, refuse (I hope to get a good grade; they refused to work on weekends); already/yet with the present perfect; if-chains for goals (If Adnan wants to be a doctor, he'll have to go to medical school); will/might for results; and gerund subjects for rules (Talking on a cell phone while driving is not allowed).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 140-141",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: already/yet this year",
+          "Exercises A-B: gerunds and already/yet",
+          "Exercise C: the doctor if-chain",
+          "Exercises D-E: will/might and gerund or infinitive",
+          "Exercise F: rules with gerund subjects"
+        ],
+        "misconceptions": [
+          "Infinitives after avoid and miss",
+          "Gerunds after hope and promise"
+        ],
+        "diff": "Stronger students extend the doctor chain to seven steps"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp4_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 10-12",
+      "title": "Reading: Taking a Siesta",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 10-12, pages 142-143, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about the siesta custom around the world",
+        "Learn four benefits of napping",
+        "Match vocabulary from the text",
+        "Discuss the advantages and disadvantages of siestas"
+      ],
+      "hook": {
+        "q": "Do you take a nap in the afternoon? Do you feel sleepy after a large meal?",
+        "a": "For example: yes, a short nap after lunch helps me focus."
+      },
+      "vocab": [
+        [
+          "siesta",
+          "an afternoon nap"
+        ],
+        [
+          "to frown upon",
+          "to disapprove of"
+        ],
+        [
+          "drowsiness",
+          "sleepiness"
+        ],
+        [
+          "exhaustion",
+          "a loss of energy"
+        ],
+        [
+          "to reduce",
+          "to decrease the amount"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Siesta around the world",
+          "b": [
+            "Most Americans and Northern Europeans frown upon the siesta; where 'time is money,' a sleep break seems wasteful.",
+            "In many Latin, Asian, and Mediterranean cultures, a nap and an afternoon break are part of the daily routine.",
+            "The Spanish word siesta means a short rest after the midday meal; the original idea was to let people spend time with family and friends.",
+            "It is common in warm countries - heat and a large meal cause sleepiness - but some colder Latin American regions keep it as a cultural tradition."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Four benefits of siesta",
+          "b": [
+            "Biological need: the body may be designed for shorter sleep periods; blood sugar drops after a big meal, causing drowsiness.",
+            "Protection from the sun: midday rays are strongest; avoiding them protects against sunburn, sunstroke, skin cancer, and heat exhaustion.",
+            "Health: people who nap regularly are 37% less likely to suffer from heart disease; napping reduces stress.",
+            "Improved memory: nappers remember learned information better than non-nappers."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Quotes about sleep",
+          "b": [
+            "Thomas Dekker: Sleep is the golden chain that ties health and our bodies together.",
+            "Irish Proverb: A good laugh and a long sleep are the best cures in the doctor's book.",
+            "Leonardo da Vinci: A well spent day brings happy sleep."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "A siesta is:",
+          "o": [
+            "an afternoon nap",
+            "a big meal",
+            "a dance",
+            "a market"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the reading."
+        },
+        {
+          "t": "fill",
+          "q": "People who nap regularly are 37% less likely to suffer from heart ____.",
+          "a": "disease",
+          "acc": [
+            "Disease"
+          ],
+          "lvl": "متوسط",
+          "hint": "A health benefit."
+        },
+        {
+          "t": "mc",
+          "q": "'Time is money' cultures see siestas as:",
+          "o": [
+            "wasteful and unproductive",
+            "healthy",
+            "required",
+            "fun"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Americans and Northern Europeans."
+        },
+        {
+          "t": "mc",
+          "q": "Blood sugar drops after a big meal, causing:",
+          "o": [
+            "drowsiness",
+            "energy",
+            "hunger",
+            "headache"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Biological need."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The original concept of siesta was to:",
+          "o": [
+            "spend time with family and friends",
+            "avoid work",
+            "save money",
+            "eat more"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Many believe this."
+        },
+        {
+          "t": "tf",
+          "q": "Siesta is only practiced in hot countries.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Some colder regions keep it too."
+        },
+        {
+          "t": "fill",
+          "q": "Midday sun can cause sunburn, sunstroke, and heat ____.",
+          "a": "exhaustion",
+          "acc": [
+            "Exhaustion"
+          ],
+          "lvl": "متوسط",
+          "hint": "Protection from the sun."
+        },
+        {
+          "t": "mc",
+          "q": "Nappers remember learned information:",
+          "o": [
+            "better than non-nappers",
+            "worse",
+            "the same",
+            "never"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Improved memory."
+        },
+        {
+          "t": "tf",
+          "q": "To frown upon means to approve of.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "To disapprove."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "To contribute to means to play a part in ____.",
+          "a": "causing",
+          "acc": [
+            "Causing"
+          ],
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "The word 'siesta' comes from:",
+          "o": [
+            "Spain",
+            "Italy",
+            "Brazil",
+            "Greece"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The Spanish custom."
+        },
+        {
+          "t": "tf",
+          "q": "Da Vinci said a well spent day brings happy sleep.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The quotes."
+        }
+      ],
+      "summary": "Taking a Siesta: Americans and Northern Europeans frown upon afternoon naps - time is money - but Latin, Asian, and Mediterranean cultures make them part of the daily routine; the Spanish siesta began as family time after the midday meal. Four benefits: biological need (blood sugar drops after meals cause drowsiness), protection from the strongest midday sun, health (regular nappers are 37% less likely to suffer heart disease and feel less stress), and improved memory. Quotes: Dekker's golden chain, the Irish proverb's cures, and da Vinci's well spent day.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 142-143",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: nap habits",
+          "Read the article",
+          "After Reading: vocabulary and the four benefits",
+          "Discussion: siesta advantages and disadvantages",
+          "Project: research the benefits of sleep"
+        ],
+        "misconceptions": [
+          "Thinking siesta is laziness",
+          "Believing it exists only in Spain"
+        ],
+        "diff": "Stronger students argue for or against siestas in a short paragraph"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp4_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 10-12",
+      "title": "Chant Along: Assimilating + Writing About Fitting In",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 10-12, pages 144-145, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a chant about welcoming newcomers",
+        "Match expressions: hold dear, settle in, see eye to eye",
+        "Discuss how newcomers and locals can help each other",
+        "Write advice on fitting into a new society"
+      ],
+      "hook": {
+        "q": "What should a newcomer do to fit into a new society?",
+        "a": "For example: learn the language and respect the customs."
+      },
+      "vocab": [
+        [
+          "to hold dear",
+          "to cherish"
+        ],
+        [
+          "to settle in",
+          "to feel at home"
+        ],
+        [
+          "to see eye to eye",
+          "to agree"
+        ],
+        [
+          "to lose heart",
+          "to get discouraged"
+        ],
+        [
+          "to assimilate",
+          "to become part of a society"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The chant: Assimilating",
+          "b": [
+            "Welcome to our country! We're glad to have you here, but please respect our rules and the customs we hold dear.",
+            "Our habits may seem different. Our cuisine may taste strange. So if you want to settle in, you'll need to make some change.",
+            "Chorus: We have our differences, you and I, but it's all right if we don't see eye to eye. If we respect one another, our friendship will be strong.",
+            "Learning our native language may seem overwhelming at the start, but you'll pick it up eventually - so be patient, don't lose heart.",
+            "You'll grow to appreciate our people, get accustomed to our ways, and cherish our traditions. It's all part of the adjustment phase."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Expression match",
+          "b": [
+            "to hold dear = to cherish; to settle in = to feel at home",
+            "to see eye to eye = to agree; to get along = to have a good relationship",
+            "to lose heart = to get discouraged; to pick up = to learn",
+            "to get accustomed to = to get used to"
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Writing task",
+          "steps": [
+            "Write advice on what a newcomer needs to do to fit into a new society.",
+            "Add how the local people can help.",
+            "Use ideas from the chant and the unit."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'To hold dear' means:",
+          "o": [
+            "to cherish",
+            "to hold tightly",
+            "to be expensive",
+            "to forget"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "fill",
+          "q": "It's all right if we don't see eye to ____.",
+          "a": "eye",
+          "acc": [
+            "Eye"
+          ],
+          "lvl": "متوسط",
+          "hint": "To agree."
+        },
+        {
+          "t": "mc",
+          "q": "Assimilating is the key to:",
+          "o": [
+            "co-existing in harmony",
+            "making money",
+            "traveling",
+            "cooking"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the chant."
+        },
+        {
+          "t": "mc",
+          "q": "Learning the language may seem ____ at the start.",
+          "o": [
+            "overwhelming",
+            "easy",
+            "funny",
+            "short"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Don't lose heart."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'To settle in' means:",
+          "o": [
+            "to feel at home",
+            "to pay a bill",
+            "to sit down",
+            "to leave"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "tf",
+          "q": "The chant says newcomers must change everything about themselves.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Respect customs; it's OK to disagree."
+        },
+        {
+          "t": "fill",
+          "q": "You'll pick it up eventually - so be patient, don't lose ____.",
+          "a": "heart",
+          "acc": [
+            "Heart"
+          ],
+          "lvl": "متوسط",
+          "hint": "Don't get discouraged."
+        },
+        {
+          "t": "mc",
+          "q": "Mutual respect makes friendship:",
+          "o": [
+            "strong",
+            "weak",
+            "impossible",
+            "short"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The chorus."
+        },
+        {
+          "t": "tf",
+          "q": "After some time, the newcomer will get used to the lifestyle.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Comprehension."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Get accustomed to means to get ____ to.",
+          "a": "used",
+          "acc": [
+            "Used"
+          ],
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "The writing task asks about:",
+          "o": [
+            "how newcomers fit in and how locals help",
+            "cooking recipes",
+            "sports rules",
+            "travel tickets"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Section 5."
+        },
+        {
+          "t": "tf",
+          "q": "The chant greets the newcomer with pleasure.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Welcome to our country!"
+        }
+      ],
+      "summary": "Chant Along: Assimilating - welcome to our country; please respect our rules and the customs we hold dear. Our cuisine may taste strange, but if you want to settle in, you'll need to make some change; it's all right if we don't see eye to eye, because respect makes friendship strong. Learning the language may seem overwhelming, but you'll pick it up - don't lose heart. Expressions: hold dear, settle in, see eye to eye, get along, lose heart, pick up, get accustomed to. Writing: advice on what a newcomer needs to do to fit in and how local people can help.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 144-145",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: welcoming newcomers",
+          "Listen to the chant",
+          "Vocabulary match and sentences",
+          "Comprehension and discussion",
+          "Writing: advice for fitting in"
+        ],
+        "misconceptions": [
+          "Thinking assimilating means losing your identity",
+          "Mixing lose heart with lose hope forever"
+        ],
+        "diff": "Stronger students write a verse welcoming a newcomer to their school"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
