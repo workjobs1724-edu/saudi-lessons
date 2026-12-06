@@ -1,0 +1,1683 @@
+{
+  "9": [
+    {
+      "id": "g9en_07_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Listen and Discuss: At the Garage Sale",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 74-75, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about what to do with things I don't need",
+        "Name household items at a garage sale",
+        "Understand tag questions in context",
+        "Answer comprehension questions with tags"
+      ],
+      "hook": {
+        "q": "What do you do with things that you don't want or need anymore?",
+        "a": "For example: I give them to charity or sell them."
+      },
+      "vocab": [
+        [
+          "garage sale",
+          "a sale of used things at someone's house"
+        ],
+        [
+          "antique",
+          "an old and valuable thing"
+        ],
+        [
+          "lawn mower",
+          "a machine that cuts grass"
+        ],
+        [
+          "remote control",
+          "a device that controls a machine from far away"
+        ],
+        [
+          "bargain",
+          "something cheap, a good price"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Conversations at the sale",
+          "b": [
+            "Hello, I'm John, the owner. Great day for a garage sale, isn't it?",
+            "We need a new lamp, don't we? Yes, we do. And this one is really pretty.",
+            "Aren't you Andrew Baron? No, I'm Steve Baron. Andrew is my twin brother.",
+            "This is an antique, isn't it? Yes, it is.",
+            "This lawn mower runs on gas, doesn't it? No, it's electric and it has a remote control. You'll be able to sit and relax while it cuts the grass for you."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Things at the sale",
+          "b": [
+            "Garden and repair: ladder, hose, saw, hammer, pliers, screwdriver.",
+            "Kitchen: teapot, pot, plates, frying pan, cups, saucers, knives, forks, spoons.",
+            "Cleaning: garbage can, vacuum cleaner, broom.",
+            "Other: luggage, fan, rocking chair, teddy bear."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Comprehension with tags",
+          "b": [
+            "Andrew doesn't have a brother, does he? Yes, he does - Steve is his twin.",
+            "The lawn mower runs on electricity, doesn't it? Yes, it does.",
+            "The elderly couple need a new lamp, don't they? Yes, they do.",
+            "There aren't any plants for sale, are there?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Who is organizing the garage sale?",
+          "o": [
+            "John",
+            "Andrew",
+            "Steve",
+            "The elderly couple"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "I'm John, the owner."
+        },
+        {
+          "t": "fill",
+          "q": "The lawn mower has a remote ____.",
+          "a": "control",
+          "acc": [
+            "Control"
+          ],
+          "lvl": "سهل",
+          "hint": "Sit and relax while it cuts the grass."
+        },
+        {
+          "t": "mc",
+          "q": "Steve and Andrew are:",
+          "o": [
+            "twin brothers",
+            "friends",
+            "neighbors",
+            "father and son"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Andrew is my twin brother."
+        },
+        {
+          "t": "mc",
+          "q": "Which item is used for repairing?",
+          "o": [
+            "screwdriver",
+            "teapot",
+            "broom",
+            "teddy bear"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A tool."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "You use a ____ to cut the grass.",
+          "o": [
+            "lawn mower",
+            "hose",
+            "ladder",
+            "saw"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Electric with a remote."
+        },
+        {
+          "t": "tf",
+          "q": "The lamp the couple found is really pretty.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Yes, we do. And this one is really pretty."
+        },
+        {
+          "t": "fill",
+          "q": "An old and valuable thing is an ____.",
+          "a": "antique",
+          "acc": [
+            "Antique"
+          ],
+          "lvl": "متوسط",
+          "hint": "This is an antique, isn't it?"
+        },
+        {
+          "t": "mc",
+          "q": "Which group is for cleaning?",
+          "o": [
+            "vacuum cleaner, broom, garbage can",
+            "cups, saucers, knives",
+            "ladder, saw, hammer",
+            "luggage, fan, chair"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the vocabulary list."
+        },
+        {
+          "t": "tf",
+          "q": "The lawn mower runs on gas.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It's electric."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "You eat soup with a ____.",
+          "a": "spoon",
+          "acc": [
+            "Spoon"
+          ],
+          "lvl": "سهل",
+          "hint": "Not a fork or knife."
+        },
+        {
+          "t": "mc",
+          "q": "'A bargain' means:",
+          "o": [
+            "a good price",
+            "a big price",
+            "a broken thing",
+            "a new thing"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The lamp is a bargain, isn't it?"
+        },
+        {
+          "t": "tf",
+          "q": "A teddy bear is a kitchen item.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It's a toy."
+        }
+      ],
+      "summary": "At John's garage sale, visitors chat with tag questions: Great day for a garage sale, isn't it? An elderly couple needs a new lamp; a visitor mistakes Steve for his twin brother Andrew; an antique catches someone's eye; and the electric lawn mower has a remote control so you can relax while it cuts the grass. Items on sale include a ladder, hose, tools, kitchen things, a vacuum cleaner, a broom, luggage, a fan, a rocking chair, and a teddy bear.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 74-75",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: things you don't need",
+          "Read the garage sale scene and name items",
+          "Quick Check: classify items and answer with tags",
+          "Pair Work: ask and answer about the items",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking Steve is Andrew",
+          "Mixing repair tools with kitchen items"
+        ],
+        "diff": "Stronger students write three tag questions about items in the classroom"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_07_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Grammar: Tag Questions, Negative Questions, Be Able To",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 76-77, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Form tag questions with affirmative and negative sentences",
+        "Answer tag questions correctly",
+        "Use negative questions to check information or express surprise",
+        "Use be able to for ability in different tenses"
+      ],
+      "hook": {
+        "q": "Your name is Ali Khalid, isn't it?",
+        "a": "Yes, it is. / No, it isn't."
+      },
+      "vocab": [
+        [
+          "tag question",
+          "a short question at the end: isn't it?"
+        ],
+        [
+          "affirmative",
+          "positive, saying yes"
+        ],
+        [
+          "negative",
+          "saying no or not"
+        ],
+        [
+          "ability",
+          "being able to do something"
+        ],
+        [
+          "previous",
+          "earlier, before"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Tag questions",
+          "head": [
+            "Sentence",
+            "Tag"
+          ],
+          "rows": [
+            [
+              "Your name is Ali Khalid,",
+              "isn't it?"
+            ],
+            [
+              "You were born in Abha,",
+              "weren't you?"
+            ],
+            [
+              "You live in Dammam,",
+              "don't you?"
+            ],
+            [
+              "You studied in Dhahran,",
+              "didn't you?"
+            ],
+            [
+              "You've graduated,",
+              "haven't you?"
+            ],
+            [
+              "Mariam isn't American,",
+              "is she?"
+            ],
+            [
+              "She doesn't speak English,",
+              "does she?"
+            ],
+            [
+              "She hasn't lived in the U.S.,",
+              "has she?"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Answering tags",
+          "b": [
+            "To agree with negative tags, answer yes: You're from Riyadh, aren't you? Yes, I am.",
+            "To agree with affirmative tags, answer no: You aren't from Riyadh, are you? No, I'm not. I'm from Jeddah."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Negative questions",
+          "b": [
+            "We use negative questions to check information or to express surprise.",
+            "Isn't he tired of working there? Aren't you coming with us?",
+            "Haven't you finished your homework yet?! Don't you live near the beach?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Be able to",
+          "b": [
+            "Use be able to to express ability in different tenses.",
+            "He won't be able to play basketball today because he hurt his hand.",
+            "I wasn't able to come to the park because I had a previous appointment.",
+            "Will you be able to go out with us tomorrow?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "You live in Dammam, ____?",
+          "o": [
+            "don't you",
+            "do you",
+            "aren't you",
+            "isn't it"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Affirmative sentence, negative tag."
+        },
+        {
+          "t": "fill",
+          "q": "You've graduated, ____ you?",
+          "a": "haven't",
+          "acc": [
+            "Havent",
+            "havn't"
+          ],
+          "lvl": "متوسط",
+          "hint": "Present perfect tag."
+        },
+        {
+          "t": "mc",
+          "q": "Mariam isn't American, ____?",
+          "o": [
+            "is she",
+            "isn't she",
+            "does she",
+            "are they"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Negative sentence, affirmative tag."
+        },
+        {
+          "t": "mc",
+          "q": "You aren't from Riyadh, are you? - ____, I'm from Jeddah.",
+          "o": [
+            "No, I'm not",
+            "Yes, I am",
+            "No, I am",
+            "Yes, I'm not"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Agree with an affirmative tag with no."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "____ he tired of working there?",
+          "o": [
+            "Isn't",
+            "Doesn't",
+            "Hasn't",
+            "Won't"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A negative question with be."
+        },
+        {
+          "t": "tf",
+          "q": "'He won't be able to play' is about the future.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "will be able to."
+        },
+        {
+          "t": "fill",
+          "q": "I wasn't able to come because I had a previous ____.",
+          "a": "appointment",
+          "acc": [
+            "Appointment"
+          ],
+          "lvl": "متوسط",
+          "hint": "An earlier meeting."
+        },
+        {
+          "t": "mc",
+          "q": "These toys are in good condition, ____?",
+          "o": [
+            "aren't they",
+            "are they",
+            "isn't it",
+            "don't they"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "are → aren't."
+        },
+        {
+          "t": "tf",
+          "q": "We use negative questions to express surprise.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Haven't you finished yet?!"
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "She didn't work in a school, ____ she?",
+          "a": "did",
+          "acc": [
+            "Did"
+          ],
+          "lvl": "متوسط",
+          "hint": "Past simple tag."
+        },
+        {
+          "t": "mc",
+          "q": "Will you be able to go out tomorrow? asks about:",
+          "o": [
+            "ability",
+            "permission only",
+            "the past",
+            "a habit"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "be able to."
+        },
+        {
+          "t": "tf",
+          "q": "With 'You studied in Dhahran', the tag is 'didn't you'.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Past simple."
+        }
+      ],
+      "summary": "Tag questions check information: an affirmative sentence takes a negative tag (You live in Dammam, don't you? You've graduated, haven't you?) and a negative sentence takes an affirmative tag (Mariam isn't American, is she?). Answer yes to agree with a negative tag and no to agree with an affirmative one. Negative questions check information or show surprise (Aren't you coming with us?). Be able to expresses ability in any tense: I wasn't able to come; Will you be able to go out?",
+      "teacher": {
+        "materials": [
+          "Student Book pages 76-77",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the garage sale tags",
+          "Present tag formation and answers",
+          "Exercises A-B: complete and check facts",
+          "Exercises C-D: be able to and negative questions",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Matching the tag to the main verb wrongly",
+          "Answering yes to affirmative tags"
+        ],
+        "diff": "Stronger students write three facts about classmates and check them with tags"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_07_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Listening: Mistaken Identity + Tag Intonation",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 78, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Prepare a history quiz with tag questions",
+        "Explain a misunderstanding from a conversation",
+        "Use rising intonation in tag questions",
+        "Talk about mistaken identities and things I bought but didn't want"
+      ],
+      "hook": {
+        "q": "Have you ever mistaken a person for someone else?",
+        "a": "For example: yes - I once waved at a stranger who looked like my friend."
+      },
+      "vocab": [
+        [
+          "volcano",
+          "a mountain that erupts with fire"
+        ],
+        [
+          "mistaken identity",
+          "thinking a person is someone else"
+        ],
+        [
+          "misunderstanding",
+          "not understanding each other correctly"
+        ],
+        [
+          "quiz",
+          "a game of questions"
+        ],
+        [
+          "to confirm",
+          "to check that something is true"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Language in Context: history quiz",
+          "steps": [
+            "Prepare a quiz about historical facts and play with a partner; use tag questions when you are not sure.",
+            "A: Which volcano destroyed Pompeii? B: Vesuvius destroyed Pompeii, didn't it? A: Yes, it did. You're right.",
+            "A: Who invented the printing press? B: Da Vinci was the inventor, wasn't he? A: No, he wasn't. It was Gutenberg."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Listening: the misunderstanding",
+          "b": [
+            "Listen to the conversation.",
+            "Explain the misunderstanding between the two men in your own words."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: rising intonation in tags",
+          "b": [
+            "You're coming with us, aren't you?",
+            "That isn't your car, is it?",
+            "We haven't met before, have we?",
+            "We were here yesterday, weren't we?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About You",
+          "b": [
+            "Have you ever mistaken a person for someone else?",
+            "Have you heard stories of mistaken identities?",
+            "Have you ever been to a garage sale or street sale?",
+            "Have you ever bought something that you later didn't want? What was it?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Which volcano destroyed Pompeii?",
+          "o": [
+            "Vesuvius",
+            "Etna",
+            "Fuji",
+            "Krakatoa"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In Italy."
+        },
+        {
+          "t": "fill",
+          "q": "____ invented the printing press.",
+          "a": "Gutenberg",
+          "acc": [
+            "gutenberg"
+          ],
+          "lvl": "متوسط",
+          "hint": "Not da Vinci."
+        },
+        {
+          "t": "mc",
+          "q": "A mistaken identity is:",
+          "o": [
+            "thinking a person is someone else",
+            "a lost passport",
+            "a wrong number",
+            "a new name"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like Steve and Andrew."
+        },
+        {
+          "t": "mc",
+          "q": "Tag questions to confirm information have ____ intonation.",
+          "o": [
+            "rising",
+            "falling",
+            "flat",
+            "no"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Listen and practice."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In the quiz game, you use tag questions when you are:",
+          "o": [
+            "not sure of an answer",
+            "always right",
+            "the teacher",
+            "asleep"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "didn't it? wasn't he?"
+        },
+        {
+          "t": "tf",
+          "q": "That isn't your car, is it? - the tag rises.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Rising intonation."
+        },
+        {
+          "t": "fill",
+          "q": "We haven't met before, ____ we?",
+          "a": "have",
+          "acc": [
+            "Have"
+          ],
+          "lvl": "متوسط",
+          "hint": "Present perfect tag."
+        },
+        {
+          "t": "mc",
+          "q": "In the listening, you explain in your own words:",
+          "o": [
+            "the misunderstanding between the two men",
+            "a recipe",
+            "a song",
+            "the weather"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The listening task."
+        },
+        {
+          "t": "tf",
+          "q": "Vesuvius is in Italy.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Pompeii, Italy."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A game of questions is a ____.",
+          "a": "quiz",
+          "acc": [
+            "Quiz"
+          ],
+          "lvl": "سهل",
+          "hint": "Play with a partner."
+        },
+        {
+          "t": "mc",
+          "q": "A good About You answer:",
+          "o": [
+            "I bought shoes that I later didn't want.",
+            "I like pizza.",
+            "The bank is near.",
+            "It is Monday."
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Something you bought but didn't want."
+        },
+        {
+          "t": "tf",
+          "q": "Da Vinci invented the printing press.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Gutenberg did."
+        }
+      ],
+      "summary": "Prepare a history quiz and use tag questions when unsure: Vesuvius destroyed Pompeii, didn't it? Da Vinci was the inventor of the printing press, wasn't he? No - it was Gutenberg. Listening: explain the misunderstanding between two men in your own words. Pronunciation: rising intonation in tag questions (You're coming with us, aren't you?). Then talk about mistaken identities and things you bought but later didn't want.",
+      "teacher": {
+        "materials": [
+          "Student Book page 78",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "History quiz with tag questions",
+          "Listening: the misunderstanding",
+          "Intonation practice",
+          "About You discussion",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using falling intonation for checking tags",
+          "Thinking da Vinci invented the press"
+        ],
+        "diff": "Stronger students write three more history quiz questions with tags"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_07_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Conversation: You Aren't From Around Here, Are You?",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 79, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation with a stranger",
+        "Talk about Ireland and the Irish",
+        "Use Real Talk: How do you do, Is that so, show someone around",
+        "Start a conversation with a stranger"
+      ],
+      "hook": {
+        "q": "What do you know about Ireland?",
+        "a": "For example: many Irish people came to the United States in the past, and some speak Gaelic."
+      },
+      "vocab": [
+        [
+          "accent",
+          "the way people from a place speak"
+        ],
+        [
+          "Gaelic",
+          "the traditional Irish language"
+        ],
+        [
+          "tradition",
+          "a custom kept for a long time"
+        ],
+        [
+          "campus",
+          "the grounds of a college"
+        ],
+        [
+          "stranger",
+          "a person you don't know"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Ted: You aren't from around here, are you? Sean: No, I'm not. How did you guess? Ted: Your accent.",
+            "Sean is from Ireland, Dublin actually. Ted knows that lots of Irish came over to the United States in the past, didn't they?",
+            "Some Irish people speak Gaelic; they like to hold on to the tradition.",
+            "Sean is an exchange student in Chicago. Ted offers: I'll be happy to show you around the campus."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: Sean's answer",
+          "steps": [
+            "1 That's nice of you, but I already know my way around.",
+            "2 Thanks. Are you able to meet me this afternoon?",
+            "3 Why don't you give me your number, and I'll call you?",
+            "4 Your idea: write your own ending."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "How do you do? = a way to respond to an introduction.",
+            "Is that so? = a way to show surprise.",
+            "I'll be happy to... = a way to offer to do something for someone.",
+            "show someone around = act as a guide."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How did Ted guess Sean wasn't local?",
+          "o": [
+            "His accent",
+            "His clothes",
+            "His car",
+            "His age"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Your accent."
+        },
+        {
+          "t": "fill",
+          "q": "Sean is from ____, the capital of Ireland.",
+          "a": "Dublin",
+          "acc": [
+            "dublin"
+          ],
+          "lvl": "سهل",
+          "hint": "Actually."
+        },
+        {
+          "t": "mc",
+          "q": "What is Sean doing in Chicago?",
+          "o": [
+            "He's an exchange student",
+            "He's on vacation",
+            "He works there",
+            "He's visiting family"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like Michael in Unit 3."
+        },
+        {
+          "t": "mc",
+          "q": "What does Ted offer to do?",
+          "o": [
+            "Show Sean around the campus",
+            "Lend him money",
+            "Drive him home",
+            "Cook dinner"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "I'll be happy to..."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Gaelic is:",
+          "o": [
+            "the traditional Irish language",
+            "a city in Ireland",
+            "a kind of food",
+            "a sport"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Some Irish people speak it."
+        },
+        {
+          "t": "tf",
+          "q": "Lots of Irish came to the United States in the past.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Ted's tag question."
+        },
+        {
+          "t": "fill",
+          "q": "Is that ____? = a way to show surprise.",
+          "a": "so",
+          "acc": [
+            "So"
+          ],
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "mc",
+          "q": "'Show someone around' means:",
+          "o": [
+            "act as a guide",
+            "walk away",
+            "take a photo",
+            "introduce yourself"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Sean says all Irish people speak Gaelic.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Some do."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "How do you ____? = a reply to an introduction.",
+          "a": "do",
+          "acc": [
+            "Do"
+          ],
+          "lvl": "سهل",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "mc",
+          "q": "A good expression to start a conversation with a stranger:",
+          "o": [
+            "You aren't from around here, are you?",
+            "Go away.",
+            "What's my name?",
+            "Give me that."
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Polite and friendly."
+        },
+        {
+          "t": "tf",
+          "q": "The Irish like to hold on to the Gaelic tradition.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the conversation."
+        }
+      ],
+      "summary": "Ted guesses from Sean's accent that he isn't from around Chicago: You aren't from around here, are you? Sean is from Dublin, Ireland, and is an exchange student; some Irish people speak Gaelic to hold on to the tradition, and many Irish came to the U.S. in the past. Ted offers to show him around the campus. Real Talk: How do you do?, Is that so?, I'll be happy to, show someone around. Students start a conversation with a stranger using these expressions.",
+      "teacher": {
+        "materials": [
+          "Student Book page 79",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: Ireland facts",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn: talk to a stranger"
+        ],
+        "misconceptions": [
+          "Thinking all Irish people speak Gaelic",
+          "Reading 'How do you do?' as a real question"
+        ],
+        "diff": "Stronger students add two more facts about Ireland to the dialogue"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_07_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Reading: You Look Just Like Me!",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 80-81, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about triplets who met at age 19",
+        "Match vocabulary: coincidence, orphan, heredity, triplets",
+        "Compare the Giggle twins' similarities",
+        "Discuss heredity vs. environment"
+      ],
+      "hook": {
+        "q": "What do you know about twins? Have you ever met any?",
+        "a": "For example: twins look alike and often like the same things."
+      },
+      "vocab": [
+        [
+          "coincidence",
+          "two things happening together by chance"
+        ],
+        [
+          "to confuse",
+          "to think wrongly that a person is someone else"
+        ],
+        [
+          "orphan",
+          "a child who has lost his parents"
+        ],
+        [
+          "heredity",
+          "what you get from your parents"
+        ],
+        [
+          "triplets",
+          "three children born at the same time"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "The triplets' story",
+          "steps": [
+            "Bobby Shafran started a new semester at Sullivan Community College in New York; students kept confusing him with Eddy Galland, a student from the previous semester.",
+            "A student introduced Bobby to Eddy, and the two boys found out they were twins, born at the same time; they were orphans who grew up in two different families.",
+            "After the story was in the newspapers, David Kellman realized he was their brother too - so the twins became triplets, meeting for the first time at age 19."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The Giggle twins",
+          "b": [
+            "Daphne Goodship and Barbara Herbert met for the first time at the age of 39.",
+            "When they met, each was wearing a beige dress and a brown jacket; blue was their favorite color; both liked their coffee cold and black.",
+            "Both fell down some stairs at age 15 and later had problems with their ankles; both used the same recipe book and sometimes cooked the same meal on the same day.",
+            "They had similar personalities: talkative, and they laughed a lot - so they were called the 'Giggle' twins."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The classic question",
+          "b": [
+            "Scientists study twins to answer: What's more important - heredity or environment?",
+            "The Giggle twins grew up in different environments but are still very similar in many ways.",
+            "But are all the similarities just coincidences? What do you think?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How did Bobby and Eddy first meet?",
+          "o": [
+            "A student who confused them introduced them",
+            "At a garage sale",
+            "In the newspaper office",
+            "At a hospital"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The two teens looked exactly alike."
+        },
+        {
+          "t": "fill",
+          "q": "The boys were ____ and grew up in different families.",
+          "a": "orphans",
+          "acc": [
+            "Orphans"
+          ],
+          "lvl": "متوسط",
+          "hint": "Children without parents."
+        },
+        {
+          "t": "mc",
+          "q": "What happened when David read the newspaper?",
+          "o": [
+            "He realized he was their brother too",
+            "He moved to New York",
+            "He wrote a book",
+            "He called the police"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Twins became triplets."
+        },
+        {
+          "t": "mc",
+          "q": "Why were Daphne and Barbara called the Giggle twins?",
+          "o": [
+            "They laughed a lot",
+            "They told jokes",
+            "They were quiet",
+            "They sang"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Talkative and laughing."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Heredity' means:",
+          "o": [
+            "what you get from your parents",
+            "your school",
+            "your friends",
+            "your house"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary match."
+        },
+        {
+          "t": "tf",
+          "q": "Both Giggle twins were wearing a beige dress when they met.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "And a brown jacket."
+        },
+        {
+          "t": "fill",
+          "q": "Three children born at the same time are ____.",
+          "a": "triplets",
+          "acc": [
+            "Triplets"
+          ],
+          "lvl": "سهل",
+          "hint": "Bobby, Eddy, David."
+        },
+        {
+          "t": "mc",
+          "q": "The twins' case seems to make a case for:",
+          "o": [
+            "heredity",
+            "environment only",
+            "luck",
+            "money"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Different environments, same personalities."
+        },
+        {
+          "t": "tf",
+          "q": "Both twins liked their coffee hot and white.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Cold and black."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A situation where two things happen together by chance is a ____.",
+          "a": "coincidence",
+          "acc": [
+            "Coincidence"
+          ],
+          "lvl": "متوسط",
+          "hint": "An amazing coincidence."
+        },
+        {
+          "t": "mc",
+          "q": "Both twins fell down some stairs at age:",
+          "o": [
+            "15",
+            "39",
+            "19",
+            "5"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "And had ankle problems later."
+        },
+        {
+          "t": "tf",
+          "q": "The reading asks whether similarities are just coincidences.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The final question."
+        }
+      ],
+      "summary": "You Look Just Like Me!: triplets Bobby Shafran, Eddy Galland, and David Kellman met for the first time at 19 after a student confused Bobby with Eddy at college and David later read their story in the newspaper; the orphans had grown up in different families. The Giggle twins, Daphne and Barbara, met at 39 wearing the same clothes, with the same favorite color, cold black coffee, the same recipe book, a fall down the stairs at 15, and talkative, laughing personalities. Scientists ask: heredity or environment?",
+      "teacher": {
+        "materials": [
+          "Student Book pages 80-81",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: twins",
+          "Read the triplets' story",
+          "Read the Giggle twins and match vocabulary",
+          "Role-play an interview with the twins",
+          "Discussion: heredity or environment"
+        ],
+        "misconceptions": [
+          "Thinking the triplets grew up together",
+          "Confusing coincidence with heredity"
+        ],
+        "diff": "Stronger students argue one side of heredity vs. environment with an example from their family"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_07_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Writing: A Coincidence Story + Past Tenses",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 82, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Order the paragraphs of a coincidence story",
+        "Use simple past for completed events",
+        "Use past progressive for actions in progress",
+        "Use past perfect for earlier past actions and write my own story"
+      ],
+      "hook": {
+        "q": "Has a strange coincidence ever happened to you?",
+        "a": "For example: I met an old friend in a mall in another city."
+      },
+      "vocab": [
+        [
+          "coincidence",
+          "a chance meeting or event"
+        ],
+        [
+          "to catch up",
+          "to share news after a long time"
+        ],
+        [
+          "confusing",
+          "hard to understand"
+        ],
+        [
+          "lonely",
+          "sad because of being alone"
+        ],
+        [
+          "event chain",
+          "a diagram of events in order"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "The story in the correct order",
+          "steps": [
+            "1 I arrived here in Chicago two months ago as an exchange student. During my first week, everything was still a bit confusing, and I felt lonely most of the time.",
+            "2 One afternoon, I was walking around the campus looking for a place to eat lunch when suddenly I heard someone call my name. 'You're Sean, aren't you?' said a familiar voice.",
+            "3 It took me a second to realize who it was. To my surprise, it was my cousin, Mike. I hadn't seen him in five years because his family had moved to the U.S. He was with Lee, a student in one of my classes.",
+            "4 'Mike, what are you doing here in Chicago?' - 'Well, I live in Chicago and I'm studying economics here. When Lee told me there was an Irish student in one of his classes, I had no idea it was you! What a small world!'",
+            "5 The three of us went for lunch that afternoon, and Mike and I did a lot of catching up. Since then, I hang out with him and Lee almost every day."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Writing Corner: three past forms",
+          "b": [
+            "Simple past for completed past events: Suddenly I heard someone call my name. I turned around.",
+            "Past progressive (was/were + verb-ing) for an action in progress when another event happened: I was walking around the campus when suddenly I heard someone call my name.",
+            "Past perfect (had + past participle) for an action before another past action: I hadn't seen him in five years because his family had moved to the United States."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "For completed past events we use the:",
+          "o": [
+            "simple past",
+            "past perfect",
+            "present perfect",
+            "future"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "I heard, I turned."
+        },
+        {
+          "t": "fill",
+          "q": "I was walking around the campus ____ suddenly I heard someone call my name.",
+          "a": "when",
+          "acc": [
+            "When"
+          ],
+          "lvl": "متوسط",
+          "hint": "Past progressive + when."
+        },
+        {
+          "t": "mc",
+          "q": "I hadn't seen him in five years because his family had moved to the U.S. The past perfect shows:",
+          "o": [
+            "the earlier of two past actions",
+            "a future plan",
+            "a habit",
+            "a suggestion"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "had + past participle."
+        },
+        {
+          "t": "mc",
+          "q": "Who called Sean's name?",
+          "o": [
+            "His cousin Mike",
+            "Ted",
+            "A teacher",
+            "David"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A familiar voice."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Sean hadn't seen Mike for:",
+          "o": [
+            "five years",
+            "two months",
+            "one week",
+            "ten years"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His family moved to the U.S."
+        },
+        {
+          "t": "tf",
+          "q": "Sean felt lonely during his first week.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Everything was confusing."
+        },
+        {
+          "t": "fill",
+          "q": "Since then, I hang out with him and Lee almost every ____.",
+          "a": "day",
+          "acc": [
+            "Day"
+          ],
+          "lvl": "سهل",
+          "hint": "Now they are close friends."
+        },
+        {
+          "t": "mc",
+          "q": "'Catching up' means:",
+          "o": [
+            "sharing news after a long time",
+            "running fast",
+            "eating lunch",
+            "studying"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Mike and I did a lot of catching up."
+        },
+        {
+          "t": "tf",
+          "q": "Mike studies economics in Chicago.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "He tells Sean."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "What a small ____!",
+          "a": "world",
+          "acc": [
+            "World"
+          ],
+          "lvl": "سهل",
+          "hint": "The surprise of meeting a cousin."
+        },
+        {
+          "t": "mc",
+          "q": "Before writing, the book asks you to take notes in:",
+          "o": [
+            "an event chain diagram",
+            "a recipe card",
+            "a map",
+            "a list of prices"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Exercise B."
+        },
+        {
+          "t": "tf",
+          "q": "Your story should be about a strange coincidence or chance meeting.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        }
+      ],
+      "summary": "Order Sean's coincidence story: he arrived in Chicago two months ago and felt lonely; while walking on campus he heard his name - it was his cousin Mike, whom he hadn't seen in five years; Mike studies economics there and knew an Irish student was in Lee's class, never guessing it was Sean; they had lunch and caught up, and now hang out almost every day. Writing Corner: simple past for completed events, past progressive for actions in progress (I was walking when I heard), past perfect for earlier actions (his family had moved). Write about your own strange coincidence using an event chain.",
+      "teacher": {
+        "materials": [
+          "Student Book page 82",
+          "Event chain diagram",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Exercise A: order the paragraphs",
+          "Present the three past forms",
+          "Exercise B: event chain notes",
+          "Exercise C: write your coincidence story",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using the past perfect for the later action",
+          "Dropping had in the past perfect"
+        ],
+        "diff": "Stronger students use all three past forms in their first paragraph"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_07_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 7: It's a Good Deal, Isn't It?",
+      "title": "Project: Garage Sale Ad + Suggestions",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 7: It's a Good Deal, Isn't It?, pages 81-83, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Prepare an advertisement for a garage sale in a group",
+        "Ask for and give suggestions with should and shouldn't",
+        "Give possible suggestions with can and could",
+        "Use Why don't...? and Let's, and accept or refuse suggestions politely"
+      ],
+      "hook": {
+        "q": "What should we do tonight?",
+        "a": "I don't know, but we shouldn't stay home."
+      },
+      "vocab": [
+        [
+          "suggestion",
+          "an idea about what to do"
+        ],
+        [
+          "to accept",
+          "to say yes to an idea"
+        ],
+        [
+          "to refuse",
+          "to say no politely"
+        ],
+        [
+          "stuff",
+          "things (informal)"
+        ],
+        [
+          "to get rid of",
+          "to remove things you don't want"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: garage sale ad",
+          "steps": [
+            "Work in groups of four.",
+            "Prepare an advertisement for a garage sale.",
+            "Include the date, the place, and the best items."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Language of suggestions",
+          "head": [
+            "Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "should / shouldn't",
+              "What should we do tonight? We shouldn't stay home."
+            ],
+            [
+              "can / could",
+              "You could make spaghetti. We can have a picnic."
+            ],
+            [
+              "Why don't...?",
+              "Why don't we order a pizza?"
+            ],
+            [
+              "Let's",
+              "Let's eat out instead."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Accepting and refusing",
+          "b": [
+            "To accept: OK; That's a good idea; Sure; All right; That sounds good.",
+            "To politely refuse: Sorry, I can't; Let's... instead.",
+            "A: Let's go to the park this afternoon. B: That's a good idea. We can have a picnic.",
+            "A: Can you go out tonight? B: Sorry, I can't. I have to study."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "From the conversation (exercise A)",
+          "b": [
+            "Fahd: Let's go get some pizza and hang out by the beach. Imad: Sorry, I can't. I have to clean my room and start packing for college.",
+            "Fahd: Why don't you let me help you? Then we can go out later.",
+            "Imad: What should I do with all my stuff? I can't take it with me - my room at the college is really small.",
+            "Fahd: Then why don't you have a garage sale? You could get rid of some old things and make a bit of money.",
+            "Imad: True. I could use the money to buy books. Fahd: Why don't you have it on Saturday?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ we order a pizza?",
+          "o": [
+            "Why don't",
+            "Why not we",
+            "Let's don't",
+            "Shouldn't we are"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A suggestion form."
+        },
+        {
+          "t": "fill",
+          "q": "You ____ make spaghetti for dinner.",
+          "a": "could",
+          "acc": [
+            "can",
+            "Could"
+          ],
+          "lvl": "سهل",
+          "hint": "A possible suggestion."
+        },
+        {
+          "t": "mc",
+          "q": "To refuse a suggestion politely, say:",
+          "o": [
+            "Sorry, I can't",
+            "Never!",
+            "No way, boring!",
+            "Be quiet"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Polite refusal."
+        },
+        {
+          "t": "mc",
+          "q": "Imad can't take his stuff to college because:",
+          "o": [
+            "his room is really small",
+            "he has no car",
+            "his parents said no",
+            "it's too old"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the conversation."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Fahd suggests a garage sale so Imad can:",
+          "o": [
+            "get rid of old things and make money",
+            "buy pizza",
+            "find a job",
+            "clean the beach"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Two benefits."
+        },
+        {
+          "t": "tf",
+          "q": "'That sounds good' accepts a suggestion.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Like OK and Sure."
+        },
+        {
+          "t": "fill",
+          "q": "No, you ____ sell those! You should keep them.",
+          "a": "shouldn't",
+          "acc": [
+            "shouldnt"
+          ],
+          "lvl": "متوسط",
+          "hint": "About the skateboard."
+        },
+        {
+          "t": "mc",
+          "q": "Imad could use the money to buy:",
+          "o": [
+            "books",
+            "a car",
+            "pizza",
+            "a skateboard"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For college."
+        },
+        {
+          "t": "tf",
+          "q": "Can and can't are also used for ability.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Can you go out tonight?"
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "____ start by putting aside the things I don't want.",
+          "a": "Let's",
+          "acc": [
+            "lets"
+          ],
+          "lvl": "متوسط",
+          "hint": "A suggestion with let's."
+        },
+        {
+          "t": "mc",
+          "q": "In the school trip plan, group D says:",
+          "o": [
+            "I think we should visit the zoo.",
+            "The museum is best.",
+            "Let's stay home.",
+            "No trip."
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Giving a suggestion."
+        },
+        {
+          "t": "tf",
+          "q": "The garage sale ad project is done in groups of four.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Project instructions."
+        }
+      ],
+      "summary": "Project: in groups of four, prepare an advertisement for a garage sale. Form, Meaning and Function: use should/shouldn't to ask for and give suggestions (What should we do tonight?), can/could for possible suggestions (You could make spaghetti), and Why don't...? and Let's (Why don't we order a pizza? Let's eat out instead). Accept with OK, That's a good idea, Sure, or That sounds good; refuse politely with Sorry, I can't or Let's... instead - like Imad planning his garage sale with Fahd.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 81-83",
+          "Ad paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the garage sale ad project",
+          "Present the suggestion forms",
+          "Exercise A: complete the Fahd and Imad conversation",
+          "Exercise B: plan a school trip in groups",
+          "Groups finish ads and wrap up"
+        ],
+        "misconceptions": [
+          "Saying 'Why don't we to go'",
+          "Refusing rudely instead of politely"
+        ],
+        "diff": "Stronger students write a four-line dialogue giving, accepting, and refusing suggestions"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
