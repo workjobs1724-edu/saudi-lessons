@@ -1,0 +1,1798 @@
+{
+ "7": [
+  {
+   "id": "g7en_12_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Places in Town",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 102-103, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name places in a town and say what people can do at each place",
+    "Match activities to places",
+    "Ask and answer with Can I ...? Yes, you can. / No, you can't."
+   ],
+   "hook": {
+    "q": "You can open an account there. What place is it?",
+    "a": "A bank."
+   },
+   "vocab": [
+    [
+     "town",
+     "a place smaller than a city where people live"
+    ],
+    [
+     "account",
+     "a place for your money at a bank"
+    ],
+    [
+     "visitor",
+     "a person who comes to see a place"
+    ],
+    [
+     "hang out",
+     "to spend free time with friends"
+    ],
+    [
+     "smartphone",
+     "a mobile phone with internet"
+    ],
+    [
+     "museum",
+     "a place to see art and history"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Name the places",
+     "b": [
+      "Name the places in a town in the picture.",
+      "What can people do at each place?",
+      "Examples: mall, bookstore, hotel, bank, bus station, airport."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Match activities and places",
+     "head": [
+      "Activity",
+      "Place"
+     ],
+     "rows": [
+      [
+       "You can go shopping and meet friends.",
+       "the mall"
+      ],
+      [
+       "You can buy books.",
+       "the bookstore"
+      ],
+      [
+       "Visitors can sleep there.",
+       "the hotel"
+      ],
+      [
+       "You can open an account.",
+       "the bank"
+      ],
+      [
+       "You can take a bus.",
+       "the bus station"
+      ],
+      [
+       "You can fly to places.",
+       "the airport"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "Can I buy a new smartphone at the mall? Yes, you can.",
+      "Can I hang out at the museum with my friends? No, you can't.",
+      "Can you play tennis? Yes, I can. / No, I can't.",
+      "Do you like to draw? Yes, I do. And I like to design gadgets. / No, I don't. But I like to make things."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Visitors can sleep there.",
+     "o": [
+      "the hotel",
+      "the bank",
+      "the bookstore",
+      "the mall"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sleep = stay the night."
+    },
+    {
+     "t": "mc",
+     "q": "You can open an account at ____.",
+     "o": [
+      "the bank",
+      "the mall",
+      "the airport",
+      "the museum"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Money place."
+    },
+    {
+     "t": "mc",
+     "q": "Can I buy a new smartphone at the mall?",
+     "o": [
+      "Yes, you can.",
+      "No, you can't.",
+      "Yes, I do.",
+      "No, it isn't."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Can I? Yes, you can."
+    },
+    {
+     "t": "fill",
+     "q": "You can ____ to places from the airport.",
+     "a": "fly",
+     "acc": [
+      "go"
+     ],
+     "lvl": "سهل",
+     "hint": "Planes!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "You can buy books at ____.",
+     "o": [
+      "the bookstore",
+      "the hotel",
+      "the bank",
+      "the bus station"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Books!"
+    },
+    {
+     "t": "tf",
+     "q": "You can hang out with your friends at the mall.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Shopping and friends."
+    },
+    {
+     "t": "fill",
+     "q": "You can take a bus at the bus ____.",
+     "a": "station",
+     "acc": [
+      "Station"
+     ],
+     "lvl": "سهل",
+     "hint": "bus ____"
+    },
+    {
+     "t": "mc",
+     "q": "Do you like to draw?",
+     "o": [
+      "Yes, I do.",
+      "Yes, I can.",
+      "Yes, I am.",
+      "Yes, I like."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Do you? Yes, I do."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "can",
+      "You",
+      "go shopping",
+      "at the mall"
+     ],
+     "a": [
+      "You",
+      "can",
+      "go shopping",
+      "at the mall"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "What can people do at the mall?",
+     "o": [
+      "go shopping and meet friends",
+      "open an account",
+      "fly to places",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Shopping!"
+    },
+    {
+     "t": "fill",
+     "q": "Can I hang out at the museum? No, you ____.",
+     "a": "can't",
+     "acc": [
+      "cannot",
+      "can not"
+     ],
+     "lvl": "متوسط",
+     "hint": "Negative of can."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a question about ability?",
+     "o": [
+      "Can you play tennis?",
+      "You can play tennis.",
+      "Tennis is fun.",
+      "Play tennis!"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Can you ...?"
+    }
+   ],
+   "summary": [
+    "Places in town: mall, bookstore, hotel, bank, bus station, airport",
+    "Activities match places: buy books - bookstore; open an account - bank; visitors sleep - hotel",
+    "Can I ...? Yes, you can. / No, you can't.",
+    "Do you like to ...? Yes, I do. / No, I don't."
+   ],
+   "teacher": {
+    "materials": "Student book, town picture",
+    "flow": "Warm-up (5 min), name the places (10 min), match activities to places (10 min), pair work ask and answer (15 min), exit ticket (5 min)",
+    "misconceptions": "Answering Can I? with Yes, I can; mixing Do you like? with Can you?",
+    "diff": "Support: place cards. Challenge: describe your town in five sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_12_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Grammar: can for Ability and Possibility + like + Infinitive",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 104, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use can and can't for ability and possibility",
+    "Make questions and short answers with can",
+    "Use like + infinitive (to + verb)"
+   ],
+   "hook": {
+    "q": "Which sentence shows ability: I can speak English, or You can play golf at the resort?",
+    "a": "I can speak English. Playing golf at the resort is a possibility."
+   },
+   "vocab": [
+    [
+     "ability",
+     "something you are able to do"
+    ],
+    [
+     "possibility",
+     "something that is possible"
+    ],
+    [
+     "modal",
+     "a helper verb like can"
+    ],
+    [
+     "infinitive",
+     "to + verb"
+    ],
+    [
+     "rollerblade",
+     "to skate on boots with wheels"
+    ],
+    [
+     "assignment",
+     "school work to do at home"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Modal: can",
+     "b": [
+      "Ability: I can speak English, but I can't speak Chinese.",
+      "Possibility: You can play golf at the resort.",
+      "I can't play football today. I'm studying for a test.",
+      "Affirmative: I/You/He/She/It/We/They can speak English.",
+      "Negative: I/You/He/She/It/We/They can't rollerblade. (can't = cannot)",
+      "Questions: Can she read? Short answers: Yes, she can. / No, she can't."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Verb: like + infinitive",
+     "head": [
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "I / You / We / They like to read. He / She likes to read."
+      ],
+      [
+       "Negative",
+       "I / You / We / They don't like to read. He / She doesn't like to read."
+      ],
+      [
+       "Questions",
+       "Do you like to swim? Yes, I do. / No, I don't."
+      ],
+      [
+       "Questions (he/she)",
+       "Does he/she like to swim? Yes, he/she does. / No, he/she doesn't."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "can or can't + the verb",
+     "steps": [
+      "Ahmed can't come tonight. He's finishing an assignment.",
+      "Can Luke drive them to the mall in his car?",
+      "We can't meet tomorrow afternoon. I'm going to the dentist.",
+      "Mr. Sawyer can't see you now. I'm afraid he's very busy.",
+      "You can't speak in the library, but you can read.",
+      "Imad can't stay very long. His friends are waiting for him."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Ahmed ____ come tonight. He's finishing an assignment.",
+     "o": [
+      "can't",
+      "can",
+      "don't",
+      "doesn't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Busy!"
+    },
+    {
+     "t": "mc",
+     "q": "____ Luke drive them to the mall in his car?",
+     "o": [
+      "Can",
+      "Does",
+      "Is",
+      "Do"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Modal question."
+    },
+    {
+     "t": "mc",
+     "q": "You ____ speak in the library, but you ____ read.",
+     "o": [
+      "can't / can",
+      "can / can't",
+      "don't / do",
+      "doesn't / does"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Quiet in the library!"
+    },
+    {
+     "t": "fill",
+     "q": "I can speak English, but I ____ speak Chinese.",
+     "a": "can't",
+     "acc": [
+      "cannot",
+      "can not"
+     ],
+     "lvl": "سهل",
+     "hint": "But = negative."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "He ____ to read. (like + infinitive, he)",
+     "o": [
+      "likes to read",
+      "like to read",
+      "likes read",
+      "liking to read"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He likes ..."
+    },
+    {
+     "t": "mc",
+     "q": "Do you like to swim?",
+     "o": [
+      "Yes, I do.",
+      "Yes, I can.",
+      "Yes, I am.",
+      "Yes, I like."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Do you? Yes, I do."
+    },
+    {
+     "t": "tf",
+     "q": "An infinitive is to + verb.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "to read, to swim."
+    },
+    {
+     "t": "fill",
+     "q": "Imad can't stay very long. His friends are ____ for him.",
+     "a": "waiting",
+     "acc": [
+      "wait"
+     ],
+     "lvl": "متوسط",
+     "hint": "wait + ing."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "can't",
+      "We",
+      "tomorrow",
+      "meet"
+     ],
+     "a": [
+      "We",
+      "can't",
+      "meet",
+      "tomorrow"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Can she read?",
+     "o": [
+      "Yes, she can.",
+      "Yes, she does.",
+      "Yes, she is.",
+      "Yes, she do."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Can? can."
+    },
+    {
+     "t": "fill",
+     "q": "Mr. Sawyer can't ____ you now. He's very busy.",
+     "a": "see",
+     "acc": [
+      "seeing",
+      "sees"
+     ],
+     "lvl": "متوسط",
+     "hint": "After can't: base verb."
+    },
+    {
+     "t": "mc",
+     "q": "Which shows possibility?",
+     "o": [
+      "You can play golf at the resort.",
+      "I can speak English.",
+      "She can read.",
+      "He can drive."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A place makes it possible."
+    }
+   ],
+   "summary": [
+    "can = ability or possibility; can't = cannot",
+    "Can she read? Yes, she can. / No, she can't.",
+    "After can/can't: base verb, no -s, no to",
+    "like + infinitive: He likes to read. Do you like to swim?"
+   ],
+   "teacher": {
+    "materials": "Student book, grammar tables",
+    "flow": "Warm-up (5 min), can table (12 min), like + infinitive (10 min), exercise A (10 min), exit ticket (8 min)",
+    "misconceptions": "Saying He cans ...; adding to after can; saying Yes, I do to Can you?",
+    "diff": "Support: verb cards. Challenge: write six sentences about what you can and can't do"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_12_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Listening and Pronunciation: The New Town Mall + can/can't",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 105, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Ask and answer about abilities with can",
+    "Listen to an ad for a mall and write yes or no",
+    "Hear the difference between can and can't"
+   ],
+   "hook": {
+    "q": "Listen: Can you ride a bike? Which word is stronger - can or can't?",
+    "a": "can't. The /t/ at the end is clear; can is short and weak."
+   },
+   "vocab": [
+    [
+     "survey",
+     "questions you ask many people"
+    ],
+    [
+     "ad",
+     "advertisement: it tells people about a place or product"
+    ],
+    [
+     "located",
+     "where something is"
+    ],
+    [
+     "mountain climbing",
+     "the sport of climbing mountains"
+    ],
+    [
+     "rollerblade",
+     "to skate on boots with wheels"
+    ],
+    [
+     "laptop",
+     "a small computer you can carry"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "Can Fred play basketball? Yes, he can.",
+      "Can Fred drive a bus? No, he can't.",
+      "make a sandwich / ride a bike / ride a motorcycle / drive a bus / use a laptop / ice-skate",
+      "Which activities can you do? Which can't you do?",
+      "Which activities do you like to do? Write them in order of preference."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: the New Town Mall ad",
+     "steps": [
+      "Listen to the ad for the New Town Mall, and write yes or no.",
+      "1. The mall is located near the hospital.",
+      "2. You can shop and meet your friends.",
+      "3. You can go mountain climbing.",
+      "4. You can't rollerblade.",
+      "5. The Falcons is the name of a computer store."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: can and can't",
+     "b": [
+      "Listen to the pronunciation of can and can't. Then practice.",
+      "Can you ride a bike?",
+      "I can ride a bike, but I can't rollerblade.",
+      "can is short and weak; can't is strong with a clear final sound."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Ask classmates what they ____ and ____ do.",
+     "o": [
+      "can / can't",
+      "do / don't",
+      "are / aren't",
+      "like / likes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Ability survey."
+    },
+    {
+     "t": "mc",
+     "q": "In the ad, the mall is located near the ____.",
+     "o": [
+      "hospital",
+      "airport",
+      "school",
+      "beach"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Listen for the place."
+    },
+    {
+     "t": "mc",
+     "q": "can in a sentence is usually pronounced ____.",
+     "o": [
+      "short and weak",
+      "long and strong",
+      "with a clear t",
+      "very slowly"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Weak form."
+    },
+    {
+     "t": "fill",
+     "q": "The Falcons is the name of a ____ store.",
+     "a": "computer",
+     "acc": [
+      "Computer"
+     ],
+     "lvl": "متوسط",
+     "hint": "Listen for the store."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Tick the chart: drive, play basketball, cook, ride a motorcycle, use a laptop, swim, rollerblade. This is a survey about ____.",
+     "o": [
+      "abilities",
+      "food",
+      "places",
+      "times"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Can you?"
+    },
+    {
+     "t": "tf",
+     "q": "In the ad, you can go mountain climbing at the mall.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Listen carefully - yes or no?"
+    },
+    {
+     "t": "fill",
+     "q": "Can you ____? Yes, I can. / No, I can't. (drive)",
+     "a": "drive",
+     "acc": [
+      "Drive"
+     ],
+     "lvl": "سهل",
+     "hint": "After can: base verb."
+    },
+    {
+     "t": "mc",
+     "q": "Which activity is in exercise B?",
+     "o": [
+      "ride a motorcycle",
+      "play tennis",
+      "do karate",
+      "fly a plane"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Fred's list."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The strong form with a clear final sound is ____.",
+     "o": [
+      "can't",
+      "can",
+      "can not be",
+      "canned"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Negative = strong."
+    },
+    {
+     "t": "fill",
+     "q": "A: Can you drive? B: Yes, I ____.",
+     "a": "can",
+     "acc": [
+      "do",
+      "am"
+     ],
+     "lvl": "سهل",
+     "hint": "Can? can."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening you write ____ for each sentence.",
+     "o": [
+      "yes or no",
+      "a or b",
+      "true names",
+      "times"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "1 to 5."
+    }
+   ],
+   "summary": [
+    "Survey abilities: Can you drive? Yes, I can. / No, I can't.",
+    "Listening: New Town Mall ad, write yes or no",
+    "Pronunciation: can is weak, can't is strong with a clear ending",
+    "Activities: make a sandwich, ride a bike/motorcycle, drive a bus, use a laptop, ice-skate"
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio, survey chart",
+    "flow": "Warm-up (5 min), ask and answer (10 min), class survey (10 min), listening ad (12 min), pronunciation (8 min)",
+    "misconceptions": "Hearing can when it is can't (and the reverse); answering Yes, I do to Can you?",
+    "diff": "Support: yes/no cards. Challenge: report the survey: Three students can swim, but ..."
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_12_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Conversation: Can You Play Tennis?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 106, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about inviting someone to play a sport",
+    "Use Real Talk: When's good for you? and Are you crazy?",
+    "Invite a partner to play a game or sport"
+   ],
+   "hook": {
+    "q": "Ali wants to play at eight o'clock on Saturday morning. What does he really think?",
+    "a": "He thinks the time is strange: Are you crazy? means You are saying something I think is strange."
+   },
+   "vocab": [
+    [
+     "match",
+     "a game between two players or teams"
+    ],
+    [
+     "prefer",
+     "to like one thing more than another"
+    ],
+    [
+     "free time",
+     "time when you are not working or studying"
+    ],
+    [
+     "busy",
+     "not free; doing something"
+    ],
+    [
+     "crazy",
+     "very strange or silly"
+    ],
+    [
+     "outing",
+     "a short trip for fun"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Imad can play tennis. Ali asks: Do you want to play a match?",
+      "Ali prefers the weekend. He has more free time. He says: How about Thursday afternoon?",
+      "Imad can't. He's busy. He says: How about Saturday morning?",
+      "Ali: Good idea. What time? Imad: Eight o'clock.",
+      "Ali: Eight o'clock, on a Saturday morning! Are you crazy?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "When's good for you? = What time is good for you?",
+      "Are you crazy? = You're saying something I think is strange.",
+      "About the Conversation: Can Imad play tennis? Can he play on Thursday afternoon? When can he play? What time? What does Ali think about the time?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your Turn: invite a partner",
+     "steps": [
+      "Invite your partner to play a game or sport, go on an outing, etc.",
+      "A: Let's ...",
+      "B: Good idea. When?",
+      "A: ...",
+      "B: I can't. I ...",
+      "A: How about ...?",
+      "B: That's ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Imad can play ____.",
+     "o": [
+      "tennis",
+      "football",
+      "basketball",
+      "golf"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Ali invites him."
+    },
+    {
+     "t": "mc",
+     "q": "Ali prefers the ____ because he has more free time.",
+     "o": [
+      "weekend",
+      "weekdays",
+      "mornings",
+      "evenings"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Saturday and Sunday."
+    },
+    {
+     "t": "mc",
+     "q": "Imad can't play on Thursday afternoon because he is ____.",
+     "o": [
+      "busy",
+      "tired",
+      "sick",
+      "late"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not free."
+    },
+    {
+     "t": "fill",
+     "q": "When's good for you? = What ____ is good for you?",
+     "a": "time",
+     "acc": [
+      "day"
+     ],
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Are you crazy? means ____.",
+     "o": [
+      "You're saying something I think is strange",
+      "You are ill",
+      "You are very clever",
+      "You are right"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "When can Imad play?",
+     "o": [
+      "Saturday morning",
+      "Thursday afternoon",
+      "Friday evening",
+      "Sunday night"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His idea."
+    },
+    {
+     "t": "tf",
+     "q": "Ali thinks eight o'clock on Saturday morning is a normal time.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Are you crazy?"
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "idea",
+      "Good",
+      "What time"
+     ],
+     "a": [
+      "Good",
+      "idea",
+      "What",
+      "time"
+     ],
+     "lvl": "سهل",
+     "hint": "Ali agrees."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In Your Turn, partner B says ____ when the first time does not work.",
+     "o": [
+      "I can't. I ...",
+      "Yes, always.",
+      "Never!",
+      "No way!"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Suggest another time."
+    },
+    {
+     "t": "fill",
+     "q": "I prefer the weekend. I have more ____ time.",
+     "a": "free",
+     "acc": [
+      "Free"
+     ],
+     "lvl": "سهل",
+     "hint": "free ____"
+    },
+    {
+     "t": "mc",
+     "q": "About You asks: How often do you ____ them? (sports and games)",
+     "o": [
+      "play",
+      "played",
+      "playing",
+      "plays"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How often + base verb."
+    }
+   ],
+   "summary": [
+    "Imad can play tennis; Ali invites him to a match",
+    "Thursday afternoon: Imad is busy. Saturday morning, eight o'clock!",
+    "Real Talk: When's good for you? = What time is good for you?; Are you crazy? = that is strange",
+    "Invite a partner: Let's ... / Good idea. When? / How about ...?"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), Your Turn invitations (14 min)",
+    "misconceptions": "Thinking Are you crazy? is rude or about health; using How about with a verb only",
+    "diff": "Support: invitation frame. Challenge: make three invitations and answers without the frame"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_12_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Reading: Places to Visit in Saudi Arabia",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 107, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about Saudi Arabia's vision for tourism",
+    "Learn about Al-Baha, Al-Uquair, and Al-Ula",
+    "Find examples of the present progressive in a text"
+   ],
+   "hook": {
+    "q": "Where is the world's largest open-air museum being made?",
+    "a": "At Al-Ula. Visitors can see important historical sites and traditional art there."
+   },
+   "vocab": [
+    [
+     "asset",
+     "something valuable a country has"
+    ],
+    [
+     "vision",
+     "a plan for the future"
+    ],
+    [
+     "citizen",
+     "a person who belongs to a country"
+    ],
+    [
+     "resident",
+     "a person who lives in a place"
+    ],
+    [
+     "environmental tourism",
+     "tourism that enjoys nature without harming it"
+    ],
+    [
+     "open-air museum",
+     "a museum outside, not in a building"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Saudi Arabia's future",
+     "b": [
+      "Our country has many assets. To build a good future, we have a vision for Saudi Arabia. Part of the vision is to share our strong culture and beautiful environment with citizens, residents, and visitors.",
+      "We are building many hotels, roads, and museums to bring visitors to see our country and history. We can help look after our natural environment so all people can enjoy it.",
+      "We are building and planning places for people to visit where they can learn about our history, culture and nature. They can enjoy relaxing holidays, too."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Places and activities",
+     "head": [
+      "Place",
+      "Tourism",
+      "Activities"
+     ],
+     "rows": [
+      [
+       "Al-Baha",
+       "Environmental tourism: we protect our forests, parks, and reserves so everyone can enjoy nature without harming it.",
+       "walk in the mountains"
+      ],
+      [
+       "Al-Uquair",
+       "Family beach holidays: a beach resort with many outdoor activities suitable for all ages, such as a water park and the Ocean World Center.",
+       "beach and water park activities"
+      ],
+      [
+       "Al-Ula",
+       "Cultural tourism: the world's largest open-air museum.",
+       "see important historical sites and traditional art"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "After Reading",
+     "steps": [
+      "Compare your ideas in Before Reading with the text.",
+      "Make notes: activities you can do in Al-Baha, Al-Uquair, and Al-Ula.",
+      "Which place do you like best? Why? Share your ideas with a partner and support your opinion.",
+      "Underline all the examples of present progressive in the text. Why do they use present progressive here? (actions happening now, around now: we are building, we are developing, we are making)"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Part of the vision is to share our strong culture and beautiful environment with ____.",
+     "o": [
+      "citizens, residents, and visitors",
+      "only citizens",
+      "only tourists",
+      "only students"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Everyone!"
+    },
+    {
+     "t": "mc",
+     "q": "In Al-Baha we protect our forests, parks, and ____.",
+     "o": [
+      "reserves",
+      "hotels",
+      "roads",
+      "malls"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Nature places."
+    },
+    {
+     "t": "mc",
+     "q": "Al-Uquair is being developed as a ____ resort.",
+     "o": [
+      "beach",
+      "mountain",
+      "desert",
+      "city"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Family beach holidays."
+    },
+    {
+     "t": "fill",
+     "q": "At Al-Ula, we are making the world's largest ____ museum.",
+     "a": "open-air",
+     "acc": [
+      "open air"
+     ],
+     "lvl": "متوسط",
+     "hint": "Outside!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "An example of present progressive in the text:",
+     "o": [
+      "we are building",
+      "we build",
+      "we built",
+      "we will build"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "be + -ing."
+    },
+    {
+     "t": "mc",
+     "q": "Al-Uquair will have a water park and the ____ Center.",
+     "o": [
+      "Ocean World",
+      "Sea Life",
+      "Water Park",
+      "Beach"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Name in the text."
+    },
+    {
+     "t": "tf",
+     "q": "Environmental tourism means enjoying nature without harming it.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Al-Baha."
+    },
+    {
+     "t": "fill",
+     "q": "We are building many hotels, roads, and museums to bring ____ to see our country.",
+     "a": "visitors",
+     "acc": [
+      "visitor"
+     ],
+     "lvl": "متوسط",
+     "hint": "People who visit."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "can enjoy",
+      "all people",
+      "nature",
+      "it so",
+      "We can help look after"
+     ],
+     "a": [
+      "We",
+      "can",
+      "help",
+      "look",
+      "after",
+      "our",
+      "natural",
+      "environment",
+      "so",
+      "all",
+      "people",
+      "can",
+      "enjoy",
+      "it"
+     ],
+     "lvl": "متوسط",
+     "hint": "Find the main idea."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Visitors at Al-Ula can see important historical sites and ____.",
+     "o": [
+      "traditional art",
+      "water parks",
+      "shopping malls",
+      "cable cars"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Cultural tourism."
+    },
+    {
+     "t": "mc",
+     "q": "Which activity belongs to Al-Baha?",
+     "o": [
+      "walk in the mountains",
+      "swim at the beach",
+      "see an open-air museum",
+      "ride a cablecar"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Forests and mountains."
+    },
+    {
+     "t": "fill",
+     "q": "The text uses present progressive for actions happening around ____.",
+     "a": "now",
+     "acc": [
+      "the present",
+      "this time"
+     ],
+     "lvl": "متوسط",
+     "hint": "are building = now."
+    }
+   ],
+   "summary": [
+    "The vision: share Saudi culture and environment with citizens, residents, and visitors",
+    "Al-Baha: environmental tourism, protected forests and parks; Al-Uquair: family beach resort, water park, Ocean World Center; Al-Ula: world's largest open-air museum",
+    "Present progressive in the text: we are building / developing / making = happening now",
+    "Opinion: which place do you like best? Support your opinion."
+   ],
+   "teacher": {
+    "materials": "Student book, map of Saudi Arabia",
+    "flow": "Before Reading (5 min), read the vision (8 min), read the three places (12 min), After Reading chart and opinions (12 min), present progressive hunt (8 min)",
+    "misconceptions": "Thinking the places are finished already (the progressive shows work happening now); mixing the three places",
+    "diff": "Support: place-activity matching cards. Challenge: write a paragraph about one place for tourists"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_12_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Writing: An Email from a Resort",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 108, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read an email about a winter vacation in Abha",
+    "Plan notes about a resort: location, type, activities, likes",
+    "Write an email to a friend from a resort, saying what you can do and what you are planning to do"
+   ],
+   "hook": {
+    "q": "Badria is having a winter vacation. Where is she?",
+    "a": "In Abha, with her family. She is having a fantastic time."
+   },
+   "vocab": [
+    [
+     "resort",
+     "a place where people go on holiday"
+    ],
+    [
+     "rock-climbing",
+     "the sport of climbing rocks"
+    ],
+    [
+     "dam",
+     "a wall that holds back water to make a lake"
+    ],
+    [
+     "cablecar",
+     "a car that goes up a mountain on a cable"
+    ],
+    [
+     "souvenir",
+     "something you buy to remember a place"
+    ],
+    [
+     "hiking",
+     "walking in nature for pleasure"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Badria's email from Abha",
+     "b": [
+      "My family and I are having a fantastic winter vacation in Abha! There are so many activities to do.",
+      "You can go rock-climbing in the mountains, take a boat on the Abha Dam lake and even ride a cablecar!",
+      "Today we are visiting the Shadda Palace Museum and the Abha Great Mosque.",
+      "Tomorrow we are going to the Asir National Park and we are going hiking in the forest there.",
+      "You can enjoy nature here and you can also buy great souvenirs. See you soon, Badria"
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Plan your resort notes",
+     "head": [
+      "Note",
+      "Your answer"
+     ],
+     "rows": [
+      [
+       "Location",
+       "where the resort is"
+      ],
+      [
+       "Type of resort (cultural, environmental, holiday)",
+       "what kind"
+      ],
+      [
+       "Activities",
+       "what you can do"
+      ],
+      [
+       "What you like about the place",
+       "your opinion"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your email",
+     "steps": [
+      "Imagine that you are at a resort in Saudi Arabia.",
+      "Write an email to a friend.",
+      "Say what you can do there and say what you are planning to do during your stay.",
+      "Use your notes from the chart. Use can for activities and the present progressive or going to for plans."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Badria is spending her vacation in ____.",
+     "o": [
+      "Abha",
+      "Jeddah",
+      "Al-Ula",
+      "Riyadh"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Winter vacation!"
+    },
+    {
+     "t": "mc",
+     "q": "In Abha you can take a boat on the ____ lake.",
+     "o": [
+      "Abha Dam",
+      "Red Sea",
+      "Asir",
+      "Shadda"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The dam lake."
+    },
+    {
+     "t": "mc",
+     "q": "Today Badria is visiting the Shadda Palace Museum and the Abha Great ____.",
+     "o": [
+      "Mosque",
+      "Park",
+      "Mall",
+      "Hotel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A place of worship."
+    },
+    {
+     "t": "fill",
+     "q": "Tomorrow we are going hiking in the ____ there.",
+     "a": "forest",
+     "acc": [
+      "Forest"
+     ],
+     "lvl": "متوسط",
+     "hint": "Asir National Park."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Tomorrow Badria is going to the ____ National Park.",
+     "o": [
+      "Asir",
+      "Shadda",
+      "Al-Baha",
+      "Abha Dam"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hiking in the forest."
+    },
+    {
+     "t": "tf",
+     "q": "You can ride a cablecar in Abha.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Up the mountain!"
+    },
+    {
+     "t": "fill",
+     "q": "You can buy great ____ in Abha.",
+     "a": "souvenirs",
+     "acc": [
+      "souvenir"
+     ],
+     "lvl": "سهل",
+     "hint": "Things to remember the place."
+    },
+    {
+     "t": "mc",
+     "q": "In the email, can shows ____.",
+     "o": [
+      "possibility: things visitors can do",
+      "ability to read",
+      "a question",
+      "the past"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You can go rock-climbing."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Badria's plans use are visiting and are going because they are ____.",
+     "o": [
+      "plans for now and the future",
+      "habits every day",
+      "things she can't do",
+      "questions"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Today / tomorrow."
+    },
+    {
+     "t": "fill",
+     "q": "Type of resort: cultural, environmental, or ____.",
+     "a": "holiday",
+     "acc": [
+      "Holiday"
+     ],
+     "lvl": "متوسط",
+     "hint": "Three types in the chart."
+    },
+    {
+     "t": "mc",
+     "q": "The email ends with ____.",
+     "o": [
+      "See you soon",
+      "Goodbye forever",
+      "No way",
+      "Are you crazy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Friendly ending."
+    }
+   ],
+   "summary": [
+    "Model email: Badria in Abha - rock-climbing, boat on Abha Dam lake, cablecar, Shadda Palace Museum, Abha Great Mosque, Asir National Park hiking, souvenirs",
+    "can = what visitors can do; are visiting / are going = plans",
+    "Plan: location, type of resort, activities, what you like",
+    "Write an email from a resort to a friend"
+   ],
+   "teacher": {
+    "materials": "Student book, email model, notes chart",
+    "flow": "Warm-up (5 min), read Badria's email (12 min), plan notes chart (10 min), write the email (15 min), share (3 min)",
+    "misconceptions": "Writing about the resort in the past only; forgetting to say what you are planning to do",
+    "diff": "Support: email frame. Challenge: include three activities and two plans"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_12_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Can You Do There?",
+   "title": "Project: Design a Resort Brochure + Gerunds and Infinitives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 108-109, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use gerunds (-ing) after verbs like enjoy, can't stand, spend time",
+    "Use infinitives (to + verb) after verbs like want, would like",
+    "Know that like, love, hate, prefer go with both forms",
+    "Design and present a brochure for a vacation resort"
+   ],
+   "hook": {
+    "q": "They spend their free time playing basketball. Why playing, not to play?",
+    "a": "After spend time we use a gerund: the -ing form of the verb."
+   },
+   "vocab": [
+    [
+     "gerund",
+     "the -ing form of a verb used like a noun"
+    ],
+    [
+     "infinitive",
+     "to + the base form of a verb"
+    ],
+    [
+     "snorkel",
+     "to swim looking under water with a tube"
+    ],
+    [
+     "scuba diving",
+     "swimming under water with air tanks"
+    ],
+    [
+     "seasick",
+     "sick because of a boat's movement"
+    ],
+    [
+     "brochure",
+     "a small book with pictures and information"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Gerunds after verbs",
+     "head": [
+      "Verb or phrase",
+      "Example"
+     ],
+     "rows": [
+      [
+       "enjoy",
+       "He enjoys skateboarding in the park."
+      ],
+      [
+       "can't stand",
+       "My mom can't stand sailing because she gets seasick."
+      ],
+      [
+       "spend time",
+       "My dad and Ahmed spend the day fishing."
+      ],
+      [
+       "feel like",
+       "I usually feel like reading a good book."
+      ],
+      [
+       "love / like / hate / dislike / prefer",
+       "We all love eating fresh fish and seafood."
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Infinitives after verbs",
+     "head": [
+      "Verb or phrase",
+      "Example"
+     ],
+     "rows": [
+      [
+       "want",
+       "My parents want to relax on the balcony."
+      ],
+      [
+       "would like",
+       "This year he would like to try scuba diving."
+      ],
+      [
+       "like / love / hate / prefer",
+       "I like to watch TV, but I prefer to play games online."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: design a resort brochure",
+     "steps": [
+      "Design a brochure for a vacation resort.",
+      "Present it to the class.",
+      "Use your notes from the chart in exercise B or create an imaginary resort.",
+      "Use can for activities and gerunds and infinitives for likes and dislikes."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Gerunds are the ____ form of a verb.",
+     "o": [
+      "-ing",
+      "-ed",
+      "to +",
+      "base"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "playing, reading."
+    },
+    {
+     "t": "mc",
+     "q": "He enjoys ____ in the park.",
+     "o": [
+      "skateboarding",
+      "to skateboard",
+      "skateboard",
+      "skateboards"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "enjoy + gerund."
+    },
+    {
+     "t": "mc",
+     "q": "My parents want ____ on the balcony.",
+     "o": [
+      "to relax",
+      "relaxing",
+      "relax",
+      "relaxed"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "want + infinitive."
+    },
+    {
+     "t": "fill",
+     "q": "Hameed prefers ____. (snorkel, gerund)",
+     "a": "snorkeling",
+     "acc": [
+      "to snorkel"
+     ],
+     "lvl": "متوسط",
+     "hint": "prefer + gerund or infinitive."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which verbs can go with either a gerund or an infinitive?",
+     "o": [
+      "like, love, hate, prefer",
+      "enjoy, can't stand",
+      "want, would like",
+      "spend time, feel like"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The feeling verbs."
+    },
+    {
+     "t": "mc",
+     "q": "My mom can't stand sailing because she gets ____.",
+     "o": [
+      "seasick",
+      "tired",
+      "hungry",
+      "bored"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On the boat!"
+    },
+    {
+     "t": "tf",
+     "q": "After spend time we use an infinitive.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "spend the day fishing."
+    },
+    {
+     "t": "fill",
+     "q": "I usually feel like ____ a good book. (read)",
+     "a": "reading",
+     "acc": [
+      "to read"
+     ],
+     "lvl": "متوسط",
+     "hint": "feel like + gerund."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "like",
+      "I",
+      "to watch TV",
+      "but",
+      "I prefer to play games online"
+     ],
+     "a": [
+      "I",
+      "like",
+      "to watch TV",
+      "but",
+      "I prefer",
+      "to play games online"
+     ],
+     "lvl": "متوسط",
+     "hint": "Two likes, two forms."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Gerunds and infinitives act like ____ and answer the question what.",
+     "o": [
+      "nouns",
+      "adjectives",
+      "adverbs",
+      "prepositions"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "What do they love? Eating fish."
+    },
+    {
+     "t": "fill",
+     "q": "We all love ____ fresh fish and seafood. (eat)",
+     "a": "eating",
+     "acc": [
+      "to eat"
+     ],
+     "lvl": "سهل",
+     "hint": "love + gerund."
+    },
+    {
+     "t": "mc",
+     "q": "In the project, you design a ____ for a vacation resort.",
+     "o": [
+      "brochure",
+      "boat",
+      "museum",
+      "dam"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A small book."
+    }
+   ],
+   "summary": [
+    "Gerund = -ing after enjoy, can't stand, spend time, feel like",
+    "Infinitive = to + verb after want, would like",
+    "like, love, hate, prefer take both: I like to watch TV / I like watching TV",
+    "Project: design a resort brochure and present it"
+   ],
+   "teacher": {
+    "materials": "Student book, verb lists, paper for brochures",
+    "flow": "Warm-up (5 min), gerund table (10 min), infinitive table (8 min), exercise A (10 min), project brochure (12 min)",
+    "misconceptions": "Using to after enjoy; using -ing after want; forgetting double letters (hiking, snorkeling)",
+    "diff": "Support: verb list cards. Challenge: write about your family's likes and dislikes with five gerunds and infinitives"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
