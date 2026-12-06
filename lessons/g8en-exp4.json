@@ -1,0 +1,989 @@
+{
+ "8": [
+  {
+   "id": "g8en_16_exp_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion: Units 13-16",
+   "title": "Language Review: Units 13-16",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 13-16, pages 148-149, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Review verb forms: future, requests, past progressive",
+    "Make predictions about your own future",
+    "Give polite answers: Certainly, Of course, Sure",
+    "Make polite requests with can, will, could, would"
+   ],
+   "hook": {
+    "q": "What kind of job do you think you'll have?",
+    "a": "I think I'll be an engineer, because I love math and building things."
+   },
+   "vocab": [
+    [
+     "prediction",
+     "a guess about the future"
+    ],
+    [
+     "champion",
+     "the winning team"
+    ],
+    [
+     "decorations",
+     "things that make a place beautiful"
+    ],
+    [
+     "instructions",
+     "steps that tell you what to do"
+    ],
+    [
+     "favor",
+     "a kind thing you do for someone"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Use the correct verb form",
+     "b": [
+      "It is always cool in the mountains in the summer.",
+      "Do you think it will rain tomorrow?",
+      "I don't believe those weather reports. They're often wrong.",
+      "We will call you when we get to Abu Dhabi.",
+      "It was snowing when we left Montreal.",
+      "They couldn't sail yesterday because there wasn't any wind."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Predictions about the future",
+     "b": [
+      "What kind of job do you think you'll have?",
+      "When do you think you'll get married?",
+      "How many children will you have?",
+      "Where will you live?",
+      "Which team will be champion in your country this year?",
+      "Where will you go on your next vacation?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Polite answers",
+     "b": [
+      "Will you help me? Certainly.",
+      "I don't understand these instructions. I'll help you.",
+      "Could you turn off your cell phone? Of course.",
+      "Please let me see those photos. Sure.",
+      "Can you pass me the bread, please? Here you are.",
+      "Let me carry that box for you. That's very kind of you."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Making requests",
+     "b": [
+      "Mr. White wants Tommy to wash the car. Tommy, can you wash the car?",
+      "Fadwa wants her sister to help her with the dishes. Will you help me with the dishes?",
+      "The children want their dad to drive them to the mall. Could you drive us to the mall?",
+      "Past progressive: I was taking a shower when the water stopped. Fahd was riding his motorcycle when..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "It is always cool in the mountains in the ____.",
+     "o": [
+      "summer",
+      "winter",
+      "rain",
+      "night"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "mc",
+     "q": "Will you help me? The polite answer is ____.",
+     "o": [
+      "Certainly.",
+      "Why should I?",
+      "No way!",
+      "I'm busy."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Polite."
+    },
+    {
+     "t": "mc",
+     "q": "Could you turn off your cell phone? ____.",
+     "o": [
+      "Of course.",
+      "I'm talking.",
+      "Never.",
+      "Why?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Polite."
+    },
+    {
+     "t": "mc",
+     "q": "Can you pass me the bread, please? ____.",
+     "o": [
+      "Here you are.",
+      "Get up and get it.",
+      "No bread.",
+      "I'm hungry."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Giving."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I'm sorry. I didn't see you. ____.",
+     "o": [
+      "That's all right.",
+      "Put on your glasses.",
+      "Look!",
+      "Be careful!"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Accepting an apology."
+    },
+    {
+     "t": "mc",
+     "q": "They couldn't sail yesterday because there wasn't any ____.",
+     "o": [
+      "wind",
+      "rain",
+      "snow",
+      "sun"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sailing needs wind."
+    },
+    {
+     "t": "mc",
+     "q": "I was taking a shower ____ the water stopped.",
+     "o": [
+      "when",
+      "while",
+      "then",
+      "and"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "when + simple past."
+    },
+    {
+     "t": "mc",
+     "q": "Fahd ____ his motorcycle when the accident happened. (ride)",
+     "o": [
+      "was riding",
+      "rode",
+      "rides",
+      "is riding"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past progressive."
+    },
+    {
+     "t": "fill",
+     "q": "Will you ____ me with the decorations? (help)",
+     "a": "help",
+     "acc": [
+      "Help"
+     ],
+     "lvl": "سهل",
+     "hint": "will + base form."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Let me carry that box for you. That's very ____ of you.",
+     "a": "kind",
+     "acc": [
+      "Kind"
+     ],
+     "lvl": "متوسط",
+     "hint": "Polite thanks."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a prediction?",
+     "o": [
+      "I'll be a doctor.",
+      "I am a doctor.",
+      "I was a doctor.",
+      "I have been a doctor."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Will."
+    },
+    {
+     "t": "tf",
+     "q": "Why should I? is a polite answer.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Impolite."
+    }
+   ],
+   "summary": [
+    "Review: is always cool, will rain, don't believe, was snowing",
+    "Predictions about jobs, marriage, where you'll live",
+    "Polite answers: Certainly, Of course, Sure, Here you are",
+    "Requests with can, will, could, would; past progressive + when"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), verb forms (12 min), predictions (8 min), polite answers (10 min), requests (10 min)",
+    "misconceptions": "will + -ing; while with a short action",
+    "diff": "Support: the polite-answer cards. Challenge: write three predictions about yourself"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_exp_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion: Units 13-16",
+   "title": "Reading: Sulaiman Al-Rajhi",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 13-16, page 150, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read how Sulaiman Al-Rajhi became successful",
+    "Know how Al-Rajhi Bank started",
+    "Learn about his charity work and the King Faisal Prize",
+    "Discuss the key to success"
+   ],
+   "hook": {
+    "q": "What do you know about Sulaiman Al-Rajhi?",
+    "a": "He became a billionaire and one of the world's most respected businessmen and philanthropists."
+   },
+   "vocab": [
+    [
+     "billionaire",
+     "a person with billions of riyals"
+    ],
+    [
+     "philanthropist",
+     "a person who gives money to help others"
+    ],
+    [
+     "expand",
+     "make bigger"
+    ],
+    [
+     "reliable",
+     "you can depend on it"
+    ],
+    [
+     "award",
+     "give a prize"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Starting the business",
+     "b": [
+      "From a poor family in Saudi Arabia, Sheikh Sulaiman bin Abdul-Aziz Al-Rajhi managed to become a billionaire and one of the world's most respected businessmen and philanthropists.",
+      "Sulaiman Al-Rajhi grew up in Al-Qassim, where he and his older brother, Saleh, set up a small business. They started by changing money for travelers who were going to visit the holy cities of Makkah and Madinah.",
+      "When the oil industry grew in the 1970s, the brothers expanded their business. Many men from other countries came to work in Saudi Arabia. Sulaiman and Saleh helped these men by creating a safe and reliable way to send money back home to their families."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The bank",
+     "b": [
+      "Then, in 1983, they opened Saudi Arabia's first Islamic bank.",
+      "Today, Al-Rajhi Bank is the largest Islamic bank in the world."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Charity and awards",
+     "b": [
+      "Over the years, Sulaiman Al-Rajhi has invested his wealth in many other businesses, education, and charities. One of these is organic farming, because he believes in a healthy lifestyle.",
+      "He also set up the Awqaf Sulaiman Al-Rajhi Holding Company (ASRHC) which supports charities and humanitarian projects around the world. In 2009, the Awqaf opened the Sulaiman Al-Rajhi University, which offers courses in Nursing, Medicine, and Health Sciences.",
+      "In 2011, Sulaiman Al-Rajhi decided to give away his entire fortune of 7.7 billion dollars. He gave most of his money to his family and the rest to charity.",
+      "For his many years of hard work to establish an Islamic bank and his generous efforts to help others, he was awarded the King Faisal International Prize for Service to Islam in 2012.",
+      "Today he is rich in experience, and he happily continues to work on projects with the Awqaf."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Al-Rajhi grew up in ____.",
+     "o": [
+      "Al-Qassim",
+      "Jeddah",
+      "Riyadh",
+      "Dammam"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The brothers started by changing money for travelers going to ____.",
+     "o": [
+      "Makkah and Madinah",
+      "Egypt",
+      "Europe",
+      "Asia"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The holy cities."
+    },
+    {
+     "t": "mc",
+     "q": "The business expanded when the ____ industry grew in the 1970s.",
+     "o": [
+      "oil",
+      "tourism",
+      "farming",
+      "fishing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "They helped foreign workers send money back home to their ____.",
+     "o": [
+      "families",
+      "banks",
+      "schools",
+      "friends"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Saudi Arabia's first Islamic bank opened in ____.",
+     "o": [
+      "1983",
+      "1970",
+      "2009",
+      "2011"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Today Al-Rajhi Bank is the largest ____ bank in the world.",
+     "o": [
+      "Islamic",
+      "international",
+      "private",
+      "online"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "In 2011 he decided to give away his entire fortune of ____ dollars.",
+     "o": [
+      "7.7 billion",
+      "one million",
+      "7.7 million",
+      "100 million"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "He was awarded the King Faisal International Prize in ____.",
+     "o": [
+      "2012",
+      "2011",
+      "2009",
+      "1983"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "One of his businesses is organic ____, because he believes in a healthy lifestyle.",
+     "a": "farming",
+     "acc": [
+      "Farming"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A philanthropist gives money to help ____.",
+     "a": "others",
+     "acc": [
+      "people",
+      "Others",
+      "People",
+      "charity"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the vocabulary."
+    },
+    {
+     "t": "mc",
+     "q": "Sulaiman Al-Rajhi University offers courses in ____.",
+     "o": [
+      "Nursing, Medicine, and Health Sciences",
+      "Law",
+      "Engineering only",
+      "Art"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Al-Rajhi came from a rich family.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A poor family."
+    }
+   ],
+   "summary": [
+    "From a poor family to a billionaire and philanthropist",
+    "Changing money for pilgrims, then helping foreign workers send money home",
+    "1983: Saudi Arabia's first Islamic bank; the largest today",
+    "Gave away 7.7 billion dollars; King Faisal Prize in 2012"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read about Al-Rajhi (15 min), the timeline (8 min), After Reading list (10 min), discussion (7 min)",
+    "misconceptions": "He was always rich",
+    "diff": "Support: the card order. Challenge: list what he did to become successful"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_exp_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion: Units 13-16",
+   "title": "Reading: Bill Gates + Project",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 13-16, page 151, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read how Bill Gates became successful",
+    "Know how Microsoft and MS-DOS started",
+    "Compare Al-Rajhi and Bill Gates",
+    "Research a role model and present"
+   ],
+   "hook": {
+    "q": "What do Al-Rajhi and Bill Gates have in common?",
+    "a": "Both worked hard, became billionaires, and use their money to help others."
+   },
+   "vocab": [
+    [
+     "shy",
+     "quiet, not comfortable with people"
+    ],
+    [
+     "sociable",
+     "liking to be with people"
+    ],
+    [
+     "talent",
+     "a natural ability"
+    ],
+    [
+     "drop out",
+     "leave school before finishing"
+    ],
+    [
+     "agreement",
+     "a signed deal"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "A young Bill Gates",
+     "b": [
+      "As a young boy, Bill Gates was an unlikely candidate for one of the future richest men in the world. He was shy and not very sociable. But he had a special talent for math and science.",
+      "His parents recognized his intelligence and enrolled him in Lakeside, a school in Seattle that was known for its high academic achievement.",
+      "It was there that Bill Gates came into contact with the first computer, and also met fellow student Paul Allen, who shared his fascination for computers.",
+      "At the age of 17, Gates built a timetable system for the school and earned 4,200 dollars."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Microsoft",
+     "b": [
+      "In 1973, Bill Gates went to Harvard University, but his heart was not in his studies. While he was in college, he teamed up with Paul Allen to write the first computer language program for the PC called BASIC.",
+      "In 1976, Gates dropped out of Harvard and started Microsoft with Paul.",
+      "Their big opportunity came in 1980 when they signed an agreement to provide the operating system for IBM's new personal computer. The operating system, MS-DOS, became the operating system for PCs all over the world."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Giving back",
+     "b": [
+      "Bill Gates became a billionaire, and today he uses his money to improve the lives of hundreds of people globally through an organization that he and his wife founded, the Bill and Melinda Gates Foundation."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a role model",
+     "steps": [
+      "Choose a role model: someone you admire.",
+      "Do research about the person's life and work.",
+      "Find what they did to become successful.",
+      "Present your findings to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "As a boy, Bill Gates was shy and not very ____.",
+     "o": [
+      "sociable",
+      "intelligent",
+      "tall",
+      "rich"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "He had a special talent for math and ____.",
+     "o": [
+      "science",
+      "sport",
+      "art",
+      "music"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "His parents enrolled him in Lakeside, a school in ____.",
+     "o": [
+      "Seattle",
+      "New York",
+      "London",
+      "Boston"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "At 17, Gates built a timetable system and earned ____ dollars.",
+     "o": [
+      "4,200",
+      "420",
+      "42,000",
+      "1,000"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The first computer language program for the PC was called ____.",
+     "o": [
+      "BASIC",
+      "MS-DOS",
+      "Windows",
+      "Word"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Gates dropped out of Harvard in ____ and started Microsoft.",
+     "o": [
+      "1976",
+      "1973",
+      "1980",
+      "2000"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Their big opportunity came in 1980 with an agreement with ____.",
+     "o": [
+      "IBM",
+      "Apple",
+      "Google",
+      "Harvard"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "MS-DOS became the operating system for ____.",
+     "o": [
+      "PCs all over the world",
+      "phones",
+      "games",
+      "banks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "Gates uses his money to improve people's lives through the Bill and Melinda Gates ____.",
+     "a": "Foundation",
+     "acc": [
+      "foundation"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "In 1973, Bill Gates went to ____ University.",
+     "a": "Harvard",
+     "acc": [
+      "harvard"
+     ],
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "A role model is someone you ____.",
+     "o": [
+      "admire",
+      "fear",
+      "pay",
+      "teach"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Look up to."
+    },
+    {
+     "t": "tf",
+     "q": "Gates finished Harvard before starting Microsoft.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "He dropped out."
+    }
+   ],
+   "summary": [
+    "Shy boy, talent for math and science, Lakeside school, met Paul Allen",
+    "Harvard 1973; wrote BASIC; dropped out 1976; started Microsoft",
+    "1980: MS-DOS for IBM; the world's PC operating system",
+    "Billionaire; the Gates Foundation helps people globally"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read about Gates (15 min), After Reading comparison (10 min), discussion (7 min), project (8 min)",
+    "misconceptions": "Gates finished university",
+    "diff": "Support: the text cards. Challenge: compare the keys to both men's success"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_exp_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion: Units 13-16",
+   "title": "Chant Along: I Never Found Gold Anywhere",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 13-16, pages 152-153, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Chant: I Never Found Gold Anywhere Until I Got Back Home",
+    "Review the present perfect with a life story",
+    "List the countries and jobs in the chant",
+    "Write an interview with the man"
+   ],
+   "hook": {
+    "q": "What does I never found gold anywhere mean?",
+    "a": "He traveled everywhere but found true value only when he got back home."
+   },
+   "vocab": [
+    [
+     "gold",
+     "something truly valuable"
+    ],
+    [
+     "queen",
+     "the female ruler of a country"
+    ],
+    [
+     "sailor",
+     "a person who works on ships"
+    ],
+    [
+     "teller",
+     "a person who works in a bank"
+    ],
+    [
+     "break the law",
+     "do something illegal"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The chant: travels",
+     "b": [
+      "I've been to Jamaica. I've been to Japan. I've traveled all over the world. I've sailed on a ship and flown in a plane.",
+      "But I've never found diamonds or gold.",
+      "I studied in Paris when I was a teen. I looked for happiness there. Then I went to London where I saw the queen. Worked at a job in Mayfair.",
+      "But I've never found gold anywhere. No, I never found gold anywhere."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The chant: jobs",
+     "b": [
+      "I've been a sailor, a waiter, a writer. I've been a teller, a driver, a fighter.",
+      "When I finished school, I worked in a bank. Then I fought in a terrible war. I shot with a rifle and rode in a tank.",
+      "But I've never broken the law.",
+      "But I've never found gold anywhere. No, I never found gold anywhere."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Vocabulary: what do they mean?",
+     "b": [
+      "I looked for happiness there. He wanted a happy life in Paris.",
+      "I've never found gold anywhere. He never found what truly matters on his travels.",
+      "I've never broken the law. He never did anything illegal.",
+      "The title says it: I never found gold anywhere until I got back home. Home is where the real gold is."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which countries has the speaker been to?",
+     "o": [
+      "Jamaica, Japan, France, Britain",
+      "Spain and Italy",
+      "Egypt and Oman",
+      "China and India"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Jamaica, Japan, Paris, London."
+    },
+    {
+     "t": "mc",
+     "q": "He studied in Paris when he was a ____.",
+     "o": [
+      "teen",
+      "child",
+      "old man",
+      "soldier"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "In London he saw the ____.",
+     "o": [
+      "queen",
+      "president",
+      "king",
+      "mayor"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "When he finished school, he worked in a ____.",
+     "o": [
+      "bank",
+      "shop",
+      "school",
+      "farm"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In the war he shot with a rifle and rode in a ____.",
+     "o": [
+      "tank",
+      "boat",
+      "plane",
+      "train"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "Which jobs has he had?",
+     "o": [
+      "sailor, waiter, writer, teller, driver, fighter",
+      "doctor and nurse",
+      "teacher",
+      "farmer"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "Has he ever done anything wrong?",
+     "o": [
+      "No, he's never broken the law.",
+      "Yes, he stole gold.",
+      "Yes, he lied.",
+      "He went to prison."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "What kind of life has he had?",
+     "o": [
+      "Full of travel and many jobs",
+      "Boring",
+      "Easy",
+      "Sad"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "found",
+      "never",
+      "I've",
+      "gold",
+      "anywhere"
+     ],
+     "a": [
+      "I've",
+      "never",
+      "found",
+      "gold",
+      "anywhere"
+     ],
+     "lvl": "متوسط",
+     "hint": "I've first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I never found gold anywhere until I got back ____.",
+     "a": "home",
+     "acc": [
+      "Home"
+     ],
+     "lvl": "متوسط",
+     "hint": "The title."
+    },
+    {
+     "t": "mc",
+     "q": "A teller works in a ____.",
+     "o": [
+      "bank",
+      "ship",
+      "shop",
+      "school"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Money."
+    },
+    {
+     "t": "tf",
+     "q": "The man found real gold in Japan.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Never found gold anywhere."
+    }
+   ],
+   "summary": [
+    "The chant: been to Jamaica, Japan, Paris, London",
+    "Jobs: sailor, waiter, writer, teller, driver, fighter",
+    "Never broken the law; never found gold anywhere",
+    "The real gold was at home all along"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listen to the chant (10 min), countries and jobs (10 min), vocabulary meanings (10 min), write the interview (10 min)",
+    "misconceptions": "gold = real gold only",
+    "diff": "Support: the chant cards. Challenge: choose another title for the chant"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
