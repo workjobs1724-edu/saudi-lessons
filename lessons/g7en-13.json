@@ -1,0 +1,1756 @@
+{
+ "7": [
+  {
+   "id": "g7en_13_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Clothes and Colors",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 118-119, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name clothes and colors",
+    "Talk about clothes for different places and events",
+    "Ask and answer with What clothes do I need ...?"
+   ],
+   "hook": {
+    "q": "Steve is going to Rio de Janeiro on vacation. What clothes does he need?",
+    "a": "Casual clothes for the hot weather: T-shirts, jeans, shorts, and a hat."
+   },
+   "vocab": [
+    [
+     "casual",
+     "relaxed, everyday clothes"
+    ],
+    [
+     "formal",
+     "clothes for special events"
+    ],
+    [
+     "thobe",
+     "the long traditional garment for men in Saudi Arabia"
+    ],
+    [
+     "shomagh",
+     "the traditional head covering for men"
+    ],
+    [
+     "abaya",
+     "the long outer garment for women"
+    ],
+    [
+     "wedding",
+     "a marriage celebration"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Clothes",
+     "b": [
+      "tie, suit, thobe, shirt, shorts, jacket, boots",
+      "pants, dress, blouse, abaya, coat, shoes, skirt, shomagh",
+      "What kind of clothes do you like to wear?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What clothes do I need?",
+     "b": [
+      "Steve is going to travel to Rio de Janeiro on vacation. Mario: You're going to need casual clothes for the hot weather: T-shirts, jeans, shorts, and a hat!",
+      "Nawal is going to a wedding on the weekend. She doesn't know what to wear. Sabah is going to go shopping for a formal dress.",
+      "Pair work: What clothes do I need to buy for Abha in the winter? You need warm clothes. It's cold in Abha.",
+      "What clothes do I need for Jeddah in July? You need light clothes. The weather is very hot."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Colors",
+     "head": [
+      "Group",
+      "Colors"
+     ],
+     "rows": [
+      [
+       "Blue and green",
+       "blue, light blue, green, dark green"
+      ],
+      [
+       "Warm colors",
+       "red, pink, purple, orange, yellow"
+      ],
+      [
+       "Brown and neutral",
+       "brown, beige, black, gray, white"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Steve is going to Rio de Janeiro on ____.",
+     "o": [
+      "vacation",
+      "work",
+      "a school trip",
+      "business"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Fun, not work."
+    },
+    {
+     "t": "mc",
+     "q": "Nawal is going to a ____ on the weekend.",
+     "o": [
+      "wedding",
+      "meeting",
+      "test",
+      "match"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A celebration."
+    },
+    {
+     "t": "mc",
+     "q": "What clothes do I need for Jeddah in July?",
+     "o": [
+      "Light clothes. The weather is very hot.",
+      "Warm clothes. It is cold.",
+      "A heavy coat.",
+      "Gloves and a scarf."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "July = hot!"
+    },
+    {
+     "t": "fill",
+     "q": "Sabah is going to go shopping for a ____ dress.",
+     "a": "formal",
+     "acc": [
+      "Formal"
+     ],
+     "lvl": "متوسط",
+     "hint": "For a wedding."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which are warm colors?",
+     "o": [
+      "red, orange, yellow",
+      "black, gray, white",
+      "blue, green",
+      "beige, brown"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Like the sun."
+    },
+    {
+     "t": "tf",
+     "q": "A shomagh is a traditional head covering for men.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "With the thobe."
+    },
+    {
+     "t": "fill",
+     "q": "What color are your boots? They're ____.",
+     "a": "brown",
+     "acc": [
+      "Brown"
+     ],
+     "lvl": "سهل",
+     "hint": "Any color works; brown is in the book."
+    },
+    {
+     "t": "mc",
+     "q": "For Abha in the winter you need ____ clothes.",
+     "o": [
+      "warm",
+      "light",
+      "casual summer",
+      "beach"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Cold in the mountains!"
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "clothes",
+      "What",
+      "do I need",
+      "for Jeddah in July"
+     ],
+     "a": [
+      "What",
+      "clothes",
+      "do I need",
+      "for",
+      "Jeddah",
+      "in",
+      "July"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which is a formal item?",
+     "o": [
+      "suit",
+      "shorts",
+      "T-shirt",
+      "sneakers"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For special events."
+    },
+    {
+     "t": "fill",
+     "q": "List the clothes you are wearing today and give the ____.",
+     "a": "colors",
+     "acc": [
+      "Colours",
+      "color"
+     ],
+     "lvl": "متوسط",
+     "hint": "blue, red ..."
+    },
+    {
+     "t": "mc",
+     "q": "A long traditional garment for men in Saudi Arabia is the ____.",
+     "o": [
+      "thobe",
+      "blouse",
+      "skirt",
+      "jacket"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With the shomagh."
+    }
+   ],
+   "summary": [
+    "Clothes: tie, suit, thobe, shirt, shorts, jacket, boots, pants, dress, blouse, abaya, coat, shoes, skirt, shomagh",
+    "Rio vacation: casual clothes for hot weather; wedding: formal dress",
+    "Abha winter: warm clothes; Jeddah July: light clothes",
+    "Colors: blue, light blue, green, dark green, red, pink, purple, orange, yellow, brown, beige, black, gray, white"
+   ],
+   "teacher": {
+    "materials": "Student book, clothes pictures, color cards",
+    "flow": "Warm-up (5 min), clothes vocabulary (12 min), listen and discuss (10 min), pair work (12 min), colors (6 min)",
+    "misconceptions": "Mixing casual and formal; wrong color spelling (grey/gray)",
+    "diff": "Support: labeled pictures. Challenge: describe what three classmates are wearing"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_13_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Grammar: Future with be + going to",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 120, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use be + going to for future plans",
+    "Make questions and short answers with going to",
+    "Use future time expressions: tomorrow, next week, next month"
+   ],
+   "hook": {
+    "q": "Change to the future: She buys a new dress.",
+    "a": "She is going to buy a new dress. be + going to + base verb."
+   },
+   "vocab": [
+    [
+     "future",
+     "time that comes after now"
+    ],
+    [
+     "plan",
+     "something you decide to do"
+    ],
+    [
+     "sneakers",
+     "sports shoes"
+    ],
+    [
+     "sandals",
+     "open shoes for hot weather"
+    ],
+    [
+     "uniform",
+     "special school clothes"
+    ],
+    [
+     "pair",
+     "two things together, like shoes"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Future: be + going to",
+     "head": [
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "I'm / You're / He's / She's / We're / They're going to wear jeans."
+      ],
+      [
+       "Negative",
+       "I'm not going to wear jeans. He/She isn't going to wear jeans. We/They aren't going to wear jeans."
+      ],
+      [
+       "Questions",
+       "Are you going to wear jeans? Is he/she going to wear jeans? Are we/they going to wear jeans?"
+      ],
+      [
+       "Short answers",
+       "Yes, I am. Yes, he/she is. Yes, we/they are. No, I'm not. No, he/she isn't. No, we/they aren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Time expressions for the future",
+     "b": [
+      "tomorrow",
+      "next week",
+      "next month",
+      "Q: What are you going to wear to school tomorrow? A: I'm going to wear my uniform.",
+      "Q: Is she going to go shopping for clothes next week? A: Yes, she is."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Unscramble the sentences",
+     "steps": [
+      "She is going to buy a new dress.",
+      "They are going to wear jeans to the park.",
+      "I'm going to shop for a new pair of sneakers.",
+      "He is going to wear sandals to the beach.",
+      "We are going to buy a tie for Dad.",
+      "You are going to need a suit for work."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "She ____ going to buy a new dress.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "She is."
+    },
+    {
+     "t": "mc",
+     "q": "____ you going to wear jeans tomorrow?",
+     "o": [
+      "Are",
+      "Is",
+      "Am",
+      "Do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You are."
+    },
+    {
+     "t": "mc",
+     "q": "What are you going to wear to school tomorrow?",
+     "o": [
+      "I'm going to wear my uniform.",
+      "I wear my uniform yesterday.",
+      "I wearing uniform.",
+      "I wears my uniform."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Future plan."
+    },
+    {
+     "t": "fill",
+     "q": "They're going to wear ____ to the park. (jean)",
+     "a": "jeans",
+     "acc": [
+      "Jeans"
+     ],
+     "lvl": "سهل",
+     "hint": "Plural."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "He is going to wear ____ to the beach.",
+     "o": [
+      "sandals",
+      "boots",
+      "a suit",
+      "a coat"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hot sand!"
+    },
+    {
+     "t": "tf",
+     "q": "I'm not going to wear jeans. is a correct negative sentence.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "I'm not + going to."
+    },
+    {
+     "t": "fill",
+     "q": "Is she going to go shopping next week? Yes, she ____.",
+     "a": "is",
+     "acc": [
+      "Is"
+     ],
+     "lvl": "متوسط",
+     "hint": "Short answer."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "a new pair of sneakers",
+      "to shop for",
+      "going",
+      "I'm"
+     ],
+     "a": [
+      "I'm",
+      "going",
+      "to shop for",
+      "a new pair of sneakers"
+     ],
+     "lvl": "متوسط",
+     "hint": "I'm going to ..."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a future time expression?",
+     "o": [
+      "next month",
+      "yesterday",
+      "last week",
+      "two days ago"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Future!"
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "You ____ going to need a suit for work.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You are."
+    },
+    {
+     "t": "fill",
+     "q": "We are going to buy a tie ____ Dad.",
+     "a": "for",
+     "acc": [
+      "to"
+     ],
+     "lvl": "متوسط",
+     "hint": "buy something for someone."
+    },
+    {
+     "t": "mc",
+     "q": "What do you usually wear on a plane?",
+     "o": [
+      "I usually wear a T-shirt and jeans.",
+      "I'm going to wear a plane.",
+      "I wears a T-shirt.",
+      "I wear tomorrow."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "usually = simple present."
+    }
+   ],
+   "summary": [
+    "be + going to + base verb for future plans: I'm going to wear my uniform",
+    "Negative: I'm not / isn't / aren't going to",
+    "Questions: Are you going to ...? Yes, I am. / No, I'm not.",
+    "Time expressions: tomorrow, next week, next month"
+   ],
+   "teacher": {
+    "materials": "Student book, going to table",
+    "flow": "Warm-up (5 min), going to table (12 min), time expressions (6 min), unscramble (12 min), group ask and answer (10 min)",
+    "misconceptions": "Forgetting be (I going to); adding -s after going to; using going to without a plan meaning",
+    "diff": "Support: sentence frames. Challenge: write six sentences about your plans for next week"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_13_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Listening and Pronunciation: Shopping Plans + going to",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 121, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about vacation plans and clothes to take",
+    "Listen and complete a chart of clothes, colors, and styles",
+    "Say going to as one linked sound"
+   ],
+   "hook": {
+    "q": "Where is Hussain going to go on vacation? What is he going to take?",
+    "a": "He's going to go to Jeddah. He's going to take light clothes."
+   },
+   "vocab": [
+    [
+     "vacation",
+     "a holiday"
+    ],
+    [
+     "style",
+     "the way clothes look"
+    ],
+    [
+     "sweater",
+     "a warm wool shirt"
+    ],
+    [
+     "pack",
+     "to put clothes in a bag for a trip"
+    ],
+    [
+     "linked",
+     "joined in speech"
+    ],
+    [
+     "trip",
+     "a journey to a place"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ask and answer about vacations",
+     "b": [
+      "Where is Hussain going to go on vacation? He's going to go to Jeddah.",
+      "What's he going to take? He's going to take light clothes.",
+      "Tom and Sam: Moscow. Bob: Mexico. Mel: Tahiti. George and Joe: the Andes.",
+      "Think: what clothes for each place? Cold places need warm clothes."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: Adnan and Mark",
+     "steps": [
+      "What are Adnan and Mark going to buy? Listen and complete the chart.",
+      "Write the clothes, all the colors you hear, and the style for each person.",
+      "Compare your chart with a partner."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: going to",
+     "b": [
+      "Listen to the pronunciation of going to. Notice how the two words are pronounced together.",
+      "What are you going to do? What are you going to wear?",
+      "I'm going to meet my friends. I'm going to wear a sweater and jeans.",
+      "In natural speech, going to often sounds like gonna."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Hussain is going to take ____ clothes to Jeddah.",
+     "o": [
+      "light",
+      "heavy",
+      "winter",
+      "formal"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hot city!"
+    },
+    {
+     "t": "mc",
+     "q": "Tom and Sam are going to go to ____.",
+     "o": [
+      "Moscow",
+      "Mexico",
+      "Tahiti",
+      "the Andes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A cold city."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening chart, you write clothes, colors, and ____.",
+     "o": [
+      "style",
+      "prices",
+      "names",
+      "dates"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Three columns."
+    },
+    {
+     "t": "fill",
+     "q": "I'm going to wear a ____ and jeans.",
+     "a": "sweater",
+     "acc": [
+      "Sweater"
+     ],
+     "lvl": "سهل",
+     "hint": "Warm top."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In natural speech, going to sounds like ____.",
+     "o": [
+      "gonna",
+      "go to",
+      "go-ing two",
+      "gone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Linked words."
+    },
+    {
+     "t": "tf",
+     "q": "Mel is going to Tahiti.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Warm island!"
+    },
+    {
+     "t": "fill",
+     "q": "What's he going to ____? Light clothes.",
+     "a": "take",
+     "acc": [
+      "takes"
+     ],
+     "lvl": "متوسط",
+     "hint": "going to + base verb."
+    },
+    {
+     "t": "mc",
+     "q": "For the Andes mountains, George and Joe need ____ clothes.",
+     "o": [
+      "warm",
+      "light",
+      "swimming",
+      "formal"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "High and cold."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "What are you going to wear?",
+     "o": [
+      "I'm going to wear a sweater and jeans.",
+      "I wear a sweater yesterday.",
+      "I wearing jeans now.",
+      "A sweater is wear."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Future plan."
+    },
+    {
+     "t": "fill",
+     "q": "Bob is going to go to ____.",
+     "a": "Mexico",
+     "acc": [
+      "mexico"
+     ],
+     "lvl": "سهل",
+     "hint": "Next to the USA."
+    },
+    {
+     "t": "mc",
+     "q": "The chart has a row for Adnan and a row for ____.",
+     "o": [
+      "Mark",
+      "Hussain",
+      "Mel",
+      "Bob"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Two shoppers."
+    }
+   ],
+   "summary": [
+    "Vacation plans: Where is ... going to go? What's he going to take?",
+    "Match clothes to places: light for hot, warm for cold",
+    "Listening chart: clothes, colors, style for Adnan and Mark",
+    "going to is linked in speech: gonna"
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio",
+    "flow": "Warm-up (5 min), vacation ask and answer (12 min), listening chart (12 min), pronunciation (8 min), practice (8 min)",
+    "misconceptions": "Writing gonna in formal writing; wrong be form with each subject",
+    "diff": "Support: chart template. Challenge: plan a real trip and list five things to take"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_13_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Conversation: Warm Clothes for Norway",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 122, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about packing for a cold country",
+    "Use Real Talk: put on = wear",
+    "Advise a visitor to Riyadh what clothes to take"
+   ],
+   "hook": {
+    "q": "Josh says: You must be joking. Why?",
+    "a": "He can't believe Andy will go out in the cold. He thinks it is strange."
+   },
+   "vocab": [
+    [
+     "pack",
+     "to put things in a bag for a trip"
+    ],
+    [
+     "scarf",
+     "a long cloth for your neck"
+    ],
+    [
+     "gloves",
+     "clothes for your hands"
+    ],
+    [
+     "sunglasses",
+     "dark glasses for the sun"
+    ],
+    [
+     "snow",
+     "frozen white water that falls in winter"
+    ],
+    [
+     "joking",
+     "saying something funny, not serious"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Andy is going to Norway. He is going to take warm clothes, very warm clothes: a heavy coat, a scarf, gloves. He's going to pack all his sweaters and warm socks.",
+      "Brian says: Don't forget your sunglasses!",
+      "Josh says: He's not going to need sunglasses. He isn't going to the beach.",
+      "Andy: Actually, Brian is right. I'm going to put them on when I'm out in the snow!",
+      "Josh: You, out in the cold? You must be joking ..."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk and About the Conversation",
+     "b": [
+      "put on = wear",
+      "Where is Andy going to go? What is he going to wear?",
+      "Why does Andy need sunglasses in the snow? The sun on the snow is very bright."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your Turn",
+     "steps": [
+      "Someone is going to visit Riyadh. Tell them what clothes to take.",
+      "Think about the weather: very hot most of the year.",
+      "Use: You're going to need ... Don't forget ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Andy is going to go to ____.",
+     "o": [
+      "Norway",
+      "Brazil",
+      "Egypt",
+      "Tahiti"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Cold country."
+    },
+    {
+     "t": "mc",
+     "q": "Andy is going to pack all his sweaters and warm ____.",
+     "o": [
+      "socks",
+      "shorts",
+      "sandals",
+      "T-shirts"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For cold feet."
+    },
+    {
+     "t": "mc",
+     "q": "put on means ____.",
+     "o": [
+      "wear",
+      "wash",
+      "buy",
+      "pack"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "fill",
+     "q": "Don't forget your ____!",
+     "a": "sunglasses",
+     "acc": [
+      "Sunglasses"
+     ],
+     "lvl": "سهل",
+     "hint": "For your eyes."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Josh thinks Andy is not going to need sunglasses because ____.",
+     "o": [
+      "he isn't going to the beach",
+      "he can't see",
+      "they are expensive",
+      "it is dark in Norway"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Josh's idea."
+    },
+    {
+     "t": "tf",
+     "q": "Andy is going to put on his sunglasses when he's out in the snow.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Brian is right!"
+    },
+    {
+     "t": "fill",
+     "q": "You must be ____!",
+     "a": "joking",
+     "acc": [
+      "Joking"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not serious."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "going to",
+      "He's",
+      "take",
+      "warm clothes"
+     ],
+     "a": [
+      "He's",
+      "going to",
+      "take",
+      "warm clothes"
+     ],
+     "lvl": "سهل",
+     "hint": "He's going to ..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A visitor to Riyadh needs ____ clothes.",
+     "o": [
+      "light",
+      "very warm",
+      "snow",
+      "winter"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hot city!"
+    },
+    {
+     "t": "fill",
+     "q": "He's going to pack all his ____ and warm socks.",
+     "a": "sweaters",
+     "acc": [
+      "Sweaters",
+      "sweater"
+     ],
+     "lvl": "سهل",
+     "hint": "Warm tops."
+    },
+    {
+     "t": "mc",
+     "q": "About You asks: Do clothes tell a lot about your ____?",
+     "o": [
+      "personality",
+      "address",
+      "age only",
+      "school"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Who you are."
+    }
+   ],
+   "summary": [
+    "Andy is going to Norway: heavy coat, scarf, gloves, sweaters, warm socks",
+    "Brian is right: sunglasses for the bright snow",
+    "Real Talk: put on = wear; You must be joking = I can't believe it",
+    "Advise a Riyadh visitor: light clothes for hot weather"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (6 min), About the Conversation (8 min), Your Turn Riyadh advice (16 min)",
+    "misconceptions": "Thinking sunglasses are only for the beach; mixing pack and wear",
+    "diff": "Support: advice frame. Challenge: give advice for a visitor in summer and in winter"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_13_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Reading: The Iguassu Falls",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 123, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about the Iguassu Falls in South America",
+    "Find facts about the falls, the town, transportation, and attractions",
+    "Say what visitors wear at the falls"
+   ],
+   "hook": {
+    "q": "Why do visitors wear waterproof jackets at the Iguassu Falls?",
+    "a": "The water sprays everywhere, so they wear waterproof jackets or raincoats with hoods to keep their heads dry."
+   },
+   "vocab": [
+    [
+     "waterfall",
+     "water that falls from a high place"
+    ],
+    [
+     "border",
+     "the line between two countries"
+    ],
+    [
+     "waterproof",
+     "does not let water in"
+    ],
+    [
+     "hood",
+     "the part of a jacket that covers the head"
+    ],
+    [
+     "rubber",
+     "a material that keeps water out"
+    ],
+    [
+     "attraction",
+     "an interesting place or activity for visitors"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The Iguassu Falls",
+     "b": [
+      "The Iguassu Falls are on the border of Brazil and Argentina. They are very beautiful and very famous. The falls are very popular with tourists from all around the world.",
+      "At some times during the year, you can see as many as 275 separate waterfalls. The waterfalls go a distance of 2,700 meters.",
+      "You can hear the roaring sound of the water several kilometers away.",
+      "Visitors wear waterproof jackets or raincoats with hoods to keep their heads dry. They also wear rubber boots or waterproof shoes."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Visiting the falls",
+     "head": [
+      "Topic",
+      "Facts"
+     ],
+     "rows": [
+      [
+       "Transportation",
+       "There are buses to the falls at the Iguassu Park."
+      ],
+      [
+       "Towns",
+       "Foz do Iguassu is near the falls. It's a big town, very busy with people from many places around the world."
+      ],
+      [
+       "Attraction 1",
+       "Makuku boat ride on the Iguassu River to the falls. Very exciting!"
+      ],
+      [
+       "Attraction 2",
+       "Helicopter ride over the falls. Great fun!"
+      ],
+      [
+       "Attraction 3",
+       "Itaipu Dam (hydroelectric dam) and a walk on the Brazilian side for a great view."
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The Iguassu Falls are on the border of Brazil and ____.",
+     "o": [
+      "Argentina",
+      "Chile",
+      "Ecuador",
+      "Peru"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Neighbor country."
+    },
+    {
+     "t": "mc",
+     "q": "You can see as many as ____ separate waterfalls.",
+     "o": [
+      "275",
+      "175",
+      "700",
+      "2,700"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At some times of the year."
+    },
+    {
+     "t": "mc",
+     "q": "Visitors wear waterproof jackets or ____ with hoods.",
+     "o": [
+      "raincoats",
+      "suits",
+      "dresses",
+      "sweaters"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Rain clothes."
+    },
+    {
+     "t": "fill",
+     "q": "The waterfalls go a distance of ____ meters.",
+     "a": "2,700",
+     "acc": [
+      "2700"
+     ],
+     "lvl": "متوسط",
+     "hint": "Almost 3 km!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The town near the falls is ____.",
+     "o": [
+      "Foz do Iguassu",
+      "Rio de Janeiro",
+      "Buenos Aires",
+      "Iguassu City"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "On the Brazilian side."
+    },
+    {
+     "t": "mc",
+     "q": "How do people go to the falls?",
+     "o": [
+      "There are buses at the Iguassu Park.",
+      "By train.",
+      "By canoe.",
+      "They walk from Rio."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Transportation."
+    },
+    {
+     "t": "tf",
+     "q": "You can take a helicopter ride over the falls.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Great fun!"
+    },
+    {
+     "t": "fill",
+     "q": "The Itaipu Dam is a ____ dam.",
+     "a": "hydroelectric",
+     "acc": [
+      "Hydroelectric"
+     ],
+     "lvl": "متوسط",
+     "hint": "It makes electricity."
+    },
+    {
+     "t": "mc",
+     "q": "Visitors also wear rubber boots or waterproof ____.",
+     "o": [
+      "shoes",
+      "gloves",
+      "hats",
+      "socks"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For wet feet."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The roaring sound of the water can be heard ____.",
+     "o": [
+      "several kilometers away",
+      "only at the falls",
+      "in Foz only",
+      "underwater"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very loud!"
+    },
+    {
+     "t": "fill",
+     "q": "The Makuku boat ride is on the Iguassu ____.",
+     "a": "River",
+     "acc": [
+      "river"
+     ],
+     "lvl": "سهل",
+     "hint": "To the falls."
+    },
+    {
+     "t": "mc",
+     "q": "For a great view, walk on the ____ side.",
+     "o": [
+      "Brazilian",
+      "Argentinian",
+      "river",
+      "left"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the text."
+    }
+   ],
+   "summary": [
+    "The Iguassu Falls: on the border of Brazil and Argentina, up to 275 waterfalls, 2,700 meters wide",
+    "Visitors wear waterproof jackets or raincoats with hoods, rubber boots or waterproof shoes",
+    "Buses to the falls; the busy town of Foz do Iguassu",
+    "Attractions: Makuku boat ride, helicopter ride, Itaipu Dam, walk on the Brazilian side"
+   ],
+   "teacher": {
+    "materials": "Student book, map of South America",
+    "flow": "Before Reading (5 min), read the text (12 min), After Reading questions (12 min), attractions table (10 min), exit ticket (6 min)",
+    "misconceptions": "Mixing meters of width with the number of falls; thinking the falls are in one country",
+    "diff": "Support: fact cards. Challenge: write five questions a tourist could ask about the falls"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_13_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Writing: Order of Adjectives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 124, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Put adjectives in the correct order before a noun",
+    "Describe clothes with two or three adjectives",
+    "Play a description game with photos"
+   ],
+   "hook": {
+    "q": "Which is correct: a silk new nice tie, or a nice new silk tie?",
+    "a": "A nice new silk tie. Order: opinion, age, material."
+   },
+   "vocab": [
+    [
+     "adjective",
+     "a word that describes a noun"
+    ],
+    [
+     "order",
+     "the position of words"
+    ],
+    [
+     "material",
+     "what a thing is made of, like silk or leather"
+    ],
+    [
+     "origin",
+     "where something comes from"
+    ],
+    [
+     "shape",
+     "round, square, long ..."
+    ],
+    [
+     "description",
+     "words that tell what something is like"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Order of adjectives",
+     "head": [
+      "Position",
+      "Type",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "1",
+       "opinion",
+       "nice, beautiful, comfortable, expensive"
+      ],
+      [
+       "2",
+       "size",
+       "big, small"
+      ],
+      [
+       "3",
+       "age",
+       "new, old"
+      ],
+      [
+       "4",
+       "shape",
+       "round, square"
+      ],
+      [
+       "5",
+       "color",
+       "brown, gold"
+      ],
+      [
+       "6",
+       "origin",
+       "Italian, Saudi"
+      ],
+      [
+       "7",
+       "material",
+       "silk, leather, gold"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Examples from the book",
+     "b": [
+      "He has a nice new silk tie. (opinion, age, material)",
+      "She has small round gold earrings. (size, shape, material)",
+      "These are comfortable brown leather shoes. (opinion, color, material)",
+      "He's wearing an expensive Italian suit. (opinion, origin)"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write and play",
+     "steps": [
+      "Use two or three adjectives to describe clothes: comfortable old yellow sneakers.",
+      "Find three photos of people wearing different clothes. Write a description of each person's clothes.",
+      "Game: place all the photos on a desk. Each student reads a description. The first person to find the correct photo gets a point.",
+      "Continue until you have read all the descriptions. Who has the most points?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is correct?",
+     "o": [
+      "a nice new silk tie",
+      "a silk new nice tie",
+      "a new silk nice tie",
+      "a nice silk new tie"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "opinion, age, material."
+    },
+    {
+     "t": "mc",
+     "q": "Opinion adjectives come ____.",
+     "o": [
+      "first",
+      "last",
+      "after color",
+      "after material"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "nice, beautiful ..."
+    },
+    {
+     "t": "mc",
+     "q": "She has small round gold earrings. The order is ____.",
+     "o": [
+      "size, shape, material",
+      "opinion, size, color",
+      "color, size, material",
+      "shape, size, origin"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "small = size."
+    },
+    {
+     "t": "fill",
+     "q": "These are comfortable ____ leather shoes. (color)",
+     "a": "brown",
+     "acc": [
+      "Brown"
+     ],
+     "lvl": "متوسط",
+     "hint": "Opinion, color, material."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "He's wearing an expensive ____ suit. (origin)",
+     "o": [
+      "Italian",
+      "silk",
+      "old",
+      "round"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Origin before material."
+    },
+    {
+     "t": "tf",
+     "q": "In the game, the first person to find the correct photo gets a point.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Fastest wins!"
+    },
+    {
+     "t": "fill",
+     "q": "comfortable old yellow ____ (shoes for sports)",
+     "a": "sneakers",
+     "acc": [
+      "Sneakers"
+     ],
+     "lvl": "سهل",
+     "hint": "Three adjectives + noun."
+    },
+    {
+     "t": "mc",
+     "q": "Material adjectives come ____.",
+     "o": [
+      "last, before the noun",
+      "first",
+      "before opinion",
+      "before size"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "silk, leather, gold."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "brown",
+      "comfortable",
+      "leather",
+      "shoes"
+     ],
+     "a": [
+      "comfortable",
+      "brown",
+      "leather",
+      "shoes"
+     ],
+     "lvl": "متوسط",
+     "hint": "Opinion, color, material."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which adjective shows origin?",
+     "o": [
+      "Italian",
+      "nice",
+      "new",
+      "brown"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Where from."
+    },
+    {
+     "t": "fill",
+     "q": "She has small ____ gold earrings. (shape)",
+     "a": "round",
+     "acc": [
+      "Round"
+     ],
+     "lvl": "متوسط",
+     "hint": "Size, shape, material."
+    },
+    {
+     "t": "mc",
+     "q": "In picture descriptions we ask: What is the boy ____?",
+     "o": [
+      "wearing",
+      "wear",
+      "wears",
+      "wore"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present progressive."
+    }
+   ],
+   "summary": [
+    "Order: opinion, size, age, shape, color, origin, material",
+    "a nice new silk tie; small round gold earrings; comfortable brown leather shoes; an expensive Italian suit",
+    "Describe photos with two or three adjectives",
+    "Game: read a description, find the photo, get a point"
+   ],
+   "teacher": {
+    "materials": "Student book, photos of people",
+    "flow": "Warm-up (5 min), adjective order table (12 min), book examples (8 min), write descriptions (10 min), photo game (10 min)",
+    "misconceptions": "Putting color before opinion; using and between all adjectives",
+    "diff": "Support: order chart on desk. Challenge: describe a classmate with four adjectives in order"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_13_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Are You Going To Wear There?",
+   "title": "Project: Shopping Advice Survey + Future with the Present Progressive",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 124-125, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the present progressive for definite future arrangements",
+    "Use future time expressions: tonight, tomorrow, next week, on Thursday",
+    "Do a survey about where classmates get shopping advice"
+   ],
+   "hook": {
+    "q": "He is wearing a suit to the graduation. Is this now or the future?",
+    "a": "The future. With a time expression, the present progressive shows a definite arrangement."
+   },
+   "vocab": [
+    [
+     "arrangement",
+     "a plan that is fixed with a time and place"
+    ],
+    [
+     "definite",
+     "certain, decided"
+    ],
+    [
+     "ceremony",
+     "a formal event like a graduation"
+    ],
+    [
+     "bakery",
+     "a shop that makes bread and cakes"
+    ],
+    [
+     "dry cleaner",
+     "a shop that cleans clothes"
+    ],
+    [
+     "survey",
+     "questions you ask many people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The future with the present progressive",
+     "b": [
+      "We often use the present progressive for definite arrangements in the future.",
+      "Compare: What are you doing? (now) - What are you doing tomorrow? (future) - What are you going to do tomorrow? (future)",
+      "He is wearing a suit. (now) - He is wearing a suit to the graduation. (future) - He is going to wear a suit to the graduation. (future)",
+      "Note: you need time expressions such as tonight, tomorrow, next week, on Thursday."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Qassim's graduation week",
+     "steps": [
+      "It is Sunday morning. Qassim's graduation is on Thursday. He is planning a party.",
+      "His schedule: call to invite friends this evening; order cake from bakery Monday morning; take suit to dry cleaner Monday; book restaurant; buy shoes; wash car; write speech; pick up suit from dry cleaner; meet brother at airport 8:30 pm; attend graduation ceremony Thursday 2 pm; guests arrive at restaurant 6 pm.",
+      "Write sentences: He is calling his friends this evening to invite them to the graduation party."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Project: shopping advice survey",
+     "b": [
+      "In groups, do a survey to find out where classmates get shopping advice.",
+      "Who helps them with their clothing choices?",
+      "Options: Advertising / Salespeople / Fashion magazines / Store websites / Family and friends / Other",
+      "Present your survey results to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which shows a definite future arrangement?",
+     "o": [
+      "He is wearing a suit to the graduation tonight.",
+      "He wears a suit every day.",
+      "He wore a suit last week.",
+      "He is wear a suit."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Progressive + time expression."
+    },
+    {
+     "t": "mc",
+     "q": "When we use the present progressive for the future, we need ____.",
+     "o": [
+      "time expressions like tonight or tomorrow",
+      "a question mark",
+      "two verbs",
+      "an adjective"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Otherwise it means now!"
+    },
+    {
+     "t": "mc",
+     "q": "Qassim is ____ his friends this evening to invite them.",
+     "o": [
+      "calling",
+      "call",
+      "calls",
+      "called"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Progressive: be + -ing."
+    },
+    {
+     "t": "fill",
+     "q": "He is ordering a cake from the ____ on Monday.",
+     "a": "bakery",
+     "acc": [
+      "Bakery"
+     ],
+     "lvl": "متوسط",
+     "hint": "Bread and cakes."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What are you doing tomorrow?",
+     "o": [
+      "A definite arrangement in the future",
+      "An action now",
+      "A habit",
+      "The past"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "tomorrow = future."
+    },
+    {
+     "t": "tf",
+     "q": "You can also say: He is going to wear a suit to the graduation.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Both are correct."
+    },
+    {
+     "t": "fill",
+     "q": "Qassim is meeting his brother at the ____ at 8:30 pm.",
+     "a": "airport",
+     "acc": [
+      "Airport"
+     ],
+     "lvl": "سهل",
+     "hint": "Planes land there."
+    },
+    {
+     "t": "mc",
+     "q": "The graduation ceremony is on Thursday at ____.",
+     "o": [
+      "2 pm",
+      "6 pm",
+      "8:30 pm",
+      "8 am"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Attend ceremony."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "He",
+      "buying",
+      "shoes",
+      "on Tuesday"
+     ],
+     "a": [
+      "He",
+      "is",
+      "buying",
+      "shoes",
+      "on Tuesday"
+     ],
+     "lvl": "متوسط",
+     "hint": "He is + -ing."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In the survey, you ask where classmates get ____ advice.",
+     "o": [
+      "shopping",
+      "travel",
+      "cooking",
+      "homework"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Clothing choices."
+    },
+    {
+     "t": "fill",
+     "q": "Guests are arriving at the restaurant at ____ pm.",
+     "a": "6",
+     "acc": [
+      "six"
+     ],
+     "lvl": "متوسط",
+     "hint": "After the ceremony."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a survey option?",
+     "o": [
+      "Fashion magazines",
+      "Breakfast",
+      "Homework",
+      "Midnight"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Where people get advice."
+    }
+   ],
+   "summary": [
+    "Present progressive + time expression = definite future arrangement: He's meeting his brother at 8:30 pm",
+    "going to is also correct for future plans",
+    "Qassim's week: invite friends, order cake, dry cleaner, book restaurant, buy shoes, wash car, write speech, ceremony, restaurant",
+    "Survey: where do classmates get shopping advice? Present results"
+   ],
+   "teacher": {
+    "materials": "Student book, Qassim's schedule, survey sheet",
+    "flow": "Warm-up (5 min), compare now and future (10 min), Qassim's schedule sentences (12 min), partner talk (8 min), survey (10 min)",
+    "misconceptions": "Using the progressive for the future without a time expression; mixing arrangement and habit",
+    "diff": "Support: schedule table. Challenge: write your own schedule for next week with five arrangements"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}

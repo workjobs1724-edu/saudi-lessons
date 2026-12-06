@@ -1,0 +1,1692 @@
+{
+ "7": [
+  {
+   "id": "g7en_14_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "National Days",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 126-127, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about important holidays in Arab countries",
+    "Say how people celebrate national days",
+    "Use holiday vocabulary: flags, parades, fireworks, decorate"
+   ],
+   "hook": {
+    "q": "When is Saudi National Day, and what happens?",
+    "a": "September 23rd. Cities and towns are covered in green. People fly flags and celebrate in the streets."
+   },
+   "vocab": [
+    [
+     "holiday",
+     "a special day when people celebrate"
+    ],
+    [
+     "National Day",
+     "the day a country celebrates its beginning"
+    ],
+    [
+     "parade",
+     "people and vehicles moving in the street to celebrate"
+    ],
+    [
+     "fireworks",
+     "colored lights that explode in the sky"
+    ],
+    [
+     "decorate",
+     "to make a place beautiful for a celebration"
+    ],
+    [
+     "Liberation Day",
+     "the day a country became free"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "National Days",
+     "head": [
+      "Country",
+      "Date",
+      "Celebrations"
+     ],
+     "rows": [
+      [
+       "Saudi Arabia",
+       "September 23rd",
+       "Cities and towns are covered in green. People fly flags and celebrate in the streets."
+      ],
+      [
+       "Oman",
+       "November 18th",
+       "Official celebrations, parades, and fireworks."
+      ],
+      [
+       "United Arab Emirates",
+       "December 2nd",
+       "UAE countries celebrate the Federation of the Emirates. People decorate the streets, buildings, and homes with bright lights."
+      ],
+      [
+       "Kuwait",
+       "February 25th and 26th",
+       "National and Liberation Days: fireworks and special events. Families and friends get together to share meals."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Greeting cards",
+     "b": [
+      "Amal: Let's get some cards for the National Day.",
+      "Sabah: OK. That's a wonderful idea. We can send them to family and friends.",
+      "Amal: Yes. I like to send greeting cards to people I know."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "When is the national holiday in your country? Saudi National Day is on September 23rd.",
+      "What do people usually do on that day? They fly the flag and celebrate.",
+      "What are you going to do on Saudi National Day? I'm going to the open-air activities.",
+      "Do you want to invite your cousins for Eid? Yes, let's invite them."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Saudi National Day is on ____.",
+     "o": [
+      "September 23rd",
+      "November 18th",
+      "December 2nd",
+      "February 25th"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Green everywhere."
+    },
+    {
+     "t": "mc",
+     "q": "In Oman, there are official celebrations, parades, and ____.",
+     "o": [
+      "fireworks",
+      "snow",
+      "exams",
+      "matches"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In the sky."
+    },
+    {
+     "t": "mc",
+     "q": "In the UAE, people decorate the streets, buildings, and homes with bright ____.",
+     "o": [
+      "lights",
+      "flags",
+      "cards",
+      "food"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "December 2nd."
+    },
+    {
+     "t": "fill",
+     "q": "Families and friends get together to ____ meals.",
+     "a": "share",
+     "acc": [
+      "sharing"
+     ],
+     "lvl": "سهل",
+     "hint": "share + noun."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Kuwait celebrates its National and ____ Days.",
+     "o": [
+      "Liberation",
+      "Union",
+      "Youth",
+      "Sports"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "February 25th and 26th."
+    },
+    {
+     "t": "tf",
+     "q": "In the UAE, people only decorate their homes.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Streets and buildings too."
+    },
+    {
+     "t": "fill",
+     "q": "On national days, people fly ____ from their houses.",
+     "a": "flags",
+     "acc": [
+      "flag"
+     ],
+     "lvl": "سهل",
+     "hint": "Green and white."
+    },
+    {
+     "t": "mc",
+     "q": "Amal and Sabah want to get ____ for the National Day.",
+     "o": [
+      "cards",
+      "food",
+      "flags",
+      "tickets"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Greeting cards."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "celebrate",
+      "People",
+      "in the streets"
+     ],
+     "a": [
+      "People",
+      "celebrate",
+      "in the streets"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The UAE celebrates the Federation of the Emirates on ____.",
+     "o": [
+      "December 2nd",
+      "September 23rd",
+      "February 26th",
+      "November 18th"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Bright lights."
+    },
+    {
+     "t": "fill",
+     "q": "There are ____ in most countries on National Day.",
+     "a": "parades",
+     "acc": [
+      "Parades",
+      "parade"
+     ],
+     "lvl": "متوسط",
+     "hint": "In the streets."
+    },
+    {
+     "t": "mc",
+     "q": "People ____ their homes with bright lights.",
+     "o": [
+      "decorate",
+      "decoration",
+      "decorating",
+      "decorates"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Verb form."
+    }
+   ],
+   "summary": [
+    "National Days: KSA September 23rd (green, flags), Oman November 18th (parades, fireworks), UAE December 2nd (Federation, bright lights), Kuwait February 25th-26th (National and Liberation Days)",
+    "People fly flags, celebrate in the streets, decorate homes, get together to share meals",
+    "Amal and Sabah: greeting cards for family and friends",
+    "Invite: Do you want to invite your cousins for Eid? Yes, let's invite them."
+   ],
+   "teacher": {
+    "materials": "Student book, flags pictures",
+    "flow": "Warm-up (5 min), National Days table (12 min), vocabulary fill-in (8 min), pair work (12 min), exit ticket (8 min)",
+    "misconceptions": "Mixing the dates of different countries; using decorate for people",
+    "diff": "Support: date cards. Challenge: describe your last National Day in five sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_14_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "Grammar: Object Pronouns + need/want/like + Infinitive + Let's",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 128, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use object pronouns: me, you, him, her, us, them",
+    "Use need, want, like + infinitive",
+    "Make suggestions with let's + verb"
+   ],
+   "hook": {
+    "q": "We need to invite our friends. I can ask ____.",
+    "a": "them. Friends is plural, so use the object pronoun them."
+   },
+   "vocab": [
+    [
+     "object pronoun",
+     "me, you, him, her, us, them: after a verb or preposition"
+    ],
+    [
+     "subject pronoun",
+     "I, you, he, she, we, they: before the verb"
+    ],
+    [
+     "invitation",
+     "words that ask someone to come"
+    ],
+    [
+     "snacks",
+     "small food for a party"
+    ],
+    [
+     "necessity",
+     "something you need"
+    ],
+    [
+     "suggestion",
+     "an idea for something to do"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Subject and object pronouns",
+     "head": [
+      "Subject",
+      "Object",
+      "Example"
+     ],
+     "rows": [
+      [
+       "I",
+       "me",
+       "He knows me."
+      ],
+      [
+       "you",
+       "you",
+       "I know you."
+      ],
+      [
+       "he",
+       "him",
+       "I know him."
+      ],
+      [
+       "she",
+       "her",
+       "I know her."
+      ],
+      [
+       "we",
+       "us",
+       "They know us."
+      ],
+      [
+       "they",
+       "them",
+       "We know them."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Need / Want / Like + infinitive",
+     "b": [
+      "What do we need to buy for the celebration? We need to buy some snacks.",
+      "Do you want to invite your friend? Yes. I want to invite him/her.",
+      "Do you like to watch parades? Yes. I like to watch them.",
+      "Use need + infinitive to talk about necessity."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Let's + verb",
+     "b": [
+      "Use let's + verb to make or agree to suggestions.",
+      "Let's send greeting cards.",
+      "Yes. Good idea. Let's do that.",
+      "Unscramble: I need to call my friends. / Mariam likes to decorate the house. / Do you need to buy snacks? / He doesn't like to share his laptop. / We don't need to send an invitation. / Do you want to come to a graduation party?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "He wants to invite Jack. He's going to call ____.",
+     "o": [
+      "him",
+      "he",
+      "his",
+      "they"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Object after call."
+    },
+    {
+     "t": "mc",
+     "q": "Sandra is her best friend. She's going to visit ____.",
+     "o": [
+      "her",
+      "she",
+      "hers",
+      "them"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Object pronoun."
+    },
+    {
+     "t": "mc",
+     "q": "____ send greeting cards.",
+     "o": [
+      "Let's",
+      "Let",
+      "Lets us",
+      "We let's"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Suggestion!"
+    },
+    {
+     "t": "fill",
+     "q": "Please listen. I'm talking to ____.",
+     "a": "you",
+     "acc": [
+      "You"
+     ],
+     "lvl": "متوسط",
+     "hint": "Object after to."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We want to come to your graduation. Don't forget ____.",
+     "o": [
+      "us",
+      "we",
+      "our",
+      "they"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Object after forget."
+    },
+    {
+     "t": "tf",
+     "q": "Use let's + verb to make suggestions.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Let's go!"
+    },
+    {
+     "t": "fill",
+     "q": "I want to meet my neighbors. I don't know ____.",
+     "a": "them",
+     "acc": [
+      "they"
+     ],
+     "lvl": "متوسط",
+     "hint": "Plural object."
+    },
+    {
+     "t": "mc",
+     "q": "What do we need to buy? We need ____ some snacks.",
+     "o": [
+      "to buy",
+      "buy",
+      "buying",
+      "bought"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "need + infinitive."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "need",
+      "to call",
+      "I",
+      "my friends"
+     ],
+     "a": [
+      "I",
+      "need",
+      "to call",
+      "my friends"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject + need + to."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "I'm going to be at home tonight. Please call ____.",
+     "o": [
+      "me",
+      "I",
+      "my",
+      "mine"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Object after call."
+    },
+    {
+     "t": "fill",
+     "q": "Mariam likes to ____ the house.",
+     "a": "decorate",
+     "acc": [
+      "decorates"
+     ],
+     "lvl": "متوسط",
+     "hint": "like + infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "Do you want to come to a graduation party?",
+     "o": [
+      "Yes. I want to come.",
+      "Yes. I want come.",
+      "Yes. I wanting.",
+      "Yes. I wants."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "want + to + verb."
+    }
+   ],
+   "summary": [
+    "Object pronouns: me, you, him, her, us, them - after verbs and prepositions",
+    "need / want / like + infinitive: We need to buy snacks",
+    "Let's + verb for suggestions: Let's send greeting cards",
+    "Answers use object pronouns: I want to invite him. I like to watch them."
+   ],
+   "teacher": {
+    "materials": "Student book, pronoun table",
+    "flow": "Warm-up (5 min), pronoun table (10 min), need/want/like + infinitive (10 min), let's practice (8 min), exercises A-B (12 min)",
+    "misconceptions": "Using subject pronouns after verbs (call I); forgetting to after need/want",
+    "diff": "Support: pronoun cards. Challenge: write six sentences with object pronouns about a party"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_14_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "Listening and Pronunciation: Invitations + Unstressed Pronouns",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 129, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about plans for holidays with want to",
+    "Listen to telephone invitations and complete a chart",
+    "Say him, her, them quickly without strong stress"
+   ],
+   "hook": {
+    "q": "What do you want to do during the holiday?",
+    "a": "I want to spend some time with my friends. (Your own answer is fine too.)"
+   },
+   "vocab": [
+    [
+     "answering machine",
+     "a machine that records telephone messages"
+    ],
+    [
+     "spend time",
+     "to use your time with someone or on something"
+    ],
+    [
+     "stress",
+     "the strong part of a word or sentence"
+    ],
+    [
+     "unstressed",
+     "said quickly and weakly"
+    ],
+    [
+     "during",
+     "through a time"
+    ],
+    [
+     "neighbor",
+     "a person who lives near you"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "What do you want to do during the holiday? I want to spend some time with my friends.",
+      "Badr and his family: Eid Al-Fitr.",
+      "you: Eid Al-Fitr. your family: vacation. you: graduation day.",
+      "Use: want to + verb."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: telephone invitations",
+     "steps": [
+      "Listen to the invitations on the telephone answering machines.",
+      "Complete the chart with the day, time, and place.",
+      "1. Eid Al-Fitr  2. Eid Al-Adha  3. Graduation party",
+      "Compare your chart with a partner."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: unstressed object pronouns",
+     "b": [
+      "Object pronouns do not usually have a strong stress in normal speech. They are said quickly.",
+      "Does he know him well? He knows him very well.",
+      "Does she call her often? She calls her every day.",
+      "Do you ever see them? I see them often."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "I want to spend some time with my friends ____ the holiday.",
+     "o": [
+      "during",
+      "on",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "through the holiday."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening, you complete the day, time, and ____.",
+     "o": [
+      "place",
+      "price",
+      "color",
+      "food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Where!"
+    },
+    {
+     "t": "mc",
+     "q": "Object pronouns in normal speech are usually ____.",
+     "o": [
+      "unstressed and quick",
+      "loud and slow",
+      "silent",
+      "very long"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Said quickly."
+    },
+    {
+     "t": "fill",
+     "q": "Does he know ____ well? (him/her)",
+     "a": "him",
+     "acc": [
+      "Him"
+     ],
+     "lvl": "سهل",
+     "hint": "Adnan is a man."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The three invitations are for Eid Al-Fitr, Eid Al-Adha, and a ____ party.",
+     "o": [
+      "graduation",
+      "birthday",
+      "wedding",
+      "welcome"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "After school!"
+    },
+    {
+     "t": "tf",
+     "q": "She calls her every day. - her is unstressed here.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Quick and weak."
+    },
+    {
+     "t": "fill",
+     "q": "Do you ever see ____? I see them often.",
+     "a": "them",
+     "acc": [
+      "they"
+     ],
+     "lvl": "سهل",
+     "hint": "Object pronoun."
+    },
+    {
+     "t": "mc",
+     "q": "Badr and his family want to spend time together during ____.",
+     "o": [
+      "Eid Al-Fitr",
+      "the test",
+      "the match",
+      "the flight"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The holiday."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which sentence has an object pronoun?",
+     "o": [
+      "I see them often.",
+      "They see me.",
+      "We are friends.",
+      "He knows."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "them = object."
+    },
+    {
+     "t": "fill",
+     "q": "Listen to the invitations on the telephone ____ machines.",
+     "a": "answering",
+     "acc": [
+      "Answering"
+     ],
+     "lvl": "متوسط",
+     "hint": "They record messages."
+    },
+    {
+     "t": "mc",
+     "q": "Your family wants to travel during the ____.",
+     "o": [
+      "vacation",
+      "homework",
+      "test",
+      "meeting"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Holiday time."
+    }
+   ],
+   "summary": [
+    "want to + verb for holiday plans: I want to spend time with my friends",
+    "Listening: three telephone invitations - day, time, place",
+    "Object pronouns are unstressed: Does he know him well? She calls her every day. I see them often.",
+    "Talk about Eid Al-Fitr, vacation, and graduation day plans"
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio, chart",
+    "flow": "Warm-up (5 min), ask and answer (10 min), listening chart (12 min), pronunciation practice (10 min), exit ticket (8 min)",
+    "misconceptions": "Stressing him/her/them strongly; writing want + verb without to",
+    "diff": "Support: chart template. Challenge: record your own invitation with day, time, place"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_14_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "Conversation: The Graduation Party",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 130, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand an invitation conversation about a graduation party",
+    "Invite a friend and answer invitations",
+    "Ask where and when with going to"
+   ],
+   "hook": {
+    "q": "Where is Adnan's graduation party going to be, and when?",
+    "a": "At his home, on Saturday."
+   },
+   "vocab": [
+    [
+     "graduation party",
+     "a celebration after finishing school"
+    ],
+    [
+     "cousin",
+     "your aunt's or uncle's child"
+    ],
+    [
+     "game console",
+     "a machine for playing video games"
+    ],
+    [
+     "team",
+     "a group playing together"
+    ],
+    [
+     "come along",
+     "to come with someone"
+    ],
+    [
+     "sounds great",
+     "a happy answer to an invitation"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Amr asks Saeed: Do you know Adnan? Saeed doesn't know him very well.",
+      "Adnan is Amr's cousin, and he's going to have a graduation party on Saturday. Amr says: Why don't you come along?",
+      "The party is going to be at Adnan's home. They're going to have two game consoles so they can play in teams.",
+      "There's also going to be lots of pizza."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your Ending",
+     "b": [
+      "What does Saeed say?",
+      "1 Sounds like fun. Tell me how to get there.",
+      "2 I don't have an invitation. Too bad.",
+      "3 Sounds great! Can we go together?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your Turn: invite a friend",
+     "steps": [
+      "A: Do you want to come to a graduation party?",
+      "B: Great. When is it?",
+      "A: It's on Saturday.",
+      "B: OK. And where is it?",
+      "A: It's at my house around 6 p.m."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Saeed doesn't know Adnan very ____.",
+     "o": [
+      "well",
+      "good",
+      "much",
+      "many"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "know him well."
+    },
+    {
+     "t": "mc",
+     "q": "The party is going to be at Adnan's ____.",
+     "o": [
+      "home",
+      "school",
+      "restaurant",
+      "park"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "His house."
+    },
+    {
+     "t": "mc",
+     "q": "They are going to have two game consoles so they can play in ____.",
+     "o": [
+      "teams",
+      "games",
+      "groups of one",
+      "classes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Team play."
+    },
+    {
+     "t": "fill",
+     "q": "Why don't you come ____?",
+     "a": "along",
+     "acc": [
+      "Along"
+     ],
+     "lvl": "متوسط",
+     "hint": "come with us!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "There's also going to be lots of ____.",
+     "o": [
+      "pizza",
+      "homework",
+      "tests",
+      "books"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Party food."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a good ending for Saeed?",
+     "o": [
+      "Sounds great! Can we go together?",
+      "I hate parties.",
+      "No way! I never go out.",
+      "Too bad. Bye."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Happy answer."
+    },
+    {
+     "t": "tf",
+     "q": "Adnan is Amr's cousin.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Family."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "going to be",
+      "Where",
+      "is the party"
+     ],
+     "a": [
+      "Where",
+      "is the party",
+      "going to be"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In Your Turn, B asks: When ____ it? And where ____ it?",
+     "o": [
+      "is / is",
+      "are / are",
+      "does / does",
+      "is / are"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "it is singular."
+    },
+    {
+     "t": "fill",
+     "q": "It's at my house around ____ p.m.",
+     "a": "6",
+     "acc": [
+      "six"
+     ],
+     "lvl": "سهل",
+     "hint": "Evening time."
+    },
+    {
+     "t": "mc",
+     "q": "About You asks: What are you going to do for your ____?",
+     "o": [
+      "graduation",
+      "homework",
+      "breakfast",
+      "test"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The big day."
+    }
+   ],
+   "summary": [
+    "Adnan's graduation party: Saturday, at his home, two game consoles, lots of pizza",
+    "Why don't you come along? = invitation",
+    "Endings: Sounds like fun. / Sounds great! Can we go together?",
+    "Invite a friend: When is it? Where is it? It's at ... around 6 p.m."
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio",
+    "flow": "Warm-up (5 min), listen and read (10 min), About the Conversation (8 min), Your Ending (6 min), Your Turn invitations (16 min)",
+    "misconceptions": "Answering invitations too coldly; mixing Where is it? and When is it?",
+    "diff": "Support: invitation frame. Challenge: invite a friend to three different events"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_14_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "Reading: Eid Celebrations",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 131, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about Eid Al-Fitr and Eid Al-Adha",
+    "Learn about Zakat Al-Fitr and sharing with neighbors",
+    "Compare holiday celebrations with a partner"
+   ],
+   "hook": {
+    "q": "What is Zakat Al-Fitr?",
+    "a": "At the end of Ramadan, Muslims donate food, such as dates and rice, to the poor."
+   },
+   "vocab": [
+    [
+     "mark",
+     "to show that something important happened"
+    ],
+    [
+     "festive",
+     "happy, for a celebration"
+    ],
+    [
+     "generosity",
+     "giving freely to others"
+    ],
+    [
+     "donate",
+     "to give to people in need"
+    ],
+    [
+     "sacrifice",
+     "to give something valuable; here, an animal for Eid"
+    ],
+    [
+     "exchange",
+     "to give and receive"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Eid Al-Fitr",
+     "b": [
+      "Eid Al-Fitr is a Muslim holiday that marks the end of Ramadan. It is the most widely celebrated holiday in the Islamic calendar.",
+      "The day begins with a light snack, usually dates, and the Eid prayer. People often decorate their homes and cook festive meals for family and friends. Older members of the family offer money to children.",
+      "Many store owners offer a special Eid gift to customers to show their generosity. Everyone does their best to be kind and generous to others, especially to those who are in need.",
+      "At the end of Ramadan, Muslims donate food (such as dates and rice) to the poor. This is called Zakat Al-Fitr.",
+      "In some areas, neighbors place large rugs on the street. Then, each family brings a meal to share with their neighbors."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Eid Al-Adha",
+     "b": [
+      "Another important celebration is Eid Al-Adha.",
+      "To celebrate Eid Al-Adha, Muslims all over the world sacrifice an animal. Depending on the region, they sacrifice a lamb, a goat, a camel, or a cow.",
+      "The family shares the meal with friends and donates some to the poor.",
+      "Families get together for a special meal, visit friends and neighbors, and exchange gifts."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Eid Al-Fitr marks the end of ____.",
+     "o": [
+      "Ramadan",
+      "the year",
+      "school",
+      "Hajj"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The month of fasting."
+    },
+    {
+     "t": "mc",
+     "q": "The Eid Al-Fitr day begins with a light snack, usually ____, and the Eid prayer.",
+     "o": [
+      "dates",
+      "pizza",
+      "rice",
+      "cake"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sweet fruit."
+    },
+    {
+     "t": "mc",
+     "q": "Older members of the family offer ____ to children.",
+     "o": [
+      "money",
+      "homework",
+      "books",
+      "clothes only"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Eid gift!"
+    },
+    {
+     "t": "fill",
+     "q": "Muslims donate food, such as dates and rice, to the poor. This is called ____.",
+     "a": "Zakat Al-Fitr",
+     "acc": [
+      "zakat al-fitr",
+      "Zakat Al Fitr"
+     ],
+     "lvl": "متوسط",
+     "hint": "At the end of Ramadan."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "For Eid Al-Adha, Muslims sacrifice a lamb, a goat, a camel, or a ____.",
+     "o": [
+      "cow",
+      "horse",
+      "fish",
+      "chicken only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Depending on the region."
+    },
+    {
+     "t": "tf",
+     "q": "Children offer money to adults on Eid Al-Fitr.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Older members offer money to children."
+    },
+    {
+     "t": "fill",
+     "q": "Neighbors place large ____ on the street and share meals.",
+     "a": "rugs",
+     "acc": [
+      "Rugs"
+     ],
+     "lvl": "متوسط",
+     "hint": "To sit together."
+    },
+    {
+     "t": "mc",
+     "q": "Store owners offer a special Eid gift to customers to show their ____.",
+     "o": [
+      "generosity",
+      "sadness",
+      "anger",
+      "prices"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Giving freely."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "On Eid Al-Adha, the family shares the meal with friends and donates some to the ____.",
+     "o": [
+      "poor",
+      "stores",
+      "schools",
+      "hotels"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "People in need."
+    },
+    {
+     "t": "fill",
+     "q": "Families visit friends and neighbors and exchange ____.",
+     "a": "gifts",
+     "acc": [
+      "Gifts"
+     ],
+     "lvl": "سهل",
+     "hint": "Give and receive."
+    },
+    {
+     "t": "mc",
+     "q": "People show kindness especially to those who are ____.",
+     "o": [
+      "in need",
+      "rich",
+      "late",
+      "tall"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Help them."
+    }
+   ],
+   "summary": [
+    "Eid Al-Fitr: end of Ramadan; dates and Eid prayer; decorate homes; festive meals; money to children; Eid gifts from stores",
+    "Zakat Al-Fitr: food donated to the poor at the end of Ramadan",
+    "Neighbors place rugs on the street and share meals",
+    "Eid Al-Adha: sacrifice a lamb, goat, camel, or cow; share with friends and donate to the poor; exchange gifts"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before Reading (5 min), read Eid Al-Fitr (10 min), read Eid Al-Adha (8 min), yes/no exercise (10 min), discussion (12 min)",
+    "misconceptions": "Reversing who gives money to whom; mixing the two Eids' practices",
+    "diff": "Support: two-column chart. Challenge: compare your family's Eid with the text in six sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_14_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "Writing: An Invitation + A Holiday Celebration",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 132, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Find celebration words in a word search",
+    "Read and make an invitation with who, what, where, when",
+    "Write about a holiday celebration in your country"
+   ],
+   "hook": {
+    "q": "Who is the graduation party in the invitation for, and where is it?",
+    "a": "It is for Ahmed Al-Faisal, at Oasis Restaurant on Makkah Road, Saturday, May 15th at 6:00 pm."
+   },
+   "vocab": [
+    [
+     "word search",
+     "a puzzle with hidden words"
+    ],
+    [
+     "hidden message",
+     "secret words made from the remaining letters"
+    ],
+    [
+     "invitation",
+     "a card or message asking someone to come"
+    ],
+    [
+     "join",
+     "to come and be with people"
+    ],
+    [
+     "date",
+     "the day of an event"
+    ],
+    [
+     "traditional practices",
+     "things people do every year at a celebration"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Word search",
+     "b": [
+      "Find 22 words related to celebrations: 12 words across and 10 words down.",
+      "Shade them with a pencil. Write the remaining letters to find a hidden message.",
+      "Words include: family, pray, decorate, parade, meal, invite, gift, share, liberation, national, goats, drums ..."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The invitation",
+     "b": [
+      "Please join us to celebrate the graduation of Ahmed Al-Faisal.",
+      "Saturday, May 15th at 6:00 pm.",
+      "Oasis Restaurant, Makkah Road.",
+      "Ask and answer with who, what, where, when, and why: Who is the graduation party for? The graduation party is for Ahmed."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Design and write",
+     "steps": [
+      "Decide which holiday celebration you are going to write about.",
+      "Design an invitation to invite your friends to the celebration.",
+      "Write about a holiday celebration in your country. Include: the date, the clothing, the food, and special events or traditional practices.",
+      "Use vocabulary from the word search and ideas from this unit."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The word search has ____ words related to celebrations.",
+     "o": [
+      "22",
+      "12",
+      "10",
+      "15"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "12 across + 10 down."
+    },
+    {
+     "t": "mc",
+     "q": "The graduation party is for ____.",
+     "o": [
+      "Ahmed Al-Faisal",
+      "Adnan",
+      "Qassim",
+      "Amr"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In the invitation."
+    },
+    {
+     "t": "mc",
+     "q": "The party is at the ____ Restaurant on Makkah Road.",
+     "o": [
+      "Oasis",
+      "National",
+      "Eid",
+      "Parade"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Name in the text."
+    },
+    {
+     "t": "fill",
+     "q": "The party is on Saturday, May 15th at ____ pm.",
+     "a": "6:00",
+     "acc": [
+      "6",
+      "six"
+     ],
+     "lvl": "سهل",
+     "hint": "Evening."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Ask and answer with who, what, where, when, and ____.",
+     "o": [
+      "why",
+      "how much",
+      "which one",
+      "whose"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Five question words."
+    },
+    {
+     "t": "tf",
+     "q": "The hidden message comes from the remaining letters.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "After shading the words."
+    },
+    {
+     "t": "fill",
+     "q": "Write about the date, the clothing, the food, and special ____.",
+     "a": "events",
+     "acc": [
+      "event"
+     ],
+     "lvl": "متوسط",
+     "hint": "What happens?"
+    },
+    {
+     "t": "mc",
+     "q": "An invitation asks friends to ____ the celebration.",
+     "o": [
+      "join",
+      "leave",
+      "avoid",
+      "miss"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Come!"
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word is related to celebrations?",
+     "o": [
+      "parade",
+      "homework",
+      "dentist",
+      "traffic"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In the street!"
+    },
+    {
+     "t": "fill",
+     "q": "Please join us to ____ the graduation of Ahmed Al-Faisal.",
+     "a": "celebrate",
+     "acc": [
+      "celebrating"
+     ],
+     "lvl": "سهل",
+     "hint": "to + base verb."
+    },
+    {
+     "t": "mc",
+     "q": "In your writing, traditional ____ are things people do every year.",
+     "o": [
+      "practices",
+      "mistakes",
+      "tests",
+      "prices"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Customs."
+    }
+   ],
+   "summary": [
+    "Word search: 22 celebration words (12 across, 10 down) + a hidden message",
+    "Invitation model: for Ahmed Al-Faisal, Saturday May 15th at 6:00 pm, Oasis Restaurant, Makkah Road",
+    "Ask and answer: who, what, where, when, why",
+    "Write about a celebration: date, clothing, food, special events, traditional practices"
+   ],
+   "teacher": {
+    "materials": "Student book, pencils, invitation paper",
+    "flow": "Warm-up (5 min), word search (12 min), read the invitation (8 min), design an invitation (10 min), write about a celebration (10 min)",
+    "misconceptions": "Forgetting the time or place on the invitation; writing only about food",
+    "diff": "Support: invitation frame. Challenge: write full sentences for all five question words"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_14_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Let's Celebrate",
+   "title": "Project: Celebrations Research + must/mustn't and should/shouldn't",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 132-133, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use must/mustn't for obligations and rules",
+    "Use should/shouldn't for suggestions and advice",
+    "Plan an end-of-the-year celebration and research a celebration in another country"
+   ],
+   "hook": {
+    "q": "Must is stronger than should. Which one is a rule: You must stop at the traffic lights, or You should donate to the poor?",
+    "a": "You must stop at the traffic lights. Must shows a rule; should gives advice."
+   },
+   "vocab": [
+    [
+     "obligation",
+     "something you must do; a duty"
+    ],
+    [
+     "rule",
+     "something you must follow"
+    ],
+    [
+     "advice",
+     "words that help someone decide"
+    ],
+    [
+     "traffic lights",
+     "red, yellow, and green lights on the road"
+    ],
+    [
+     "sidewalk",
+     "the path beside the road for people walking"
+    ],
+    [
+     "junk food",
+     "unhealthy fast food"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "must / mustn't",
+     "b": [
+      "Must and should are modal verbs. The form does not change with the subject. After them, use the base form of the main verb.",
+      "Use must / mustn't for obligations and rules.",
+      "We must follow the rules. He must stop at the traffic lights.",
+      "You mustn't talk during the test. They mustn't park on the sidewalk. (mustn't = must not)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "should / shouldn't",
+     "b": [
+      "Use should / shouldn't to give suggestions and advice.",
+      "Who should I invite to the celebration? We should donate to the poor.",
+      "They shouldn't eat junk food. She shouldn't spend all her money. (shouldn't = should not)",
+      "Note: must is stronger than should. It has a more formal tone."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Practice and project",
+     "steps": [
+      "Change the imperatives: Be kind to your neighbors. - We must be kind to our neighbors. Do your homework tonight. - I must do my homework tonight. Don't be late for class. - You mustn't be late for class. Don't use fireworks indoors. - You mustn't use fireworks indoors.",
+      "should or shouldn't: Yahya's tooth hurts. He should see a dentist. Fatimah wants to lose weight. She shouldn't eat ice cream. The children don't feel well. They shouldn't go to school today. Drivers shouldn't use cell phones when they are driving. We should decorate the room with balloons. What should I bring? How about a cake?",
+      "Plan an end-of-the-year celebration in groups of four: date and time, place, food and drinks, invitations, guests, decorations, activities. Use should, shouldn't, must, mustn't.",
+      "Project: research a celebration in another country. Present your findings to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Use ____ for obligations and rules.",
+     "o": [
+      "must / mustn't",
+      "should / shouldn't",
+      "can / can't",
+      "like / dislike"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Strong!"
+    },
+    {
+     "t": "mc",
+     "q": "Don't be late for class. = You ____ be late for class.",
+     "o": [
+      "mustn't",
+      "must",
+      "should",
+      "shouldn't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Negative rule."
+    },
+    {
+     "t": "mc",
+     "q": "Yahya's tooth hurts. He should ____ a dentist.",
+     "o": [
+      "see",
+      "sees",
+      "seeing",
+      "saw"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "should + base verb."
+    },
+    {
+     "t": "fill",
+     "q": "mustn't = must ____.",
+     "a": "not",
+     "acc": [
+      "no"
+     ],
+     "lvl": "سهل",
+     "hint": "Short form."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Fatimah wants to lose weight. She shouldn't eat ____.",
+     "o": [
+      "ice cream",
+      "vegetables",
+      "fruit",
+      "rice"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sweet and fatty."
+    },
+    {
+     "t": "mc",
+     "q": "Which is correct?",
+     "o": [
+      "He must stop at the traffic lights.",
+      "He must stops at the traffic lights.",
+      "He must to stop at the traffic lights.",
+      "He must stopping at the traffic lights."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "must + base verb."
+    },
+    {
+     "t": "tf",
+     "q": "Must is stronger than should.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "More formal tone."
+    },
+    {
+     "t": "fill",
+     "q": "Drivers shouldn't use cell ____ when they are driving.",
+     "a": "phones",
+     "acc": [
+      "phone"
+     ],
+     "lvl": "متوسط",
+     "hint": "Dangerous!"
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "should",
+      "We",
+      "decorate",
+      "the room",
+      "with balloons"
+     ],
+     "a": [
+      "We",
+      "should",
+      "decorate",
+      "the room",
+      "with",
+      "balloons"
+     ],
+     "lvl": "متوسط",
+     "hint": "We should ..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In the group plan, you think about the date, the place, the food, the invitations, the guests, the decorations, and the ____.",
+     "o": [
+      "activities",
+      "prices only",
+      "tests",
+      "homework"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "What will you do?"
+    },
+    {
+     "t": "fill",
+     "q": "Thanks for inviting me. What should I ____? How about a cake?",
+     "a": "bring",
+     "acc": [
+      "brings"
+     ],
+     "lvl": "متوسط",
+     "hint": "should + base verb."
+    },
+    {
+     "t": "mc",
+     "q": "The project asks you to research a celebration in ____.",
+     "o": [
+      "another country",
+      "your school only",
+      "the past only",
+      "a book only"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Compare cultures."
+    }
+   ],
+   "summary": [
+    "must / mustn't = obligations and rules: He must stop at the traffic lights. You mustn't talk during the test.",
+    "should / shouldn't = advice: He should see a dentist. They shouldn't eat junk food.",
+    "Modal verbs don't change with the subject; base verb after them",
+    "Plan a class celebration with must/mustn't/should; research a celebration in another country"
+   ],
+   "teacher": {
+    "materials": "Student book, planning sheet",
+    "flow": "Warm-up (5 min), must/mustn't (10 min), should/shouldn't (10 min), exercises A-B (10 min), group celebration plan (10 min)",
+    "misconceptions": "Adding -s or to after must/should; using must for friendly advice",
+    "diff": "Support: rule vs advice cards. Challenge: write six rules and six pieces of advice for visitors to your city"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
