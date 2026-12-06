@@ -1,0 +1,1685 @@
+{
+ "7": [
+  {
+   "id": "g7en_16_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "What Did They Do Last Week?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 142-143, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about four students' activities last week",
+    "Learn vocabulary: race, console, smartphone, searching for",
+    "Ask and answer with Did ...? about the past week"
+   ],
+   "hook": {
+    "q": "Did Saeed go to school on Thursday afternoon?",
+    "a": "No, he didn't. He went to the art museum."
+   },
+   "vocab": [
+    [
+     "race",
+     "a competition with cars or runners"
+    ],
+    [
+     "console",
+     "equipment for video games"
+    ],
+    [
+     "smartphone",
+     "a high-tech phone"
+    ],
+    [
+     "search for",
+     "to look for"
+    ],
+    [
+     "assignment",
+     "school work to finish"
+    ],
+    [
+     "closet",
+     "a small room or space for clothes"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Omar and Ahmed",
+     "b": [
+      "Omar: We had a great time on Saturday. We went to a friend's house and played video games on his console, and watched a car race. Then we went to the zoo.",
+      "Ahmed: This was a good week. I presented my project in class, and everyone liked it. On Thursday afternoon, I played football with friends, and I bought a new smartphone."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Saeed and Imad",
+     "b": [
+      "Saeed: On Thursday afternoon I went to the art museum, and on Saturday morning, my brothers and I drove to the beach to play beach volleyball. Then we ate lunch at a restaurant. So I was out a lot.",
+      "Imad: No, I stayed home, studied for the science test, and cleaned out my closet. I also spent some time searching for information on the Internet. I needed to finish my assignment for today."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Vocabulary",
+     "head": [
+      "Explanation",
+      "Word"
+     ],
+     "rows": [
+      [
+       "a competition with cars",
+       "race"
+      ],
+      [
+       "equipment for video games",
+       "console"
+      ],
+      [
+       "a high-tech phone",
+       "smartphone"
+      ],
+      [
+       "looking for",
+       "searching for"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "On Saturday, Omar went to a friend's house and played video games on his ____.",
+     "o": [
+      "console",
+      "smartphone",
+      "laptop",
+      "TV only"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Game equipment."
+    },
+    {
+     "t": "mc",
+     "q": "Ahmed bought a new ____.",
+     "o": [
+      "smartphone",
+      "console",
+      "car",
+      "ball"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "High-tech phone."
+    },
+    {
+     "t": "mc",
+     "q": "Saeed and his brothers drove to the beach to play ____.",
+     "o": [
+      "beach volleyball",
+      "football",
+      "tennis",
+      "basketball"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "On the sand."
+    },
+    {
+     "t": "fill",
+     "q": "Imad spent time ____ for information on the Internet.",
+     "a": "searching",
+     "acc": [
+      "looking"
+     ],
+     "lvl": "متوسط",
+     "hint": "looking for = ____"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Imad stayed home and studied for the ____ test.",
+     "o": [
+      "science",
+      "math",
+      "English",
+      "art"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "And cleaned his closet."
+    },
+    {
+     "t": "tf",
+     "q": "Omar stayed at home on Saturday.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He went to a friend's house and the zoo."
+    },
+    {
+     "t": "fill",
+     "q": "Ahmed presented his ____ in class, and everyone liked it.",
+     "a": "project",
+     "acc": [
+      "Project"
+     ],
+     "lvl": "سهل",
+     "hint": "His work."
+    },
+    {
+     "t": "mc",
+     "q": "Did you have a test yesterday?",
+     "o": [
+      "Yes, I did. / No, I didn't.",
+      "Yes, I do.",
+      "Yes, I was.",
+      "Yes, I have."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Did? did."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "did",
+      "What",
+      "you",
+      "yesterday afternoon",
+      "do"
+     ],
+     "a": [
+      "What",
+      "did",
+      "you",
+      "do",
+      "yesterday",
+      "afternoon"
+     ],
+     "lvl": "متوسط",
+     "hint": "What did you do ...?"
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "After the beach, Saeed and his brothers ate lunch at a ____.",
+     "o": [
+      "restaurant",
+      "zoo",
+      "museum",
+      "mall"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Then we ate lunch."
+    },
+    {
+     "t": "fill",
+     "q": "Imad needed to finish his ____ for today.",
+     "a": "assignment",
+     "acc": [
+      "Assignment"
+     ],
+     "lvl": "متوسط",
+     "hint": "School work."
+    },
+    {
+     "t": "mc",
+     "q": "What did you do yesterday afternoon?",
+     "o": [
+      "I went to the zoo.",
+      "I go to the zoo.",
+      "I am going to the zoo.",
+      "I goes to the zoo."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past answer."
+    }
+   ],
+   "summary": [
+    "Omar: friend's house, video games on the console, car race, the zoo",
+    "Ahmed: presented his project, played football Thursday, bought a new smartphone",
+    "Saeed: art museum Thursday, beach volleyball Saturday, lunch at a restaurant",
+    "Imad: stayed home, studied for the science test, cleaned his closet, searched the Internet, finished his assignment"
+   ],
+   "teacher": {
+    "materials": "Student book, calendar picture",
+    "flow": "Warm-up (5 min), read the four students (12 min), vocabulary (8 min), Quick Check (8 min), pair work (12 min)",
+    "misconceptions": "Answering Did you? with do/don't; mixing the four students' activities",
+    "diff": "Support: activity cards. Challenge: write six sentences about your last week"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_16_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "Grammar: Simple Past",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 144, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Form the simple past with regular and irregular verbs",
+    "Use didn't + base verb and Did ...? questions",
+    "Use past time expressions: yesterday, last night, last week, last month"
+   ],
+   "hook": {
+    "q": "Make it negative: He went skiing.",
+    "a": "He didn't go skiing. After didn't, use the base verb."
+   },
+   "vocab": [
+    [
+     "regular verb",
+     "a verb that takes -ed in the past"
+    ],
+    [
+     "irregular verb",
+     "a verb with a special past form, like go - went"
+    ],
+    [
+     "laundry",
+     "clothes to wash"
+    ],
+    [
+     "snack",
+     "a small meal"
+    ],
+    [
+     "hot chocolate",
+     "a warm chocolate drink"
+    ],
+    [
+     "base verb",
+     "the first form of the verb, like go or work"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Simple past forms",
+     "b": [
+      "Affirmative: I/You/He/She/We/They worked yesterday.",
+      "Negative: I/You/He/She/We/They didn't work yesterday. (didn't = did not)",
+      "Questions: Did I/you/he/she work yesterday? Did we/they work yesterday?",
+      "Short answers: Yes, I did. / No, I didn't.",
+      "Time expressions: yesterday, last night, last week, last month."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Regular past verbs",
+     "head": [
+      "Rule",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Add -ed to most verbs",
+       "work + ed = worked"
+      ],
+      [
+       "Verbs ending in e: add -d",
+       "live + d = lived"
+      ],
+      [
+       "Verbs ending in consonant + y: -ied",
+       "study = studied"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Irregular past verbs",
+     "head": [
+      "Base",
+      "Past"
+     ],
+     "rows": [
+      [
+       "buy / come / do",
+       "bought / came / did"
+      ],
+      [
+       "drink / drive / eat",
+       "drank / drove / ate"
+      ],
+      [
+       "get (up) / give / go",
+       "got (up) / gave / went"
+      ],
+      [
+       "have / read / see",
+       "had / read / saw"
+      ],
+      [
+       "sleep / swim / take",
+       "slept / swam / took"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "work + ed = ____.",
+     "o": [
+      "worked",
+      "workd",
+      "worken",
+      "workied"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Add -ed."
+    },
+    {
+     "t": "mc",
+     "q": "study (past) = ____.",
+     "o": [
+      "studied",
+      "studyed",
+      "studed",
+      "studid"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Consonant + y: -ied."
+    },
+    {
+     "t": "mc",
+     "q": "He didn't ____ swimming.",
+     "o": [
+      "go",
+      "went",
+      "goes",
+      "going"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "After didn't: base verb."
+    },
+    {
+     "t": "fill",
+     "q": "live + d = ____.",
+     "a": "lived",
+     "acc": [
+      "Lived"
+     ],
+     "lvl": "سهل",
+     "hint": "Ends in e."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "go (past) = ____.",
+     "o": [
+      "went",
+      "goed",
+      "gone",
+      "goes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Irregular!"
+    },
+    {
+     "t": "mc",
+     "q": "What did you do last night?",
+     "o": [
+      "I went out.",
+      "I go out.",
+      "I going out.",
+      "I goes out."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past answer."
+    },
+    {
+     "t": "tf",
+     "q": "read in the past is read.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Same spelling!"
+    },
+    {
+     "t": "fill",
+     "q": "Steve went skiing. He didn't go ____.",
+     "a": "swimming",
+     "acc": [
+      "swim"
+     ],
+     "lvl": "متوسط",
+     "hint": "Cold weekend!"
+    },
+    {
+     "t": "mc",
+     "q": "Which is a past time expression?",
+     "o": [
+      "last week",
+      "next week",
+      "tomorrow",
+      "every day"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Past!"
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Did you eat a snack? Yes, I ____.",
+     "o": [
+      "did",
+      "do",
+      "ate",
+      "was"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Did? did."
+    },
+    {
+     "t": "fill",
+     "q": "buy (past) = ____.",
+     "a": "bought",
+     "acc": [
+      "Bought"
+     ],
+     "lvl": "متوسط",
+     "hint": "Irregular."
+    },
+    {
+     "t": "mc",
+     "q": "It was very cold last weekend. Which activity did Steve probably do?",
+     "o": [
+      "drink hot chocolate",
+      "go swimming",
+      "work outside in the garden",
+      "take a long walk in the sun"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Warm drink!"
+    }
+   ],
+   "summary": [
+    "Simple past: worked yesterday; didn't work; Did you work? Yes, I did. / No, I didn't.",
+    "Regular: work - worked; live - lived; study - studied",
+    "Irregular: buy - bought, come - came, do - did, drink - drank, drive - drove, eat - ate, get - got, give - gave, go - went, have - had, read - read, see - saw, sleep - slept, swim - swam, take - took",
+    "Time expressions: yesterday, last night, last week, last month"
+   ],
+   "teacher": {
+    "materials": "Student book, irregular verb list",
+    "flow": "Warm-up (5 min), simple past forms (10 min), regular rules (8 min), irregular table (10 min), exercise A Steve's weekend (12 min)",
+    "misconceptions": "Using the past form after didn't; saying goed or buyed",
+    "diff": "Support: verb cards. Challenge: write eight true sentences about last weekend"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_16_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "Listening and Pronunciation: Ken's Evening + Past Endings /t/ /d/ /ɪd/",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 145, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Ask and answer about what people did",
+    "Listen to a conversation and answer questions",
+    "Pronounce -ed endings as /t/, /d/, or /ɪd/"
+   ],
+   "hook": {
+    "q": "Which group does wanted belong to: /t/, /d/, or /ɪd/?",
+    "a": "/ɪd/. Verbs ending in t or d add a syllable: wanted, needed, visited."
+   },
+   "vocab": [
+    [
+     "ending",
+     "the last part of a word"
+    ],
+    [
+     "syllable",
+     "one beat in a word"
+    ],
+    [
+     "conversation",
+     "a talk between people"
+    ],
+    [
+     "flip",
+     "to turn over quickly"
+    ],
+    [
+     "batter",
+     "a liquid mix for pancakes"
+    ],
+    [
+     "scoop",
+     "a spoonful"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "What did you do on your vacation? I went to the beach.",
+      "Badr and his brothers / last night. your family / last weekend. the boys / last Thursday.",
+      "Saud / last night. Keith and his family / in the summer. Huda / before dinner."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: two friends",
+     "steps": [
+      "Listen to the conversation between the two friends.",
+      "1. Who did Ken go out with? 2. Where did they go? 3. What did they talk about? 4. When did they go out? 5. Did Ken have a good time?",
+      "Compare your answers with a partner."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Past tense endings",
+     "head": [
+      "Sound",
+      "Verbs"
+     ],
+     "rows": [
+      [
+       "/t/",
+       "liked, worked, washed"
+      ],
+      [
+       "/d/",
+       "played, studied, cleaned"
+      ],
+      [
+       "/ɪd/",
+       "wanted, needed, visited"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which verb has the /t/ ending?",
+     "o": [
+      "worked",
+      "played",
+      "wanted",
+      "cleaned"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "work + ed."
+    },
+    {
+     "t": "mc",
+     "q": "Which verb has the /ɪd/ ending?",
+     "o": [
+      "needed",
+      "liked",
+      "studied",
+      "washed"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Extra syllable."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening, question 1 asks: Who did Ken go out ____?",
+     "o": [
+      "with",
+      "for",
+      "at",
+      "on"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "go out with someone."
+    },
+    {
+     "t": "fill",
+     "q": "Paul worked in the morning. worked = sound ____.",
+     "a": "/t/",
+     "acc": [
+      "t"
+     ],
+     "lvl": "متوسط",
+     "hint": "After k: /t/."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "played and cleaned have the ____ ending.",
+     "o": [
+      "/d/",
+      "/t/",
+      "/ɪd/",
+      "/s/"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Voiced sound."
+    },
+    {
+     "t": "tf",
+     "q": "visited is pronounced with an extra syllable.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "visit + ed."
+    },
+    {
+     "t": "fill",
+     "q": "Alan studied French. studied = sound ____.",
+     "a": "/d/",
+     "acc": [
+      "d"
+     ],
+     "lvl": "متوسط",
+     "hint": "study - studied."
+    },
+    {
+     "t": "mc",
+     "q": "Did Ken have a good time? This is listening question number ____.",
+     "o": [
+      "5",
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The last one."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "washed has the ____ ending.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/",
+      "/z/"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "After sh: /t/."
+    },
+    {
+     "t": "fill",
+     "q": "We needed some help. needed = sound ____.",
+     "a": "/ɪd/",
+     "acc": [
+      "id",
+      "ed"
+     ],
+     "lvl": "متوسط",
+     "hint": "need + ed."
+    },
+    {
+     "t": "mc",
+     "q": "Huda did something ____ dinner.",
+     "o": [
+      "before",
+      "after",
+      "during",
+      "at"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "before dinner."
+    }
+   ],
+   "summary": [
+    "Ask about the past: What did you do on your vacation? I went to the beach.",
+    "Listening: Ken's evening - who, where, what, when, good time?",
+    "-ed endings: /t/ liked, worked, washed; /d/ played, studied, cleaned; /ɪd/ wanted, needed, visited",
+    "Practice: Paul worked in the morning. Alan studied French. We needed some help."
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio",
+    "flow": "Warm-up (5 min), ask and answer (10 min), listening Ken (12 min), -ed endings table (10 min), pronunciation practice (8 min)",
+    "misconceptions": "Pronouncing every -ed as an extra syllable; mixing /t/ and /d/",
+    "diff": "Support: three columns on the board. Challenge: sort ten more verbs by ending sound"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_16_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "Conversation: An Expensive Restaurant",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 146, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about going out with a new friend",
+    "Describe people: interesting but demanding",
+    "Ask classmates about their activities last week"
+   ],
+   "hook": {
+    "q": "Sam wanted to impress Dave. Where did he take him?",
+    "a": "To an expensive Indian restaurant."
+   },
+   "vocab": [
+    [
+     "demanding",
+     "wanting a lot; hard to please"
+    ],
+    [
+     "impress",
+     "to make someone admire you"
+    ],
+    [
+     "expensive",
+     "costing a lot of money"
+    ],
+    [
+     "spicy",
+     "with a hot, strong taste"
+    ],
+    [
+     "kinds of",
+     "types of"
+    ],
+    [
+     "memory",
+     "the ability to remember things"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Sam went out with a new friend from work, Dave Robbins. He's very interesting but very demanding!",
+      "Sam wanted to impress him, so he took him to an expensive Indian restaurant.",
+      "The food was great, but the problem was Dave didn't like the spicy food.",
+      "Sam didn't know: Dave said he ate all kinds of foods. But at the Indian restaurant, he only had the rice!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About the Conversation",
+     "b": [
+      "Who did Sam go out with? Dave Robbins, a new friend from work.",
+      "What was he like? Interesting but demanding.",
+      "Where did Sam take Dave? To an expensive Indian restaurant.",
+      "What was the food like? It was great. Did Dave like it? No - he only had the rice."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your Turn and About You",
+     "steps": [
+      "Ask your classmates about their activities last week: Did you get up late on Saturday? No, I didn't.",
+      "How good is your memory? Did you drink water with your dinner last night? What did you eat for breakfast yesterday?",
+      "Who was the last person you talked to on the phone? What was the last email you received? When was the last time you visited relatives?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Dave Robbins is Sam's new friend from ____.",
+     "o": [
+      "work",
+      "school",
+      "the club",
+      "the team"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A colleague."
+    },
+    {
+     "t": "mc",
+     "q": "Sam took Dave to an expensive ____ restaurant.",
+     "o": [
+      "Indian",
+      "Chinese",
+      "Italian",
+      "Saudi"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Spicy food!"
+    },
+    {
+     "t": "mc",
+     "q": "Dave didn't like the ____ food.",
+     "o": [
+      "spicy",
+      "sweet",
+      "cold",
+      "fresh"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hot taste."
+    },
+    {
+     "t": "fill",
+     "q": "At the restaurant, Dave only had the ____.",
+     "a": "rice",
+     "acc": [
+      "Rice"
+     ],
+     "lvl": "متوسط",
+     "hint": "Nothing spicy!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "demanding means ____.",
+     "o": [
+      "hard to please",
+      "very funny",
+      "always late",
+      "very quiet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Wants a lot."
+    },
+    {
+     "t": "tf",
+     "q": "Dave said he ate all kinds of foods.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "But only rice!"
+    },
+    {
+     "t": "fill",
+     "q": "Sam wanted to ____ Dave.",
+     "a": "impress",
+     "acc": [
+      "Impress"
+     ],
+     "lvl": "متوسط",
+     "hint": "Make him admire."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "did",
+      "What",
+      "you",
+      "do",
+      "last week"
+     ],
+     "a": [
+      "What",
+      "did",
+      "you",
+      "do",
+      "last",
+      "week"
+     ],
+     "lvl": "سهل",
+     "hint": "Question order."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Did you get up late on Saturday? No, I ____.",
+     "o": [
+      "didn't",
+      "don't",
+      "wasn't",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Did? didn't."
+    },
+    {
+     "t": "fill",
+     "q": "How good is your ____? Do you remember what you did recently?",
+     "a": "memory",
+     "acc": [
+      "Memory"
+     ],
+     "lvl": "سهل",
+     "hint": "Remembering."
+    },
+    {
+     "t": "mc",
+     "q": "What was the food like? It was ____.",
+     "o": [
+      "great",
+      "spicy for Dave",
+      "cold",
+      "free"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sam liked it."
+    }
+   ],
+   "summary": [
+    "Sam went out with Dave Robbins, a new friend from work: interesting but demanding",
+    "An expensive Indian restaurant; the food was great but too spicy for Dave - he only had the rice",
+    "Dave said he ate all kinds of foods, but he didn't",
+    "Ask classmates: Did you get up late on Saturday? Memory questions about yesterday"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio",
+    "flow": "Warm-up (5 min), listen and read (10 min), About the Conversation (10 min), Your Turn class survey (12 min), About You memory game (8 min)",
+    "misconceptions": "Thinking demanding is a compliment only; answering Did you? with do",
+    "diff": "Support: question frames. Challenge: write six memory questions and answer them"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_16_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "Reading: Favorite Foods Around the World",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 147, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read how chocolate chip cookies and pizza became popular",
+    "Understand that some favorite foods were accidents",
+    "Discuss ethnic cuisines"
+   ],
+   "hook": {
+    "q": "Why were chocolate chip cookies an accident?",
+    "a": "Mrs. Wakefield didn't have baking chocolate, so she used regular chocolate. It didn't melt and stayed in small pieces - chips."
+   },
+   "vocab": [
+    [
+     "accident",
+     "something that happens by chance, not planned"
+    ],
+    [
+     "guest",
+     "a person you invite"
+    ],
+    [
+     "melt",
+     "to become liquid from heat"
+    ],
+    [
+     "chip",
+     "a small piece"
+    ],
+    [
+     "topping",
+     "food put on top of other food"
+    ],
+    [
+     "ethnic cuisine",
+     "the traditional food of a country or people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Chocolate chip cookies",
+     "b": [
+      "Many of the favorite foods and snacks in the world were accidents.",
+      "In 1930, Mrs. Wakefield wanted to make cookies for her guests, but she didn't have the baking chocolate that she usually used.",
+      "She used regular chocolate, but it didn't melt. It stayed in small pieces or chips.",
+      "Her guests loved them, and chocolate chip cookies became popular everywhere."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pizza",
+     "b": [
+      "Flat bread with different toppings was common in many cultures, but it became famous in Naples, Italy when they added tomatoes and cheese.",
+      "At first, it was a meal for the poor, but in the 1800s it became popular with kings and queens.",
+      "Today, pizza is popular all around the world."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ethnic foods in the pictures",
+     "b": [
+      "kabsa - Saudi food",
+      "kebabs - Middle Eastern food",
+      "sushi - Japanese food",
+      "pizza - Italian food",
+      "chocolate chip cookies - American snack"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Chocolate chip cookies became a favorite snack in ____.",
+     "o": [
+      "the U.S.",
+      "Italy",
+      "Japan",
+      "China"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "American snack."
+    },
+    {
+     "t": "mc",
+     "q": "Mrs. Wakefield made the first chocolate chip cookies in ____.",
+     "o": [
+      "1930",
+      "1800",
+      "2002",
+      "1979"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Almost 100 years ago."
+    },
+    {
+     "t": "mc",
+     "q": "The regular chocolate didn't ____ in the cookies.",
+     "o": [
+      "melt",
+      "taste",
+      "bake",
+      "burn"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It stayed in chips."
+    },
+    {
+     "t": "fill",
+     "q": "Pizza became famous in ____, Italy.",
+     "a": "Naples",
+     "acc": [
+      "naples"
+     ],
+     "lvl": "متوسط",
+     "hint": "Tomatoes and cheese."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "At first, pizza was a meal for the ____.",
+     "o": [
+      "poor",
+      "kings",
+      "queens",
+      "rich"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Before the 1800s."
+    },
+    {
+     "t": "tf",
+     "q": "In the 1800s, pizza became popular with kings and queens.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "From poor to royal!"
+    },
+    {
+     "t": "fill",
+     "q": "kabsa is ____ food.",
+     "a": "Saudi",
+     "acc": [
+      "saudi"
+     ],
+     "lvl": "سهل",
+     "hint": "Our country!"
+    },
+    {
+     "t": "mc",
+     "q": "sushi is ____ food.",
+     "o": [
+      "Japanese",
+      "Italian",
+      "American",
+      "Middle Eastern"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From Japan."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "kebabs are ____ food.",
+     "o": [
+      "Middle Eastern",
+      "Japanese",
+      "Italian",
+      "American"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Our region."
+    },
+    {
+     "t": "fill",
+     "q": "Flat bread with different ____ was common in many cultures.",
+     "a": "toppings",
+     "acc": [
+      "Toppings"
+     ],
+     "lvl": "متوسط",
+     "hint": "On top!"
+    },
+    {
+     "t": "mc",
+     "q": "The discussion asks: Is it important to know about different ethnic ____?",
+     "o": [
+      "cuisines",
+      "cars",
+      "games",
+      "clothes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Traditional foods."
+    }
+   ],
+   "summary": [
+    "Chocolate chip cookies: an accident in 1930; Mrs. Wakefield's regular chocolate didn't melt; guests loved the chips",
+    "Pizza: flat bread with toppings; famous in Naples with tomatoes and cheese; a meal for the poor, then kings and queens in the 1800s",
+    "Ethnic foods: kabsa (Saudi), kebabs (Middle Eastern), sushi (Japanese), pizza (Italian), chocolate chip cookies (American)",
+    "Discussion: popular dishes in the world and in your country"
+   ],
+   "teacher": {
+    "materials": "Student book, food pictures",
+    "flow": "Before Reading (5 min), read cookies (8 min), read pizza (8 min), After Reading (10 min), discussion (14 min)",
+    "misconceptions": "Thinking the foods were planned inventions; mixing the dates",
+    "diff": "Support: timeline. Challenge: research how one Saudi dish became popular"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_16_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "Writing: A Recipe with Sequence Words",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 148, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use sequence words: first, next, then, after that, finally",
+    "Use time words: when and until",
+    "Write a recipe for your favorite food"
+   ],
+   "hook": {
+    "q": "Put in order: serve the egg / boil the water / put the egg in. Use sequence words.",
+    "a": "First, boil the water. Next, put the egg into the water. Finally, serve the egg."
+   },
+   "vocab": [
+    [
+     "recipe",
+     "instructions for cooking a dish"
+    ],
+    [
+     "ingredients",
+     "the foods you need for a recipe"
+    ],
+    [
+     "sequence words",
+     "first, next, then, after that, finally"
+    ],
+    [
+     "boil",
+     "to heat water until it bubbles"
+    ],
+    [
+     "fry",
+     "to cook in hot oil"
+    ],
+    [
+     "imperative",
+     "the command form: boil, mix, pour"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Use sequence words to show the order things happen: first, next, then, after that, finally.",
+      "To boil an egg: first boil the water in a pot. Next, put the egg into the water. Then, wait 3-5 minutes. After that, remove the egg from the water. Finally, serve the egg.",
+      "Use time words such as when and until: Fry the onion in oil until it is golden brown. When the water boils, put the spaghetti in the pot."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Pancakes recipe",
+     "steps": [
+      "Ingredients: 1 cup flour, 2 tablespoons sugar, 2 teaspoons baking powder, half a teaspoon salt, 1 egg (beaten), 1 cup milk, 2 tablespoons vegetable oil.",
+      "First, beat the milk, egg, and oil in a bowl. Next, mix the flour, sugar, baking powder, and salt in a large bowl. Then, make a hole in the center of the flour mixture.",
+      "Pour the milk and eggs into the flour, and beat until the batter is smooth. Heat a frying pan. After that, pour a scoop of the batter into the pan.",
+      "When the batter starts to bubble, flip the pancake. Brown the other side. Finally, serve the pancakes hot with your favorite toppings."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is a sequence word?",
+     "o": [
+      "first",
+      "when",
+      "until",
+      "because"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Order words."
+    },
+    {
+     "t": "mc",
+     "q": "Fry the onion in oil ____ it is golden brown.",
+     "o": [
+      "until",
+      "next",
+      "first",
+      "finally"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Time word."
+    },
+    {
+     "t": "mc",
+     "q": "____ the water boils, put the spaghetti in the pot.",
+     "o": [
+      "When",
+      "First",
+      "Then",
+      "After that"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At that moment."
+    },
+    {
+     "t": "fill",
+     "q": "Pour the milk and eggs into the flour, and beat ____ the batter is smooth.",
+     "a": "until",
+     "acc": [
+      "when"
+     ],
+     "lvl": "متوسط",
+     "hint": "Keep beating ..."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In the pancakes recipe, you beat the milk, egg, and oil ____.",
+     "o": [
+      "first",
+      "finally",
+      "after that",
+      "when"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Step 1."
+    },
+    {
+     "t": "tf",
+     "q": "A recipe uses the imperative: boil, mix, pour.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Commands."
+    },
+    {
+     "t": "fill",
+     "q": "____ the batter starts to bubble, flip the pancake.",
+     "a": "When",
+     "acc": [
+      "Until"
+     ],
+     "lvl": "متوسط",
+     "hint": "At that moment."
+    },
+    {
+     "t": "mc",
+     "q": "The recipe ingredients include 1 cup of ____.",
+     "o": [
+      "flour",
+      "rice",
+      "salt only",
+      "water"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For the batter."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Finally, serve the pancakes hot with your favorite ____.",
+     "o": [
+      "toppings",
+      "drinks",
+      "books",
+      "games"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On top!"
+    },
+    {
+     "t": "fill",
+     "q": "In a group, discuss the ____ and how to prepare the dish.",
+     "a": "ingredients",
+     "acc": [
+      "Ingredients"
+     ],
+     "lvl": "متوسط",
+     "hint": "The foods you need."
+    },
+    {
+     "t": "mc",
+     "q": "Which order is correct?",
+     "o": [
+      "first, next, then, after that, finally",
+      "first, finally, next, then, after that",
+      "next, first, finally, then, after that",
+      "then, next, first, after that, finally"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From start to end."
+    }
+   ],
+   "summary": [
+    "Sequence words: first, next, then, after that, finally",
+    "Time words: when and until",
+    "Pancakes: beat milk, egg, oil; mix dry ingredients; make a hole; beat until smooth; pour a scoop; flip when it bubbles; serve hot",
+    "Write a recipe for your favorite food with ingredients and imperative directions"
+   ],
+   "teacher": {
+    "materials": "Student book, recipe cards",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), pancakes exercise (12 min), group talk (8 min), write a recipe (10 min)",
+    "misconceptions": "Using when for every step; forgetting the imperative form",
+    "diff": "Support: recipe frame. Challenge: write a kabsa recipe with all seven words"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_16_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Did You Do Last Week?",
+   "title": "Project: A Regional Dish + Simple Present vs Simple Past",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 148-149, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Choose between the simple present and the simple past",
+    "Use adverbs of frequency and past time expressions as signals",
+    "Prepare a presentation on a regional dish"
+   ],
+   "hook": {
+    "q": "Sabah finished her assignment last Monday. Sabah always finishes her assignments on time. Why two different tenses?",
+    "a": "Last Monday = one finished action in the past. Always = a routine, so the simple present."
+   },
+   "vocab": [
+    [
+     "permanent",
+     "a habit or routine"
+    ],
+    [
+     "completed",
+     "finished in the past"
+    ],
+    [
+     "rarely",
+     "almost never"
+    ],
+    [
+     "on time",
+     "not late"
+    ],
+    [
+     "exhibit",
+     "a show of art or objects"
+    ],
+    [
+     "twice a year",
+     "two times every year"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Simple present vs simple past",
+     "head": [
+      "Tense",
+      "Use",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "simple present",
+       "permanent actions: habits or routines, with always, usually, often, rarely, never",
+       "Ali phones his family every day. Does Ali phone his family? Ali doesn't phone his family."
+      ],
+      [
+       "simple past",
+       "actions completed in the past, with yesterday, last night, two years ago",
+       "Ali phoned his family yesterday. Did Ali phone his family? Ali didn't phone his family."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Match and complete",
+     "steps": [
+      "Sabah finished her assignment last Monday. / Sabah always finishes her assignments on time.",
+      "My family and I go on vacation twice a year. / My family and I went on vacation to Malaysia last summer.",
+      "I don't like this art exhibit because it's boring. / I didn't like the art exhibit because it was boring.",
+      "What do you usually have for breakfast? / What did you have for breakfast this morning?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "More practice and project",
+     "b": [
+      "My family usually eats dinner at home, but last night we ate out. The food was quite spicy.",
+      "I rarely go out. I stayed home on the weekend, but last Saturday I cleaned out my closet.",
+      "When she was younger, my sister didn't like coffee. Now she drinks coffee every day.",
+      "I always study. I spent the weekend studying for the test, but I didn't know any of the answers!",
+      "Our team plays a football match once a week. Two weeks ago we lost, but last week we won.",
+      "Project: prepare a presentation on a regional dish in your country."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We often use ____ with the simple present.",
+     "o": [
+      "always, usually, often, rarely, never",
+      "yesterday, last night",
+      "two years ago",
+      "last week"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Frequency words."
+    },
+    {
+     "t": "mc",
+     "q": "Ali ____ his family yesterday.",
+     "o": [
+      "phoned",
+      "phones",
+      "phone",
+      "phoning"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "yesterday = past."
+    },
+    {
+     "t": "mc",
+     "q": "My family and I ____ on vacation twice a year.",
+     "o": [
+      "go",
+      "went",
+      "going",
+      "goes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A routine."
+    },
+    {
+     "t": "fill",
+     "q": "Last summer, my family and I ____ on vacation to Malaysia.",
+     "a": "went",
+     "acc": [
+      "go"
+     ],
+     "lvl": "متوسط",
+     "hint": "Completed action."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I didn't like the art exhibit because it ____ boring.",
+     "o": [
+      "was",
+      "is",
+      "are",
+      "be"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past with past."
+    },
+    {
+     "t": "tf",
+     "q": "We can use adverbs of frequency with the simple past too.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Note in the book."
+    },
+    {
+     "t": "fill",
+     "q": "What do you usually ____ for breakfast?",
+     "a": "have",
+     "acc": [
+      "had"
+     ],
+     "lvl": "سهل",
+     "hint": "Routine question."
+    },
+    {
+     "t": "mc",
+     "q": "Our team plays once a week. Two weeks ago we ____, but last week we ____.",
+     "o": [
+      "lost / won",
+      "lose / win",
+      "won / lost",
+      "losed / wined"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past forms."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "When she was younger, my sister ____ like coffee.",
+     "o": [
+      "didn't",
+      "doesn't",
+      "not",
+      "wasn't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past negative."
+    },
+    {
+     "t": "fill",
+     "q": "Now she ____ coffee every day.",
+     "a": "drinks",
+     "acc": [
+      "drank"
+     ],
+     "lvl": "سهل",
+     "hint": "Routine now."
+    },
+    {
+     "t": "mc",
+     "q": "The project presentation is about a ____ dish in your country.",
+     "o": [
+      "regional",
+      "foreign",
+      "sweet only",
+      "fast"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From your region."
+    }
+   ],
+   "summary": [
+    "Simple present for routines: Ali phones his family every day (always, usually, often, rarely, never)",
+    "Simple past for completed actions: Ali phoned his family yesterday (last week, two days ago)",
+    "Contrast pairs: finished last Monday vs always finishes on time; went last summer vs go twice a year",
+    "Project: present a regional dish of your country"
+   ],
+   "teacher": {
+    "materials": "Student book, tense chart",
+    "flow": "Warm-up (5 min), tense table (10 min), matching exercise (10 min), completion exercise (12 min), project planning (8 min)",
+    "misconceptions": "Using the past with every day; using the present with yesterday",
+    "diff": "Support: signal word cards. Challenge: write five contrast pairs about your own life"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
