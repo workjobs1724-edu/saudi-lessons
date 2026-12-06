@@ -1,0 +1,1709 @@
+{
+ "8": [
+  {
+   "id": "g8en_02_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "At the TV Studio",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, pages 10-11, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about what people are doing at a TV studio",
+    "Express approval and disapproval: That's great. No, that's wrong.",
+    "Describe a film scene: the cook, the director, the actors",
+    "Find things that are wrong in a picture from the past"
+   ],
+   "hook": {
+    "q": "The soup smells good, but it tastes terrible. Is the actor enjoying the soup?",
+    "a": "No, he isn't. He wants to do the scene again."
+   },
+   "vocab": [
+    [
+     "studio",
+     "a place where films are made"
+    ],
+    [
+     "director",
+     "the person who tells the actors what to do"
+    ],
+    [
+     "scene",
+     "one part of a film"
+    ],
+    [
+     "approval",
+     "saying something is good: That's great!"
+    ],
+    [
+     "disapproval",
+     "saying something is bad: That's wrong."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "At the studio",
+     "b": [
+      "The soup smells good, but it tastes terrible. Let's do it again.",
+      "I love pizza. It's excellent.",
+      "Kim, Wang, what are you doing? It's not lunch time yet!",
+      "No, that's wrong, Lee. Why are you feeding the fish?",
+      "Don't look around, Yao. Get over the wall.",
+      "Chen, you're doing fine. That's great.",
+      "Why are you running away? Come back!",
+      "Help! He's breaking my ladder.",
+      "Hmm. I'm writing a new script. This one isn't going well."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Match the people",
+     "head": [
+      "Person",
+      "Action"
+     ],
+     "rows": [
+      [
+       "The actor at the food stand",
+       "isn't enjoying the soup"
+      ],
+      [
+       "The director",
+       "is talking to the actors"
+      ],
+      [
+       "The man near the pond",
+       "is feeding the fish"
+      ],
+      [
+       "The man on the wall",
+       "is shouting for help"
+      ],
+      [
+       "The old man",
+       "is running away"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "What is the cook doing? He's making soup.",
+      "Is Lee feeding the fish? Yes, he is.",
+      "This story takes place in the past, many years ago. Find things that are wrong in the picture.",
+      "What's wrong? Well, the old man is holding a cell phone."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which expresses approval?",
+     "o": [
+      "That's great.",
+      "That's wrong.",
+      "Come back!",
+      "Help!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Saying something is good."
+    },
+    {
+     "t": "mc",
+     "q": "Which expresses disapproval?",
+     "o": [
+      "No, that's wrong.",
+      "It's excellent.",
+      "You're doing fine.",
+      "That's great."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Saying something is bad."
+    },
+    {
+     "t": "mc",
+     "q": "The man near the pond is ____.",
+     "o": [
+      "feeding the fish",
+      "making soup",
+      "running away",
+      "breaking a ladder"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the matching."
+    },
+    {
+     "t": "mc",
+     "q": "What is the cook doing? He's making ____.",
+     "o": [
+      "soup",
+      "pizza",
+      "coffee",
+      "bread"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The director is talking to ____.",
+     "o": [
+      "the actors",
+      "the cook",
+      "the fish",
+      "the old man"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His job."
+    },
+    {
+     "t": "mc",
+     "q": "The old man is ____.",
+     "o": [
+      "running away",
+      "shouting for help",
+      "feeding the fish",
+      "making soup"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the matching."
+    },
+    {
+     "t": "mc",
+     "q": "What's wrong in the past picture? The old man is holding a ____.",
+     "o": [
+      "cell phone",
+      "ladder",
+      "fish",
+      "soup"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No cell phones in the past."
+    },
+    {
+     "t": "fill",
+     "q": "The soup smells good, but it tastes ____.",
+     "a": "terrible",
+     "acc": [
+      "Terrible"
+     ],
+     "lvl": "سهل",
+     "hint": "Bad."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "What",
+      "doing",
+      "are"
+     ],
+     "a": [
+      "What",
+      "are",
+      "you",
+      "doing"
+     ],
+     "lvl": "سهل",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Get ____ the wall. (climb over it)",
+     "a": "over",
+     "acc": [
+      "Over"
+     ],
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "A person who writes a film script is writing ____.",
+     "o": [
+      "the story and words",
+      "the music",
+      "the tickets",
+      "the camera"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Script."
+    },
+    {
+     "t": "tf",
+     "q": "I love pizza. It's excellent. expresses disapproval.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It's approval."
+    }
+   ],
+   "summary": [
+    "Approval: That's great. It's excellent. You're doing fine.",
+    "Disapproval: No, that's wrong. This one isn't going well.",
+    "Studio people: cook, director, actors, stuntman",
+    "Past picture mistakes: a cell phone"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), studio dialogues (12 min), Quick Check matching (10 min), pair work (10 min), find the mistakes (8 min)",
+    "misconceptions": "Confusing smells good with tastes good",
+    "diff": "Support: the matching table. Challenge: find three more wrong things in the past picture"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_02_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "Grammar: Present Progressive Review",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, pages 12-13, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the present progressive for actions happening now",
+    "Make yes/no questions and short answers",
+    "Know verbs not used in the progressive: like, love, want, see, smell, taste, hear",
+    "Use the present progressive for future plans"
+   ],
+   "hook": {
+    "q": "Which is correct: I'm liking martial arts films or I like martial arts films?",
+    "a": "I like martial arts films. We don't usually use the progressive with like."
+   },
+   "vocab": [
+    [
+     "progressive",
+     "am/is/are + verb-ing"
+    ],
+    [
+     "stative verb",
+     "a verb without -ing: like, want, see"
+    ],
+    [
+     "detective",
+     "a person who solves crimes"
+    ],
+    [
+     "to investigate",
+     "to look for answers"
+    ],
+    [
+     "episode",
+     "one part of a TV series"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Present progressive",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "I'm working.",
+       "I'm not working."
+      ],
+      [
+       "You're/We're/They're working.",
+       "You/We/They aren't working."
+      ],
+      [
+       "He's/She's working.",
+       "He/She isn't working."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Questions",
+     "b": [
+      "What are you doing now? What is he doing? What are they doing?",
+      "Am I reading? Are you reading? Is she reading?",
+      "Yes, I am. No, I'm not. Yes, he is. No, they aren't."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Verbs without -ing",
+     "b": [
+      "We don't usually use the progressive with: like, love, want, see, smell, taste, hear.",
+      "I like martial arts films.",
+      "I don't hear anything."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Progressive for the future",
+     "b": [
+      "We can also use the present progressive for some actions in the future.",
+      "What are you doing tomorrow? I'm going to the park."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What ____ happening? They are making a TV series.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "What is happening."
+    },
+    {
+     "t": "mc",
+     "q": "They ____ a TV series.",
+     "o": [
+      "are making",
+      "is making",
+      "am making",
+      "makes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "They + are."
+    },
+    {
+     "t": "mc",
+     "q": "Oh, I ____ detective stories.",
+     "o": [
+      "love",
+      "am loving",
+      "loves",
+      "loving"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No progressive with love."
+    },
+    {
+     "t": "mc",
+     "q": "He ____ to Brad Novak, the actor. (talk)",
+     "o": [
+      "is talking",
+      "are talking",
+      "am talking",
+      "talks"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He + is."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "That tall guy ____ a raincoat. (wear)",
+     "o": [
+      "is wearing",
+      "are wearing",
+      "am wearing",
+      "wears"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Right now."
+    },
+    {
+     "t": "mc",
+     "q": "He usually ____ a smart detective. (play)",
+     "o": [
+      "plays",
+      "is playing",
+      "playing",
+      "play"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Usually = simple present."
+    },
+    {
+     "t": "mc",
+     "q": "Oh, look. They ____ to film.",
+     "o": [
+      "are starting",
+      "is starting",
+      "am starting",
+      "starts"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Happening now."
+    },
+    {
+     "t": "fill",
+     "q": "What are you doing tomorrow? I ____ to the park. (go)",
+     "a": "'m going",
+     "acc": [
+      "am going"
+     ],
+     "lvl": "متوسط",
+     "hint": "Future plan."
+    },
+    {
+     "t": "mc",
+     "q": "Which verb is NOT used in the progressive?",
+     "o": [
+      "want",
+      "run",
+      "eat",
+      "make"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A stative verb."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I don't ____ anything. (hear)",
+     "a": "hear",
+     "acc": [
+      "Hear"
+     ],
+     "lvl": "سهل",
+     "hint": "No progressive."
+    },
+    {
+     "t": "mc",
+     "q": "The soup ____ good, but it tastes terrible. (smell)",
+     "o": [
+      "smells",
+      "is smelling",
+      "smelling",
+      "smell"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No progressive with smell."
+    },
+    {
+     "t": "tf",
+     "q": "Are you reading? Yes, I am. is correct.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short answer with be."
+    }
+   ],
+   "summary": [
+    "am/is/are + verb-ing for now",
+    "No progressive with like, love, want, see, smell, taste, hear",
+    "Usually takes the simple present: He usually plays a detective.",
+    "Progressive for future: I'm going to the park tomorrow."
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), the table (10 min), stative verbs (10 min), conversation completion (12 min), pronunciation /i/ and /ɪ/ (8 min)",
+    "misconceptions": "I'm liking; usually with the progressive",
+    "diff": "Support: the stative verb list. Challenge: answer the eight questions about the filming picture"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_02_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "Listening: The Film Scene + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, pages 13-14, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and match sentences to people in the film scene",
+    "Identify the director, cameraman, painters, actor and waiter",
+    "Practice the /i/ and /ɪ/ sounds",
+    "Talk about martial arts and documentaries"
+   ],
+   "hook": {
+    "q": "Do you watch documentaries? What kind do you like?",
+    "a": "I like documentaries about animals because I learn new facts."
+   },
+   "vocab": [
+    [
+     "cameraman",
+     "the person who runs the camera"
+    ],
+    [
+     "painter",
+     "a person who paints the set"
+    ],
+    [
+     "waiter",
+     "the person who brings food in a café"
+    ],
+    [
+     "martial arts",
+     "sports like karate and judo"
+    ],
+    [
+     "documentary",
+     "a film about real facts"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: match the person",
+     "b": [
+      "Listen and match the sentences with the people.",
+      "One of the people watching. One of the basketball players to the other.",
+      "The director to the cameraman. One of the painters to the other.",
+      "The actor playing the detective. The waiter to a customer in the café."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: /i/ and /ɪ/",
+     "b": [
+      "/i/: he, eat, read, sleep. Often spelled e, ea, or ee.",
+      "/ɪ/: it, this, listen, sit. Usually spelled with i.",
+      "He likes to sleep on the beach. This is Bill's car."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What martial arts do you know about? Do you think they're good sports? Why?",
+      "Do you watch documentaries? What kind do you like? Why?",
+      "Do they make documentaries in your country? What are they about?",
+      "Do you ever watch videos online to learn more about something?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word has the /i/ sound?",
+     "o": [
+      "sleep",
+      "sit",
+      "this",
+      "listen"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Long sound."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the /ɪ/ sound?",
+     "o": [
+      "it",
+      "he",
+      "eat",
+      "read"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Short sound."
+    },
+    {
+     "t": "mc",
+     "q": "The /i/ sound is often spelled with ____.",
+     "o": [
+      "e, ea, or ee",
+      "only i",
+      "only a",
+      "u"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From FYI."
+    },
+    {
+     "t": "fill",
+     "q": "A film about real facts is a ____.",
+     "a": "documentary",
+     "acc": [
+      "Documentary"
+     ],
+     "lvl": "سهل",
+     "hint": "Not a story."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Karate is a ____.",
+     "o": [
+      "martial art",
+      "dance",
+      "game with a ball",
+      "food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A fighting sport."
+    },
+    {
+     "t": "mc",
+     "q": "The cameraman works with ____.",
+     "o": [
+      "the camera",
+      "the food",
+      "the fish",
+      "the soup"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "His name."
+    },
+    {
+     "t": "mc",
+     "q": "He likes to sleep on the beach. Sleep has the same sound as ____.",
+     "o": [
+      "read",
+      "sit",
+      "this",
+      "it"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "/i/."
+    },
+    {
+     "t": "tf",
+     "q": "The /ɪ/ sound is usually spelled with e.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "With i."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The actor is playing the ____.",
+     "a": "detective",
+     "acc": [
+      "Detective"
+     ],
+     "lvl": "متوسط",
+     "hint": "Solves crimes."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a martial art?",
+     "o": [
+      "karate",
+      "football",
+      "swimming",
+      "running"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the unit."
+    },
+    {
+     "t": "tf",
+     "q": "Listen has the /i/ sound.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It has /ɪ/."
+    }
+   ],
+   "summary": [
+    "Listening: match the sentences to the studio people",
+    "/i/ in he, eat, read, sleep; /ɪ/ in it, this, listen, sit",
+    "Martial arts: karate and judo",
+    "Documentaries: films about real facts"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and matching (15 min), pronunciation (10 min), About You discussion (15 min)",
+    "misconceptions": "Mixing /i/ and /ɪ/ in sleep/sit",
+    "diff": "Support: word pairs on the board. Challenge: talk about a documentary you watched"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_02_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "Conversation: Interview with Jet Chang",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, page 14, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the interview about a documentary series",
+    "Talk about martial arts and stunts",
+    "Use Real Talk: all by myself, Not at all",
+    "Role-play a reporter interviewing an actor"
+   ],
+   "hook": {
+    "q": "Are you using a stuntman for the martial arts scenes? What is Jet's answer?",
+    "a": "No, I'm doing the stunts all by myself."
+   },
+   "vocab": [
+    [
+     "stuntman",
+     "a person who does dangerous scenes for an actor"
+    ],
+    [
+     "stunt",
+     "a dangerous action in a film"
+    ],
+    [
+     "location",
+     "a real place where they film"
+    ],
+    [
+     "training",
+     "learning and practicing a skill"
+    ],
+    [
+     "balance",
+     "staying steady, not falling"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The interview",
+     "b": [
+      "Reporter: So, Jet, how's the new project going?",
+      "Jet Chang: It's going very well. It's a documentary series about martial arts. We're filming the studio scenes here in Hong Kong and the rest in locations all over Asia.",
+      "Reporter: Are you using a stuntman for the martial arts scenes?",
+      "Jet Chang: No, I'm doing the stunts all by myself.",
+      "Reporter: Are the stunts dangerous?",
+      "Jet Chang: Not at all. I'm trained in karate. But without proper training, people shouldn't try the stunts.",
+      "Reporter: Are there any fight scenes?",
+      "Jet Chang: No. Today, karate is not about fighting like you see in films. It's about physical strength and balance.",
+      "Reporter: Are you planning a lot of episodes?",
+      "Jet Chang: Yes, if this first episode is a success."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "So = a way to start a new topic in a conversation.",
+      "all by myself = with no one else's help.",
+      "Not at all. = a strong no answer."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What kind of project is Jet working on?",
+     "o": [
+      "A documentary series about martial arts",
+      "A funny film",
+      "A cooking show",
+      "A music video"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the interview."
+    },
+    {
+     "t": "mc",
+     "q": "Where are they filming the studio scenes?",
+     "o": [
+      "In Hong Kong",
+      "In Riyadh",
+      "In New York",
+      "In Tokyo"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the interview."
+    },
+    {
+     "t": "mc",
+     "q": "Is Jet using a stuntman?",
+     "o": [
+      "No, he does the stunts himself",
+      "Yes, always",
+      "Yes, for all scenes",
+      "Only for fights"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "All by myself."
+    },
+    {
+     "t": "fill",
+     "q": "Not at all means a strong ____.",
+     "a": "no",
+     "acc": [
+      "No"
+     ],
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "All by myself means ____.",
+     "o": [
+      "with no one else's help",
+      "with my friends",
+      "with a stuntman",
+      "with the director"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "What does Jet say about karate today?",
+     "o": [
+      "It's about physical strength and balance",
+      "It's about fighting",
+      "It's about films",
+      "It's easy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not fighting."
+    },
+    {
+     "t": "mc",
+     "q": "Are they planning a lot of episodes?",
+     "o": [
+      "Yes, if the first one is a success",
+      "No, never",
+      "Yes, ten already",
+      "They don't know"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "If it's a success."
+    },
+    {
+     "t": "mc",
+     "q": "People shouldn't try the stunts without proper ____.",
+     "o": [
+      "training",
+      "food",
+      "clothes",
+      "cameras"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the interview."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "myself",
+      "all",
+      "by",
+      "stunts",
+      "the",
+      "doing",
+      "I'm"
+     ],
+     "a": [
+      "I'm",
+      "doing",
+      "the",
+      "stunts",
+      "all",
+      "by",
+      "myself"
+     ],
+     "lvl": "متوسط",
+     "hint": "I'm doing first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A person who does dangerous scenes for an actor is a ____.",
+     "a": "stuntman",
+     "acc": [
+      "Stuntman"
+     ],
+     "lvl": "متوسط",
+     "hint": "Stunts."
+    },
+    {
+     "t": "mc",
+     "q": "The rest of the series is filmed in locations all over ____.",
+     "o": [
+      "Asia",
+      "Europe",
+      "Africa",
+      "America"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the interview."
+    },
+    {
+     "t": "tf",
+     "q": "Jet says karate today is about fighting.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Strength and balance."
+    }
+   ],
+   "summary": [
+    "A documentary series about martial arts, filmed in Hong Kong and Asia",
+    "Jet does the stunts all by himself = with no one's help",
+    "Not at all = a strong no",
+    "Karate today: physical strength and balance, not fighting"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), reporter role-play (15 min)",
+    "misconceptions": "Reading Not at all as not much",
+    "diff": "Support: the interview from the book. Challenge: ask three more questions about the series"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_02_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "Reading: E-Learning Is Easy!",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, page 15, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about web videos and e-learning",
+    "Say how teachers and students use the Web",
+    "Name online learning resources like the Khan Academy",
+    "Discuss how you use online videos to learn"
+   ],
+   "hook": {
+    "q": "What do you know about web videos and e-learning?",
+    "a": "People learn online with videos; some teachers show web videos in class, and some students take online lessons."
+   },
+   "vocab": [
+    [
+     "e-learning",
+     "learning with the Internet"
+    ],
+    [
+     "webcam",
+     "a camera for talking online"
+    ],
+    [
+     "clip",
+     "a short video"
+    ],
+    [
+     "how-to video",
+     "a video that teaches you to do something"
+    ],
+    [
+     "free",
+     "costing no money"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "You see a young executive in a public place staring into his laptop. Perhaps he's looking at Facebook or Skype, chatting online with friends, or watching a video from his family who lives far away. The Internet makes it easy to communicate.",
+      "Web videos and webcams are becoming popular tools for e-learning. Many teachers today show web videos in their classrooms. What better way to help students understand geography or science.",
+      "There are thousands of video clips to choose from: active volcanoes, the latest developments in technology, or global warming.",
+      "More and more students are taking online lessons. Some language students learn on their own from websites, and others connect with their teacher online with the help of a webcam.",
+      "There are also online schools like the Khan Academy with over 3,000 video lessons in math, science, economics, and history, and it's absolutely free.",
+      "Free how-to videos online can teach you to make a cheesecake or play golf. Anyone can e-learn, and it's easy!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Teachers usually show ____ in their classrooms.",
+     "o": [
+      "web videos",
+      "webcams",
+      "films only",
+      "nothing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Careful: webcams is the trap."
+    },
+    {
+     "t": "mc",
+     "q": "The Khan Academy has over ____ video lessons.",
+     "o": [
+      "3,000",
+      "300",
+      "30,000",
+      "3"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The Khan Academy lessons are ____.",
+     "o": [
+      "free",
+      "expensive",
+      "only in English",
+      "only math"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Absolutely free."
+    },
+    {
+     "t": "tf",
+     "q": "More and more people are learning online.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The Khan Academy has lessons in math, science, economics, and ____.",
+     "o": [
+      "history",
+      "cooking",
+      "sports",
+      "music"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Some language students learn on their own from ____.",
+     "o": [
+      "websites",
+      "books only",
+      "TV",
+      "radio"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "You can probably learn how to fix a bike ____.",
+     "o": [
+      "on the Web",
+      "only at school",
+      "only in books",
+      "nowhere"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How-to videos."
+    },
+    {
+     "t": "tf",
+     "q": "You need to pay to use video websites.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Free how-to videos."
+    },
+    {
+     "t": "fill",
+     "q": "A camera for talking online is a ____.",
+     "a": "webcam",
+     "acc": [
+      "Webcam"
+     ],
+     "lvl": "سهل",
+     "hint": "Web + camera."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Web videos help students understand geography or ____.",
+     "a": "science",
+     "acc": [
+      "Science"
+     ],
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "A how-to video teaches you to ____.",
+     "o": [
+      "do something",
+      "read books",
+      "watch films",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How to."
+    },
+    {
+     "t": "tf",
+     "q": "Webcams make it possible for others to see you when talking online.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "The Internet makes it easy to communicate",
+    "Teachers show web videos; students take online lessons",
+    "Khan Academy: over 3,000 free video lessons",
+    "Free how-to videos teach you anything: cheesecake, golf, fixing a bike"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), After Reading yes/no (10 min), discussion (10 min), wrap-up (8 min)",
+    "misconceptions": "Mixing web videos and webcams",
+    "diff": "Support: read paragraph by paragraph. Challenge: describe one thing you learned from a video"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_02_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "Writing: The Internet as a Tool + Linking Words",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, page 16, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Match ideas with supporting details and examples",
+    "Use linking words: such as, like, for example, for instance, especially, because",
+    "List ideas and details about how the Internet is useful for students",
+    "Write a paragraph describing the Internet as a useful tool"
+   ],
+   "hook": {
+    "q": "Connect the idea and the example: The Internet is a valuable tool that makes learning interactive and entertaining.",
+    "a": "Students, especially children, have fun learning through online activities and games."
+   },
+   "vocab": [
+    [
+     "supporting detail",
+     "a fact that explains an idea"
+    ],
+    [
+     "linking word",
+     "connects ideas: for example, because"
+    ],
+    [
+     "interactive",
+     "you do things with it, not only watch"
+    ],
+    [
+     "entertaining",
+     "fun"
+    ],
+    [
+     "resource",
+     "something that helps you: dictionaries, videos"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Ideas and supporting details",
+     "head": [
+      "Idea",
+      "Detail or example"
+     ],
+     "rows": [
+      [
+       "Many teachers today show web videos in their classrooms.",
+       "What better way to help students understand subjects such as geography or science."
+      ],
+      [
+       "More and more students are taking online lessons.",
+       "Some language students, for example, learn on their own from websites, and others connect with their teacher online with the help of a webcam."
+      ],
+      [
+       "The Internet is a valuable tool that makes learning interactive and entertaining.",
+       "Students, especially children, have fun learning through online activities and games."
+      ],
+      [
+       "It is fast and easy to find up-to-date information on almost any topic.",
+       "For instance, you can watch the news in French, read an article in Arabic, or listen to a lesson in Spanish."
+      ],
+      [
+       "The Internet is like a global database of information.",
+       "Students can make use of references like online dictionaries, thesauruses, and encyclopedias."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Connect ideas to supporting details and examples with linking words and phrases.",
+      "such as, like, for example, for instance, especially, because.",
+      "Example: Students do not have to spend hours in a library because they have an electronic library at home or school."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your paragraph",
+     "steps": [
+      "Write your ideas in the chart: How is the Internet useful for students?",
+      "Think of details or examples and write them next to each idea.",
+      "Describe how the Internet is a useful tool for students.",
+      "Use linking words to connect your ideas and examples."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is a linking phrase for examples?",
+     "o": [
+      "for example",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Gives an example."
+    },
+    {
+     "t": "mc",
+     "q": "Students can find information fast ____ they have an electronic library at home or school.",
+     "o": [
+      "because",
+      "such as",
+      "like",
+      "especially"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A reason."
+    },
+    {
+     "t": "mc",
+     "q": "Students, ____ children, have fun learning through online games.",
+     "o": [
+      "especially",
+      "because",
+      "but",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Above all."
+    },
+    {
+     "t": "fill",
+     "q": "You can watch the news in French, read an article in Arabic, or listen to a lesson in Spanish, for ____.",
+     "a": "instance",
+     "acc": [
+      "Instance",
+      "example"
+     ],
+     "lvl": "متوسط",
+     "hint": "The linking phrase."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A supporting detail ____.",
+     "o": [
+      "explains an idea",
+      "starts a new topic",
+      "ends the text",
+      "is the title"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Supports."
+    },
+    {
+     "t": "mc",
+     "q": "Online dictionaries and encyclopedias are ____.",
+     "o": [
+      "references",
+      "games",
+      "videos only",
+      "films"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You look things up in them."
+    },
+    {
+     "t": "mc",
+     "q": "Interactive means ____.",
+     "o": [
+      "you do things with it",
+      "you only watch",
+      "it is old",
+      "it is slow"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You take part."
+    },
+    {
+     "t": "mc",
+     "q": "Which linking word is like for example?",
+     "o": [
+      "for instance",
+      "because",
+      "but",
+      "and"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Same meaning."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "videos",
+      "Web",
+      "help",
+      "students"
+     ],
+     "a": [
+      "Web",
+      "videos",
+      "help",
+      "students"
+     ],
+     "lvl": "سهل",
+     "hint": "Web first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The Internet is like a global ____ of information.",
+     "a": "database",
+     "acc": [
+      "Database"
+     ],
+     "lvl": "متوسط",
+     "hint": "A store of information."
+    },
+    {
+     "t": "mc",
+     "q": "Entertaining means ____.",
+     "o": [
+      "fun",
+      "hard",
+      "slow",
+      "sad"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Such as introduces an example.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the Writing Corner."
+    }
+   ],
+   "summary": [
+    "Ideas need supporting details and examples",
+    "Linking words: such as, like, for example, for instance, especially, because",
+    "The Internet: a global database of information",
+    "Write: how the Internet is a useful tool for students"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), matching ideas to details (12 min), Writing Corner (8 min), chart of ideas (8 min), write the paragraph (12 min)",
+    "misconceptions": "Using because for examples; ideas without details",
+    "diff": "Support: the matching table. Challenge: use three different linking words"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_02_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 2: What Are They Making?",
+   "title": "Project: How-To Video + Imperatives and Prepositions",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Are They Making?, page 17, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the imperative for commands and instructions",
+    "Say please to be polite; use Don't for negatives",
+    "Use imperatives to give advice: Try the pizza. Don't have the soup.",
+    "Use prepositions: inside, outside, in front of, behind, away, over, under"
+   ],
+   "hook": {
+    "q": "Write the negative imperative of: Sit down.",
+    "a": "Don't sit down. / Please don't sit down."
+   },
+   "vocab": [
+    [
+     "imperative",
+     "a command: Sit down."
+    ],
+    [
+     "instruction",
+     "words that tell how to do something"
+    ],
+    [
+     "advice",
+     "an idea about what to do"
+    ],
+    [
+     "script",
+     "the written words of a film or show"
+    ],
+    [
+     "to perform",
+     "to act in front of people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Imperatives",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "Sit down. / Please sit down.",
+       "Don't sit down. / Please don't sit down."
+      ],
+      [
+       "Try the pizza. It's excellent.",
+       "Don't have the soup. It tastes terrible."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Prepositions",
+     "b": [
+      "The mouse is inside the box. The cat is outside the box.",
+      "The mouse is in front of the cat. The cat is behind the mouse. The mouse is running away.",
+      "The cat is over the mouse. The mouse is under the cat."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a how-to video",
+     "steps": [
+      "With a few classmates, choose something to teach.",
+      "Write a script for a short how-to video.",
+      "Use imperatives: First, cut the bread. Then, add the cheese.",
+      "Perform the scene for the class, or record it and show the video."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Write the negative imperative of: Feed the fish.",
+     "o": [
+      "Don't feed the fish.",
+      "No feeding.",
+      "You don't feed.",
+      "Not feed the fish."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Don't + verb."
+    },
+    {
+     "t": "mc",
+     "q": "The cameraman is standing ____ the camera.",
+     "o": [
+      "behind",
+      "inside",
+      "under",
+      "over"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He films with it."
+    },
+    {
+     "t": "mc",
+     "q": "The thieves are getting away ____ a fast car.",
+     "o": [
+      "in",
+      "under",
+      "over",
+      "behind"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Inside the car."
+    },
+    {
+     "t": "mc",
+     "q": "To be polite with an imperative, say ____.",
+     "o": [
+      "please",
+      "now",
+      "fast",
+      "hey"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The polite word."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The stuntman is jumping ____ a wall.",
+     "o": [
+      "over",
+      "under",
+      "inside",
+      "away"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Above and across."
+    },
+    {
+     "t": "mc",
+     "q": "They are filming the scenes ____ location in the desert.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "On location."
+    },
+    {
+     "t": "mc",
+     "q": "Which gives advice?",
+     "o": [
+      "Try the pizza. It's excellent.",
+      "I'm eating pizza.",
+      "The pizza is hot.",
+      "Pizza is food."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Try it."
+    },
+    {
+     "t": "fill",
+     "q": "The mouse is running ____. (away from the cat)",
+     "a": "away",
+     "acc": [
+      "Away"
+     ],
+     "lvl": "سهل",
+     "hint": "Far from danger."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "down",
+      "sit",
+      "Don't"
+     ],
+     "a": [
+      "Don't",
+      "sit",
+      "down"
+     ],
+     "lvl": "سهل",
+     "hint": "Don't first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The actors are ready to perform ____ the camera.",
+     "a": "in front of",
+     "acc": [
+      "In front of"
+     ],
+     "lvl": "متوسط",
+     "hint": "Facing it."
+    },
+    {
+     "t": "mc",
+     "q": "A how-to video teaches people to ____.",
+     "o": [
+      "do something",
+      "sleep",
+      "watch films",
+      "eat"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How to."
+    },
+    {
+     "t": "tf",
+     "q": "Don't have the soup is advice.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It tastes terrible."
+    }
+   ],
+   "summary": [
+    "Imperatives: Sit down. Don't sit down. Say please to be polite.",
+    "Advice: Try the pizza. Don't have the soup.",
+    "Prepositions: inside, outside, in front of, behind, away, over, under",
+    "Project: write and perform a how-to video script"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for scripts",
+    "flow": "Warm-up (5 min), imperative table (10 min), prepositions with the mouse and cat (8 min), negative imperatives exercise (8 min), group film scene (14 min)",
+    "misconceptions": "Don't + verb-ing: Don't sitting; inside vs in front of",
+    "diff": "Support: the imperative table. Challenge: direct a scene with five imperative instructions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
