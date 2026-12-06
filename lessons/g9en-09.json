@@ -1,0 +1,1653 @@
+{
+  "9": [
+    {
+      "id": "g9en_09_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Listen and Discuss: Impressions of a City",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 94-95, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Describe people and situations in a city scene",
+        "Use who, that, and which in descriptions",
+        "Match sentence halves about the pictures",
+        "Compare city scenes with your own town"
+      ],
+      "hook": {
+        "q": "Compare the people in the pictures to the ones in your town. What do you see?",
+        "a": "For example: I see people in a hurry, a guide helping tourists, and a man hailing a taxi."
+      },
+      "vocab": [
+        [
+          "impression",
+          "an idea or feeling about a place"
+        ],
+        [
+          "flyer",
+          "a paper advertisement handed out"
+        ],
+        [
+          "fake",
+          "not real or genuine"
+        ],
+        [
+          "to hail",
+          "to wave for a taxi"
+        ],
+        [
+          "pedal cab",
+          "a bicycle taxi for visitors"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Impressions of a city",
+          "b": [
+            "The people who live in the city are always in a hurry.",
+            "A man who was dressed in black was handing out flyers.",
+            "The watches that the man was selling were fakes.",
+            "The pedal cab that was at the side of the road is a typical attraction in the town.",
+            "The man who was giving directions to the tourists is a guide.",
+            "The thief was trying to steal the boy's backpack when the police officer saw him.",
+            "A man was talking on his cell phone while he was waiting for the bus.",
+            "The man who was hailing a taxi had to get to a business meeting."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Comprehension: match the halves",
+          "b": [
+            "The people who live in the city - seem to have little time.",
+            "The man was talking on the phone - while he was waiting for the bus.",
+            "The officer who was on duty - saw the thief stealing the backpack.",
+            "The man who was hailing the taxi - was in a hurry.",
+            "The man was giving directions - to some tourists who were lost."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pair Work",
+          "b": [
+            "What was the man doing while he was waiting for the bus? - He was talking on his cell phone.",
+            "Who is that man? - He's the one who was handing out flyers."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The watches the man was selling were:",
+          "o": [
+            "fakes",
+            "gold",
+            "gifts",
+            "new"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Not real."
+        },
+        {
+          "t": "fill",
+          "q": "A man dressed in black was handing out ____.",
+          "a": "flyers",
+          "acc": [
+            "Flyers"
+          ],
+          "lvl": "سهل",
+          "hint": "Paper advertisements."
+        },
+        {
+          "t": "mc",
+          "q": "The man giving directions to tourists is a:",
+          "o": [
+            "guide",
+            "thief",
+            "waiter",
+            "reporter"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He helps visitors."
+        },
+        {
+          "t": "mc",
+          "q": "The police officer saw the thief:",
+          "o": [
+            "stealing the boy's backpack",
+            "hailing a taxi",
+            "selling watches",
+            "waiting for a bus"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "When the officer saw him."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The man hailing a taxi was in a hurry because:",
+          "o": [
+            "he had to get to a business meeting",
+            "he was lost",
+            "he was late for school",
+            "his bus left"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the descriptions."
+        },
+        {
+          "t": "tf",
+          "q": "A pedal cab is a typical attraction in the town.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "For visitors."
+        },
+        {
+          "t": "fill",
+          "q": "The people who live in the city seem to have little ____.",
+          "a": "time",
+          "acc": [
+            "Time"
+          ],
+          "lvl": "متوسط",
+          "hint": "Always in a hurry."
+        },
+        {
+          "t": "mc",
+          "q": "What was the man doing while waiting for the bus?",
+          "o": [
+            "Talking on his cell phone",
+            "Sleeping",
+            "Reading",
+            "Eating"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Pair Work answer."
+        },
+        {
+          "t": "tf",
+          "q": "The officer who was on duty saw the thief.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Match the halves."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The man was talking on his phone while he was waiting for the ____.",
+          "a": "bus",
+          "acc": [
+            "Bus"
+          ],
+          "lvl": "سهل",
+          "hint": "while + past progressive."
+        },
+        {
+          "t": "mc",
+          "q": "A 'fake' watch is:",
+          "o": [
+            "not genuine",
+            "expensive",
+            "new",
+            "broken"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "tf",
+          "q": "The guide was giving directions to lost tourists.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Sentence e."
+        }
+      ],
+      "summary": "Impressions of a City: match eight descriptions to a busy street scene - people in a hurry, a man handing out flyers, fake watches, a pedal cab, a guide giving directions, a thief caught by an officer, a man on his cell phone at the bus stop, and a businessman hailing a taxi. Then compare the scene with your town and practice: What was the man doing while he was waiting for the bus? He's the one who was handing out flyers.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 94-95",
+          "Picture",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: city impressions",
+          "Match the descriptions to the pictures",
+          "Quick Check: 10-second memory and matching",
+          "Pair Work questions",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Confusing the guide with the man hailing the taxi",
+          "Thinking the watches were real"
+        ],
+        "diff": "Stronger students describe a scene from their town in three who-sentences"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_09_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Grammar: Relative Pronouns + Past Progressive with When/While",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 96-97, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use who/that for people and that/which for things",
+        "Combine sentences with relative clauses",
+        "Use past progressive with when and while",
+        "Describe people with adjectives"
+      ],
+      "hook": {
+        "q": "Which relative pronoun do we use for people? And for things?",
+        "a": "Who or that for people; that or which for things and animals."
+      },
+      "vocab": [
+        [
+          "relative pronoun",
+          "who, that, which"
+        ],
+        [
+          "relative clause",
+          "a clause adding information about a noun"
+        ],
+        [
+          "talkative",
+          "speaking a lot"
+        ],
+        [
+          "efficient",
+          "doing things well and quickly"
+        ],
+        [
+          "reliable",
+          "can be trusted"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Relative pronouns",
+          "head": [
+            "Noun",
+            "Pronoun",
+            "Example"
+          ],
+          "rows": [
+            [
+              "people",
+              "who / that",
+              "The man who/that was talking to the tourists was friendly."
+            ],
+            [
+              "things and animals",
+              "that / which",
+              "The horse that/which pulled the carriage was black."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Past progressive with when and while",
+          "b": [
+            "For an event happening when another happened: I was looking in the store window when the thief grabbed my bag.",
+            "For actions happening at the same time: He was driving while he was talking on his cell phone."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Adjective definitions (exercise A)",
+          "b": [
+            "athletic - enjoys sports; talkative - speaks a lot",
+            "efficient - does things well and quickly; rude - isn't polite",
+            "clever - is intelligent; fashionable - dresses well",
+            "funny - makes you laugh; friendly - likes to be with others"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The man ____ was talking to the tourists was friendly.",
+          "o": [
+            "who",
+            "which",
+            "whose",
+            "whom"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "People: who or that."
+        },
+        {
+          "t": "fill",
+          "q": "That isn't the camera ____ is on sale.",
+          "a": "that",
+          "acc": [
+            "which",
+            "That",
+            "Which"
+          ],
+          "lvl": "متوسط",
+          "hint": "Things: that or which."
+        },
+        {
+          "t": "mc",
+          "q": "An efficient person is someone who:",
+          "o": [
+            "does things well and quickly",
+            "speaks a lot",
+            "dresses well",
+            "makes you laugh"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the definitions."
+        },
+        {
+          "t": "mc",
+          "q": "I was crossing the street ____ the light changed.",
+          "o": [
+            "when",
+            "while",
+            "during",
+            "as long"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "when + short event."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A rude person is someone who:",
+          "o": [
+            "isn't polite",
+            "is intelligent",
+            "enjoys sports",
+            "likes others"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The definition."
+        },
+        {
+          "t": "tf",
+          "q": "Use who or that for people.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The rule."
+        },
+        {
+          "t": "fill",
+          "q": "He was driving while he was talking on his cell ____.",
+          "a": "phone",
+          "acc": [
+            "Phone"
+          ],
+          "lvl": "متوسط",
+          "hint": "Same time: while."
+        },
+        {
+          "t": "mc",
+          "q": "It was raining while Yahya was ____ the car.",
+          "o": [
+            "washing",
+            "washed",
+            "wash",
+            "washes"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Past progressive."
+        },
+        {
+          "t": "tf",
+          "q": "Which can be used for people.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Only things and animals."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The actor ____ was playing the lead role was very funny.",
+          "a": "who",
+          "acc": [
+            "that",
+            "Who",
+            "That"
+          ],
+          "lvl": "متوسط",
+          "hint": "A person."
+        },
+        {
+          "t": "mc",
+          "q": "A talkative person:",
+          "o": [
+            "speaks a lot",
+            "is clever",
+            "is quiet",
+            "is lazy"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Exercise A."
+        },
+        {
+          "t": "tf",
+          "q": "Exercise E asks: I like friends who are reliable.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Your own ideas."
+        }
+      ],
+      "summary": "Relative pronouns: use who or that for people (The man who was talking to the tourists was friendly) and that or which for things and animals (The horse that pulled the carriage was black). Past progressive with when and while: one event interrupted another (I was looking in the store window when the thief grabbed my bag) or two actions happened at the same time (He was driving while he was talking on his cell phone). Describe people: athletic, talkative, efficient, rude, clever, fashionable, funny, friendly.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 96-97",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the city descriptions with who",
+          "Present relative pronouns and the past progressive",
+          "Exercises A-C: definitions and when/while",
+          "Exercises D-E: who/that and your own ideas",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using which for people",
+          "Mixing when and while"
+        ],
+        "diff": "Stronger students write five 'I like...' sentences about their own life"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_09_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Listening: At the Gallery + Personality Adjectives",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 98, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Identify speakers at a gallery opening",
+        "Learn personality adjectives with their stress",
+        "Define adjectives for a partner to guess",
+        "Talk about yourself using the adjectives"
+      ],
+      "hook": {
+        "q": "What kind of person are you? Describe yourself.",
+        "a": "For example: I am hardworking, reliable, and friendly."
+      },
+      "vocab": [
+        [
+          "generous",
+          "giving freely"
+        ],
+        [
+          "persuasive",
+          "able to convince people"
+        ],
+        [
+          "pessimistic",
+          "expecting bad things"
+        ],
+        [
+          "absentminded",
+          "forgetful"
+        ],
+        [
+          "selfish",
+          "thinking only of yourself"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Listening: who said what at the gallery",
+          "b": [
+            "The man who is taking a snack",
+            "The waiter who is carrying the tray",
+            "The artist who is talking about his painting",
+            "The man who spilled his coffee",
+            "The person who is taking the photo",
+            "The man who is leaving the gallery",
+            "The man who is talking to a reporter",
+            "The man who is complimenting the artist"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Adjective box",
+          "b": [
+            "absentminded, athletic, clever, friendly, funny, generous",
+            "hardworking, honest, kind, lazy, optimistic, patient",
+            "persuasive, pessimistic, polite, quiet, reliable",
+            "rude, selfish, serious, talkative"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: adjective stress",
+          "b": [
+            "talkative, athletic, efficient, pessimistic",
+            "generous, persuasive, reliable, absentminded"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "A generous person:",
+          "o": [
+            "gives freely",
+            "expects the worst",
+            "forgets things",
+            "is lazy"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Giving freely."
+        },
+        {
+          "t": "fill",
+          "q": "The man who ____ his coffee said something at the gallery.",
+          "a": "spilled",
+          "acc": [
+            "Spilled"
+          ],
+          "lvl": "متوسط",
+          "hint": "An accident."
+        },
+        {
+          "t": "mc",
+          "q": "A pessimistic person:",
+          "o": [
+            "expects bad things",
+            "is always happy",
+            "gives freely",
+            "works hard"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The opposite of optimistic."
+        },
+        {
+          "t": "mc",
+          "q": "Someone who makes you laugh is:",
+          "o": [
+            "funny",
+            "serious",
+            "rude",
+            "quiet"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Language in Context."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "An absentminded person:",
+          "o": [
+            "forgets things",
+            "is selfish",
+            "is polite",
+            "is honest"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Forgetful."
+        },
+        {
+          "t": "tf",
+          "q": "A persuasive person can convince people.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the adjective box."
+        },
+        {
+          "t": "fill",
+          "q": "The artist who is talking about his ____.",
+          "a": "painting",
+          "acc": [
+            "Painting"
+          ],
+          "lvl": "سهل",
+          "hint": "At the gallery."
+        },
+        {
+          "t": "mc",
+          "q": "An About You question:",
+          "o": [
+            "Have you ever ridden in a pedal cab?",
+            "What is your address?",
+            "How old is your house?",
+            "What time is it?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "tf",
+          "q": "Reliable means you cannot be trusted.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "You CAN trust them."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "An optimistic person expects ____ things.",
+          "a": "good",
+          "acc": [
+            "Good"
+          ],
+          "lvl": "متوسط",
+          "hint": "Opposite of pessimistic."
+        },
+        {
+          "t": "mc",
+          "q": "Which adjective describes yourself best? (from the box)",
+          "o": [
+            "hardworking",
+            "handsome",
+            "purple",
+            "tall"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Personality, not looks."
+        },
+        {
+          "t": "tf",
+          "q": "The gallery scene includes a man complimenting the artist.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "One of the speakers."
+        }
+      ],
+      "summary": "At a gallery opening, match who said what: the man taking a snack, the waiter carrying the tray, the artist talking about his painting, the man who spilled his coffee, the photographer, the man leaving, the man talking to a reporter, and the man complimenting the artist. Learn personality adjectives - generous, persuasive, pessimistic, absentminded, selfish, reliable, and more - with their stress, then define adjectives for a partner to guess and describe yourself.",
+      "teacher": {
+        "materials": [
+          "Student Book page 98",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: describe a friend",
+          "Listening: who said what",
+          "Pronunciation: adjective stress",
+          "Language in Context guessing game",
+          "About You: describe yourself"
+        ],
+        "misconceptions": [
+          "Confusing optimistic and pessimistic",
+          "Wrong stress on three-syllable adjectives"
+        ],
+        "diff": "Stronger students write definitions for three adjectives not in the box"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_09_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Conversation: At the Charity Event",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 99, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation at a charity event",
+        "Identify celebrities with relative clauses",
+        "Use Real Talk: a real treat, Of course, I mean",
+        "Answer true or false about the conversation"
+      ],
+      "hook": {
+        "q": "Would you like to be invited to a charity event? Why?",
+        "a": "For example: yes, because you can meet people and help a good cause."
+      },
+      "vocab": [
+        [
+          "charity",
+          "helping people in need"
+        ],
+        [
+          "celebrity",
+          "a famous person"
+        ],
+        [
+          "editor",
+          "the head of a magazine"
+        ],
+        [
+          "to recognize",
+          "to know who someone is"
+        ],
+        [
+          "turtleneck",
+          "a sweater with a high, close collar"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Lars: I realize it's part of your job, but it's a real treat for me to be invited to these charity events. Do you know many of the celebrities here?",
+            "Ken: Of course. Quite a few. The tall man who was standing at the door when we came in is Colin Parker - he's the one who started his own airline.",
+            "And that's Tony Kramer, the editor of Success. I worked with him on the magazine while I was in London.",
+            "The man with Tony isn't a reporter - it's Patrick Logan, the football player. Lars didn't recognize him in a suit.",
+            "The guy in the turtleneck sweater is B.W."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "a real treat = something very pleasant and enjoyable",
+            "Of course. = to answer yes in a strong way",
+            "I mean = a phrase to introduce an explanation of what one has said"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "True or false answers",
+          "b": [
+            "Colin Parker has his own airline company - true.",
+            "Tony was the director of a British TV station - false; he's a magazine editor.",
+            "Ken worked with Tony while he was in London - true.",
+            "Tony is talking to a reporter - false; it's Patrick Logan.",
+            "B.W. wears a turtleneck sweater - true."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The charity event is 'a real treat' for Lars, meaning:",
+          "o": [
+            "something very pleasant",
+            "a dessert",
+            "a job",
+            "a problem"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "fill",
+          "q": "Colin Parker started his own ____.",
+          "a": "airline",
+          "acc": [
+            "Airline"
+          ],
+          "lvl": "متوسط",
+          "hint": "The tall man at the door."
+        },
+        {
+          "t": "mc",
+          "q": "Tony Kramer is the editor of:",
+          "o": [
+            "Success magazine",
+            "a newspaper",
+            "a TV station",
+            "a book"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Ken worked with him in London."
+        },
+        {
+          "t": "mc",
+          "q": "Who is with Tony?",
+          "o": [
+            "Patrick Logan, the football player",
+            "a reporter",
+            "Colin Parker",
+            "B.W."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Not a reporter."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Why didn't Lars recognize Patrick Logan?",
+          "o": [
+            "He looks different in a suit",
+            "He was far away",
+            "He had a hat",
+            "It was dark"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the conversation."
+        },
+        {
+          "t": "tf",
+          "q": "'Of course.' answers yes in a strong way.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "fill",
+          "q": "B.W. is wearing a ____ sweater.",
+          "a": "turtleneck",
+          "acc": [
+            "Turtleneck"
+          ],
+          "lvl": "متوسط",
+          "hint": "The guy over there."
+        },
+        {
+          "t": "mc",
+          "q": "Ken knows the celebrities because:",
+          "o": [
+            "it's part of his job",
+            "he is famous",
+            "he is a reporter",
+            "he lives there"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Lars's first line."
+        },
+        {
+          "t": "tf",
+          "q": "Tony was a TV director.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He is a magazine editor."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The tall man who was standing at the door is Colin ____.",
+          "a": "Parker",
+          "acc": [
+            "parker"
+          ],
+          "lvl": "متوسط",
+          "hint": "The airline owner."
+        },
+        {
+          "t": "mc",
+          "q": "A possible ending: Ken and B.W....",
+          "o": [
+            "went to college together",
+            "are enemies",
+            "never met",
+            "are brothers"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Your Ending option 1."
+        },
+        {
+          "t": "tf",
+          "q": "Ken worked with Tony on the magazine in London.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "True or false."
+        }
+      ],
+      "summary": "At a charity event, Lars enjoys being invited - a real treat - and Ken identifies the celebrities: Colin Parker, the tall man at the door who started his own airline; Tony Kramer, the editor of Success whom Ken worked with in London; Patrick Logan, the football player Lars didn't recognize in a suit; and B.W. in the turtleneck sweater. Real Talk: a real treat, Of course, I mean. Your Turn: imagine being a guest while a friend asks about the people.",
+      "teacher": {
+        "materials": [
+          "Student Book page 99",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: charity events",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "True or false",
+          "Your Turn role-play"
+        ],
+        "misconceptions": [
+          "Thinking Patrick Logan is a reporter",
+          "Missing that Tony edits a magazine"
+        ],
+        "diff": "Stronger students write their own ending about how Ken knows B.W."
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_09_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Reading: Simple Ideas, BIG Results",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 100-101, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about Muhammad Yunus and the Grameen Bank",
+        "Read about Mohammed Abdul Latif Jameel's humanitarian work",
+        "Choose word meanings from context",
+        "Compare the two men in a discussion"
+      ],
+      "hook": {
+        "q": "Do you know people who work for charity? Have you ever worked for charity?",
+        "a": "For example: yes, I helped collect clothes for poor families."
+      },
+      "vocab": [
+        [
+          "poverty",
+          "being poor"
+        ],
+        [
+          "to rely on",
+          "to depend on"
+        ],
+        [
+          "loan",
+          "money you borrow"
+        ],
+        [
+          "to establish",
+          "to create"
+        ],
+        [
+          "to reduce",
+          "to make less"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Muhammad Yunus and the Grameen Bank",
+          "b": [
+            "Muhammad Yunus, 'the world's banker to the poor,' received the Nobel Peace Prize in 2006 for his pioneering work against poverty.",
+            "He founded the Grameen Bank in 1976 with just $27 from his own pocket while teaching economics at Chittagong University in southern Bangladesh.",
+            "He and his students lent poor people small amounts of money for their own small businesses - for example, to buy straw to make stools - so they no longer relied on unfair local moneylenders.",
+            "The model has been duplicated in more than 100 countries; the bank has over 9 million borrowers and claims a 99.6 percent repayment rate."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Mohammed Abdul Latif Jameel",
+          "b": [
+            "He was named 'Saudi Volunteer of the Year' in 2012 for establishing job creation programs in Saudi Arabia and the Middle East.",
+            "Unemployment is the main cause of poverty, and Jameel says governments need the support of businesses to solve it.",
+            "His father taught him: life is not just about you - it is about what you can do for others.",
+            "He studied at MIT, made a huge donation to the Poverty Action Lab - renamed J-PAL in honor of his father - and established ALJCI, whose Bab Rizq Jameel project created over 230,000 jobs in the Kingdom between 2003 and 2012."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Word meanings",
+          "b": [
+            "poverty = being poor; to rely on = to depend on",
+            "loan = money you borrow; to establish = to create",
+            "unemployment = lack of jobs; to reduce = to make less"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Yunus received the Nobel Peace Prize in:",
+          "o": [
+            "2006",
+            "1976",
+            "2012",
+            "1996"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For his work against poverty."
+        },
+        {
+          "t": "fill",
+          "q": "Yunus founded the Grameen Bank with just $27 from his own ____.",
+          "a": "pocket",
+          "acc": [
+            "Pocket"
+          ],
+          "lvl": "متوسط",
+          "hint": "His own money."
+        },
+        {
+          "t": "mc",
+          "q": "Poor people used the small loans for:",
+          "o": [
+            "their own small businesses",
+            "cars",
+            "houses",
+            "travel"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "For example, straw for stools."
+        },
+        {
+          "t": "mc",
+          "q": "Jameel was named 'Saudi Volunteer of the Year' in:",
+          "o": [
+            "2012",
+            "2006",
+            "1976",
+            "2003"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For job creation programs."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The Grameen Bank's repayment rate is:",
+          "o": [
+            "99.6 percent",
+            "50 percent",
+            "10 percent",
+            "75 percent"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A high rate."
+        },
+        {
+          "t": "tf",
+          "q": "Unemployment is the main cause of poverty, according to the text.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Jameel realizes this."
+        },
+        {
+          "t": "fill",
+          "q": "Bab Rizq Jameel focuses on creating job ____.",
+          "a": "opportunities",
+          "acc": [
+            "Opportunities"
+          ],
+          "lvl": "متوسط",
+          "hint": "An ALJCI project."
+        },
+        {
+          "t": "mc",
+          "q": "J-PAL's mission is to:",
+          "o": [
+            "reduce poverty with scientifically-based solutions",
+            "build banks",
+            "sell bread",
+            "teach English"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Expert researchers."
+        },
+        {
+          "t": "tf",
+          "q": "The Grameen model was duplicated in more than 100 countries.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Worldwide."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "To establish means to ____.",
+          "a": "create",
+          "acc": [
+            "Create"
+          ],
+          "lvl": "سهل",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "Jameel's father taught him that life is about:",
+          "o": [
+            "what you can do for others",
+            "money",
+            "fame",
+            "travel"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The important lesson."
+        },
+        {
+          "t": "tf",
+          "q": "BRJ created more than 230,000 jobs in the Kingdom between 2003 and 2012.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        }
+      ],
+      "summary": "Simple Ideas, BIG Results: Muhammad Yunus founded the Grameen Bank in 1976 with $27 from his own pocket, lending small amounts to poor people in Bangladesh for their own businesses; the model spread to over 100 countries with a 99.6 percent repayment rate, and he won the 2006 Nobel Peace Prize. Mohammed Abdul Latif Jameel, Saudi Volunteer of the Year 2012, created job programs through ALJCI and Bab Rizq Jameel (over 230,000 Kingdom jobs) and supports J-PAL's scientific fight against poverty, following his father's lesson: life is about what you can do for others.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 100-101",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: charity experience",
+          "Read the two texts",
+          "After Reading: meanings, questions, comparison chart",
+          "Discussion: who offers more to society?",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking Yunus's bank gives money away",
+          "Confusing J-PAL with ALJCI"
+        ],
+        "diff": "Stronger students complete the comparison chart with four similarities"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_09_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Writing: Vision 2030 - The Future of Saudi Arabia",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 102, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about Saudi Arabia's 2030 Vision",
+        "Note key changes for families, culture, economy, government",
+        "Identify the verb forms used for the future",
+        "Write your own vision of future schools or your city"
+      ],
+      "hook": {
+        "q": "How do you imagine your city in twenty years?",
+        "a": "For example: it will be greener, with fast trains and better schools."
+      },
+      "vocab": [
+        [
+          "vision",
+          "a plan for the future"
+        ],
+        [
+          "resources",
+          "valuable things a country has"
+        ],
+        [
+          "entrepreneur",
+          "a person who starts businesses"
+        ],
+        [
+          "transparent",
+          "open and clear"
+        ],
+        [
+          "to privatize",
+          "to move from government to private hands"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Vision 2030: society",
+          "b": [
+            "The nation's real wealth is the Saudi society, whose members will enjoy a healthy, happy, and secure life in an attractive and safe environment.",
+            "The society is defined by its Islamic values and its family orientation; families will receive the support to raise their children and develop their abilities and character.",
+            "Culture and entertainment projects will be launched to create libraries, galleries, and museums."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Vision 2030: economy and government",
+          "b": [
+            "The fast-growing economy will offer equal opportunities through a high quality educational system that meets the needs of the job market.",
+            "The business environment will be renewed to attract entrepreneurs and businesses; improved facilities will make Saudi Arabia the transportation center for Europe, Africa, and Asia.",
+            "Government services will be effective and transparent; many services and assets will be privatized and monitored by the state."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Language focus",
+          "b": [
+            "Which verb forms are more frequent in the text? - will + verb, because the text is about the future.",
+            "Underline key changes in the chart: Families, Culture and Entertainment, Economy, Government."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The nation's real wealth is:",
+          "o": [
+            "the Saudi society",
+            "oil",
+            "gold",
+            "the deserts"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the first paragraph."
+        },
+        {
+          "t": "fill",
+          "q": "Culture projects will create libraries, galleries, and ____.",
+          "a": "museums",
+          "acc": [
+            "Museums"
+          ],
+          "lvl": "سهل",
+          "hint": "And events."
+        },
+        {
+          "t": "mc",
+          "q": "Which verb form is most frequent in the text?",
+          "o": [
+            "will + verb",
+            "past simple",
+            "present perfect",
+            "going to only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The text is about the future."
+        },
+        {
+          "t": "mc",
+          "q": "Saudi Arabia aims to be the transportation center for:",
+          "o": [
+            "Europe, Africa, and Asia",
+            "only Asia",
+            "the Americas",
+            "one city"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Improved facilities."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The society is defined by:",
+          "o": [
+            "its Islamic values and family orientation",
+            "its size",
+            "its weather",
+            "its cars"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the text."
+        },
+        {
+          "t": "tf",
+          "q": "Government services will be effective and transparent.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the text."
+        },
+        {
+          "t": "fill",
+          "q": "The economy will offer equal ____ for all citizens.",
+          "a": "opportunities",
+          "acc": [
+            "Opportunities"
+          ],
+          "lvl": "متوسط",
+          "hint": "Through education."
+        },
+        {
+          "t": "mc",
+          "q": "Many government services will be:",
+          "o": [
+            "privatized and monitored by the state",
+            "cancelled",
+            "hidden",
+            "sold abroad"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For better performance."
+        },
+        {
+          "t": "tf",
+          "q": "The education system should meet the needs of the job market.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the text."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The business environment will be renewed to attract ____.",
+          "a": "entrepreneurs",
+          "acc": [
+            "Entrepreneurs"
+          ],
+          "lvl": "متوسط",
+          "hint": "People who start businesses."
+        },
+        {
+          "t": "mc",
+          "q": "In Writing B, students write their vision of:",
+          "o": [
+            "schools or their city in the future",
+            "the past",
+            "sports",
+            "food"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Choose a topic."
+        },
+        {
+          "t": "tf",
+          "q": "Telecommunications including high-speed broadband will be developed.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "In and around cities."
+        }
+      ],
+      "summary": "Read the Vision 2030 text: the nation's real wealth is Saudi society, defined by Islamic values and family orientation; culture projects will create libraries, galleries, and museums; the economy will offer equal opportunities through quality education; the renewed business environment will attract entrepreneurs and make the Kingdom the transportation center for three continents; government services will be effective, transparent, and partly privatized. The most frequent verb form is will + verb. Then write your own vision of future schools or your future city.",
+      "teacher": {
+        "materials": [
+          "Student Book page 102",
+          "Chart paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: your city in twenty years",
+          "Read the Vision 2030 text",
+          "Chart: families, culture, economy, government",
+          "Language focus: will + verb",
+          "Write your own vision with a partner"
+        ],
+        "misconceptions": [
+          "Thinking the text is about the past",
+          "Missing that will shows future plans"
+        ],
+        "diff": "Stronger students add drawings to their vision text"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_09_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 9: All Kinds of People",
+      "title": "Project: Someone Who Made a Difference + Permission and Requests",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 9: All Kinds of People, pages 101-103, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Research someone who has made a difference",
+        "Ask for permission with can, may, could",
+        "Make polite requests with would like",
+        "Agree and refuse politely on the phone"
+      ],
+      "hook": {
+        "q": "Who in your country has made a difference? How?",
+        "a": "For example: a doctor who opened free clinics in villages."
+      },
+      "vocab": [
+        [
+          "permission",
+          "being allowed to do something"
+        ],
+        [
+          "formal",
+          "official and polite"
+        ],
+        [
+          "reservation",
+          "a booking, e.g. a hotel room"
+        ],
+        [
+          "guest",
+          "a person staying at a hotel"
+        ],
+        [
+          "to reach someone",
+          "to contact them"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: someone who made a difference",
+          "steps": [
+            "Research someone who has made a difference in your country or to the world.",
+            "Collect facts about their life and work.",
+            "Present your findings to the class."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Asking for permission",
+          "head": [
+            "Function",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Ask",
+              "Can I ask you a question? May I speak to the manager? Could I make a reservation?"
+            ],
+            [
+              "Agree",
+              "Yes, of course. Certainly. Sure. All right."
+            ],
+            [
+              "Refuse",
+              "I'm sorry, but... That's not possible... I'm afraid..."
+            ],
+            [
+              "Note",
+              "May and could are more formal"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Polite requests with would like",
+          "b": [
+            "I would like to book a room.",
+            "I would like to leave my name and phone number."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Phone conversations (the answers)",
+          "steps": [
+            "Asking for information: 'Could I please speak to the manager?' - 'I'm sorry, the manager is busy at the moment. Can I help you with something?' - 'Well, if you would like to leave your name and phone number, I will ask him to call you.'",
+            "Making a reservation: 'I would like to book a room for May 14th and 15th.' - 'Certainly. And how many guests will that be for?' - 'Just one. Could I also have breakfast, please?'"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ I speak to the manager? (most formal)",
+          "o": [
+            "May",
+            "Can",
+            "Will",
+            "Shall not"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "May and could are more formal."
+        },
+        {
+          "t": "fill",
+          "q": "I would like to book a ____.",
+          "a": "room",
+          "acc": [
+            "Room"
+          ],
+          "lvl": "سهل",
+          "hint": "A hotel reservation."
+        },
+        {
+          "t": "mc",
+          "q": "To refuse politely, say:",
+          "o": [
+            "I'm afraid that's not possible",
+            "No way",
+            "Never",
+            "Go away"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Polite refusal."
+        },
+        {
+          "t": "mc",
+          "q": "In the hotel conversation, how many guests?",
+          "o": [
+            "Just one",
+            "Two",
+            "Four",
+            "None"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the dialogue."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The bank receptionist asks the caller to leave:",
+          "o": [
+            "a name and phone number",
+            "money",
+            "a letter",
+            "a key"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "So the manager can call back."
+        },
+        {
+          "t": "tf",
+          "q": "Could is more formal than can.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the note."
+        },
+        {
+          "t": "fill",
+          "q": "Could I make a ____?",
+          "a": "reservation",
+          "acc": [
+            "Reservation"
+          ],
+          "lvl": "متوسط",
+          "hint": "A booking."
+        },
+        {
+          "t": "mc",
+          "q": "The project asks you to research:",
+          "o": [
+            "someone who made a difference",
+            "a famous singer",
+            "a sports team",
+            "a car"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "And present it."
+        },
+        {
+          "t": "tf",
+          "q": "'I'm sorry, but...' is a polite refusal.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the table."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Certainly. And how many ____ will that be for?",
+          "a": "guests",
+          "acc": [
+            "Guests"
+          ],
+          "lvl": "متوسط",
+          "hint": "At the hotel."
+        },
+        {
+          "t": "mc",
+          "q": "A polite request with 'would like':",
+          "o": [
+            "I would like to book a room.",
+            "Book a room now!",
+            "Give me a room!",
+            "Room!"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Polite form."
+        },
+        {
+          "t": "tf",
+          "q": "The manager is free to talk in conversation A.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He is busy at the moment."
+        }
+      ],
+      "summary": "Project: research someone who has made a difference in your country or the world and present your findings. Form, Meaning and Function: ask for permission with can/may/could (May I speak to the manager? - may and could are more formal), agree with Certainly/Sure or refuse politely (I'm sorry, but...), and make polite requests with would like (I would like to book a room). Practice two phone conversations: asking a bank for the manager and booking a hotel room.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 101-103",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the research project",
+          "Present permission and request language",
+          "Complete the two phone conversations",
+          "Pairs practice the calls",
+          "Project work time"
+        ],
+        "misconceptions": [
+          "Using can in very formal situations",
+          "Refusing rudely"
+        ],
+        "diff": "Stronger students write a third phone conversation: booking a table"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
