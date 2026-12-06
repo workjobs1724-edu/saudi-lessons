@@ -1,0 +1,1794 @@
+{
+ "8": [
+  {
+   "id": "g8en_08_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Illnesses and Symptoms",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, pages 64-65, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name common illnesses: cold, cough, flu, headache, stomachache",
+    "Describe symptoms: sneezing, watery eyes, fever, runny nose",
+    "Name the body parts: head, throat, stomach, back, knee",
+    "Ask: What's the matter? I have a stomachache. You should take some medicine."
+   ],
+   "hook": {
+    "q": "What do you say when you feel sick and have a high temperature?",
+    "a": "Doctor, I feel sick. I have an awful headache, and I have a high temperature. What's wrong with me?"
+   },
+   "vocab": [
+    [
+     "symptom",
+     "a sign of illness: fever, pain"
+    ],
+    [
+     "fever",
+     "a high body temperature"
+    ],
+    [
+     "liquid",
+     "a drink like water or juice"
+    ],
+    [
+     "aspirin",
+     "a common medicine for pain"
+    ],
+    [
+     "medicine",
+     "what you take to get well"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Illnesses and symptoms",
+     "head": [
+      "Illness",
+      "Symptoms"
+     ],
+     "rows": [
+      [
+       "cold",
+       "sneezing, watery eyes"
+      ],
+      [
+       "cough",
+       "sore chest, long periods of coughing"
+      ],
+      [
+       "flu",
+       "fever, runny nose"
+      ],
+      [
+       "headache",
+       "head hurts"
+      ],
+      [
+       "stomachache",
+       "diarrhea, vomiting"
+      ],
+      [
+       "sore throat",
+       "pain in the throat"
+      ],
+      [
+       "earache",
+       "pain in the ear"
+      ],
+      [
+       "toothache",
+       "tooth aches"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Body parts",
+     "b": [
+      "head, nose, mouth, teeth, neck, stomach",
+      "eye, ear, throat, shoulder, back",
+      "arm, hand, knee, leg, foot"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "At the doctor",
+     "b": [
+      "Doctor, I feel sick. I have an awful headache, and I have a high temperature. What's wrong with me?",
+      "I think you have the flu. You should drink a lot of liquids. And you shouldn't go out.",
+      "You should stay in bed and rest.",
+      "A normal body temperature is 98.6 degrees F (37.0 degrees C)."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "What's the matter? / What's wrong? I have a stomachache.",
+      "You should take some medicine.",
+      "What do you do when you have a cold? I usually take some aspirin."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Sneezing and watery eyes are symptoms of a ____.",
+     "o": [
+      "cold",
+      "headache",
+      "toothache",
+      "stomachache"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chart."
+    },
+    {
+     "t": "mc",
+     "q": "A fever and a runny nose are symptoms of the ____.",
+     "o": [
+      "flu",
+      "cough",
+      "earache",
+      "cold"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sarah's illness."
+    },
+    {
+     "t": "mc",
+     "q": "Diarrhea and vomiting are symptoms of a ____.",
+     "o": [
+      "stomachache",
+      "headache",
+      "sore throat",
+      "cough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Peter's illness."
+    },
+    {
+     "t": "mc",
+     "q": "Pain in the throat is a ____.",
+     "o": [
+      "sore throat",
+      "cold",
+      "flu",
+      "earache"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Maria's illness."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Sarah has a high temperature. What is her illness?",
+     "o": [
+      "flu",
+      "cold",
+      "headache",
+      "cough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Fever."
+    },
+    {
+     "t": "mc",
+     "q": "The doctor says the patient should ____.",
+     "o": [
+      "stay in bed and rest",
+      "go out",
+      "play sports",
+      "eat a big meal"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "A normal body temperature is ____.",
+     "o": [
+      "37.0 degrees C",
+      "40 degrees C",
+      "30 degrees C",
+      "100 degrees C"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "98.6 F."
+    },
+    {
+     "t": "mc",
+     "q": "You should drink a lot of ____.",
+     "o": [
+      "liquids",
+      "coffee",
+      "soda",
+      "milkshakes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the doctor."
+    },
+    {
+     "t": "fill",
+     "q": "A symptom is a ____ of illness.",
+     "a": "sign",
+     "acc": [
+      "Sign"
+     ],
+     "lvl": "متوسط",
+     "hint": "Like fever."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A high body temperature is a ____.",
+     "a": "fever",
+     "acc": [
+      "Fever"
+     ],
+     "lvl": "سهل",
+     "hint": "The illness sign."
+    },
+    {
+     "t": "mc",
+     "q": "What's the matter? means ____.",
+     "o": [
+      "What's wrong?",
+      "What time is it?",
+      "Where are you?",
+      "How are you?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Same question."
+    },
+    {
+     "t": "tf",
+     "q": "An earache is pain in the ear.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the chart."
+    }
+   ],
+   "summary": [
+    "Illnesses: cold, cough, flu, headache, stomachache, sore throat, earache, toothache",
+    "Symptoms: sneezing, watery eyes, fever, runny nose, pain",
+    "At the doctor: drink liquids, stay in bed, rest",
+    "Normal temperature: 98.6 F (37.0 C)"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), illnesses chart (12 min), body parts (8 min), at the doctor (8 min), pair work (12 min)",
+    "misconceptions": "I have a headache vs my head hurts",
+    "diff": "Support: the chart. Challenge: match body parts to three illnesses each"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_08_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Grammar: Should/Shouldn't + When Clauses",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, page 66, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use should and shouldn't to give and ask for advice",
+    "Ask: What should I do about my bad grades?",
+    "Use when clauses: What do you do when you have a cold?",
+    "Match problems with advice"
+   ],
+   "hook": {
+    "q": "What should I do when I have a stomachache?",
+    "a": "You shouldn't eat so much."
+   },
+   "vocab": [
+    [
+     "advice",
+     "ideas to help someone"
+    ],
+    [
+     "grades",
+     "your marks at school"
+    ],
+    [
+     "dentist",
+     "a doctor for teeth"
+    ],
+    [
+     "pill",
+     "a small round medicine"
+    ],
+    [
+     "shot",
+     "medicine from a needle"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Should / shouldn't",
+     "b": [
+      "Use should/shouldn't to give and ask for advice.",
+      "What should I do about my bad grades? You should study more.",
+      "What should I do when I have a stomachache? You shouldn't eat so much."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Clauses with when",
+     "b": [
+      "What do you do when you have a cold? I usually take some aspirin.",
+      "What did you do when you had the flu? I stayed in bed.",
+      "How do you feel when you exercise? I feel strong.",
+      "When I lose something, I look and look for it."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Problems and advice",
+     "head": [
+      "Problem",
+      "Advice"
+     ],
+     "rows": [
+      [
+       "I have a headache.",
+       "You should take some aspirin."
+      ],
+      [
+       "We're very tired.",
+       "You should take a rest."
+      ],
+      [
+       "Mariam has a stomachache.",
+       "She shouldn't eat anything right now."
+      ],
+      [
+       "Ahmed has a toothache.",
+       "He should go to the dentist."
+      ],
+      [
+       "The children have sore throats.",
+       "They should drink warm liquids."
+      ],
+      [
+       "Faisal is afraid of shots.",
+       "He should take some pills instead."
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What should I do about my bad grades? You should ____.",
+     "o": [
+      "study more",
+      "sleep more",
+      "play more",
+      "watch TV"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the grammar box."
+    },
+    {
+     "t": "mc",
+     "q": "I have a headache. You should take some ____.",
+     "o": [
+      "aspirin",
+      "food",
+      "water bottles",
+      "books"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For pain."
+    },
+    {
+     "t": "mc",
+     "q": "Ahmed has a toothache. He should go to the ____.",
+     "o": [
+      "dentist",
+      "mall",
+      "doctor for eyes",
+      "gym"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Teeth."
+    },
+    {
+     "t": "mc",
+     "q": "The children have sore throats. They should drink ____.",
+     "o": [
+      "warm liquids",
+      "cold soda",
+      "nothing",
+      "juice with ice"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Warm."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We're very tired. You should take a ____.",
+     "o": [
+      "rest",
+      "bus",
+      "photo",
+      "bag"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Tired."
+    },
+    {
+     "t": "mc",
+     "q": "Faisal is afraid of shots. He should take some ____ instead.",
+     "o": [
+      "pills",
+      "water",
+      "food",
+      "candy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not a needle."
+    },
+    {
+     "t": "mc",
+     "q": "Mariam has a stomachache. She ____ eat anything right now.",
+     "o": [
+      "shouldn't",
+      "should",
+      "must",
+      "can"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No food."
+    },
+    {
+     "t": "mc",
+     "q": "What do you do when you have a cold? I ____ take some aspirin.",
+     "o": [
+      "usually",
+      "never ever",
+      "yesterday",
+      "ago"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A habit."
+    },
+    {
+     "t": "fill",
+     "q": "What did you do when you had the flu? I ____ in bed.",
+     "a": "stayed",
+     "acc": [
+      "Stayed"
+     ],
+     "lvl": "متوسط",
+     "hint": "Past tense."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "You should study more. Should gives ____.",
+     "a": "advice",
+     "acc": [
+      "Advice"
+     ],
+     "lvl": "سهل",
+     "hint": "Help."
+    },
+    {
+     "t": "mc",
+     "q": "How do you feel when you don't sleep well? I feel ____.",
+     "o": [
+      "tired",
+      "wonderful",
+      "strong",
+      "excited"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "No sleep."
+    },
+    {
+     "t": "tf",
+     "q": "Shouldn't is used for advice not to do something.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Negative advice."
+    }
+   ],
+   "summary": [
+    "Should/shouldn't give advice",
+    "What should I do? You should study more",
+    "When clauses: When I have a cold, I take aspirin",
+    "Problems matched with advice"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), should/shouldn't (10 min), when clauses (10 min), feelings pair work (10 min), match problems and advice (10 min)",
+    "misconceptions": "should to + verb; advice vs order",
+    "diff": "Support: the problems table. Challenge: give advice for five new problems"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_08_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Listening: Illnesses + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, pages 67-68, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and name the illness for each person",
+    "Practice consonant blends with s: sn-, st-, sw-, sl-",
+    "Talk about your health: When were you last ill?",
+    "Say what you do to keep healthy"
+   ],
+   "hook": {
+    "q": "What do you do to keep healthy?",
+    "a": "I eat fruit and vegetables, drink water, sleep well and exercise."
+   },
+   "vocab": [
+    [
+     "healthy",
+     "well, not sick"
+    ],
+    [
+     "backache",
+     "pain in the back"
+    ],
+    [
+     "sneeze",
+     "the sudden nose blow when you have a cold"
+    ],
+    [
+     "swallow",
+     "make food go down your throat"
+    ],
+    [
+     "sleepy",
+     "wanting to sleep"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: what's wrong?",
+     "b": [
+      "Listen to what is wrong with each person.",
+      "Write the number next to the correct photo.",
+      "Write the name of the illness next to the number: for example, 1 - backache."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: blends with s",
+     "b": [
+      "sneeze (sn-)",
+      "stomach (st-)",
+      "swallow (sw-)",
+      "sleepy (sl-)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Are you usually a healthy person?",
+      "When were you last ill?",
+      "What was the matter with you?",
+      "What did you do for the problem?",
+      "What do you do to keep healthy?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A backache is pain in the ____.",
+     "o": [
+      "back",
+      "head",
+      "stomach",
+      "ear"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Body part."
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with the st- blend?",
+     "o": [
+      "stomach",
+      "sneeze",
+      "sleepy",
+      "swallow"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "s + t."
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with the sn- blend?",
+     "o": [
+      "sneeze",
+      "stomach",
+      "sleepy",
+      "swallow"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "s + n."
+    },
+    {
+     "t": "mc",
+     "q": "Swallow means to ____.",
+     "o": [
+      "make food go down your throat",
+      "sneeze loudly",
+      "sleep deeply",
+      "run fast"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Food and drink."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word starts with the sl- blend?",
+     "o": [
+      "sleepy",
+      "swallow",
+      "stomach",
+      "sneeze"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "s + l."
+    },
+    {
+     "t": "mc",
+     "q": "Healthy means ____.",
+     "o": [
+      "well, not sick",
+      "very tired",
+      "hungry",
+      "angry"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not ill."
+    },
+    {
+     "t": "mc",
+     "q": "When were you last ill? I was ill ____.",
+     "o": [
+      "two months ago",
+      "tomorrow",
+      "next week",
+      "every day in the future"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Past."
+    },
+    {
+     "t": "fill",
+     "q": "What do you do to keep ____? I eat fruit and exercise.",
+     "a": "healthy",
+     "acc": [
+      "Healthy"
+     ],
+     "lvl": "سهل",
+     "hint": "Well."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A sudden nose blow when you have a cold is a ____.",
+     "a": "sneeze",
+     "acc": [
+      "Sneeze"
+     ],
+     "lvl": "متوسط",
+     "hint": "sn-."
+    },
+    {
+     "t": "mc",
+     "q": "What was the matter with you? I had ____.",
+     "o": [
+      "the flu",
+      "a good time",
+      "dinner",
+      "a party"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "An illness."
+    },
+    {
+     "t": "tf",
+     "q": "Sneeze starts with the sw- blend.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "sn-."
+    }
+   ],
+   "summary": [
+    "Listening: match people to their illnesses",
+    "Blends: sn- sneeze, st- stomach, sw- swallow, sl- sleepy",
+    "Talk about your last illness and what you did",
+    "Keep healthy: good food, water, sleep, exercise"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and naming illnesses (15 min), pronunciation blends (8 min), About You discussion (17 min)",
+    "misconceptions": "Dropping the second letter of the blend",
+    "diff": "Support: the blends list. Challenge: three things you do to keep healthy"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_08_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Conversation: The All-You-Can-Eat Buffet",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, page 68, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about feeling sick",
+    "Give advice: You should see a doctor",
+    "Use Real Talk: I just did, and things like that",
+    "Role-play: your partner is sick; ask and advise"
+   ],
+   "hook": {
+    "q": "The thought of food makes me sick. Why does Bud say this?",
+    "a": "Because he ate too much at an all-you-can-eat buffet and feels like vomiting."
+   },
+   "vocab": [
+    [
+     "prescription",
+     "the doctor's paper for medicine"
+    ],
+    [
+     "buffet",
+     "a meal where you serve yourself"
+    ],
+    [
+     "all-you-can-eat",
+     "pay once, eat as much as you like"
+    ],
+    [
+     "dessert",
+     "sweet food after a meal"
+    ],
+    [
+     "toast",
+     "hot brown bread"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Omar: Hi, Bud. What's the matter? You don't look well.",
+      "Bud: Man, I feel terrible. I have a stomachache, and I feel like vomiting.",
+      "Omar: You should see a doctor.",
+      "Bud: I just did. He gave me a prescription for some medicine and said I should have only tea, toast, rice, and things like that for a while. It's probably something I ate.",
+      "Omar: What did you eat?",
+      "Bud: Nothing much. I ate dinner at an all-you-can-eat buffet. I had seafood, then I had steak, and for dessert, I had pudding followed by ice cream and chocolate fudge cake, and... Oh, the thought of food makes me sick!",
+      "Omar: That's a shame! I wanted to invite you to go out for dinner."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "I just did. = I did that a short time ago.",
+      "and things like that = and similar things (a way to give examples without naming lots of things).",
+      "Nothing much. = Not a great amount."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Your partner is sick. Ask what is wrong.",
+      "Give some advice on what to do.",
+      "What's wrong? I have a headache. You should take some aspirin and rest."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How does Bud feel?",
+     "o": [
+      "Terrible",
+      "Great",
+      "Fine",
+      "Happy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What's wrong with him?",
+     "o": [
+      "He has a stomachache and feels like vomiting",
+      "He has a toothache",
+      "He has a cold",
+      "He broke his leg"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "The doctor gave him ____.",
+     "o": [
+      "a prescription for some medicine",
+      "an aspirin only",
+      "a shot",
+      "water"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the doctor."
+    },
+    {
+     "t": "mc",
+     "q": "The doctor said he should have only ____.",
+     "o": [
+      "tea, toast, rice, and things like that",
+      "seafood and steak",
+      "ice cream and cake",
+      "pizza"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Light food."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What did Bud eat?",
+     "o": [
+      "Seafood, steak, pudding, ice cream and chocolate fudge cake",
+      "Only a salad",
+      "Rice and tea",
+      "Nothing at all"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At the buffet."
+    },
+    {
+     "t": "mc",
+     "q": "What did Omar want to do?",
+     "o": [
+      "Invite Bud to go out for dinner",
+      "Go to the doctor",
+      "Cook at home",
+      "Sleep"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "That's a shame!"
+    },
+    {
+     "t": "mc",
+     "q": "I just did means ____.",
+     "o": [
+      "I did that a short time ago",
+      "I will do it",
+      "I never do it",
+      "I do it every day"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Nothing much means ____.",
+     "o": [
+      "not a great amount",
+      "nothing at all",
+      "a lot",
+      "everything"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "should",
+      "You",
+      "a",
+      "see",
+      "doctor"
+     ],
+     "a": [
+      "You",
+      "should",
+      "see",
+      "a",
+      "doctor"
+     ],
+     "lvl": "سهل",
+     "hint": "You first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A prescription is the doctor's paper for ____.",
+     "a": "medicine",
+     "acc": [
+      "Medicine"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the doctor."
+    },
+    {
+     "t": "mc",
+     "q": "An all-you-can-eat buffet means ____.",
+     "o": [
+      "pay once, eat as much as you like",
+      "free food",
+      "one small plate",
+      "cooking at home"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Eat a lot."
+    },
+    {
+     "t": "tf",
+     "q": "Bud saw the doctor yesterday.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "I just did = a short time ago."
+    }
+   ],
+   "summary": [
+    "Bud has a stomachache from eating too much",
+    "Doctor's advice: tea, toast, rice, and things like that",
+    "Real Talk: I just did, and things like that, Nothing much",
+    "Role-play: ask what's wrong and give advice"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), role-play (14 min)",
+    "misconceptions": "Nothing much = zero food (he ate a lot)",
+    "diff": "Support: the conversation. Challenge: give advice for three other illnesses"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_08_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Reading: The Cold and the Flu",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, page 69, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about the common cold and the flu",
+    "Say how people get both illnesses",
+    "Know why vaccination against colds is impossible",
+    "Name the differences between a cold and the flu"
+   ],
+   "hook": {
+    "q": "Why is vaccination against colds impossible?",
+    "a": "Because there are more than 80 different constantly mutating rhinoviruses."
+   },
+   "vocab": [
+    [
+     "infection",
+     "an illness passed from person to person"
+    ],
+    [
+     "transmit",
+     "pass on, spread"
+    ],
+    [
+     "virus",
+     "a very small thing that causes illness"
+    ],
+    [
+     "vaccine",
+     "a medicine that protects you from an illness"
+    ],
+    [
+     "epidemic",
+     "an illness that spreads to many people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Cold or flu?",
+     "b": [
+      "When your nose is blocked, your eyes are watery, your throat is sore, you are coughing and sneezing constantly, and you are shivering, then you have influenza, or the flu. Or is it just a common cold?",
+      "The symptoms of both a cold and the flu are very similar, and very often the two illnesses are confused."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "How do you get them?",
+     "b": [
+      "People get both illnesses in more or less the same way.",
+      "A person sneezing or coughing transmits the infection through the air.",
+      "Sometimes people with the virus wipe their noses or eyes with their fingers, and then touch objects around them, such as a doorknob, a telephone, or a keyboard.",
+      "Other people come into contact with these items and pick up the viruses that way."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Colds",
+     "b": [
+      "Colds usually last for five to seven days and are caused by viruses.",
+      "The body's own defense mechanisms need to fight the viruses.",
+      "There are more than 80 different constantly mutating rhinoviruses, so vaccination against colds is impossible.",
+      "Medicines provide temporary relief from symptoms, but they cannot cure the cold."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The flu",
+     "b": [
+      "The flu has the same symptoms as the traditional cold. Additional symptoms are a high fever and severe muscle aches and pains.",
+      "The effects of the flu can be far more serious. It can cause pneumonia and kill its victims.",
+      "In the past, the flu killed more people than any other viral disease. 20 million people of all ages died in the 1919 flu epidemic.",
+      "Nowadays, there are vaccines for the flu that protect from some viruses. Unfortunately, new viruses appear all the time."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The symptoms of a cold and the flu are ____.",
+     "o": [
+      "very similar",
+      "completely different",
+      "always the same",
+      "never confused"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "A person sneezing transmits the infection through ____.",
+     "o": [
+      "the air",
+      "water",
+      "food",
+      "letters"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the air."
+    },
+    {
+     "t": "mc",
+     "q": "Colds usually last ____.",
+     "o": [
+      "five to seven days",
+      "one day",
+      "two weeks",
+      "a month"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Medicines cannot cure the cold. They provide ____.",
+     "o": [
+      "temporary relief from symptoms",
+      "a full cure",
+      "a vaccine",
+      "nothing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Temporary."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Additional flu symptoms are a high fever and ____.",
+     "o": [
+      "severe muscle aches and pains",
+      "watery eyes only",
+      "a sore throat",
+      "sneezing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Extra symptoms."
+    },
+    {
+     "t": "mc",
+     "q": "The flu can cause ____ and kill its victims.",
+     "o": [
+      "pneumonia",
+      "a headache",
+      "a cold",
+      "sneezing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Serious."
+    },
+    {
+     "t": "mc",
+     "q": "How many people died in the 1919 flu epidemic?",
+     "o": [
+      "20 million",
+      "2,000",
+      "20,000",
+      "200"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The 1919 flu affected younger people more because ____.",
+     "o": [
+      "their bodies didn't have defenses against the virus",
+      "they went out more",
+      "they were weaker",
+      "they ate badly"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No defenses."
+    },
+    {
+     "t": "fill",
+     "q": "A medicine that protects you from an illness is a ____.",
+     "a": "vaccine",
+     "acc": [
+      "Vaccine",
+      "vaccination"
+     ],
+     "lvl": "متوسط",
+     "hint": "Protection."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Rhinoviruses are constantly mutating. Mutating means ____.",
+     "a": "changing",
+     "acc": [
+      "Changing"
+     ],
+     "lvl": "متوسط",
+     "hint": "Why no vaccine."
+    },
+    {
+     "t": "mc",
+     "q": "You can pick up viruses from objects like ____.",
+     "o": [
+      "a doorknob, a telephone, a keyboard",
+      "fresh air",
+      "clean water",
+      "sunlight"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Everyday objects."
+    },
+    {
+     "t": "tf",
+     "q": "Nowadays there are vaccines for the flu.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Cold and flu symptoms are very similar",
+    "They spread through the air and on touched objects",
+    "Colds: 5-7 days; over 80 mutating rhinoviruses, so no vaccine",
+    "Flu adds high fever and muscle aches; vaccines exist"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), how it spreads (8 min), After Reading (12 min), discussion (8 min)",
+    "misconceptions": "Medicine cures a cold; a cold and the flu are the same illness",
+    "diff": "Support: the flu card. Challenge: write three same things and two differences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_08_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Writing: Advice with Bullet Points",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, page 70, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read advice about heat exhaustion",
+    "Use bullet points for clear lists",
+    "Use numbers for steps in a certain order",
+    "Write flu symptoms and advice with bullet points"
+   ],
+   "hook": {
+    "q": "When should you use numbers instead of bullet points?",
+    "a": "When there is a list of instructions or steps to follow in a certain order."
+   },
+   "vocab": [
+    [
+     "dizzy",
+     "feeling your head turn"
+    ],
+    [
+     "sweating",
+     "water coming from your skin"
+    ],
+    [
+     "faint",
+     "fall down because you are weak"
+    ],
+    [
+     "shock",
+     "a dangerous body state after an injury"
+    ],
+    [
+     "air-conditioned",
+     "cooled by a machine"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Heat exhaustion",
+     "b": [
+      "Do you feel dizzy and weak? Are you sweating a lot? Do your muscles ache? Do you feel like vomiting?",
+      "When you spend too many hours in the hot sun, you can suffer from heat exhaustion.",
+      "Symptoms: dizziness, weakness, sweating, muscle aches, feeling like vomiting."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Advice for heat exhaustion",
+     "b": [
+      "You should get out of the sun. Find a cool or air-conditioned place.",
+      "Take a cool shower or bath. You can also spray cool water on your skin.",
+      "You should drink plenty of water, but don't drink quickly. Drink small amounts slowly.",
+      "You should rest. Lie down and put your feet up. This prevents shock or fainting.",
+      "If the symptoms continue, you should see a doctor."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Bullet points help make a list clear and simple to read, for example a list of ingredients in a recipe or a list of symptoms.",
+      "When there is a list of instructions or steps to follow in a certain order, it is better to use numbers, and not bullet points.",
+      "With short phrases or words, do not use punctuation after each bullet point. With complete sentences, use the correct punctuation."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write about the flu",
+     "steps": [
+      "Write common symptoms of the flu in the chart: fever, headache, muscle aches, runny nose.",
+      "Write advice for each symptom in the advice column.",
+      "Write about what you should do when you have the flu.",
+      "Use bullet points for the symptoms or the advice."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Heat exhaustion comes from ____.",
+     "o": [
+      "too many hours in the hot sun",
+      "cold weather",
+      "eating sugar",
+      "running"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a symptom of heat exhaustion?",
+     "o": [
+      "Sweating a lot",
+      "A sore throat",
+      "A toothache",
+      "A runny nose"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "First, you should get out of the sun and find ____.",
+     "o": [
+      "a cool or air-conditioned place",
+      "a warm room",
+      "the beach",
+      "a bus"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Cool."
+    },
+    {
+     "t": "mc",
+     "q": "You should drink water ____.",
+     "o": [
+      "in small amounts slowly",
+      "quickly and a lot at once",
+      "only at night",
+      "with sugar"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Slowly."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Lie down and put your feet up. This prevents ____.",
+     "o": [
+      "shock or fainting",
+      "sunburn",
+      "sweating",
+      "thirst"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "If the symptoms continue, you should ____.",
+     "o": [
+      "see a doctor",
+      "sleep all day",
+      "run in the sun",
+      "eat candy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Last advice."
+    },
+    {
+     "t": "mc",
+     "q": "Bullet points make a list ____.",
+     "o": [
+      "clear and simple to read",
+      "long and hard",
+      "in order of time",
+      "numbered"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From Writing Corner."
+    },
+    {
+     "t": "mc",
+     "q": "Use numbers for ____.",
+     "o": [
+      "steps to follow in a certain order",
+      "symptoms",
+      "ingredients",
+      "short words"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Order."
+    },
+    {
+     "t": "fill",
+     "q": "Do you feel dizzy? Dizzy means your ____ is turning.",
+     "a": "head",
+     "acc": [
+      "Head"
+     ],
+     "lvl": "متوسط",
+     "hint": "The feeling."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Water coming from your skin when you are hot is ____.",
+     "a": "sweating",
+     "acc": [
+      "Sweating",
+      "sweat"
+     ],
+     "lvl": "متوسط",
+     "hint": "Hot."
+    },
+    {
+     "t": "mc",
+     "q": "With short phrases, ____ punctuation after each bullet point.",
+     "o": [
+      "do not use",
+      "always use",
+      "use two",
+      "use a comma"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Writing Corner."
+    },
+    {
+     "t": "tf",
+     "q": "You should drink quickly when you have heat exhaustion.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Slowly."
+    }
+   ],
+   "summary": [
+    "Heat exhaustion: dizzy, weak, sweating, muscle aches",
+    "Advice: get out of the sun, cool shower, drink slowly, rest",
+    "Bullet points for lists; numbers for ordered steps",
+    "Write flu symptoms and advice with bullets"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), read heat exhaustion (10 min), discuss advice (8 min), Writing Corner (8 min), chart and write (14 min)",
+    "misconceptions": "Bullets for ordered steps; drinking fast",
+    "diff": "Support: the chart. Challenge: add two symptoms and advice of your own"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_08_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What's Wrong?",
+   "title": "Project: Home Remedies + Pronouns",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, page 71, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use subject, object and possessive pronouns",
+    "Replace names with pronouns in a conversation",
+    "Know the difference between its and it's",
+    "Research home remedies for common illnesses"
+   ],
+   "hook": {
+    "q": "Sam caught a virus on the school trip. Replace Sam with a pronoun.",
+    "a": "He caught a virus on the school trip."
+   },
+   "vocab": [
+    [
+     "pronoun",
+     "a word that takes the place of a noun"
+    ],
+    [
+     "possessive",
+     "shows who owns something"
+    ],
+    [
+     "remedy",
+     "a treatment, often from home"
+    ],
+    [
+     "trip",
+     "a journey: a school trip to the zoo"
+    ],
+    [
+     "warm",
+     "not hot, not cold"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Pronouns",
+     "head": [
+      "Subject",
+      "Object",
+      "Possessive adjective",
+      "Possessive pronoun"
+     ],
+     "rows": [
+      [
+       "I",
+       "me",
+       "my",
+       "mine"
+      ],
+      [
+       "you",
+       "you",
+       "your",
+       "yours"
+      ],
+      [
+       "he",
+       "him",
+       "his",
+       "his"
+      ],
+      [
+       "she",
+       "her",
+       "her",
+       "hers"
+      ],
+      [
+       "it",
+       "it",
+       "its",
+       "its"
+      ],
+      [
+       "they",
+       "them",
+       "their",
+       "theirs"
+      ],
+      [
+       "we",
+       "us",
+       "our",
+       "ours"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "How they work",
+     "b": [
+      "Subject pronouns come before the verb: Tom likes football. He likes football.",
+      "Object pronouns come after the verb: He likes it.",
+      "Possessive adjectives go before a noun: His favorite sport is football.",
+      "Possessive pronouns take the place of a noun: It's not his. It's mine."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: home remedies",
+     "steps": [
+      "Research home remedies for common illnesses: honey for a sore throat, warm drinks for a cold.",
+      "Ask your family what remedies they use.",
+      "Write your remedies with the illness they help.",
+      "Present your remedies to the class and discuss them."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Sam, what's wrong with Sam? Replace the second Sam: ____.",
+     "o": [
+      "you",
+      "him",
+      "he",
+      "his"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Talking to Sam."
+    },
+    {
+     "t": "mc",
+     "q": "Charles sat next to Sam on the bus. Replace Sam: Charles sat next to ____.",
+     "o": [
+      "me",
+      "I",
+      "my",
+      "mine"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "After next to."
+    },
+    {
+     "t": "mc",
+     "q": "Mr. Parker told my classmates and I to put on our jackets. Replace my classmates and I: Mr. Parker told ____.",
+     "o": [
+      "us",
+      "we",
+      "our",
+      "ours"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Object."
+    },
+    {
+     "t": "mc",
+     "q": "I didn't listen to Mr. Parker. Replace Mr. Parker: I didn't listen to ____.",
+     "o": [
+      "him",
+      "he",
+      "his",
+      "her"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Object, man."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Tom likes football. Replace Tom: ____ likes football.",
+     "o": [
+      "He",
+      "Him",
+      "His",
+      "Her"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Subject."
+    },
+    {
+     "t": "mc",
+     "q": "It's not Tom's football. It's mine. Mine is a ____.",
+     "o": [
+      "possessive pronoun",
+      "subject pronoun",
+      "object pronoun",
+      "verb"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Takes the place of a noun."
+    },
+    {
+     "t": "mc",
+     "q": "The doctor gave Sam a prescription. Replace Sam: The doctor gave ____ a prescription.",
+     "o": [
+      "him",
+      "he",
+      "his",
+      "her"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Object."
+    },
+    {
+     "t": "mc",
+     "q": "Everyone in my class caught the virus. Replace the virus: Everyone caught ____.",
+     "o": [
+      "it",
+      "its",
+      "they",
+      "them"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One thing."
+    },
+    {
+     "t": "fill",
+     "q": "Some of my friends didn't wear their jackets. Their is a possessive ____.",
+     "a": "adjective",
+     "acc": [
+      "Adjective"
+     ],
+     "lvl": "متوسط",
+     "hint": "Before a noun."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The doctor said I should take it three times a day. It takes the place of the ____.",
+     "a": "medicine",
+     "acc": [
+      "Medicine"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Which possessive pronoun belongs to she?",
+     "o": [
+      "hers",
+      "her",
+      "she",
+      "its"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No noun after it."
+    },
+    {
+     "t": "tf",
+     "q": "His favorite sport uses a possessive pronoun.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Possessive adjective before a noun."
+    }
+   ],
+   "summary": [
+    "Subject: I, you, he, she, it, they, we; object: me, him, her, it, them, us",
+    "Possessive adjectives before nouns: my, his, their",
+    "Possessive pronouns replace nouns: mine, yours, hers",
+    "Project: research and present home remedies"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), pronouns table (10 min), replace the names exercise (15 min), project research plan (15 min)",
+    "misconceptions": "its vs it's; her vs hers",
+    "diff": "Support: the table. Challenge: rewrite five sentences with pronouns"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
