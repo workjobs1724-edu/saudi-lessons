@@ -1,0 +1,1715 @@
+{
+ "7": [
+  {
+   "id": "g7en_05_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Families Around the Kingdom",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, pages 40-41, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about big and small families in Saudi Arabia",
+    "Name family members: uncle, aunt, cousin, grandparents, husband, wife",
+    "Say what an only child is",
+    "Ask and answer: Do you have any brothers and sisters?"
+   ],
+   "hook": {
+    "q": "Who is your uncle's wife?",
+    "a": "My aunt."
+   },
+   "vocab": [
+    [
+     "uncle",
+     "your father's or mother's brother"
+    ],
+    [
+     "aunt",
+     "your uncle's wife, or your parent's sister"
+    ],
+    [
+     "cousin",
+     "your uncle's or aunt's child"
+    ],
+    [
+     "grandparents",
+     "your parents' parents"
+    ],
+    [
+     "only child",
+     "a child with no brothers or sisters"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Families around the Kingdom",
+     "b": [
+      "Dammam: Grandfather Ibrahim has a big family, with many uncles, aunts, and cousins.",
+      "Riyadh: Ali with his wife Noura and their baby son Hussain. Hussain is an only child.",
+      "Jeddah: Omar with his wife Refaa and their teenage son Faisal. Faisal doesn't have any brothers and sisters.",
+      "Abha: Hameed with his wife Sabah and their children Majid, Mariam, and Badria."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ahmed's family",
+     "b": [
+      "Adel and Asma are Ahmed's grandparents. Adel is Asma's husband. Asma is Adel's wife.",
+      "Hameed is Ahmed's uncle. Mona is Ahmed's aunt. Hameed is Adel and Asma's son.",
+      "Hameed and Mona are married.",
+      "Ali and Farah are Hameed and Mona's son and daughter. They are Ahmed's cousins."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Do you have any brothers and sisters? Yes, I have one brother and two sisters. / No, I don't. I'm an only child.",
+      "What are the names of your family members? My brother's name is Khalid."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Who's your mother's father?",
+     "o": [
+      "Your grandfather",
+      "Your uncle",
+      "Your cousin",
+      "Your brother"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A grandparent."
+    },
+    {
+     "t": "mc",
+     "q": "Hussain is an only child. How many brothers does he have?",
+     "o": [
+      "None",
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Only child."
+    },
+    {
+     "t": "mc",
+     "q": "Who is Ahmed's uncle?",
+     "o": [
+      "Hameed",
+      "Adel",
+      "Ali",
+      "Ibrahim"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Adel and Asma's son."
+    },
+    {
+     "t": "mc",
+     "q": "Do you have any brothers and sisters? Yes, I ____ one brother.",
+     "o": [
+      "have",
+      "has",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With I."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who's your aunt's daughter?",
+     "o": [
+      "Your cousin",
+      "Your sister",
+      "Your aunt",
+      "Your grandmother"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "She's your cousin."
+    },
+    {
+     "t": "mc",
+     "q": "Hameed and Sabah have ____ children.",
+     "o": [
+      "three",
+      "two",
+      "four",
+      "one"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Majid, Mariam, and Badria."
+    },
+    {
+     "t": "fill",
+     "q": "A child with no brothers or sisters is an ____ child.",
+     "a": "only",
+     "acc": [
+      "Only"
+     ],
+     "lvl": "سهل",
+     "hint": "One word."
+    },
+    {
+     "t": "mc",
+     "q": "Who is Adel's wife?",
+     "o": [
+      "Asma",
+      "Mona",
+      "Sabah",
+      "Noura"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ahmed's grandmother."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "sisters",
+      "any",
+      "you",
+      "Do",
+      "have"
+     ],
+     "a": [
+      "Do",
+      "you",
+      "have",
+      "any",
+      "sisters"
+     ],
+     "lvl": "سهل",
+     "hint": "Do you first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Your uncle's wife is your ____.",
+     "o": [
+      "aunt",
+      "cousin",
+      "grandmother",
+      "sister"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hook question."
+    },
+    {
+     "t": "fill",
+     "q": "Hameed and Mona are ____. (married)",
+     "a": "married",
+     "acc": [
+      "Married"
+     ],
+     "lvl": "سهل",
+     "hint": "Husband and wife."
+    },
+    {
+     "t": "tf",
+     "q": "Faisal has two brothers.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He doesn't have any brothers and sisters."
+    }
+   ],
+   "summary": [
+    "Family words: uncle, aunt, cousin, grandparents, husband, wife, only child",
+    "Adel is Asma's husband; Hameed and Mona are married",
+    "Ali and Farah are Ahmed's cousins",
+    "Ask: Do you have any brothers and sisters?"
+   ],
+   "teacher": {
+    "materials": "Student book, map of Saudi Arabia",
+    "flow": "Warm-up (5 min), the four families (12 min), Ahmed's family tree (10 min), Quick Check (8 min), pair work (10 min)",
+    "misconceptions": "Mixing cousin and uncle; using has with I",
+    "diff": "Support: label a family tree first. Challenge: describe your own family to a partner"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_05_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Grammar: have/has, any, a lot of, Possessives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, pages 42-43, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use have and has: I have, he/she has",
+    "Make negatives: don't have, doesn't have",
+    "Ask questions with Do you have...? and Does he/she have...?",
+    "Use possessives with 's and quantity expressions: any, a lot of"
+   ],
+   "hook": {
+    "q": "Complete: My father ____ three sisters. (have/has)",
+    "a": "has. My father is he, so he has."
+   },
+   "vocab": [
+    [
+     "any",
+     "used in questions and negatives: any brothers"
+    ],
+    [
+     "a lot of / lots of",
+     "many: a lot of cousins"
+    ],
+    [
+     "possessive",
+     "shows something belongs: Michael's sister"
+    ],
+    [
+     "negative",
+     "don't have = do not have"
+    ],
+    [
+     "short answer",
+     "Yes, I do. / No, she doesn't."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Verb: have",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "I/You have a sister.",
+       "I/You don't have a sister."
+      ],
+      [
+       "He/She has a sister.",
+       "He/She doesn't have a sister."
+      ],
+      [
+       "We/They have a sister.",
+       "We/They don't have a sister."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Questions and short answers",
+     "b": [
+      "Do you/we/they have a sister? Yes, I/we/they do. No, I/we/they don't.",
+      "Does he/she have a sister? Yes, he/she does. No, he/she doesn't.",
+      "don't = do not, doesn't = does not."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Quantity and possessives",
+     "b": [
+      "Do you have any brothers and sisters? No, I don't have any.",
+      "Do you have any cousins? Yes, I have a lot of (lots of) cousins.",
+      "Michael has a sister. That's Michael's sister.",
+      "My cousins have a cat. That's my cousins' cat.",
+      "How many cousins do you have? I have a lot of cousins."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: Do you...?",
+     "b": [
+      "The words are pronounced together quickly.",
+      "Do you have a brother?",
+      "Do you have any cousins?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Brian has a sister. She is ____ sister.",
+     "o": [
+      "Brian's",
+      "Brians'",
+      "Brians",
+      "Brian"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Possessive with 's."
+    },
+    {
+     "t": "mc",
+     "q": "The girls have a brother. That's the ____ brother.",
+     "o": [
+      "girls'",
+      "girl's",
+      "girls",
+      "girl"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural ends in s, add apostrophe."
+    },
+    {
+     "t": "fill",
+     "q": "Do you ____ any brothers and sisters?",
+     "a": "have",
+     "acc": [
+      "Have"
+     ],
+     "lvl": "سهل",
+     "hint": "After do."
+    },
+    {
+     "t": "mc",
+     "q": "Maha: I come from a big family. I ____ two brothers and three sisters.",
+     "o": [
+      "have",
+      "has",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With I."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "My father ____ three sisters.",
+     "o": [
+      "has",
+      "have",
+      "do",
+      "don't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He = has."
+    },
+    {
+     "t": "mc",
+     "q": "The boys have an uncle. That is the ____ uncle.",
+     "o": [
+      "boys'",
+      "boy's",
+      "boys",
+      "boy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural boys."
+    },
+    {
+     "t": "mc",
+     "q": "____ you have many cousins? Yes, lots.",
+     "o": [
+      "Do",
+      "Does",
+      "Are",
+      "Is"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With you."
+    },
+    {
+     "t": "mc",
+     "q": "My mother has a daughter. That's ____ baby.",
+     "o": [
+      "my mother's",
+      "my mothers'",
+      "my mothers",
+      "mother"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "'s."
+    },
+    {
+     "t": "fill",
+     "q": "She doesn't ____ a sister.",
+     "a": "have",
+     "acc": [
+      "Have"
+     ],
+     "lvl": "متوسط",
+     "hint": "After doesn't."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "My grandfather has a sister. She is my ____ sister.",
+     "o": [
+      "grandfather's",
+      "grandfathers'",
+      "grandfather",
+      "grandfathers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "'s."
+    },
+    {
+     "t": "fill",
+     "q": "No, I don't have ____ brothers. (quantity)",
+     "a": "any",
+     "acc": [
+      "Any"
+     ],
+     "lvl": "متوسط",
+     "hint": "Negatives use ..."
+    },
+    {
+     "t": "mc",
+     "q": "Does he have a sister? No, he ____.",
+     "o": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "hasn't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Does question."
+    }
+   ],
+   "summary": [
+    "I have, he/she has",
+    "Negatives: don't have / doesn't have",
+    "Questions: Do you have...? Does he have...?",
+    "any in questions and negatives, a lot of in affirmatives, 's for possessives"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), have/has chart (12 min), quantity and possessives (12 min), exercise D conversation (8 min), pronunciation practice (8 min)",
+    "misconceptions": "He have; any in affirmative answers",
+    "diff": "Support: complete the chart together. Challenge: find someone who... survey (exercise C)"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_05_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Listening: Sarah's Family + About You",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, pages 43-44, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and complete a chart about Sarah's family",
+    "Note how many brothers, sisters, uncles, aunts and cousins she has",
+    "Practice the pronunciation of Do you...?",
+    "Answer questions about your own family"
+   ],
+   "hook": {
+    "q": "How many cousins do you have?",
+    "a": "I have a lot of cousins. / I don't have any cousins."
+   },
+   "vocab": [
+    [
+     "chart",
+     "a table to fill in"
+    ],
+    [
+     "How many...?",
+     "the question for a number"
+    ],
+    [
+     "uncle",
+     "your parent's brother"
+    ],
+    [
+     "aunt",
+     "your parent's sister"
+    ],
+    [
+     "favorite",
+     "the one you like most"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Sarah's family",
+     "b": [
+      "Listen to the recording about Sarah's family.",
+      "Complete the chart: How many brothers, sisters, uncles, aunts, cousins does she have?",
+      "Write the number for each one."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: Do you...?",
+     "b": [
+      "Listen to how the words are pronounced together quickly.",
+      "Do you have a brother?",
+      "Do you have any cousins?",
+      "Practice saying them quickly."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Do you have a big or small family?",
+      "How many brothers and sisters do you have?",
+      "How many uncles and aunts do you have?",
+      "How many cousins do you have?",
+      "How old are your brothers and sisters?",
+      "Who is your favorite uncle/aunt/cousin?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How many uncles do you have? I have ____.",
+     "o": [
+      "three uncles",
+      "tall",
+      "an uncle wife",
+      "yes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A number."
+    },
+    {
+     "t": "mc",
+     "q": "In the chart you write how many Sarah has: brothers, sisters, uncles, aunts and ____.",
+     "o": [
+      "cousins",
+      "friends",
+      "teachers",
+      "neighbors"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Family members."
+    },
+    {
+     "t": "tf",
+     "q": "In fast speech, Do you sounds like one quick word.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Pronounced together quickly."
+    },
+    {
+     "t": "fill",
+     "q": "How ____ brothers do you have?",
+     "a": "many",
+     "acc": [
+      "Many"
+     ],
+     "lvl": "سهل",
+     "hint": "The number question."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who is your favorite uncle? My favorite ____ is Uncle Fahd.",
+     "o": [
+      "uncle",
+      "aunt",
+      "sister",
+      "friend"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The question asks about an uncle."
+    },
+    {
+     "t": "fill",
+     "q": "How many ____ do you have? (your parent's sisters)",
+     "a": "aunts",
+     "acc": [
+      "Aunts"
+     ],
+     "lvl": "متوسط",
+     "hint": "Plural."
+    },
+    {
+     "t": "mc",
+     "q": "Do you have a big or small family? I have a ____ family with many cousins.",
+     "o": [
+      "big",
+      "small",
+      "old",
+      "new"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Many cousins = big."
+    },
+    {
+     "t": "mc",
+     "q": "How old are your brothers? My brother ____ twelve.",
+     "o": [
+      "is",
+      "are",
+      "has",
+      "have"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One brother."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Who is your favorite ____? (your uncle's son)",
+     "a": "cousin",
+     "acc": [
+      "Cousin"
+     ],
+     "lvl": "متوسط",
+     "hint": "Uncle's child."
+    },
+    {
+     "t": "mc",
+     "q": "Which question asks about a number?",
+     "o": [
+      "How many cousins do you have?",
+      "Do you have a big family?",
+      "Who is your favorite cousin?",
+      "Do you have any cousins?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How many."
+    },
+    {
+     "t": "tf",
+     "q": "How old asks about age.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Age."
+    }
+   ],
+   "summary": [
+    "Listening: complete Sarah's family chart",
+    "Do you...? is pronounced quickly together",
+    "How many asks about a number; How old asks about age",
+    "Talk about your own family: brothers, sisters, uncles, aunts, cousins"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and chart (15 min), pronunciation practice (8 min), About You discussion (12 min), wrap-up (5 min)",
+    "misconceptions": "Answering How many with yes/no",
+    "diff": "Support: give the numbers to choose from. Challenge: interview a partner and report their family"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_05_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Conversation: Tell Me About Your Family",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, page 44, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation Tell me about your family",
+    "Describe a big family: four sisters, no brothers",
+    "Use I've got = I have and Not really = No, not very much",
+    "Describe a family photo to a partner"
+   ],
+   "hook": {
+    "q": "Sabah says: I have the house all to myself! What kind of family does she come from?",
+    "a": "She is an only child. She has no brothers or sisters."
+   },
+   "vocab": [
+    [
+     "married",
+     "having a husband or wife"
+    ],
+    [
+     "single",
+     "not married"
+    ],
+    [
+     "nephew",
+     "your brother's or sister's son"
+    ],
+    [
+     "niece",
+     "your brother's or sister's daughter"
+    ],
+    [
+     "to miss",
+     "to feel sad because you don't have something"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Sabah: Tell me about your family.",
+      "Badria: Well, I come from a big family. I have four sisters, no brothers.",
+      "Sabah: Five girls in your family! Wow! Are any of your sisters married?",
+      "Badria: Yes, one is married, and the others are all single. I've got a little nephew and a little niece.",
+      "Sabah: So, you're an aunt.",
+      "Badria: Yeah. I'm an aunt! How about you?",
+      "Sabah: I'm an only child, but I have lots of cousins.",
+      "Badria: Do you miss having a brother or sister?",
+      "Sabah: Not really. I have the house all to myself!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "I've got = I have.",
+      "Not really. = No. Not very much."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn",
+     "steps": [
+      "Bring a photo of a family or draw an imaginary family.",
+      "Describe the family members to a partner or a group.",
+      "Say: This is Omar. His name is Omar. He is ten years old."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How many brothers does Badria have?",
+     "o": [
+      "None",
+      "One",
+      "Two",
+      "Four"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No brothers."
+    },
+    {
+     "t": "mc",
+     "q": "How many of Badria's sisters are not married?",
+     "o": [
+      "Four",
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One is married, the others are single."
+    },
+    {
+     "t": "mc",
+     "q": "I've got = ____",
+     "o": [
+      "I have",
+      "I am",
+      "I do",
+      "I go"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "tf",
+     "q": "Badria is an aunt.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "She has a nephew and a niece."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Is Badria an aunt? Yes, she has a little ____ and a little niece.",
+     "o": [
+      "nephew",
+      "son",
+      "brother",
+      "uncle"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A boy."
+    },
+    {
+     "t": "mc",
+     "q": "Sabah is an only child, but she has lots of ____.",
+     "o": [
+      "cousins",
+      "brothers",
+      "sisters",
+      "aunts"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Lots of cousins."
+    },
+    {
+     "t": "mc",
+     "q": "Not really means ____.",
+     "o": [
+      "No, not very much",
+      "Yes, a lot",
+      "Maybe",
+      "I don't know"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "tf",
+     "q": "Sabah misses having a brother or sister.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Not really. She has the house to herself."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "family",
+      "your",
+      "about",
+      "me",
+      "Tell"
+     ],
+     "a": [
+      "Tell",
+      "me",
+      "about",
+      "your",
+      "family"
+     ],
+     "lvl": "سهل",
+     "hint": "The verb first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Your sister's son is your ____.",
+     "o": [
+      "nephew",
+      "niece",
+      "cousin",
+      "uncle"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A boy."
+    },
+    {
+     "t": "fill",
+     "q": "Your sister's daughter is your ____.",
+     "a": "niece",
+     "acc": [
+      "Niece"
+     ],
+     "lvl": "متوسط",
+     "hint": "A girl."
+    },
+    {
+     "t": "tf",
+     "q": "A single person is married.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Single = not married."
+    }
+   ],
+   "summary": [
+    "Badria: four sisters, no brothers, one married",
+    "She has a nephew and a niece, so she's an aunt",
+    "Sabah: only child, lots of cousins",
+    "I've got = I have; Not really = no, not very much"
+   ],
+   "teacher": {
+    "materials": "Student book, family photos",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), describe a photo (15 min)",
+    "misconceptions": "Mixing nephew and niece; thinking only child means young",
+    "diff": "Support: role-play with the book. Challenge: describe your family without notes"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_05_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Reading: Family Values and Society",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, page 45, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about families in Saudi society",
+    "Explain why families are important in society",
+    "Name things Saudi Arabia gives to families",
+    "Find words in the text with the same meaning"
+   ],
+   "hook": {
+    "q": "What do families do for their children?",
+    "a": "They care for their children and for the future of the country."
+   },
+   "vocab": [
+    [
+     "values",
+     "important beliefs"
+    ],
+    [
+     "society",
+     "all the people in a country"
+    ],
+    [
+     "vision",
+     "a dream or aim for the future"
+    ],
+    [
+     "theme",
+     "a topic"
+    ],
+    [
+     "to protect",
+     "to keep safe"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "Saudi Arabia has many assets. To build a good future, we have a vision for the country. This vision has three themes. One of these themes is a good society.",
+      "Families are very important in society. They protect society and they care for the children.",
+      "A very important part of our country is Islamic values. Islam helps families stay together.",
+      "Saudi Arabia provides families with support for their children. It assists parents with their children's education.",
+      "Every family wants a home. Saudi Arabia also helps its families to buy homes and feel safe."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Find words with the same meaning",
+     "head": [
+      "Meaning",
+      "Word in the text"
+     ],
+     "rows": [
+      [
+       "benefits/advantages",
+       "assets"
+      ],
+      [
+       "dream/aim",
+       "vision"
+      ],
+      [
+       "topics",
+       "themes"
+      ],
+      [
+       "defend",
+       "protect"
+      ],
+      [
+       "gives",
+       "provides"
+      ],
+      [
+       "help (verb)",
+       "assists"
+      ],
+      [
+       "help (noun)",
+       "support"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Families are very important in ____.",
+     "o": [
+      "society",
+      "school",
+      "cities",
+      "sports"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "All the people in a country."
+    },
+    {
+     "t": "mc",
+     "q": "The vision has ____ themes.",
+     "o": [
+      "three",
+      "two",
+      "four",
+      "five"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A small number."
+    },
+    {
+     "t": "mc",
+     "q": "A word that means defend is ____.",
+     "o": [
+      "protect",
+      "provide",
+      "assist",
+      "care"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Keep safe."
+    },
+    {
+     "t": "tf",
+     "q": "Saudi Arabia helps families buy homes.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What does Islam help families do?",
+     "o": [
+      "Stay together",
+      "Buy cars",
+      "Travel",
+      "Work"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Stay together."
+    },
+    {
+     "t": "mc",
+     "q": "A word that means dream/aim is ____.",
+     "o": [
+      "vision",
+      "theme",
+      "asset",
+      "support"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The country has a vision."
+    },
+    {
+     "t": "mc",
+     "q": "Saudi Arabia ____ parents with their children's education.",
+     "o": [
+      "assists",
+      "stops",
+      "asks",
+      "pays no"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Helps."
+    },
+    {
+     "t": "fill",
+     "q": "Families care for their children and for the ____ of the country.",
+     "a": "future",
+     "acc": [
+      "Future"
+     ],
+     "lvl": "متوسط",
+     "hint": "Tomorrow."
+    },
+    {
+     "t": "mc",
+     "q": "A word that means topics is ____.",
+     "o": [
+      "themes",
+      "assets",
+      "homes",
+      "values"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The vision has three."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A word that means benefits is ____.",
+     "a": "assets",
+     "acc": [
+      "Assets"
+     ],
+     "lvl": "متوسط",
+     "hint": "Saudi Arabia has many."
+    },
+    {
+     "t": "mc",
+     "q": "What does Saudi Arabia help families buy?",
+     "o": [
+      "Homes",
+      "Cars",
+      "Phones",
+      "Clothes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A place to live."
+    },
+    {
+     "t": "tf",
+     "q": "Provides means takes away.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Provides = gives."
+    }
+   ],
+   "summary": [
+    "Families protect society and care for children",
+    "Islamic values help families stay together",
+    "Saudi Arabia supports children's education and helps families buy homes",
+    "assets = benefits, vision = dream, themes = topics, protect = defend, provides = gives, assists/support = help"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (10 min), After Reading questions (12 min), word matching (10 min), discussion (8 min)",
+    "misconceptions": "Confusing vision with sight of the eyes",
+    "diff": "Support: pre-teach the seven matching words. Challenge: answer What do you do to be a good member of your family?"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_05_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Writing: A Family Tree + Writing Corner",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, page 46, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about Qassim's family and write names in the family tree",
+    "Use apostrophe + s ('s) to show possession",
+    "Use an apostrophe for contractions: he's, don't, we're",
+    "Create an imaginary family tree and write a paragraph"
+   ],
+   "hook": {
+    "q": "This is Ahmed's book. What does the apostrophe + s show?",
+    "a": "Possession. The book belongs to Ahmed."
+   },
+   "vocab": [
+    [
+     "family tree",
+     "a drawing that shows a family"
+    ],
+    [
+     "apostrophe",
+     "the mark ' in Ahmed's or don't"
+    ],
+    [
+     "possession",
+     "something that belongs to someone"
+    ],
+    [
+     "contraction",
+     "a short form: he's = he is"
+    ],
+    [
+     "imaginary",
+     "not real, from your mind"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Qassim's family",
+     "b": [
+      "His parents' names are Adel and Sahar. He has one sister, Amina.",
+      "His father's parents are Ahmed and Farah. They have two children: Adel and Majida. Aunt Majida isn't married.",
+      "Qassim's other grandparents are Hameed and Noura. Their children are Sahar, Fahd, and Ali.",
+      "Uncle Ali is married. His wife's name is Maha. They have one child, Qassim's cousin Faisal."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Use apostrophe + s ('s) to show possession after names and singular nouns: This is Ahmed's book.",
+      "Use an apostrophe (') for regular plural nouns: My brothers' names are Fahd and Ali.",
+      "Use an apostrophe (') for contractions: He's my brother. I don't have a sister. We're cousins. He doesn't have a brother."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your own",
+     "steps": [
+      "Create an imaginary family tree.",
+      "Give names to the family members.",
+      "Write a paragraph about the family.",
+      "Use 's for possession: Omar's sister."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Qassim's sister's name is ____.",
+     "o": [
+      "Amina",
+      "Sahar",
+      "Farah",
+      "Majida"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One sister."
+    },
+    {
+     "t": "mc",
+     "q": "Who is Qassim's aunt that isn't married?",
+     "o": [
+      "Majida",
+      "Maha",
+      "Sahar",
+      "Noura"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Adel's sister."
+    },
+    {
+     "t": "mc",
+     "q": "This is Ahmed's book. The 's shows ____.",
+     "o": [
+      "possession",
+      "plural",
+      "a question",
+      "short answer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Whose book?"
+    },
+    {
+     "t": "mc",
+     "q": "He's my brother. He's = ____",
+     "o": [
+      "he is",
+      "he has",
+      "his",
+      "he"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Contraction."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Qassim's cousin's name is ____.",
+     "o": [
+      "Faisal",
+      "Ali",
+      "Fahd",
+      "Adel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Uncle Ali's son."
+    },
+    {
+     "t": "mc",
+     "q": "My brothers' names are Fahd and Ali. The apostrophe comes after brothers because brothers is ____.",
+     "o": [
+      "plural ending in s",
+      "singular",
+      "a name",
+      "a verb"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two brothers."
+    },
+    {
+     "t": "fill",
+     "q": "I ____ have a sister. (short form of do not)",
+     "a": "don't",
+     "acc": [
+      "do not"
+     ],
+     "lvl": "سهل",
+     "hint": "Contraction."
+    },
+    {
+     "t": "fill",
+     "q": "Qassim's parents are Adel and ____.",
+     "a": "Sahar",
+     "acc": [
+      "sahar"
+     ],
+     "lvl": "متوسط",
+     "hint": "His mother."
+    },
+    {
+     "t": "mc",
+     "q": "Who are Hameed and Noura's children?",
+     "o": [
+      "Sahar, Fahd, and Ali",
+      "Adel and Majida",
+      "Qassim and Amina",
+      "Ahmed and Farah"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Qassim's other grandparents."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "That's my ____ cat. (my cousins have a cat)",
+     "a": "cousins'",
+     "acc": [
+      "cousins'"
+     ],
+     "lvl": "متوسط",
+     "hint": "Plural + apostrophe."
+    },
+    {
+     "t": "mc",
+     "q": "A family tree shows ____.",
+     "o": [
+      "family members",
+      "animals",
+      "cities",
+      "jobs"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A family."
+    },
+    {
+     "t": "tf",
+     "q": "Uncle Ali's wife is Maha.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Qassim's family: parents Adel and Sahar, sister Amina, aunt Majida, uncle Ali and cousin Faisal",
+    "'s for possession: Ahmed's book",
+    "Apostrophe after plural s: my brothers' names",
+    "Contractions: he's, don't, we're, doesn't"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for family trees",
+    "flow": "Warm-up (5 min), read and complete the tree (12 min), Writing Corner (10 min), imaginary family tree (13 min), share (5 min)",
+    "misconceptions": "Putting the apostrophe before the s in plurals; mixing possession and contractions",
+    "diff": "Support: the completed Qassim tree as a model. Challenge: add one sentence about each family member"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_05_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Families, Families",
+   "title": "Project + Regular and Irregular Plurals",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, pages 46-47, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Create the family tree of the Saudi royal family",
+    "Write a paragraph about the Saudi royal family",
+    "Make regular plurals: -s, -es, -ies, -ves",
+    "Use irregular plurals: men, women, children, feet, teeth, people"
+   ],
+   "hook": {
+    "q": "What is the plural of child?",
+    "a": "children. It is irregular, not childs."
+   },
+   "vocab": [
+    [
+     "plural",
+     "more than one: books"
+    ],
+    [
+     "regular",
+     "follows the rules: book, books"
+    ],
+    [
+     "irregular",
+     "doesn't follow the rules: man, men"
+    ],
+    [
+     "royal family",
+     "the family of the king"
+    ],
+    [
+     "rule",
+     "how to do something: add -s"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Regular plurals",
+     "b": [
+      "Most nouns: add -s. book, books. bike, bikes.",
+      "Nouns ending in s, ss, sh, ch, x: add -es. box, boxes. bus, buses. dish, dishes. match, matches.",
+      "Some nouns ending in o: add -es. tomato, tomatoes. But radio, radios.",
+      "Consonant + y: change y to -ies. baby, babies. family, families. city, cities.",
+      "Vowel + y: add -s. boy, boys. day, days. key, keys.",
+      "Some nouns ending in f or fe: change to -ves. knife, knives. half, halves. leaf, leaves. But roof, roofs."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Irregular plurals",
+     "head": [
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "man",
+       "men"
+      ],
+      [
+       "woman",
+       "women"
+      ],
+      [
+       "child",
+       "children"
+      ],
+      [
+       "foot",
+       "feet"
+      ],
+      [
+       "tooth",
+       "teeth"
+      ],
+      [
+       "person",
+       "people"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: the Saudi royal family",
+     "steps": [
+      "Create the family tree of the Saudi royal family.",
+      "Write the names of the family members and use their photos.",
+      "Write a paragraph about the Saudi royal family."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Hameed and Omar are ____. (man)",
+     "o": [
+      "men",
+      "mans",
+      "man",
+      "mens"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Irregular."
+    },
+    {
+     "t": "mc",
+     "q": "The plural of family is ____.",
+     "o": [
+      "families",
+      "familys",
+      "familyes",
+      "family"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Consonant + y."
+    },
+    {
+     "t": "mc",
+     "q": "The plural of match is ____.",
+     "o": [
+      "matches",
+      "matchs",
+      "matcheses",
+      "matche"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ends in ch."
+    },
+    {
+     "t": "mc",
+     "q": "The plural of boy is ____.",
+     "o": [
+      "boys",
+      "boies",
+      "boyes",
+      "boy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Vowel + y."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Faisal is an only child. He doesn't have any brothers and ____.",
+     "o": [
+      "sisters",
+      "sister",
+      "sisteres",
+      "sistres"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Add -s."
+    },
+    {
+     "t": "mc",
+     "q": "The plural of tooth is ____.",
+     "o": [
+      "teeth",
+      "tooths",
+      "toothes",
+      "teeths"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Irregular."
+    },
+    {
+     "t": "mc",
+     "q": "Their family has five ____. (person)",
+     "o": [
+      "people",
+      "persons",
+      "peoples",
+      "person"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Irregular."
+    },
+    {
+     "t": "mc",
+     "q": "The plural of city is ____.",
+     "o": [
+      "cities",
+      "citys",
+      "cityes",
+      "city"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Consonant + y."
+    },
+    {
+     "t": "fill",
+     "q": "Sabah and Refaa are ____. (woman)",
+     "a": "women",
+     "acc": [
+      "Women"
+     ],
+     "lvl": "متوسط",
+     "hint": "Irregular."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The plural of knife is ____.",
+     "o": [
+      "knives",
+      "knifes",
+      "knifs",
+      "knife"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "fe to -ves."
+    },
+    {
+     "t": "mc",
+     "q": "The two ____ live in different cities. (family)",
+     "o": [
+      "families",
+      "familys",
+      "family",
+      "famlies"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "-ies."
+    },
+    {
+     "t": "tf",
+     "q": "The plural of foot is foots.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Feet."
+    }
+   ],
+   "summary": [
+    "Regular plurals: -s (books), -es (boxes, matches), -ies (families), -ves (knives)",
+    "Irregular plurals: men, women, children, feet, teeth, people",
+    "Vowel + y keeps the y: boys, days, keys",
+    "Project: the Saudi royal family tree with a paragraph"
+   ],
+   "teacher": {
+    "materials": "Student book, poster paper, photos",
+    "flow": "Warm-up (5 min), plural rules (15 min), exercise A (8 min), exercise B (7 min), royal family project (10 min)",
+    "misconceptions": "childs, mans; -ies after vowel + y (boyes)",
+    "diff": "Support: sort word cards by rule. Challenge: write five more plurals for each rule"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
