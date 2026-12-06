@@ -1,0 +1,1675 @@
+{
+ "8": [
+  {
+   "id": "g8en_03_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "People and Their Jobs",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, pages 18-19, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Describe professions: salesperson, nurse, travel agent, call center representative, graphic designer, engineer",
+    "Say where people work and what they do",
+    "Talk about professional goals: what people want to be",
+    "Ask and answer: What does Lee Jinho do?"
+   ],
+   "hook": {
+    "q": "What does a travel agent do?",
+    "a": "He organizes tours and arranges trips."
+   },
+   "vocab": [
+    [
+     "occupation",
+     "a job or profession"
+    ],
+    [
+     "salary",
+     "the money you get for your work"
+    ],
+    [
+     "deadline",
+     "the time work must be finished"
+    ],
+    [
+     "stressful",
+     "making you worried and tired"
+    ],
+    [
+     "goal",
+     "something you want to reach"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "People and their jobs",
+     "b": [
+      "Hussain Saleh is a salesperson. He works in a furniture store, and he is studying business management in college at night. He wants to be a marketing manager.",
+      "Judy Simpson is a nurse, and she's studying to be a child psychologist. She likes to help young children with their problems.",
+      "Oscar Gutierrez is a travel agent. He organizes tours and travels to many exotic places. He wants to have his own business one day.",
+      "Rajesh Narwal is a call center representative. He is studying computer science. He wants to be a computer programmer.",
+      "Lee Jinho is a graphic designer. He produces advertisements and designs websites. His job is very stressful. He has a lot of deadlines.",
+      "Yousef Qassim is an engineer. He works for a construction company that builds roads and bridges. He hopes to be the president of the company one day."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Name the job",
+     "b": [
+      "Helps customers on the phone: a call center representative.",
+      "Arranges trips: a travel agent.",
+      "Takes care of sick people: a nurse.",
+      "Sells things to customers: a salesperson."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "What does Lee Jinho do? He's a graphic designer.",
+      "Where does he work? He works in an advertising firm.",
+      "What does Judy want to be? She wants to be a child psychologist."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Hussain Saleh works in a furniture store. He is a ____.",
+     "o": [
+      "salesperson",
+      "nurse",
+      "engineer",
+      "designer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He sells things."
+    },
+    {
+     "t": "mc",
+     "q": "Judy is a nurse. She is studying to be a child ____.",
+     "o": [
+      "psychologist",
+      "doctor",
+      "teacher",
+      "lawyer"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Helps children with problems."
+    },
+    {
+     "t": "mc",
+     "q": "Oscar organizes tours. He is a ____.",
+     "o": [
+      "travel agent",
+      "pilot",
+      "waiter",
+      "reporter"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Trips."
+    },
+    {
+     "t": "mc",
+     "q": "Rajesh wants to be a computer ____.",
+     "o": [
+      "programmer",
+      "seller",
+      "engineer",
+      "teacher"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He studies computer science."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Lee Jinho has a lot of deadlines. His job is very ____.",
+     "o": [
+      "stressful",
+      "easy",
+      "boring",
+      "fun"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Yousef Qassim's company builds ____.",
+     "o": [
+      "roads and bridges",
+      "houses",
+      "schools",
+      "cars"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Construction."
+    },
+    {
+     "t": "mc",
+     "q": "Which people want to change their jobs?",
+     "o": [
+      "Hussain, Judy, Oscar, Rajesh, and Yousef",
+      "Only Lee",
+      "Nobody",
+      "Only Judy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They all study or hope for more."
+    },
+    {
+     "t": "fill",
+     "q": "A person who answers customers' calls is a call center ____.",
+     "a": "representative",
+     "acc": [
+      "Representative"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "does",
+      "What",
+      "Lee",
+      "do"
+     ],
+     "a": [
+      "What",
+      "does",
+      "Lee",
+      "do"
+     ],
+     "lvl": "سهل",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A graphic designer produces advertisements and designs ____.",
+     "a": "websites",
+     "acc": [
+      "Websites"
+     ],
+     "lvl": "متوسط",
+     "hint": "Lee's work."
+    },
+    {
+     "t": "mc",
+     "q": "Yousef hopes to be the ____ of the company one day.",
+     "o": [
+      "president",
+      "driver",
+      "reporter",
+      "waiter"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The top job."
+    },
+    {
+     "t": "tf",
+     "q": "Judy has a lot of free time.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "She works long hours."
+    }
+   ],
+   "summary": [
+    "Jobs: salesperson, nurse, travel agent, call center representative, graphic designer, engineer",
+    "What do you do? I'm an engineer. Where does he work? In an advertising firm.",
+    "Goals: wants to be a marketing manager, a programmer, a child psychologist",
+    "Deadlines can make a job stressful"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), the six people (12 min), name the job (8 min), Quick Check (8 min), pair work (12 min)",
+    "misconceptions": "Mixing What do you do? with What are you doing?",
+    "diff": "Support: the job list. Challenge: imagine you are one of the people and answer questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_03_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "Grammar: Simple Present + want + Infinitive",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, pages 20-21, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the simple present for things true in general",
+    "Add -s or -es for he, she, it: works, teaches, fixes",
+    "Ask Wh- questions: Where does he work? What do you do?",
+    "Use want + infinitive: He wants to be a pilot."
+   ],
+   "hook": {
+    "q": "What do you do? usually means what?",
+    "a": "What's your job?"
+   },
+   "vocab": [
+    [
+     "third person singular",
+     "he, she, it"
+    ],
+    [
+     "profession",
+     "a job: teacher, engineer"
+    ],
+    [
+     "infinitive",
+     "to + verb: to be, to work"
+    ],
+    [
+     "laboratory",
+     "a place where scientists work"
+    ],
+    [
+     "translator",
+     "a person who changes words between languages"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Simple present",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "I/You/We/They work in a hospital.",
+       "I/You/We/They don't work in a hospital."
+      ],
+      [
+       "He/She works in a hospital.",
+       "He/She doesn't work in a hospital."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The -s ending",
+     "b": [
+      "There is an s ending on verbs for the third person singular (he, she, it).",
+      "Add -es for verbs that end in s, x, ch, or sh: dresses, fixes, teaches, washes."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Professions and verbs",
+     "b": [
+      "The names of many jobs are like the verbs: a teacher teaches, a driver drives, a player plays, a designer designs, a writer writes.",
+      "Noun endings -er: driver, photographer, reporter, waiter.",
+      "-ist: receptionist, scientist, dentist, journalist.",
+      "-or: actor, director, doctor, translator."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Verb want + infinitive",
+     "b": [
+      "What do you want to be? I want to be an engineer.",
+      "What does he want to be? He wants to be a pilot."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "My uncle is a writer. He ____ history books.",
+     "o": [
+      "writes",
+      "write",
+      "writing",
+      "wrote"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He + -s."
+    },
+    {
+     "t": "mc",
+     "q": "Omar and Ali are engineers. They ____ for a construction company.",
+     "o": [
+      "work",
+      "works",
+      "working",
+      "worked"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "They, no -s."
+    },
+    {
+     "t": "mc",
+     "q": "Adnan is a bus driver. He ____ a bus for the city.",
+     "o": [
+      "drives",
+      "drive",
+      "driving",
+      "drove"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He + -s."
+    },
+    {
+     "t": "mc",
+     "q": "Fadwa is a teacher. She ____ in an elementary school.",
+     "o": [
+      "teaches",
+      "teachs",
+      "teach",
+      "teaching"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "ch takes -es."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "He's a translator. He ____ five languages.",
+     "o": [
+      "speaks",
+      "speak",
+      "speaking",
+      "spoke"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He + -s."
+    },
+    {
+     "t": "mc",
+     "q": "What does Fahad do? He's a ____.",
+     "o": [
+      "waiter",
+      "wait",
+      "waiting",
+      "waits"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The profession noun."
+    },
+    {
+     "t": "mc",
+     "q": "What does he want to be? He wants to be a computer ____.",
+     "o": [
+      "programmer",
+      "program",
+      "programming",
+      "programs"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The job."
+    },
+    {
+     "t": "mc",
+     "q": "My brother works in a bank. He's a teller, but he ____ to be a manager.",
+     "o": [
+      "wants",
+      "want",
+      "wanting",
+      "wanted"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He + -s."
+    },
+    {
+     "t": "fill",
+     "q": "They're scientists. They work in a ____.",
+     "a": "laboratory",
+     "acc": [
+      "Laboratory",
+      "lab"
+     ],
+     "lvl": "متوسط",
+     "hint": "Where scientists work."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "He wants to ____ a pilot.",
+     "a": "be",
+     "acc": [
+      "Be"
+     ],
+     "lvl": "سهل",
+     "hint": "want + infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "A journalist writes for a ____.",
+     "o": [
+      "newspaper",
+      "hospital",
+      "laboratory",
+      "bank"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "News."
+    },
+    {
+     "t": "tf",
+     "q": "He work in a hospital is correct.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He works."
+    }
+   ],
+   "summary": [
+    "Simple present: I work, he works; -es after s, x, ch, sh",
+    "Wh- questions: Where does he work? What do you do?",
+    "Job nouns: teacher/teaches, writer/writes; endings -er, -ist, -or",
+    "want + infinitive: He wants to be a pilot."
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), simple present table (10 min), -s/-es rule (8 min), want + infinitive (8 min), exercises (14 min)",
+    "misconceptions": "Missing -s with he; teachs instead of teaches",
+    "diff": "Support: the endings chart. Challenge: describe four jobs with adjectives and compare with a partner"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_03_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "Listening: Raymond the Lawyer + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, pages 21-22, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to Raymond talk about being a lawyer",
+    "Answer yes/no questions about the listening",
+    "Practice the pronunciation of want + to",
+    "Talk about interesting and bad jobs"
+   ],
+   "hook": {
+    "q": "What do you want to be in the future? Why?",
+    "a": "I want to be a doctor because I like helping sick people."
+   },
+   "vocab": [
+    [
+     "lawyer",
+     "a person who works with the law"
+    ],
+    [
+     "smart",
+     "intelligent"
+    ],
+    [
+     "speaker",
+     "a person who talks in front of people"
+    ],
+    [
+     "grandfather",
+     "your parent's father"
+    ],
+    [
+     "in the future",
+     "in the time to come"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Raymond wants to be a lawyer",
+     "b": [
+      "Listen to Raymond. What does he say? Answer yes or no.",
+      "The job is interesting and exciting.",
+      "A person doesn't need to be smart.",
+      "The job is stressful.",
+      "Raymond is a good speaker.",
+      "He wants to be a lawyer for the money.",
+      "Raymond's grandfather was a lawyer."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: want + to",
+     "b": [
+      "I want to be a pilot. I don't want to be a doctor.",
+      "What do you want to be? Do you want to be a teacher?",
+      "Want to sounds like wanna in fast speech."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What do you think are interesting jobs? What's interesting about them?",
+      "What do you think are bad jobs? What's bad about them?",
+      "What do you want to be in the future? Why?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A lawyer works with ____.",
+     "o": [
+      "the law",
+      "food",
+      "cars",
+      "animals"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Courts."
+    },
+    {
+     "t": "mc",
+     "q": "I want to be a pilot. In fast speech want to sounds like ____.",
+     "o": [
+      "wanna",
+      "wanted",
+      "wanting",
+      "wants"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Reduction."
+    },
+    {
+     "t": "mc",
+     "q": "Which job helps sick people?",
+     "o": [
+      "doctor",
+      "lawyer",
+      "pilot",
+      "waiter"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hospital."
+    },
+    {
+     "t": "fill",
+     "q": "What do you want to ____ in the future?",
+     "a": "be",
+     "acc": [
+      "Be"
+     ],
+     "lvl": "سهل",
+     "hint": "want to be."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A person who talks well in front of people is a good ____.",
+     "o": [
+      "speaker",
+      "listener",
+      "writer",
+      "reader"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Speaks."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an interesting job for a person who loves questions and stories?",
+     "o": [
+      "journalist",
+      "driver",
+      "farmer",
+      "cook"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "News stories."
+    },
+    {
+     "t": "tf",
+     "q": "A lawyer needs to be smart.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Think about the job."
+    },
+    {
+     "t": "mc",
+     "q": "What do you want to be? I want to be an ____.",
+     "o": [
+      "engineer",
+      "engineering",
+      "engines",
+      "engine"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The job noun."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Do you want to be a teacher? No, I don't ____ to be a teacher.",
+     "a": "want",
+     "acc": [
+      "Want"
+     ],
+     "lvl": "سهل",
+     "hint": "After don't."
+    },
+    {
+     "t": "mc",
+     "q": "Your parent's father is your ____.",
+     "o": [
+      "grandfather",
+      "uncle",
+      "cousin",
+      "brother"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Grand."
+    },
+    {
+     "t": "tf",
+     "q": "In fast speech, want to keeps two clear words.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It reduces to wanna."
+    }
+   ],
+   "summary": [
+    "Listening: Raymond and the lawyer's job",
+    "want to sounds like wanna",
+    "Talk about interesting and bad jobs",
+    "What do you want to be in the future? Why?"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening yes/no (15 min), pronunciation practice (8 min), About You discussion (12 min), wrap-up (5 min)",
+    "misconceptions": "Thinking money is the only reason for a job",
+    "diff": "Support: the yes/no list. Challenge: give two reasons for your dream job"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_03_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "Conversation: My Dad's a Pilot",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, page 22, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about fathers' jobs",
+    "Talk about what you want to be and why",
+    "Use Real Talk: You know, yeah",
+    "Respond to ideas about jobs"
+   ],
+   "hook": {
+    "q": "Ross wants to be a chemistry teacher. Why?",
+    "a": "He loves doing experiments, and he likes teaching kids."
+   },
+   "vocab": [
+    [
+     "pilot",
+     "a person who flies airplanes"
+    ],
+    [
+     "passenger",
+     "a person traveling in a plane, bus or car"
+    ],
+    [
+     "chemistry",
+     "the science of materials and their changes"
+    ],
+    [
+     "experiment",
+     "a science test you do"
+    ],
+    [
+     "vacation",
+     "free time from work or school"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Ross: What does your father do, David?",
+      "David: My dad's a pilot. He flies those huge airplanes. You know, the ones that can carry over five hundred passengers.",
+      "Ross: Wow! That's cool.",
+      "David: Yeah. I want to be a pilot just like my dad. What about your father? What does he do?",
+      "Ross: He's a writer. He writes for a sports magazine.",
+      "David: Do you want to be a writer, too?",
+      "Ross: No. I want to be a chemistry teacher. I love doing experiments, and I like teaching kids."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "You know... = an expression used to explain something you just said.",
+      "yeah = yes."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending: David's response",
+     "b": [
+      "Yeah, teaching is an interesting job.",
+      "Those students can make you proud.",
+      "The good side is that you get lots of vacations.",
+      "Your idea: ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does David's father do?",
+     "o": [
+      "He's a pilot",
+      "He's a writer",
+      "He's a teacher",
+      "He's a doctor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He flies airplanes."
+    },
+    {
+     "t": "mc",
+     "q": "What does David want to be?",
+     "o": [
+      "A pilot like his dad",
+      "A writer",
+      "A teacher",
+      "An engineer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Just like my dad."
+    },
+    {
+     "t": "mc",
+     "q": "What does Ross's dad do?",
+     "o": [
+      "He's a writer for a sports magazine",
+      "He's a pilot",
+      "He's a teacher",
+      "He's a scientist"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "fill",
+     "q": "The airplanes can carry over five hundred ____.",
+     "a": "passengers",
+     "acc": [
+      "Passengers"
+     ],
+     "lvl": "متوسط",
+     "hint": "People traveling."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What does Ross want to be?",
+     "o": [
+      "A chemistry teacher",
+      "A pilot",
+      "A writer",
+      "A doctor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He loves experiments."
+    },
+    {
+     "t": "mc",
+     "q": "Yeah means ____.",
+     "o": [
+      "yes",
+      "no",
+      "maybe",
+      "hello"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "You know is used to ____.",
+     "o": [
+      "explain something you just said",
+      "ask a question",
+      "say goodbye",
+      "spell a name"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a good response to Ross's idea?",
+     "o": [
+      "Yeah, teaching is an interesting job.",
+      "That's a terrible idea.",
+      "Teachers don't work.",
+      "Chemistry is bad."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Positive."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "your",
+      "does",
+      "What",
+      "father",
+      "do"
+     ],
+     "a": [
+      "What",
+      "does",
+      "your",
+      "father",
+      "do"
+     ],
+     "lvl": "سهل",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I want to be a pilot just ____ my dad.",
+     "a": "like",
+     "acc": [
+      "Like"
+     ],
+     "lvl": "سهل",
+     "hint": "The same as."
+    },
+    {
+     "t": "mc",
+     "q": "Ross loves doing experiments and teaching ____.",
+     "o": [
+      "kids",
+      "pilots",
+      "writers",
+      "planes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Children."
+    },
+    {
+     "t": "tf",
+     "q": "David wants to be a writer like Ross's dad.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "He wants to be a pilot."
+    }
+   ],
+   "summary": [
+    "David's dad is a pilot; David wants to be a pilot too",
+    "Ross's dad is a writer; Ross wants to be a chemistry teacher",
+    "You know explains; yeah = yes",
+    "Talk about your family's jobs and what they think about them"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (8 min), group discussion about family jobs (17 min)",
+    "misconceptions": "Just like = only like, not the same as",
+    "diff": "Support: the conversation frames. Challenge: give your own ending to the conversation"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_03_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "Reading: Jobs and Employment in Saudi Arabia",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, page 23, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about jobs and employment in Saudi Arabia",
+    "Name the assets of Saudi Arabia and the three themes of the vision",
+    "List things the country does to support the economy",
+    "State the employment goals for 2030"
+   ],
+   "hook": {
+    "q": "Half of the people in Saudi Arabia are under what age?",
+    "a": "Under the age of 25."
+   },
+   "vocab": [
+    [
+     "asset",
+     "an advantage, something valuable"
+    ],
+    [
+     "economy",
+     "the money and business of a country"
+    ],
+    [
+     "employment",
+     "having jobs"
+    ],
+    [
+     "unemployment",
+     "not having jobs"
+    ],
+    [
+     "workforce",
+     "all the people who can work"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "Saudi Arabia has many assets. We have many advantages: our place, our society, our economy and our people. We will use these to build the best future for our country.",
+      "Our vision is built around three themes: A good society, a strong economy and a determined nation.",
+      "A strong economy needs people to have good jobs and to work hard. We started a Job Creation Team to help people find jobs. We assist new businesses that give people jobs and training. We improve technology and digital systems to support businesses and we give training and advice to people who are looking for jobs.",
+      "We improved the education system to fit with the jobs that the economy needs.",
+      "Half of the people in Saudi Arabia are under the age of 25. This is a huge asset to our country and economy. We support young people in finding jobs they enjoy and that help the economy and society."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Employment goals for 2030",
+     "b": [
+      "To lower the rate of unemployment from 11.6% to 7%.",
+      "To increase women's participation in the workforce from 22% to 30%."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Saudi Arabia's vision has ____ themes.",
+     "o": [
+      "three",
+      "two",
+      "four",
+      "five"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Society, economy, nation."
+    },
+    {
+     "t": "mc",
+     "q": "Which is NOT one of the three themes?",
+     "o": [
+      "A big army",
+      "A good society",
+      "A strong economy",
+      "A determined nation"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The country started a Job Creation Team to ____.",
+     "o": [
+      "help people find jobs",
+      "build roads",
+      "make films",
+      "teach English"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Jobs."
+    },
+    {
+     "t": "tf",
+     "q": "Half of the people in Saudi Arabia are under the age of 25.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "One employment goal for 2030 is to lower unemployment from 11.6% to ____.",
+     "o": [
+      "7%",
+      "5%",
+      "10%",
+      "3%"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Another goal is to increase women's participation in the workforce from 22% to ____.",
+     "o": [
+      "30%",
+      "50%",
+      "25%",
+      "40%"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The education system was improved to fit with ____.",
+     "o": [
+      "the jobs the economy needs",
+      "old traditions",
+      "foreign books",
+      "sports"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "What kind of culture is the country building?",
+     "o": [
+      "A culture of determination and achieving goals",
+      "A culture of rest",
+      "A culture of games",
+      "A culture of travel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Determined nation."
+    },
+    {
+     "t": "fill",
+     "q": "All the people who can work are the ____.",
+     "a": "workforce",
+     "acc": [
+      "Workforce"
+     ],
+     "lvl": "متوسط",
+     "hint": "Work + force."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The country gives training and advice to people who are looking for ____.",
+     "a": "jobs",
+     "acc": [
+      "Jobs",
+      "work"
+     ],
+     "lvl": "سهل",
+     "hint": "Employment."
+    },
+    {
+     "t": "mc",
+     "q": "An asset is ____.",
+     "o": [
+      "an advantage",
+      "a problem",
+      "a job",
+      "a plan"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Something valuable."
+    },
+    {
+     "t": "tf",
+     "q": "The vision has four themes.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Three."
+    }
+   ],
+   "summary": [
+    "Assets: place, society, economy, people",
+    "Three themes: a good society, a strong economy, a determined nation",
+    "Support: Job Creation Team, training, improved education",
+    "Goals 2030: unemployment 11.6% to 7%; women 22% to 30%"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), After Reading (12 min), discussion (10 min), wrap-up (6 min)",
+    "misconceptions": "Mixing the two percentages; asset vs goal",
+    "diff": "Support: list the three themes first. Challenge: answer How will your job help the economy and society?"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_03_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "Writing: My Dream Job + Connectors",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, page 24, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make notes about the good and bad things of a job",
+    "Use and for similar ideas, but for contrast, because for reasons",
+    "Read a model text about being a newspaper journalist",
+    "Write about your dream job and why it helps your country"
+   ],
+   "hook": {
+    "q": "Martin's job is very exciting because he travels all over the world. Which connector gives the reason?",
+    "a": "because."
+   },
+   "vocab": [
+    [
+     "connector",
+     "a word that joins ideas: and, but, because"
+    ],
+    [
+     "dream job",
+     "the job you want most"
+    ],
+    [
+     "notes",
+     "key words you write down"
+    ],
+    [
+     "journalist",
+     "a person who writes news stories"
+    ],
+    [
+     "satisfying",
+     "making you feel good about your work"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner: connectors",
+     "b": [
+      "Use and to connect words and ideas which are similar: Guy specializes in living room and dining room furniture.",
+      "Use but to connect contrasting ideas: Martin likes working on ships, but he doesn't like working every day of the week.",
+      "Use because to give a reason for something: Martin's job is very exciting because he travels all over the world."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model text: a journalist",
+     "b": [
+      "I enjoy asking questions and I love writing stories. I want to be a newspaper journalist.",
+      "Writing for a newspaper is a good job because it is fun and very exciting. Journalists often need to travel to new places to discover stories. They see a lot of the world and they meet new people every day.",
+      "The bad side is that this job can be very stressful and difficult because journalists have a lot of deadlines.",
+      "A person needs to be very smart to be a journalist, but I think it is a very interesting and satisfying job.",
+      "This job is important for society because it gives people news about what is happening in our country and around the world."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write about your dream job",
+     "steps": [
+      "Write the job in the chart. List good things and bad things. Write key words only.",
+      "Tell a partner about the job and compare ideas.",
+      "Write about your dream job: the good things and the bad things.",
+      "Say why your job does something good for your country. Use and, but, because."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Writing for a newspaper is fun ____ exciting.",
+     "o": [
+      "and",
+      "but",
+      "because",
+      "or"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Similar ideas."
+    },
+    {
+     "t": "mc",
+     "q": "The job is interesting, ____ it can be stressful.",
+     "o": [
+      "but",
+      "and",
+      "because",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Contrast."
+    },
+    {
+     "t": "mc",
+     "q": "Journalists travel a lot ____ they need to discover stories.",
+     "o": [
+      "because",
+      "but",
+      "and",
+      "or"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A reason."
+    },
+    {
+     "t": "mc",
+     "q": "When you make notes, write ____.",
+     "o": [
+      "key words only",
+      "full sentences",
+      "long paragraphs",
+      "everything"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From exercise A."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In the model text, a bad thing about being a journalist is ____.",
+     "o": [
+      "a lot of deadlines",
+      "traveling",
+      "meeting people",
+      "writing stories"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The bad side."
+    },
+    {
+     "t": "mc",
+     "q": "A good thing about being a journalist is ____.",
+     "o": [
+      "meeting new people every day",
+      "stress",
+      "deadlines",
+      "low pay"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The good side."
+    },
+    {
+     "t": "fill",
+     "q": "This job is important for society ____ it gives people news.",
+     "a": "because",
+     "acc": [
+      "Because"
+     ],
+     "lvl": "سهل",
+     "hint": "A reason."
+    },
+    {
+     "t": "mc",
+     "q": "A satisfying job makes you feel ____.",
+     "o": [
+      "good about your work",
+      "tired",
+      "angry",
+      "bored"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Satisfied."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "and",
+      "fun",
+      "It",
+      "exciting",
+      "is"
+     ],
+     "a": [
+      "It",
+      "is",
+      "fun",
+      "and",
+      "exciting"
+     ],
+     "lvl": "سهل",
+     "hint": "It first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Martin likes working on ships, ____ he doesn't like working every day.",
+     "a": "but",
+     "acc": [
+      "But"
+     ],
+     "lvl": "سهل",
+     "hint": "Contrast."
+    },
+    {
+     "t": "mc",
+     "q": "The model person wants to be a newspaper ____.",
+     "o": [
+      "journalist",
+      "pilot",
+      "engineer",
+      "nurse"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Writing stories."
+    },
+    {
+     "t": "tf",
+     "q": "Notes should be full sentences.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Key words only."
+    }
+   ],
+   "summary": [
+    "Connectors: and (similar), but (contrast), because (reason)",
+    "Notes: key words only, good things and bad things",
+    "Model: a journalist — travel and people, but deadlines and stress",
+    "Write about your dream job and its good side for your country"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), connectors (10 min), model text analysis (10 min), chart notes (8 min), write the paragraph (12 min)",
+    "misconceptions": "Using because for contrast; full sentences in notes",
+    "diff": "Support: the chart with two columns. Challenge: use all three connectors in your text"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_03_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 3: Who's Who",
+   "title": "Project: Job Interviews + Relative Pronouns",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, page 25, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Interview people in different occupations",
+    "Use who or that for people in relative clauses",
+    "Use that or which for things and animals",
+    "Describe jobs: A civil engineer is someone who designs roads and bridges."
+   ],
+   "hook": {
+    "q": "Complete: My uncle works in a factory ____ makes cars.",
+    "a": "that or which. The factory is a thing."
+   },
+   "vocab": [
+    [
+     "relative pronoun",
+     "who, that, which"
+    ],
+    [
+     "relative clause",
+     "adds information about a noun"
+    ],
+    [
+     "chef",
+     "a professional cook"
+    ],
+    [
+     "to design",
+     "to plan and draw something new"
+    ],
+    [
+     "creative",
+     "full of new ideas"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Relative pronouns",
+     "b": [
+      "Relative clauses add information about a noun in the main clause.",
+      "Use who or that for people: The waiter who/that is serving the customers is friendly.",
+      "Use that or which for things and animals: My uncle works in a factory that/which makes cars."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Describe the job",
+     "b": [
+      "A civil engineer is someone who designs roads and bridges.",
+      "A nurse is someone who takes care of sick people.",
+      "A pilot is someone who flies airplanes.",
+      "A travel agent is someone who arranges trips.",
+      "A journalist is someone who writes news stories.",
+      "A translator is someone who changes words between languages."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: job interviews",
+     "steps": [
+      "Interview three people in different occupations outside of class.",
+      "Have them explain what they do.",
+      "Ask what they like and don't like about their jobs.",
+      "Report your findings to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The neighbor ____ lives downstairs is a chef.",
+     "o": [
+      "who",
+      "which",
+      "what",
+      "where"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A person."
+    },
+    {
+     "t": "mc",
+     "q": "Is English a language ____ is easy to learn?",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A thing."
+    },
+    {
+     "t": "mc",
+     "q": "Would you like a job ____ has a large salary?",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A thing."
+    },
+    {
+     "t": "mc",
+     "q": "The salesperson ____ helped me was very friendly.",
+     "o": [
+      "who",
+      "which",
+      "what",
+      "whose"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A person."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "My brother works in a store ____ sells furniture.",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A thing."
+    },
+    {
+     "t": "mc",
+     "q": "The actor ____ is playing the lead role is very funny.",
+     "o": [
+      "who",
+      "which",
+      "what",
+      "whose"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A person."
+    },
+    {
+     "t": "mc",
+     "q": "He works for a construction company ____ builds roads and bridges.",
+     "o": [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A thing."
+    },
+    {
+     "t": "fill",
+     "q": "A graphic designer is someone who ____ advertisements.",
+     "a": "designs",
+     "acc": [
+      "Designs",
+      "makes"
+     ],
+     "lvl": "متوسط",
+     "hint": "His work."
+    },
+    {
+     "t": "mc",
+     "q": "I like people who are ____.",
+     "o": [
+      "friendly",
+      "furniture",
+      "fast cars",
+      "money"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "People are friendly."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A nurse is someone ____ takes care of sick people.",
+     "a": "who",
+     "acc": [
+      "that",
+      "Who"
+     ],
+     "lvl": "سهل",
+     "hint": "A person."
+    },
+    {
+     "t": "mc",
+     "q": "I don't like books that are ____.",
+     "o": [
+      "boring",
+      "interesting",
+      "funny",
+      "exciting"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Don't like."
+    },
+    {
+     "t": "tf",
+     "q": "We use which for people.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Who or that for people."
+    }
+   ],
+   "summary": [
+    "who/that for people; that/which for things and animals",
+    "A lawyer is someone who works with the law",
+    "Describe eight jobs with relative clauses",
+    "Project: interview three people about their jobs"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), relative pronouns rule (10 min), exercise B who/which (12 min), describe the jobs (8 min), plan the interviews (10 min)",
+    "misconceptions": "which for people; missing the verb in the relative clause",
+    "diff": "Support: the who/which table. Challenge: complete the six I like/don't like sentences with your own ideas"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
