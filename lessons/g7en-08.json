@@ -1,0 +1,1690 @@
+{
+ "7": [
+  {
+   "id": "g7en_08_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "At the Helpline Office",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, pages 64-65, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Say what a helpline or hot line is",
+    "Say what people are doing: watching TV, surfing the Internet, talking on a cell phone",
+    "Describe the people at the helpline office",
+    "Ask and answer: What is Ryan doing? He's drinking coffee."
+   ],
+   "hook": {
+    "q": "What are you doing right now? Answer about yourself.",
+    "a": "I'm studying English. / I'm sitting in class."
+   },
+   "vocab": [
+    [
+     "helpline",
+     "a telephone line for people to ask questions"
+    ],
+    [
+     "break",
+     "a short rest from work"
+    ],
+    [
+     "customer",
+     "a person who buys or asks for help"
+    ],
+    [
+     "to surf the Internet",
+     "to look at websites"
+    ],
+    [
+     "to chat",
+     "to talk informally"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The phone call",
+     "b": [
+      "Hello. This is Matt. What are you doing? ... Oh, you're at home ...",
+      "Me? I'm still at work. But right now, I'm having a break at the helpline café.",
+      "A helpline or hot line is a telephone line for people to ask questions and to find out or talk about something."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "People at the office",
+     "b": [
+      "Ken is watching TV. Ryan is surfing the Internet and drinking coffee.",
+      "Matt is talking on his cell phone. Frank and Jason are eating sandwiches.",
+      "Mike and Daren are reading magazines. George and Peter are looking at maps.",
+      "Henry is writing an email to a customer. Pedro is speaking to a customer.",
+      "Jamal is working online. Colin and Brian are chatting."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "What is Ryan doing? He's drinking a cup of coffee.",
+      "What are Frank and Jason doing? They're eating sandwiches.",
+      "Role-play a phone conversation with a friend. Talk about the people at the helpline office."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Matt is talking on his ____.",
+     "o": [
+      "cell phone",
+      "TV",
+      "computer",
+      "radio"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "A helpline is a telephone line for people to ____.",
+     "o": [
+      "ask questions",
+      "order food",
+      "watch films",
+      "play games"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the note."
+    },
+    {
+     "t": "mc",
+     "q": "Ryan is surfing the Internet and drinking ____.",
+     "o": [
+      "coffee",
+      "tea",
+      "soda",
+      "water"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the list."
+    },
+    {
+     "t": "tf",
+     "q": "Mike and Daren are talking to customers.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They're reading magazines."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Henry is writing an email to a ____.",
+     "o": [
+      "customer",
+      "friend",
+      "teacher",
+      "brother"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At a helpline."
+    },
+    {
+     "t": "mc",
+     "q": "What are Frank and Jason doing? They're eating ____.",
+     "o": [
+      "sandwiches",
+      "pizza",
+      "burgers",
+      "salad"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the list."
+    },
+    {
+     "t": "mc",
+     "q": "Jamal is working ____.",
+     "o": [
+      "online",
+      "outside",
+      "at home",
+      "on the phone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the list."
+    },
+    {
+     "t": "fill",
+     "q": "Colin and Brian are ____. (talking informally)",
+     "a": "chatting",
+     "acc": [
+      "Chatting"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the list."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "What",
+      "doing",
+      "Ryan"
+     ],
+     "a": [
+      "What",
+      "is",
+      "Ryan",
+      "doing"
+     ],
+     "lvl": "سهل",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Ken is ____ TV.",
+     "a": "watching",
+     "acc": [
+      "Watching"
+     ],
+     "lvl": "سهل",
+     "hint": "From the list."
+    },
+    {
+     "t": "mc",
+     "q": "George and Peter are looking at ____.",
+     "o": [
+      "maps",
+      "magazines",
+      "TV",
+      "phones"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the list."
+    },
+    {
+     "t": "tf",
+     "q": "Matt is at home.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He's at work."
+    }
+   ],
+   "summary": [
+    "A helpline is a phone line for questions",
+    "Matt is having a break at the helpline café",
+    "People: watching TV, surfing the Internet, eating sandwiches, chatting",
+    "Ask: What is Ryan doing? He's drinking coffee."
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), the phone call (8 min), the people at the office (12 min), Quick Check (10 min), pair work role-play (10 min)",
+    "misconceptions": "Forgetting the -ing ending",
+    "diff": "Support: match names to actions. Challenge: describe two more people from the picture"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_08_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "Grammar: Present Progressive",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, pages 66-67, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the present progressive for actions happening now",
+    "Form it with am/is/are + verb-ing",
+    "Make negatives and questions: I'm not, Are you...?, Is he...?",
+    "Ask with What: What are you doing?"
+   ],
+   "hook": {
+    "q": "Complete: He ____ his brother. (call)",
+    "a": "is calling. He takes is, and the verb takes -ing."
+   },
+   "vocab": [
+    [
+     "present progressive",
+     "am/is/are + verb-ing, happening now"
+    ],
+    [
+     "contraction",
+     "I'm = I am, he's = he is"
+    ],
+    [
+     "action",
+     "something you do: studying, eating"
+    ],
+    [
+     "right now",
+     "at this moment"
+    ],
+    [
+     "to deliver",
+     "to bring something to people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Present progressive",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "I'm studying now.",
+       "I'm not studying now."
+      ],
+      [
+       "You're/We're/They're studying now.",
+       "You/We/They aren't studying now."
+      ],
+      [
+       "He's/She's studying now.",
+       "He/She isn't studying now."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Questions",
+     "b": [
+      "Are you studying now? Yes, I am. / No, I'm not.",
+      "Is he studying now? Yes, he is. / No, he isn't.",
+      "Are they studying now? Yes, they are. / No, they aren't.",
+      "What are you doing? I am studying now.",
+      "What is he doing? He is studying now."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: -ing",
+     "b": [
+      "What are you doing? I'm waiting for you.",
+      "What's he doing? He's chatting with a friend.",
+      "What are they doing? They're playing in the garden."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ you studying now? No, I'm not. I'm playing video games.",
+     "o": [
+      "Are",
+      "Is",
+      "Am",
+      "Do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With you."
+    },
+    {
+     "t": "mc",
+     "q": "Yes. I'm ____ for the English test.",
+     "o": [
+      "studying",
+      "study",
+      "studies",
+      "studied"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "-ing."
+    },
+    {
+     "t": "mc",
+     "q": "____ the children playing? No, they aren't.",
+     "o": [
+      "Are",
+      "Is",
+      "Am",
+      "Do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Children = they."
+    },
+    {
+     "t": "mc",
+     "q": "Who ____ Ali calling? He is calling his brother.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "does"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ali = he."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What's Jake doing? He's ____ mail.",
+     "o": [
+      "delivering",
+      "deliver",
+      "delivers",
+      "delivered"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "-ing."
+    },
+    {
+     "t": "mc",
+     "q": "Are you watching TV, too? No, I ____. It's a kids' film.",
+     "o": [
+      "'m not",
+      "aren't",
+      "isn't",
+      "don't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "With I."
+    },
+    {
+     "t": "fill",
+     "q": "Is he coming here? Yes, he ____.",
+     "a": "is",
+     "acc": [
+      "Is"
+     ],
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "mc",
+     "q": "What ____ you doing? I'm studying.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With you."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "studying",
+      "I",
+      "now",
+      "am"
+     ],
+     "a": [
+      "I",
+      "am",
+      "studying",
+      "now"
+     ],
+     "lvl": "سهل",
+     "hint": "I first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "She ____ now. (study)",
+     "a": "is studying",
+     "acc": [
+      "'s studying",
+      "is studying"
+     ],
+     "lvl": "متوسط",
+     "hint": "is + -ing."
+    },
+    {
+     "t": "mc",
+     "q": "The present progressive is for actions happening ____.",
+     "o": [
+      "now",
+      "yesterday",
+      "tomorrow",
+      "always"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "At the present moment."
+    },
+    {
+     "t": "tf",
+     "q": "I am study now is correct.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "am + studying."
+    }
+   ],
+   "summary": [
+    "am/is/are + verb-ing for actions happening now",
+    "I'm, you're, he's, she's, we're, they're",
+    "Negatives: I'm not, isn't, aren't",
+    "What are you doing? I'm studying."
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), present progressive table (12 min), questions and short answers (10 min), exercise A conversations (10 min), pronunciation (8 min)",
+    "misconceptions": "Missing be: He studying; missing -ing",
+    "diff": "Support: complete the table together. Challenge: ask and answer about the eight people in exercise B"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_08_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "Listening: Tom's Family + Films",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, pages 67-68, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and complete a chart about Tom's family",
+    "Write what each person is doing these days",
+    "Practice the -ing ending",
+    "Talk about films playing on TV this week"
+   ],
+   "hook": {
+    "q": "What's your favorite kind of film: science fiction, documentary, comedy or action?",
+    "a": "My favorite kind of film is comedy. / I like action films."
+   },
+   "vocab": [
+    [
+     "these days",
+     "around this time"
+    ],
+    [
+     "schedule",
+     "a plan of times"
+    ],
+    [
+     "science fiction",
+     "films about the future and space"
+    ],
+    [
+     "documentary",
+     "a film about real facts"
+    ],
+    [
+     "comedy",
+     "a funny film"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Tom's family",
+     "b": [
+      "Jerry is talking to Tom on the phone.",
+      "Complete the chart about Tom's family. Write what each person is doing these days.",
+      "Tom: He's finishing high school.",
+      "Write about: Father, Mother, Sister Carol, Brother Frank."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: -ing",
+     "b": [
+      "What are you doing? I'm waiting for you.",
+      "What's he doing? He's chatting with a friend.",
+      "What are they doing? They're playing in the garden."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you: films",
+     "b": [
+      "What films are playing on TV this week?",
+      "What kinds of films are they? Science fiction, documentary, comedy, action.",
+      "Who are the actors?",
+      "What's your favorite kind of film?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "These days Tom is ____.",
+     "o": [
+      "finishing high school",
+      "working in a bank",
+      "traveling",
+      "cooking"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chart."
+    },
+    {
+     "t": "mc",
+     "q": "A funny film is a ____.",
+     "o": [
+      "comedy",
+      "documentary",
+      "science fiction",
+      "action"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Funny."
+    },
+    {
+     "t": "mc",
+     "q": "A film about real facts is a ____.",
+     "o": [
+      "documentary",
+      "comedy",
+      "cartoon",
+      "action"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Facts."
+    },
+    {
+     "t": "fill",
+     "q": "What are you doing? I'm ____ for you.",
+     "a": "waiting",
+     "acc": [
+      "Waiting"
+     ],
+     "lvl": "سهل",
+     "hint": "-ing."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Films about the future and space are ____.",
+     "o": [
+      "science fiction",
+      "documentaries",
+      "comedies",
+      "cartoons"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Science."
+    },
+    {
+     "t": "mc",
+     "q": "What are they doing? They're ____ in the garden.",
+     "o": [
+      "playing",
+      "play",
+      "plays",
+      "played"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "-ing."
+    },
+    {
+     "t": "mc",
+     "q": "Which question is about kinds of films?",
+     "o": [
+      "What kinds of films are they?",
+      "Who are the actors?",
+      "What are you doing?",
+      "Where is the TV?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Kinds."
+    },
+    {
+     "t": "tf",
+     "q": "In the listening, you write what each person did last year.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "These days, present progressive."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "He's chatting ____ a friend.",
+     "a": "with",
+     "acc": [
+      "With"
+     ],
+     "lvl": "سهل",
+     "hint": "From the pronunciation section."
+    },
+    {
+     "t": "mc",
+     "q": "Carol is Tom's ____.",
+     "o": [
+      "sister",
+      "mother",
+      "aunt",
+      "cousin"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the chart."
+    },
+    {
+     "t": "tf",
+     "q": "Action films are about facts.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "That's a documentary."
+    }
+   ],
+   "summary": [
+    "Listening: what Tom's family is doing these days",
+    "Tom is finishing high school",
+    "Film kinds: science fiction, documentary, comedy, action",
+    "Practice the -ing ending"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and chart (15 min), pronunciation practice (8 min), films discussion (12 min), wrap-up (5 min)",
+    "misconceptions": "Writing past activities instead of these days",
+    "diff": "Support: give verb options. Challenge: report about Tom's family to a partner"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_08_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "Conversation: At the Train Station",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, page 68, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation at the train station",
+    "Use What's up? = What's happening?",
+    "Use checking out = looking for information",
+    "Role-play the conversation with a new destination and ending"
+   ],
+   "hook": {
+    "q": "Logan says: I'm checking out the schedule. What does checking out mean here?",
+    "a": "Looking for information."
+   },
+   "vocab": [
+    [
+     "schedule",
+     "times of trains or buses"
+    ],
+    [
+     "destination",
+     "the place you are going to"
+    ],
+    [
+     "to pack",
+     "to put clothes in a bag for a trip"
+    ],
+    [
+     "busy",
+     "with a lot to do"
+    ],
+    [
+     "What's up?",
+     "What's happening?"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Logan: Hi, Danny. This is Logan.",
+      "Danny: Hi, Logan. What's up?",
+      "Logan: I'm at the train station. I'm checking out the schedule.",
+      "Danny: Where are you going?",
+      "Logan: To visit my uncle. He lives in Seattle.",
+      "Danny: I like Seattle. It's my favorite city.",
+      "Logan: Well, let's go together."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "What's up? = What's happening?",
+      "checking out = looking for information"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending: what does Danny say?",
+     "b": [
+      "I'm busy now. I'm helping my dad.",
+      "I can't. I have to study for a test.",
+      "Good idea! I'm packing right now."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn",
+     "steps": [
+      "Role-play the conversation with a partner.",
+      "Change the destination: to visit my uncle in Abha.",
+      "Change the ending: Good idea! I'm packing right now."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where is Logan?",
+     "o": [
+      "At the train station",
+      "At home",
+      "At school",
+      "In Seattle"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What's he doing?",
+     "o": [
+      "Checking out the schedule",
+      "Buying food",
+      "Sleeping",
+      "Driving"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Where is he planning to go?",
+     "o": [
+      "To Seattle",
+      "To the mall",
+      "To school",
+      "To work"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His uncle lives there."
+    },
+    {
+     "t": "mc",
+     "q": "What's up? means ____.",
+     "o": [
+      "What's happening?",
+      "What time is it?",
+      "Where are you?",
+      "Who are you?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Checking out means ____.",
+     "o": [
+      "looking for information",
+      "buying a ticket",
+      "leaving",
+      "sleeping"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Which ending means yes?",
+     "o": [
+      "Good idea! I'm packing right now.",
+      "I'm busy now.",
+      "I can't. I have to study.",
+      "No, thanks."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He's getting ready."
+    },
+    {
+     "t": "mc",
+     "q": "Danny says Seattle is his favorite ____.",
+     "o": [
+      "city",
+      "food",
+      "film",
+      "train"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "I can't. I have to study for a ____.",
+     "o": [
+      "test",
+      "trip",
+      "train",
+      "party"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the ending."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "Where",
+      "going",
+      "are"
+     ],
+     "a": [
+      "Where",
+      "are",
+      "you",
+      "going"
+     ],
+     "lvl": "سهل",
+     "hint": "Where first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Logan wants to visit his uncle in ____.",
+     "a": "Seattle",
+     "acc": [
+      "seattle"
+     ],
+     "lvl": "متوسط",
+     "hint": "The city."
+    },
+    {
+     "t": "mc",
+     "q": "I'm busy now. I'm ____ my dad.",
+     "o": [
+      "helping",
+      "calling",
+      "watching",
+      "visiting"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the ending."
+    },
+    {
+     "t": "tf",
+     "q": "Let's go together is an invitation.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He invites Danny."
+    }
+   ],
+   "summary": [
+    "Logan is at the train station, checking the schedule",
+    "He's going to Seattle to visit his uncle",
+    "What's up? = what's happening; checking out = looking for information",
+    "Endings: busy helping dad, studying for a test, or packing right now"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), role-play with new ending (15 min)",
+    "misconceptions": "Reading What's up? as where",
+    "diff": "Support: role-play from the book. Challenge: invent a new destination and reason"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_08_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "Reading: Teenagers' Favorite Place",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, page 69, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about teenagers and shopping malls",
+    "Say why teens are called the mall generation",
+    "List the activities teens do at the mall",
+    "Discuss the advantages and disadvantages of malls as hangouts"
+   ],
+   "hook": {
+    "q": "Why are teens called the mall generation in some countries?",
+    "a": "Because shopping malls are their favorite place to meet friends and socialize."
+   },
+   "vocab": [
+    [
+     "generation",
+     "all the people of the same age"
+    ],
+    [
+     "food court",
+     "an area with many restaurants in a mall"
+    ],
+    [
+     "to hang out",
+     "to spend free time in a place"
+    ],
+    [
+     "facility",
+     "something a place offers: stores, restaurants"
+    ],
+    [
+     "advantage",
+     "a good point"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The mall generation",
+     "b": [
+      "In some countries, they are called the mall generation.",
+      "You walk into a shopping mall anywhere in the world, and what do you see?",
+      "Teenagers are chatting, talking on cell phones, or sending text messages.",
+      "They're eating snacks or drinking soda in the food court, shopping, or just hanging out.",
+      "They are all wearing similar clothes."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Why malls?",
+     "b": [
+      "Shopping malls are still teenagers' favorite place to meet friends and socialize.",
+      "Malls have all the facilities teens want. There are lots of stores with the latest fashions, and all kinds of restaurants.",
+      "Malls have several advantages as hangouts: they're safe, and they're comfortable in all kinds of weather."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Teens at the mall are chatting, talking on cell phones, or sending ____.",
+     "o": [
+      "text messages",
+      "letters",
+      "emails",
+      "postcards"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Short messages."
+    },
+    {
+     "t": "mc",
+     "q": "In the food court, teens are eating snacks or drinking ____.",
+     "o": [
+      "soda",
+      "tea",
+      "coffee",
+      "water"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Malls are teenagers' favorite place to ____.",
+     "o": [
+      "meet friends and socialize",
+      "study",
+      "sleep",
+      "work"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Teens at the mall all wear very different clothes.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Similar clothes."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is an advantage of malls as hangouts?",
+     "o": [
+      "They're safe",
+      "They're far",
+      "They're small",
+      "They're empty"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Malls are comfortable in all kinds of ____.",
+     "o": [
+      "weather",
+      "food",
+      "music",
+      "films"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hot or cold outside."
+    },
+    {
+     "t": "mc",
+     "q": "Malls have stores with the latest ____.",
+     "o": [
+      "fashions",
+      "books",
+      "cars",
+      "animals"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Clothes."
+    },
+    {
+     "t": "fill",
+     "q": "An area with many restaurants in a mall is the ____ court.",
+     "a": "food",
+     "acc": [
+      "Food"
+     ],
+     "lvl": "سهل",
+     "hint": "Food."
+    },
+    {
+     "t": "mc",
+     "q": "A hangout is a place to ____.",
+     "o": [
+      "spend free time",
+      "work",
+      "study",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Free time."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The mall generation means teenagers of the same ____.",
+     "a": "age",
+     "acc": [
+      "Age"
+     ],
+     "lvl": "متوسط",
+     "hint": "Generation."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a possible disadvantage of malls?",
+     "o": [
+      "You can spend too much money",
+      "They're safe",
+      "They're comfortable",
+      "They have restaurants"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Think about money."
+    },
+    {
+     "t": "tf",
+     "q": "Malls have all kinds of restaurants.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Teens are called the mall generation",
+    "Activities: chatting, texting, eating snacks, shopping, hanging out",
+    "Malls have stores with the latest fashions and all kinds of restaurants",
+    "Advantages: safe and comfortable in all weather"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (10 min), After Reading questions (15 min), compare with your country (8 min), discussion (7 min)",
+    "misconceptions": "Thinking malls are only for shopping",
+    "diff": "Support: list activities from the text. Challenge: give two advantages and two disadvantages"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_08_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "Writing: What Is Your Family Doing? + Pronouns",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, page 70, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Put words in order to make present progressive sentences",
+    "Read about Sabah's family on Saturday",
+    "Use personal pronouns in place of people",
+    "Write what your family members are doing now"
+   ],
+   "hook": {
+    "q": "My friends are at the mall. They are shopping. What does They replace?",
+    "a": "My friends."
+   },
+   "vocab": [
+    [
+     "word order",
+     "the correct place of words in a sentence"
+    ],
+    [
+     "member",
+     "a person in a group or family"
+    ],
+    [
+     "housework",
+     "work at home: cleaning, cooking"
+    ],
+    [
+     "backyard",
+     "the area behind a house"
+    ],
+    [
+     "to compare",
+     "to look at two things together"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Put the words in order",
+     "b": [
+      "Father is reading a newspaper in the living room.",
+      "Are they eating sandwiches in the cafeteria?",
+      "Is he writing an email to his friend?",
+      "She is helping her mother with the housework.",
+      "We aren't playing games on the computer.",
+      "Who are you chatting with?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner: personal pronouns",
+     "b": [
+      "My name is Hussain. I am doing my homework. (I = Hussain/me)",
+      "Amal is a teacher. She is teaching her class. (She = Amal)",
+      "My brother is a student. He is studying. (He = my brother)",
+      "My friends are at the mall. They are shopping. (They = my friends)",
+      "This is my friend. We are walking to school. (We = my friend and I)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Sabah's Saturday",
+     "b": [
+      "It is Saturday today. I'm in my room. I'm doing my homework.",
+      "My parents are shopping at the supermarket.",
+      "My grandfather is in the backyard. He's drinking coffee and reading a newspaper.",
+      "I think that my brother, Ali, is in the park. He's riding his bike, or he's running.",
+      "My baby brother is in the kitchen with my grandmother. He is playing with his toys, and she is cooking."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "a",
+      "Father",
+      "reading",
+      "is",
+      "newspaper"
+     ],
+     "a": [
+      "Father",
+      "is",
+      "reading",
+      "a",
+      "newspaper"
+     ],
+     "lvl": "سهل",
+     "hint": "Father first."
+    },
+    {
+     "t": "mc",
+     "q": "My brother is a student. ____ is studying.",
+     "o": [
+      "He",
+      "She",
+      "They",
+      "It"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Brother = he."
+    },
+    {
+     "t": "mc",
+     "q": "Where is Sabah?",
+     "o": [
+      "In her room",
+      "At the supermarket",
+      "In the park",
+      "In the kitchen"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Sabah's grandfather is drinking coffee and reading a ____.",
+     "o": [
+      "newspaper",
+      "book",
+      "magazine",
+      "letter"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "chatting",
+      "you",
+      "Who",
+      "are",
+      "with"
+     ],
+     "a": [
+      "Who",
+      "are",
+      "you",
+      "chatting",
+      "with"
+     ],
+     "lvl": "متوسط",
+     "hint": "Who first."
+    },
+    {
+     "t": "mc",
+     "q": "Amal is a teacher. ____ is teaching her class.",
+     "o": [
+      "She",
+      "He",
+      "They",
+      "It"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Amal = she."
+    },
+    {
+     "t": "mc",
+     "q": "Sabah's baby brother is in the kitchen with her ____.",
+     "o": [
+      "grandmother",
+      "mother",
+      "sister",
+      "aunt"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Ali is in the park. He's riding his bike, or he's ____.",
+     "o": [
+      "running",
+      "swimming",
+      "cooking",
+      "sleeping"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "She is helping her mother with the ____.",
+     "a": "housework",
+     "acc": [
+      "Housework"
+     ],
+     "lvl": "متوسط",
+     "hint": "Work at home."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "My friends are at the mall. ____ are shopping.",
+     "o": [
+      "They",
+      "We",
+      "He",
+      "She"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Friends = they."
+    },
+    {
+     "t": "fill",
+     "q": "This is my friend. ____ are walking to school.",
+     "a": "We",
+     "acc": [
+      "we"
+     ],
+     "lvl": "سهل",
+     "hint": "My friend and I."
+    },
+    {
+     "t": "tf",
+     "q": "Sabah's parents are at home on Saturday.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They're shopping."
+    }
+   ],
+   "summary": [
+    "Word order: Father is reading a newspaper in the living room.",
+    "Pronouns: I, he, she, they, we replace people",
+    "Sabah's Saturday: homework, shopping, coffee in the backyard, bike in the park",
+    "Write what your family is doing now"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), word order exercise (10 min), pronouns (8 min), read about Sabah (8 min), write your paragraph (14 min)",
+    "misconceptions": "Wrong word order in questions; he/she mix-ups",
+    "diff": "Support: the pronoun table. Challenge: use four different pronouns in your paragraph"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_08_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 8: What Are You Doing?",
+   "title": "Project: Teen Hangout + would like",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, pages 70-71, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Present a report about a teen hangout in your town",
+    "Use would like + noun for things you want",
+    "Use would like to + verb for activities you want to do",
+    "Ask with question words: What would you like? Where would you like to go?"
+   ],
+   "hook": {
+    "q": "What would you like to do after school?",
+    "a": "I'd like to hang out at the mall. / I'd like to play football."
+   },
+   "vocab": [
+    [
+     "would like",
+     "want, in a polite way"
+    ],
+    [
+     "'d like",
+     "would like: I'd like a sandwich"
+    ],
+    [
+     "to order",
+     "to ask for food in a restaurant"
+    ],
+    [
+     "waiter",
+     "the person who brings food"
+    ],
+    [
+     "electronics store",
+     "a shop for phones and computers"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "would like + noun",
+     "b": [
+      "What would you like? I'd like a sandwich.",
+      "Would you like fries? No, I'd like a salad.",
+      "What would she like? She'd like coffee."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "would like to + verb",
+     "b": [
+      "Would you like to watch TV? No, I'd like to read a magazine.",
+      "What would she like to watch? She'd like to watch a comedy.",
+      "What would you like to do? I'd like to hang out at the mall.",
+      "Where would he like to go? He'd like to go to the mall.",
+      "When would you like to eat? I'd like to eat at 6 o'clock."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a teen hangout report",
+     "steps": [
+      "Choose a popular teen hangout in your town.",
+      "Take photos, find photos from the Internet or magazines, or draw pictures of the people there.",
+      "Write what they are doing.",
+      "Present a report to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What would you like? I'd like a ____.",
+     "o": [
+      "sandwich",
+      "to eat",
+      "going",
+      "mall"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A noun."
+    },
+    {
+     "t": "mc",
+     "q": "Would you like to watch TV? No, I'd like ____ a magazine.",
+     "o": [
+      "to read",
+      "read",
+      "reading",
+      "reads"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "would like to + verb."
+    },
+    {
+     "t": "mc",
+     "q": "What would she like to watch? She'd like to watch a ____.",
+     "o": [
+      "comedy",
+      "coffee",
+      "salad",
+      "fries"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A film."
+    },
+    {
+     "t": "fill",
+     "q": "Where would he like to go? He'd like to go to the ____.",
+     "a": "mall",
+     "acc": [
+      "Mall"
+     ],
+     "lvl": "سهل",
+     "hint": "From the grammar box."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "When would you like to eat? I'd like to eat at ____ o'clock.",
+     "o": [
+      "6",
+      "the mall",
+      "a burger",
+      "TV"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A time."
+    },
+    {
+     "t": "mc",
+     "q": "Would you like fries? No, I'd like a ____.",
+     "o": [
+      "salad",
+      "to watch",
+      "going",
+      "comedy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A noun."
+    },
+    {
+     "t": "mc",
+     "q": "I'd = ____",
+     "o": [
+      "I would",
+      "I had",
+      "I am",
+      "I do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the grammar box."
+    },
+    {
+     "t": "mc",
+     "q": "In the conversation, Khalid and Faisal check out the new ____ store.",
+     "o": [
+      "electronics",
+      "clothes",
+      "food",
+      "book"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Phones and computers."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "would",
+      "What",
+      "like"
+     ],
+     "a": [
+      "What",
+      "would",
+      "you",
+      "like"
+     ],
+     "lvl": "سهل",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Would you like ____ hang out at the mall?",
+     "a": "to",
+     "acc": [
+      "To"
+     ],
+     "lvl": "متوسط",
+     "hint": "would like to + verb."
+    },
+    {
+     "t": "mc",
+     "q": "A waiter works in a ____.",
+     "o": [
+      "café",
+      "bank",
+      "school",
+      "hospital"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Brings food."
+    },
+    {
+     "t": "tf",
+     "q": "Would like is a polite way to say want.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the grammar box."
+    }
+   ],
+   "summary": [
+    "would like + noun: I'd like a sandwich",
+    "would like to + verb: I'd like to read a magazine",
+    "Questions: What/Where/When would you like...?",
+    "Project: a report about a teen hangout with photos"
+   ],
+   "teacher": {
+    "materials": "Student book, photos or magazines",
+    "flow": "Warm-up (5 min), would like rules (12 min), conversation completion (10 min), waiter/customer role-play (10 min), project report (8 min)",
+    "misconceptions": "I'd like to + noun; missing to before the verb",
+    "diff": "Support: the two-column table. Challenge: role-play a full café order with three questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
