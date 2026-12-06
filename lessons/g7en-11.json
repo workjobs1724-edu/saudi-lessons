@@ -1,0 +1,1786 @@
+{
+ "7": [
+  {
+   "id": "g7en_11_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Every Day Around the World + Telling Time",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 94-95, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about daily activities people do around the world",
+    "Tell the time with o'clock, a.m., p.m., noon, and midnight",
+    "Ask and answer with What time does ... usually ...?"
+   ],
+   "hook": {
+    "q": "It is 12:00 at night. What do we call this time?",
+    "a": "Midnight."
+   },
+   "vocab": [
+    [
+     "usually",
+     "most of the time"
+    ],
+    [
+     "early",
+     "before the usual time"
+    ],
+    [
+     "late",
+     "after the usual time"
+    ],
+    [
+     "noon",
+     "12:00 in the day"
+    ],
+    [
+     "midnight",
+     "12:00 at night"
+    ],
+    [
+     "traffic",
+     "cars on the road"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Around the world",
+     "b": [
+      "7:30 A.M. Jeddah, KSA: Amal is waking up. She usually gets up early in the morning.",
+      "11:30 A.M. Rio de Janeiro, Brazil: Celso is at school. He sometimes plays football during PE.",
+      "4:30 P.M. Cairo, Egypt: Ali is doing his homework. He usually studies before dinner.",
+      "5:30 A.M. Mexico City: Alex is working. He usually serves breakfast in the morning.",
+      "9:30 A.M. New York: Jeff and Rick always take the train to work. Traffic is bad in the morning, so they never drive to work.",
+      "2:30 P.M. London: Bob is riding home from work. He usually goes to work by bike.",
+      "3:30 P.M. Madrid: Fernando is at work. He always checks his email after lunch.",
+      "7:30 P.M. Lahore: Mr. Zaheer Abbas and his family are eating. They always have dinner together.",
+      "11:30 P.M. Tokyo: Takeshi is going back home. He is a lawyer and he usually works late."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Time",
+     "head": [
+      "Say it",
+      "Digital"
+     ],
+     "rows": [
+      [
+       "It's six o'clock in the morning.",
+       "It's 6:00 a.m."
+      ],
+      [
+       "It's noon.",
+       "It's 12:00 (noon)."
+      ],
+      [
+       "It's one fifteen in the afternoon.",
+       "It's 1:15 p.m."
+      ],
+      [
+       "It's seven thirty in the evening.",
+       "It's 7:30 p.m."
+      ],
+      [
+       "It's nine forty at night.",
+       "It's 9:40 p.m."
+      ],
+      [
+       "It's midnight.",
+       "It's 12:00 (at night)."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "What time does Amal usually get up? She usually gets up at five thirty.",
+      "What do you usually do after dinner? I usually watch TV.",
+      "Which activities are the same or different in your country at these times?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Amal usually gets up ____ in the morning.",
+     "o": [
+      "early",
+      "late",
+      "at noon",
+      "at midnight"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "7:30 A.M. she is waking up."
+    },
+    {
+     "t": "mc",
+     "q": "Jeff and Rick never drive to work because ____.",
+     "o": [
+      "traffic is bad in the morning",
+      "they don't have cars",
+      "they work at home",
+      "the train is broken"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "New York, 9:30 A.M."
+    },
+    {
+     "t": "mc",
+     "q": "It's 12:00 at night. It's ____.",
+     "o": [
+      "midnight",
+      "noon",
+      "morning",
+      "evening"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "12 at night."
+    },
+    {
+     "t": "fill",
+     "q": "Fernando always checks his email ____ lunch.",
+     "a": "after",
+     "acc": [
+      "After"
+     ],
+     "lvl": "متوسط",
+     "hint": "3:30 P.M. Madrid."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Takeshi is a lawyer in Tokyo. He usually works ____.",
+     "o": [
+      "late",
+      "early",
+      "at school",
+      "on foot"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "11:30 P.M. going home."
+    },
+    {
+     "t": "mc",
+     "q": "Bob usually goes to work ____.",
+     "o": [
+      "by bike",
+      "by train",
+      "by bus",
+      "by car"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "London."
+    },
+    {
+     "t": "tf",
+     "q": "Mr. Zaheer Abbas and his family always have dinner together.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "7:30 P.M. Lahore."
+    },
+    {
+     "t": "fill",
+     "q": "It's one fifteen in the afternoon. It's 1:15 ____.",
+     "a": "p.m.",
+     "acc": [
+      "pm",
+      "P.M."
+     ],
+     "lvl": "متوسط",
+     "hint": "Afternoon: p.m."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "usually",
+      "What",
+      "do",
+      "you",
+      "after dinner",
+      "do"
+     ],
+     "a": [
+      "What",
+      "do",
+      "you",
+      "usually",
+      "do",
+      "after dinner"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Celso sometimes plays football during ____.",
+     "o": [
+      "PE",
+      "lunch",
+      "dinner",
+      "the night"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Rio, at school."
+    },
+    {
+     "t": "fill",
+     "q": "It's seven thirty in the evening. It's 7:30 ____.",
+     "a": "p.m.",
+     "acc": [
+      "pm",
+      "P.M."
+     ],
+     "lvl": "سهل",
+     "hint": "Evening: p.m."
+    },
+    {
+     "t": "mc",
+     "q": "Alex usually serves breakfast in the morning in ____.",
+     "o": [
+      "Mexico City",
+      "Tokyo",
+      "London",
+      "Madrid"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "5:30 A.M."
+    }
+   ],
+   "summary": [
+    "Daily activities around the world: Jeddah, Rio, Cairo, Mexico City, New York, London, Madrid, Lahore, Tokyo",
+    "Time: o'clock, a.m./p.m., noon = 12:00 day, midnight = 12:00 night",
+    "What time does Amal usually get up? At five thirty.",
+    "always / usually / sometimes / never with daily activities"
+   ],
+   "teacher": {
+    "materials": "Student book, clock face",
+    "flow": "Warm-up times of day (5 min), around the world reading (12 min), time table (10 min), pair work ask and answer (12 min), exit ticket (6 min)",
+    "misconceptions": "Swapping a.m. and p.m.; saying It's twelve o'clock night instead of midnight",
+    "diff": "Support: clock cards. Challenge: describe your day at four different times"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_11_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Grammar: Adverbs of Frequency + at, in, on",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 96, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use always, usually, sometimes, never with the simple present",
+    "Use time expressions before, after, then, every day",
+    "Use at with clock times, in with parts of the day, on with days"
+   ],
+   "hook": {
+    "q": "Complete: I ____ do my homework after school. (100% of the time)",
+    "a": "always. 100% = always."
+   },
+   "vocab": [
+    [
+     "adverb of frequency",
+     "a word like always or never that says how often"
+    ],
+    [
+     "always",
+     "100% of the time"
+    ],
+    [
+     "usually",
+     "most of the time"
+    ],
+    [
+     "sometimes",
+     "not always, not never"
+    ],
+    [
+     "never",
+     "0% of the time"
+    ],
+    [
+     "weekday",
+     "a day of the school or work week"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Adverbs of frequency",
+     "head": [
+      "Adverb",
+      "How often",
+      "Example"
+     ],
+     "rows": [
+      [
+       "always",
+       "100%",
+       "I always do my homework."
+      ],
+      [
+       "usually",
+       "most days",
+       "I usually do my homework."
+      ],
+      [
+       "sometimes",
+       "some days",
+       "I sometimes do my homework."
+      ],
+      [
+       "never",
+       "0%",
+       "I never do my homework."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Time expressions",
+     "b": [
+      "before: He usually does his homework before dinner.",
+      "after: He always brushes his teeth after dinner.",
+      "then: Then he watches TV.",
+      "every day: She exercises every day."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Prepositions at, in, on",
+     "head": [
+      "Preposition",
+      "Use with",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "at",
+       "clock times",
+       "at six o'clock, at five o'clock, at seven o'clock"
+      ],
+      [
+       "in",
+       "parts of the day",
+       "in the morning, in the afternoon, in the evening"
+      ],
+      [
+       "on",
+       "days",
+       "on weekdays, on Tuesdays and Wednesdays, on Sundays and Mondays"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "0% of the time = ____.",
+     "o": [
+      "never",
+      "always",
+      "usually",
+      "sometimes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Zero!"
+    },
+    {
+     "t": "mc",
+     "q": "I get up ____ six o'clock.",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "by"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Clock time: at."
+    },
+    {
+     "t": "mc",
+     "q": "The supermarket never closes ____ Sundays.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Days: on."
+    },
+    {
+     "t": "fill",
+     "q": "He always brushes his teeth ____ dinner.",
+     "a": "after",
+     "acc": [
+      "After"
+     ],
+     "lvl": "سهل",
+     "hint": "Dinner first? No: after."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "My brothers ____ drive to work. (100%)",
+     "o": [
+      "always",
+      "never",
+      "sometimes",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "100%."
+    },
+    {
+     "t": "fill",
+     "q": "I leave work ____ the afternoon.",
+     "a": "in",
+     "acc": [
+      "at",
+      "on"
+     ],
+     "lvl": "متوسط",
+     "hint": "Part of day: in."
+    },
+    {
+     "t": "tf",
+     "q": "We say on weekdays.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Days: on."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "in the morning",
+      "usually",
+      "at seven o'clock",
+      "get up",
+      "I"
+     ],
+     "a": [
+      "I",
+      "usually",
+      "get up",
+      "at seven o'clock",
+      "in the morning"
+     ],
+     "lvl": "متوسط",
+     "hint": "Subject, adverb, verb, time."
+    },
+    {
+     "t": "mc",
+     "q": "The bank usually opens ____ nine.",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "by"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Clock time."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The children in our family ____ go to bed late. (0%)",
+     "o": [
+      "never",
+      "always",
+      "usually",
+      "sometimes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "0%."
+    },
+    {
+     "t": "fill",
+     "q": "My family usually eats dinner ____ six.",
+     "a": "at",
+     "acc": [
+      "in",
+      "on"
+     ],
+     "lvl": "سهل",
+     "hint": "Clock time: at."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I always do my homework in the afternoon.",
+      "I do always my homework in the afternoon.",
+      "Always I do my homework in afternoon the.",
+      "I do my always homework in the afternoon."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Adverb before the verb."
+    }
+   ],
+   "summary": [
+    "always 100% ... never 0%; adverb goes before the main verb",
+    "before, after, then, every day",
+    "at + clock time; in + morning/afternoon/evening; on + days",
+    "Unscramble: I usually get up at seven o'clock in the morning."
+   ],
+   "teacher": {
+    "materials": "Student book, frequency line poster",
+    "flow": "Warm-up (5 min), frequency table (10 min), time expressions (8 min), at/in/on table (10 min), unscramble exercises (12 min)",
+    "misconceptions": "Putting the adverb after the verb; using in with clock times",
+    "diff": "Support: preposition sorting cards. Challenge: write six true sentences about your family"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_11_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Listening and Pronunciation: Jeff's Typical Day + Does he/Does she",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 97, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about people's daily activities with adverbs of frequency",
+    "Listen to a typical day and tick the true activities",
+    "Link Does he and Does she in natural speech"
+   ],
+   "hook": {
+    "q": "Make a sentence: Derek / usually / weekends.",
+    "a": "Derek usually visits his grandfather on weekends."
+   },
+   "vocab": [
+    [
+     "typical",
+     "normal, usual"
+    ],
+    [
+     "exercise",
+     "to move the body to stay healthy"
+    ],
+    [
+     "practice",
+     "training for a sport"
+    ],
+    [
+     "weeknight",
+     "a night before a school or work day"
+    ],
+    [
+     "linking",
+     "joining words in speech"
+    ],
+    [
+     "grandfather",
+     "your father's or mother's father"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Talk about daily activities",
+     "b": [
+      "Derek usually visits his grandfather on weekends.",
+      "Fatimah always ... in the evening.",
+      "Tariq never ... on weekends.",
+      "Adam sometimes ... in the morning.",
+      "Abdullah usually ... on Saturdays.",
+      "Khalid always ... after school.",
+      "Ali and his friends sometimes ... in the evening."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: Jeff's typical day",
+     "steps": [
+      "Listen to Jeff's typical day.",
+      "Tick the things he does: Jeff usually exercises before breakfast. / He rides the bus to school. / He does his homework after practice. / Jeff plays tennis on weekends. / He never meets his friends on weeknights.",
+      "Compare your answers with a partner."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: linking",
+     "b": [
+      "Listen to Does he and Does she. Notice how the words are pronounced together.",
+      "Does she get up early?",
+      "Does he exercise every day?",
+      "Practice saying the questions with linking."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Derek usually visits his grandfather ____.",
+     "o": [
+      "on weekends",
+      "on weeknights",
+      "every morning",
+      "at noon"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Weekends!"
+    },
+    {
+     "t": "mc",
+     "q": "Khalid always does the activity ____.",
+     "o": [
+      "after school",
+      "before school",
+      "at midnight",
+      "on Sundays"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "always / after school."
+    },
+    {
+     "t": "mc",
+     "q": "In natural speech, Does he sounds like ____.",
+     "o": [
+      "one linked group of words",
+      "two separate words slowly",
+      "a statement",
+      "a name"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Linking."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Write about yourself: I ____ watch TV in the evening. (some days)",
+     "o": [
+      "sometimes",
+      "always",
+      "never",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Some days."
+    },
+    {
+     "t": "tf",
+     "q": "In the listening, you tick the things Jeff does.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Tick = Q."
+    },
+    {
+     "t": "fill",
+     "q": "Does she ____ up early?",
+     "a": "get",
+     "acc": [
+      "gets"
+     ],
+     "lvl": "متوسط",
+     "hint": "After does: base verb."
+    },
+    {
+     "t": "mc",
+     "q": "Fatimah does the activity ____.",
+     "o": [
+      "in the evening",
+      "in the morning",
+      "on weekends",
+      "after school"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "always / the evening."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which question uses linking?",
+     "o": [
+      "Does he exercise every day?",
+      "He exercises every day.",
+      "They exercise.",
+      "I like exercise."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Does he ..."
+    },
+    {
+     "t": "fill",
+     "q": "Tariq ____ does the activity on weekends. (0%)",
+     "a": "never",
+     "acc": [
+      "Never"
+     ],
+     "lvl": "سهل",
+     "hint": "0%."
+    },
+    {
+     "t": "mc",
+     "q": "Adam does the activity ____.",
+     "o": [
+      "sometimes in the morning",
+      "always at night",
+      "never on weekends",
+      "usually on Saturdays"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "sometimes / the morning."
+    }
+   ],
+   "summary": [
+    "Describe people: adverb + activity + time phrase",
+    "Listening: tick Jeff's real activities",
+    "Linking: Does she get up early? Does he exercise every day?",
+    "Write sentences about yourself with adverbs of frequency"
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio",
+    "flow": "Warm-up (5 min), talk about the people (12 min), listening Jeff's day (12 min), pronunciation linking (8 min), write about yourself (8 min)",
+    "misconceptions": "Adding -s after does (Does she gets); stressing each word separately instead of linking",
+    "diff": "Support: sentence frames. Challenge: interview a partner and report three activities"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_11_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Conversation: To the Gym",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 98, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about after-school activities",
+    "Use Real Talk: Where are you off to?, awesome, No way!",
+    "Find classmates who do different activities"
+   ],
+   "hook": {
+    "q": "Where is Ryan going? What does he usually do there?",
+    "a": "To the gym. He usually works out for about an hour in the afternoon."
+   },
+   "vocab": [
+    [
+     "gym",
+     "a place to exercise"
+    ],
+    [
+     "work out",
+     "to exercise"
+    ],
+    [
+     "martial arts",
+     "sports like karate and taekwondo"
+    ],
+    [
+     "karate",
+     "a martial art"
+    ],
+    [
+     "concentrate",
+     "to focus the mind"
+    ],
+    [
+     "awesome",
+     "really great"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Ryan is going to the gym. He usually works out for about an hour in the afternoon.",
+      "Fahd is off to martial arts class.",
+      "Fahd is learning some difficult karate moves right now. Sometimes they do special exercises to learn how to concentrate.",
+      "Ryan says: That's awesome! Fahd says: Come along some time."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your Ending and Real Talk",
+     "b": [
+      "What does Ryan answer? 1 No way! 2 I can't do karate at all. 3 Do they teach taekwondo?",
+      "Real Talk: Where are you off to? = Where are you going?",
+      "Real Talk: awesome = really great. No way! = Absolutely not!"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Find Someone Who...",
+     "steps": [
+      "usually goes to bed after eleven o'clock",
+      "takes a shower or bath at night",
+      "does homework late in the evening",
+      "never watches TV after dinner",
+      "sometimes walks to school",
+      "takes karate lessons",
+      "Write the name of a classmate for each activity."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Ryan usually works out for about ____ in the afternoon.",
+     "o": [
+      "an hour",
+      "ten minutes",
+      "three hours",
+      "all day"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "At the gym."
+    },
+    {
+     "t": "mc",
+     "q": "Fahd is learning some difficult ____ moves.",
+     "o": [
+      "karate",
+      "football",
+      "tennis",
+      "swimming"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Martial arts class."
+    },
+    {
+     "t": "mc",
+     "q": "Where are you off to? means ____.",
+     "o": [
+      "Where are you going?",
+      "Where do you live?",
+      "How are you?",
+      "What time is it?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "fill",
+     "q": "Sometimes they do special exercises to learn how to ____.",
+     "a": "concentrate",
+     "acc": [
+      "concentrates"
+     ],
+     "lvl": "متوسط",
+     "hint": "Focus the mind."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "awesome means ____.",
+     "o": [
+      "really great",
+      "very bad",
+      "quite boring",
+      "a little"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "No way! means ____.",
+     "o": [
+      "Absolutely not!",
+      "Yes, of course!",
+      "Maybe.",
+      "See you!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "tf",
+     "q": "Fahd invites Ryan to come along some time.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Come along!"
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "are",
+      "Where",
+      "off to",
+      "you"
+     ],
+     "a": [
+      "Where",
+      "are",
+      "you",
+      "off",
+      "to"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which is a possible ending for Ryan?",
+     "o": [
+      "Do they teach taekwondo?",
+      "Traffic is bad.",
+      "He's a lawyer.",
+      "It's midnight."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "About the martial arts class."
+    },
+    {
+     "t": "fill",
+     "q": "I usually work ____ at the gym.",
+     "a": "out",
+     "acc": [
+      "Out"
+     ],
+     "lvl": "سهل",
+     "hint": "work ____"
+    },
+    {
+     "t": "mc",
+     "q": "About You asks: What do you ____ do on Saturdays?",
+     "o": [
+      "usually",
+      "yesterday",
+      "tomorrow",
+      "now"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Routine question."
+    }
+   ],
+   "summary": [
+    "Ryan: gym, works out about an hour in the afternoon",
+    "Fahd: martial arts class, difficult karate moves, exercises to concentrate",
+    "Real Talk: Where are you off to? = going; awesome = really great; No way! = absolutely not",
+    "Find Someone Who: class survey of habits"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio, survey grid",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), Find Someone Who survey (15 min), exit ticket (7 min)",
+    "misconceptions": "Taking No way! as a direction; using work out for homework",
+    "diff": "Support: Real Talk cards. Challenge: report three classmates' habits to the class"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_11_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Reading: Schooldays - School Around the World",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 99, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read two texts about school days in Saudi Arabia and Ecuador",
+    "Compare the schools with your own school",
+    "Use reading vocabulary: assembly, anthem, optional, tutoring, generator"
+   ],
+   "hook": {
+    "q": "How does José go to school?",
+    "a": "By canoe. He lives far from the school, on the Aguarico River."
+   },
+   "vocab": [
+    [
+     "assembly",
+     "a meeting of all students at the start of the school day"
+    ],
+    [
+     "national anthem",
+     "the country's song"
+    ],
+    [
+     "optional",
+     "you can choose it; not required"
+    ],
+    [
+     "tutoring",
+     "extra help with school subjects"
+    ],
+    [
+     "canoe",
+     "a small boat you move with a paddle"
+    ],
+    [
+     "generator",
+     "a machine that makes electricity"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ahmed, Jeddah, Saudi Arabia",
+     "b": [
+      "I usually arrive at school before 7 a.m. Assembly is at 6:45, and we always sing the Saudi national anthem.",
+      "After assembly, we go straight to the classroom. We have six classes a day. Each one lasts 45 minutes.",
+      "We only leave our classroom for subjects like computer, PE, and art.",
+      "School finishes at 1 p.m., but there is an optional seventh period for students who want extra tutoring.",
+      "There are after-school clubs. I'm a member of the football club, so I sometimes stay after school and play football."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "José, Amazon Rain Forest, Ecuador",
+     "b": [
+      "My school is in a village on the Aguarico River. I live far from the school, so I need to get up at 5 a.m.",
+      "I go to school by canoe, but when it rains a lot I stay at home.",
+      "Our school has 46 students and two classrooms. There are two teachers, one for grades 1-3, the other for grades 4-6.",
+      "We study all the subjects in Quechua, our first language, but we also learn Spanish.",
+      "Our school has a generator for electricity, and it has a computer."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Assembly at Ahmed's school is at ____.",
+     "o": [
+      "6:45",
+      "7:30",
+      "1:00",
+      "5:00"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Before 7 a.m."
+    },
+    {
+     "t": "mc",
+     "q": "Each class at Ahmed's school lasts ____ minutes.",
+     "o": [
+      "45",
+      "50",
+      "30",
+      "60"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Six classes a day."
+    },
+    {
+     "t": "mc",
+     "q": "José goes to school ____.",
+     "o": [
+      "by canoe",
+      "by bus",
+      "by bike",
+      "on the train"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On the river."
+    },
+    {
+     "t": "fill",
+     "q": "Ahmed's school finishes at 1 p.m., but there is an optional ____ period.",
+     "a": "seventh",
+     "acc": [
+      "7th"
+     ],
+     "lvl": "متوسط",
+     "hint": "Extra tutoring."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "José's school has ____ students.",
+     "o": [
+      "46",
+      "64",
+      "100",
+      "460"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two classrooms."
+    },
+    {
+     "t": "mc",
+     "q": "José studies all subjects in ____, and also learns Spanish.",
+     "o": [
+      "Quechua",
+      "English",
+      "Arabic",
+      "French"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His first language."
+    },
+    {
+     "t": "tf",
+     "q": "When it rains a lot, José stays at home.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "The river!"
+    },
+    {
+     "t": "fill",
+     "q": "José's school has a ____ for electricity.",
+     "a": "generator",
+     "acc": [
+      "Generator"
+     ],
+     "lvl": "متوسط",
+     "hint": "It makes electricity."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "stay",
+      "sometimes",
+      "I",
+      "after school",
+      "and play football"
+     ],
+     "a": [
+      "I",
+      "sometimes",
+      "stay",
+      "after school",
+      "and play football"
+     ],
+     "lvl": "متوسط",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Students at Ahmed's school leave their classroom only for subjects like ____.",
+     "o": [
+      "computer, PE, and art",
+      "math and science",
+      "history and English",
+      "lunch and breaks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Special rooms."
+    },
+    {
+     "t": "mc",
+     "q": "The optional seventh period is for students who want ____.",
+     "o": [
+      "extra tutoring",
+      "more holidays",
+      "less homework",
+      "a new club"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Extra help."
+    },
+    {
+     "t": "fill",
+     "q": "Ahmed is a member of the ____ club.",
+     "a": "football",
+     "acc": [
+      "Football"
+     ],
+     "lvl": "سهل",
+     "hint": "He plays after school."
+    }
+   ],
+   "summary": [
+    "Ahmed (Jeddah): assembly 6:45, anthem, six 45-minute classes, finishes 1 p.m., optional 7th period, football club",
+    "José (Ecuador): up at 5 a.m., school by canoe, 46 students, 2 teachers, Quechua + Spanish, generator",
+    "Compare: what is different from your school?",
+    "after-school = after classes finish"
+   ],
+   "teacher": {
+    "materials": "Student book, world map",
+    "flow": "Before Reading (5 min), read Ahmed's text (8 min), read José's text (8 min), After Reading compare (14 min), exit ticket (10 min)",
+    "misconceptions": "Thinking optional means required; assuming all schools are the same worldwide",
+    "diff": "Support: comparison chart. Challenge: write four differences between your school and José's"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_11_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Writing: An Email About Your School Day + by, to, in",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 100, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read an email about middle school in Japan",
+    "Use by for transport (but on foot), to for direction, in for location",
+    "Write an email to a pen pal about a typical day at your school"
+   ],
+   "hook": {
+    "q": "Complete: Kaito goes to school ____ bus.",
+    "a": "by. by bus, by train - but on foot!"
+   },
+   "vocab": [
+    [
+     "pen pal",
+     "a friend you write to in another place"
+    ],
+    [
+     "uniform",
+     "special school clothes"
+    ],
+    [
+     "homeroom",
+     "the class room where students meet"
+    ],
+    [
+     "break",
+     "a short rest between classes"
+    ],
+    [
+     "activity",
+     "something you do, like a club"
+    ],
+    [
+     "similar",
+     "almost the same"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Kaito's email from Japan",
+     "b": [
+      "I usually get up at 7:15. I put on my school uniform, prepare my school bag, and eat breakfast. Then, I go to school by bus. Other students go on foot or by train.",
+      "Our school day begins at 8:30. Before classes, we meet in our homeroom for assembly. We have six classes a day, four in the morning and two in the afternoon.",
+      "Each class is 50 minutes long, with a 5-minute break between classes. We have lunch at 12:30. Everyone brings lunch from home, and we always eat in our homeroom.",
+      "School ends at 3:30. Before we go home, we all help to clean the school. There are also many clubs and after-school activities. I play baseball twice a week, and I'm in the English club. On these days, I usually leave school at 5:00."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Writing Corner: by, to, in",
+     "head": [
+      "Word",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "by",
+       "how: transport",
+       "by car, by bus, by plane (but: on foot)"
+      ],
+      [
+       "to",
+       "direction",
+       "He goes to school by bus."
+      ],
+      [
+       "in",
+       "location",
+       "Students meet in their homeroom."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Plan and write your email",
+     "steps": [
+      "Write notes in the chart: Things I do before school. School hours and classes. After-school activities.",
+      "Write an email to a pen pal about a typical day at your school.",
+      "Use your notes and ideas from this unit.",
+      "Check: by + transport, to + direction, in + location."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Kaito's school day begins at ____.",
+     "o": [
+      "8:30",
+      "7:15",
+      "12:30",
+      "3:30"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Assembly in homeroom."
+    },
+    {
+     "t": "mc",
+     "q": "Students in Japan eat lunch ____.",
+     "o": [
+      "in their homeroom",
+      "in a restaurant",
+      "at home",
+      "on the bus"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Everyone brings lunch from home."
+    },
+    {
+     "t": "mc",
+     "q": "We say: by bus, by train, but ____ foot.",
+     "o": [
+      "on",
+      "by",
+      "in",
+      "at"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Exception!"
+    },
+    {
+     "t": "fill",
+     "q": "He goes ____ school by bus.",
+     "a": "to",
+     "acc": [
+      "in",
+      "at"
+     ],
+     "lvl": "سهل",
+     "hint": "Direction: to."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Before going home, students in Japan ____.",
+     "o": [
+      "all help to clean the school",
+      "play football",
+      "watch TV",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "School ends at 3:30."
+    },
+    {
+     "t": "fill",
+     "q": "Kaito plays baseball ____ a week.",
+     "a": "twice",
+     "acc": [
+      "two times"
+     ],
+     "lvl": "متوسط",
+     "hint": "2x."
+    },
+    {
+     "t": "tf",
+     "q": "Each class in Kaito's school is 50 minutes long.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "5-minute breaks."
+    },
+    {
+     "t": "mc",
+     "q": "Students meet ____ their homeroom.",
+     "o": [
+      "in",
+      "to",
+      "by",
+      "on"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Location: in."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "go",
+      "to school",
+      "I",
+      "by bus"
+     ],
+     "a": [
+      "I",
+      "go",
+      "to school",
+      "by bus"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Kaito is in the English club. That is how he met ____.",
+     "o": [
+      "his pen pal Saeed",
+      "his teacher",
+      "Ahmed",
+      "José"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "That's how I met you!"
+    },
+    {
+     "t": "fill",
+     "q": "On club days, Kaito usually leaves school at ____.",
+     "a": "5:00",
+     "acc": [
+      "five",
+      "5"
+     ],
+     "lvl": "سهل",
+     "hint": "After baseball."
+    },
+    {
+     "t": "mc",
+     "q": "Which is correct?",
+     "o": [
+      "Kaito goes to school by bus.",
+      "Kaito goes to school by foot.",
+      "Kaito goes at school by bus.",
+      "Kaito goes to school on bus."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "by bus / on foot."
+    }
+   ],
+   "summary": [
+    "Email model: Kaito's school day in Japan (7:15 up, 8:30 start, six 50-minute classes, lunch 12:30, ends 3:30, cleaning, clubs)",
+    "by + transport; on foot; to + direction; in + location",
+    "Plan: before school / school hours / after-school activities",
+    "Write an email about a typical day at your school"
+   ],
+   "teacher": {
+    "materials": "Student book, email model, notes chart",
+    "flow": "Warm-up (5 min), read Kaito's email (12 min), Writing Corner (8 min), notes chart (8 min), write the email (12 min)",
+    "misconceptions": "Saying by foot; mixing to and in",
+    "diff": "Support: email frame with gaps. Challenge: add two questions for your pen pal"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_11_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Time Do You Get Up?",
+   "title": "Project: School Routines Worldwide + Simple Present vs Present Progressive",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 11 What Time Do You Get Up?, pages 100-101, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the simple present for habits and routines",
+    "Use the present progressive for actions happening now",
+    "Know verbs not used in the progressive form",
+    "Research and compare school routines around the world"
+   ],
+   "hook": {
+    "q": "The students are writing a test at the moment. Why the present progressive?",
+    "a": "Because it is happening now: a temporary action."
+   },
+   "vocab": [
+    [
+     "permanent",
+     "for a long time; a habit or routine"
+    ],
+    [
+     "temporary",
+     "for a short time; happening now"
+    ],
+    [
+     "at the moment",
+     "now"
+    ],
+    [
+     "habit",
+     "something you do regularly"
+    ],
+    [
+     "progressive",
+     "the -ing form with be"
+    ],
+    [
+     "research",
+     "to find information about something"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Simple present vs present progressive",
+     "head": [
+      "Tense",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "simple present",
+       "permanent actions: habits or routines",
+       "The students usually write tests every month."
+      ],
+      [
+       "present progressive",
+       "temporary actions happening now",
+       "The students are writing a test at the moment."
+      ],
+      [
+       "simple present + progressive",
+       "permanent vs temporary",
+       "Saeed lives in Jeddah, but he is studying in Riyadh this year."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Verbs not used in the progressive",
+     "b": [
+      "believe, forget, hear, know",
+      "like, love, need, prefer",
+      "remember, see, understand, want",
+      "Example: Do you want to come to the mall with us? NOT: Are you wanting...",
+      "Example: The scientists don't know the cause of the problem."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: school routines around the world",
+     "steps": [
+      "Work in a group. Do research on routines of schools around the world.",
+      "Write how they are similar or different from your school.",
+      "Use the readings from this unit: Saudi Arabia, Ecuador, Japan.",
+      "Present your findings to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Nawal ____ her homework at the moment.",
+     "o": [
+      "is doing",
+      "does",
+      "do",
+      "doing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Now: progressive."
+    },
+    {
+     "t": "mc",
+     "q": "The scientists ____ the cause of the problem.",
+     "o": [
+      "don't know",
+      "aren't knowing",
+      "not know",
+      "doesn't know"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "know: no progressive."
+    },
+    {
+     "t": "mc",
+     "q": "Look! The children ____ in the lake.",
+     "o": [
+      "are swimming",
+      "swim",
+      "is swimming",
+      "swims"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Look! = now."
+    },
+    {
+     "t": "fill",
+     "q": "The moon ____ around the Earth.",
+     "a": "goes",
+     "acc": [
+      "is going"
+     ],
+     "lvl": "متوسط",
+     "hint": "Always true: simple present."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Abdullah sometimes ____ his bike to school.",
+     "o": [
+      "rides",
+      "is riding",
+      "ride",
+      "riding"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "sometimes = routine."
+    },
+    {
+     "t": "mc",
+     "q": "Please be quiet. The baby ____.",
+     "o": [
+      "is sleeping",
+      "sleeps",
+      "sleep",
+      "is sleep"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Right now."
+    },
+    {
+     "t": "tf",
+     "q": "We say: I am wanting a sandwich.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "want: no progressive."
+    },
+    {
+     "t": "fill",
+     "q": "____ you ____ your email every day? (check)",
+     "a": "Do...check",
+     "acc": [
+      "Do you check"
+     ],
+     "lvl": "متوسط",
+     "hint": "Routine: simple present."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "work out",
+      "usually",
+      "Majid",
+      "at the gym",
+      "three times a week"
+     ],
+     "a": [
+      "Majid",
+      "usually",
+      "works out",
+      "at the gym",
+      "three times a week"
+     ],
+     "lvl": "متوسط",
+     "hint": "Routine with -s."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "My father's car is at the mechanic's, so he ____ the bus to work this week.",
+     "o": [
+      "is taking",
+      "takes",
+      "take",
+      "taking"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Temporary situation."
+    },
+    {
+     "t": "fill",
+     "q": "Fatimah always ____ her teeth after dinner.",
+     "a": "brushes",
+     "acc": [
+      "brush"
+     ],
+     "lvl": "سهل",
+     "hint": "Routine: -es."
+    },
+    {
+     "t": "mc",
+     "q": "Which verb is NOT used in the progressive?",
+     "o": [
+      "prefer",
+      "swim",
+      "run",
+      "write"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A feeling verb."
+    }
+   ],
+   "summary": [
+    "Simple present = habits/routines; present progressive = happening now",
+    "Signal words: usually, every day (simple present); Look! Listen! at the moment (progressive)",
+    "No progressive: believe, forget, hear, know, like, love, need, prefer, remember, see, understand, want",
+    "Project: research school routines worldwide and compare"
+   ],
+   "teacher": {
+    "materials": "Student book, tense comparison chart",
+    "flow": "Warm-up (5 min), tense table (12 min), non-progressive verbs (8 min), exercises A-B (12 min), project research (8 min)",
+    "misconceptions": "Using progressive with like/want/know; using simple present with Look!",
+    "diff": "Support: signal word cards. Challenge: write six sentences about your class right now vs every day"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
