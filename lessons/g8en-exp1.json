@@ -1,0 +1,988 @@
+{
+ "8": [
+  {
+   "id": "g8en_exp1_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Language Review: Units 1-4",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, pages 34-35, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Write what people in different jobs do",
+    "Change can/can't to know how to / don't know how to",
+    "Review present progressive with a picture",
+    "Review pastimes, jobs and everyday conversations"
+   ],
+   "hook": {
+    "q": "Change to know how to: I can swim very well.",
+    "a": "I know how to swim very well."
+   },
+   "vocab": [
+    [
+     "review",
+     "to look again at things you learned"
+    ],
+    [
+     "translator",
+     "a person who changes words between languages"
+    ],
+    [
+     "vegetarian",
+     "a person who doesn't eat meat"
+    ],
+    [
+     "addicted",
+     "unable to stop doing something"
+    ],
+    [
+     "mental health",
+     "the health of your mind"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "What the people do",
+     "b": [
+      "A teacher teaches. A driver drives.",
+      "A translator translates. A manager manages.",
+      "A writer writes. A student studies.",
+      "A salesperson sells. A reporter reports. A nurse takes care of sick people."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "can = know how to",
+     "b": [
+      "I can swim very well. = I know how to swim very well.",
+      "I can't swim at all. = I don't know how to swim at all.",
+      "I can speak Spanish. = I know how to speak Spanish.",
+      "That student can't type. = That student doesn't know how to type.",
+      "Refaa can make her own clothes. = Refaa knows how to make her own clothes."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Present progressive review",
+     "b": [
+      "Is the police officer wearing jeans? No, he isn't. He's wearing a uniform.",
+      "Is the young man buying a burger? Are the man and woman taking a bus?",
+      "Is the boy riding a bike? Is the tourist reading a book? Is the businessman sending an email?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A translator ____.",
+     "o": [
+      "translates",
+      "teaches",
+      "drives",
+      "writes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Between languages."
+    },
+    {
+     "t": "mc",
+     "q": "I can speak Spanish. = I ____ how to speak Spanish.",
+     "o": [
+      "know",
+      "can",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The same meaning."
+    },
+    {
+     "t": "mc",
+     "q": "That student can't type. = That student ____ know how to type.",
+     "o": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "can't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Third person."
+    },
+    {
+     "t": "mc",
+     "q": "Farah can cook delicious Indian food. = Farah ____ how to cook delicious Indian food.",
+     "o": [
+      "knows",
+      "know",
+      "cans",
+      "is"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "She + -s."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Is the police officer wearing jeans? No, he isn't. He's wearing a ____.",
+     "o": [
+      "uniform",
+      "burger",
+      "book",
+      "bike"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the example."
+    },
+    {
+     "t": "mc",
+     "q": "A vegetarian doesn't eat ____.",
+     "o": [
+      "meat",
+      "fruit",
+      "dessert",
+      "bread"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "No meat."
+    },
+    {
+     "t": "mc",
+     "q": "Some people become addicted to video games. They play for many ____.",
+     "o": [
+      "hours",
+      "minutes",
+      "seconds",
+      "years"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the review conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Maha wakes up early every day. The question is: ____",
+     "o": [
+      "When does Maha wake up?",
+      "Where is Maha?",
+      "Who is Maha?",
+      "What is Maha doing?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Asks about time."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "how",
+      "know",
+      "to",
+      "You",
+      "cook"
+     ],
+     "a": [
+      "You",
+      "know",
+      "how",
+      "to",
+      "cook"
+     ],
+     "lvl": "سهل",
+     "hint": "You first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I can't cook. But I know some really good ____.",
+     "a": "restaurants",
+     "acc": [
+      "Restaurants"
+     ],
+     "lvl": "سهل",
+     "hint": "Places to eat."
+    },
+    {
+     "t": "mc",
+     "q": "A manager ____.",
+     "o": [
+      "manages",
+      "drives",
+      "types",
+      "sells"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The job verb."
+    },
+    {
+     "t": "tf",
+     "q": "Most of my friends can't play chess means they don't know how to play chess.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Same meaning."
+    }
+   ],
+   "summary": [
+    "Job verbs: a teacher teaches, a writer writes, a reporter reports",
+    "can = know how to; can't = don't know how to",
+    "Review: present progressive questions about a picture",
+    "Review conversations about pastimes, food and everyday life"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), job verbs (8 min), can = know how to (10 min), picture questions (10 min), conversations review (12 min)",
+    "misconceptions": "knows how to with I; double negatives",
+    "diff": "Support: the job-verb list. Challenge: make five questions for answers like exercise E"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp1_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Reading: Video Games in South Korea",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, pages 36-37, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about professional video gamers in South Korea",
+    "Say what happens at the COEX mall in Seoul",
+    "Learn words: screams, tournament, network, encourage, pressure",
+    "Discuss the good and bad things about video games"
+   ],
+   "hook": {
+    "q": "Their sport is something you don't normally find in the West. What is it?",
+    "a": "Professional video gaming. The stars play the strategy game StarCraft."
+   },
+   "vocab": [
+    [
+     "tournament",
+     "a competition among a group of people"
+    ],
+    [
+     "network",
+     "a group of TV stations"
+    ],
+    [
+     "to encourage",
+     "to tell someone it's a good idea to do something"
+    ],
+    [
+     "pressure",
+     "stress"
+    ],
+    [
+     "fan",
+     "a person who loves a star or team"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "Ask teenagers around the world how they love to spend their free time, and chances are they'll say video games. But no country can compare to South Korea for love of video games!",
+      "You walk around the COEX mall in Seoul on the weekend. Teenagers are hanging out, people are shopping, families are eating in food courts. Then you hear screams from the end of a corridor.",
+      "Hundreds of young people are waving signs and chanting slogans. They are the fans of some of the nation's most famous sports stars, such as Lim-Yo-Hwan, Choi Yeon-Sung, and Suh-Ji-Houn. They are professional video gamers. People admire them for their skill in the science-fiction strategy game StarCraft.",
+      "There are two full-time video game television networks in Korea, and competitive gaming is one of the top televised sports. Thousands of fans attend the StarCraft tournament finals in stadiums.",
+      "South Korea has more than 20,000 public PC gaming rooms, or bangs, which attract more than a million people a day.",
+      "Video games are exciting and offer some real opportunities to solve problems and use strategic and critical thinking skills. Some parents encourage their children to play such video games as a way to relax, as an escape from academic pressure, and as a fun way to use brainpower."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Match the words",
+     "head": [
+      "Word",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "screams",
+       "shouting"
+      ],
+      [
+       "tournament",
+       "competition among a group of people"
+      ],
+      [
+       "network",
+       "group of TV stations"
+      ],
+      [
+       "encourage",
+       "to tell someone it's a good idea to do something"
+      ],
+      [
+       "pressure",
+       "stress"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "No country can compare to ____ for love of video games.",
+     "o": [
+      "South Korea",
+      "Japan",
+      "China",
+      "Brazil"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The COEX mall is in ____.",
+     "o": [
+      "Seoul",
+      "Tokyo",
+      "New York",
+      "Busan"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Korea's capital."
+    },
+    {
+     "t": "mc",
+     "q": "The fans are waving signs and chanting ____.",
+     "o": [
+      "slogans",
+      "songs",
+      "names of food",
+      "numbers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The sports stars play ____.",
+     "o": [
+      "StarCraft",
+      "football",
+      "basketball",
+      "tennis"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A strategy game."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Are the players competing today?",
+     "o": [
+      "No, they are here for selection for a coming tournament",
+      "Yes, the finals",
+      "Yes, every day",
+      "They are sleeping"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Where are the tournament finals?",
+     "o": [
+      "In stadiums",
+      "In the mall",
+      "In schools",
+      "Online only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Thousands of fans attend."
+    },
+    {
+     "t": "mc",
+     "q": "A bang is ____.",
+     "o": [
+      "a public PC gaming room",
+      "a loud noise",
+      "a TV network",
+      "a kind of game"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "More than 20,000 in Korea."
+    },
+    {
+     "t": "mc",
+     "q": "Bangs attract more than ____ people a day.",
+     "o": [
+      "a million",
+      "a thousand",
+      "ten thousand",
+      "a hundred"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "Video games can be an escape from academic ____.",
+     "a": "pressure",
+     "acc": [
+      "Pressure"
+     ],
+     "lvl": "متوسط",
+     "hint": "Stress from school."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A competition among a group of people is a ____.",
+     "a": "tournament",
+     "acc": [
+      "Tournament"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the matching."
+    },
+    {
+     "t": "mc",
+     "q": "Some parents think video games help children ____.",
+     "o": [
+      "relax and use brainpower",
+      "sleep more",
+      "eat more",
+      "study less"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "There is only one video game TV network in Korea.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Two."
+    }
+   ],
+   "summary": [
+    "South Korea loves video games: professional gamers are sports stars",
+    "The COEX mall: fans, signs, screams, selection events",
+    "Two gaming TV networks; finals in stadiums; 20,000 bangs",
+    "Good sides: problem solving, strategy, relaxation from pressure"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), word matching (8 min), questions (10 min), discussion (10 min)",
+    "misconceptions": "Thinking the players compete that day; bang as a noise",
+    "diff": "Support: the word table. Challenge: write about your favorite game with the four questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp1_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Chant: Just Another Day",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, pages 38-39, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Chant Just Another Day about a man's working day",
+    "Learn words: grab, ache, look forward to, strife, share, rush",
+    "Understand expressions: crawl out of bed, get your act together, laid off",
+    "Answer questions about the man's day"
+   ],
+   "hook": {
+    "q": "Why is the man's head aching?",
+    "a": "He didn't sleep all night."
+   },
+   "vocab": [
+    [
+     "to grab",
+     "to take into your hand quickly and firmly"
+    ],
+    [
+     "to ache",
+     "to feel a pain"
+    ],
+    [
+     "to look forward to",
+     "to think about something in the future with pleasure"
+    ],
+    [
+     "strife",
+     "difficulty"
+    ],
+    [
+     "to rush",
+     "to hurry"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The chant",
+     "b": [
+      "I wake up in the morning and I crawl out of bed. I don't feel like movin'. Got a whole day ahead.",
+      "I grab a cup of coffee and make myself a bite. My head is aching. Didn't sleep all night.",
+      "It's just another working day. Nothing in this job to look forward to. I want to get away, get away from this strife. I got to do something, something good with my life.",
+      "The boss calls me in: You're not doing your share. You don't fit in, and you don't seem to care. Get your act together. I've had enough. Just one more chance, or you'll be laid off.",
+      "It's six o'clock, and it's time to go home. Shut the laptop down and hang up the phone. I rush to the station and stand on the train. Tomorrow at eight I'll be back again."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Words and meanings",
+     "head": [
+      "Word",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "grab",
+       "take into your hand quickly and firmly"
+      ],
+      [
+       "ache",
+       "feel a pain"
+      ],
+      [
+       "look forward to",
+       "think about something in the future with pleasure"
+      ],
+      [
+       "strife",
+       "difficulty"
+      ],
+      [
+       "share",
+       "a part that rightly belongs to a person"
+      ],
+      [
+       "rush",
+       "hurry"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Expressions",
+     "b": [
+      "crawl out of bed = get up slowly.",
+      "make myself a bite = make a snack for yourself.",
+      "you don't fit in = you aren't part of the team.",
+      "get your act together = do a better job.",
+      "you'll be laid off = you'll lose your job."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How does the man feel in the morning?",
+     "o": [
+      "Tired and unhappy",
+      "Excited",
+      "Great",
+      "Hungry only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He doesn't feel like movin'."
+    },
+    {
+     "t": "mc",
+     "q": "Does he eat breakfast?",
+     "o": [
+      "Yes, he makes himself a bite",
+      "No, nothing",
+      "Only fruit",
+      "A big meal"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A bite."
+    },
+    {
+     "t": "mc",
+     "q": "Why is his head aching?",
+     "o": [
+      "He didn't sleep all night",
+      "He is sick",
+      "He hit his head",
+      "The coffee is hot"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "What does his boss complain about?",
+     "o": [
+      "He's not doing his share",
+      "He's late every day",
+      "He talks too much",
+      "He eats at his desk"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You're not doing your share."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What time does he finish work?",
+     "o": [
+      "Six o'clock",
+      "Eight o'clock",
+      "Five o'clock",
+      "At night"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It's six o'clock, time to go home."
+    },
+    {
+     "t": "mc",
+     "q": "Crawl out of bed means ____.",
+     "o": [
+      "get up slowly",
+      "jump up",
+      "run",
+      "sleep more"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the expressions."
+    },
+    {
+     "t": "mc",
+     "q": "Get your act together means ____.",
+     "o": [
+      "do a better job",
+      "go to the theater",
+      "wear formal clothes",
+      "act in a film"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the expressions."
+    },
+    {
+     "t": "mc",
+     "q": "You'll be laid off means ____.",
+     "o": [
+      "you'll lose your job",
+      "you'll get a better job",
+      "you'll rest",
+      "you'll travel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the expressions."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "coffee",
+      "a",
+      "grab",
+      "of",
+      "I",
+      "cup"
+     ],
+     "a": [
+      "I",
+      "grab",
+      "a",
+      "cup",
+      "of",
+      "coffee"
+     ],
+     "lvl": "متوسط",
+     "hint": "I first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "To think about something in the future with pleasure is to look ____ to it.",
+     "a": "forward",
+     "acc": [
+      "Forward"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the table."
+    },
+    {
+     "t": "mc",
+     "q": "What does he want to do with his life?",
+     "o": [
+      "Something good",
+      "Nothing",
+      "More of the same",
+      "Sleep"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the chant."
+    },
+    {
+     "t": "tf",
+     "q": "The man loves his job.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Nothing to look forward to."
+    }
+   ],
+   "summary": [
+    "The chant: a tired man's working day",
+    "Morning: coffee, a bite, an aching head",
+    "The boss: get your act together or you'll be laid off",
+    "Evening: rush to the station, back again tomorrow"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), chant along (12 min), vocabulary and expressions (12 min), comprehension (8 min), discussion (8 min)",
+    "misconceptions": "Reading the expressions literally: crawl on hands and knees",
+    "diff": "Support: the expressions list. Challenge: write about a typical day in the man's life"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp1_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Writing: A Typical Day",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, page 39, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Write about a typical day in the life of the man from the chant",
+    "Write two or three verses about a typical day in your life",
+    "Include a chorus in your verses",
+    "Use the chant as a model"
+   ],
+   "hook": {
+    "q": "What is a chorus in a chant or song?",
+    "a": "The part that repeats after each verse."
+   },
+   "vocab": [
+    [
+     "typical",
+     "normal, usual"
+    ],
+    [
+     "verse",
+     "a part of a song or chant"
+    ],
+    [
+     "chorus",
+     "the part that repeats"
+    ],
+    [
+     "schedule",
+     "a plan of your day"
+    ],
+    [
+     "in your own words",
+     "not copying, your own sentences"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "worked",
+     "h": "Write about the man's day",
+     "steps": [
+      "Read the chant again.",
+      "In your own words, write about a typical day in the life of the man.",
+      "Start in the morning: He wakes up and crawls out of bed.",
+      "Write about work and the boss.",
+      "Finish with the evening: He rushes to the station."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: your own chant",
+     "steps": [
+      "Think about what you do every day.",
+      "Write two or three verses like the chant about a typical day in your life.",
+      "Include a chorus.",
+      "Read your chant to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A typical day is a ____ day.",
+     "o": [
+      "normal",
+      "special",
+      "sad",
+      "long"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Usual."
+    },
+    {
+     "t": "mc",
+     "q": "The chorus is the part that ____.",
+     "o": [
+      "repeats",
+      "is sung once",
+      "is quiet",
+      "ends the song"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Again and again."
+    },
+    {
+     "t": "fill",
+     "q": "In your own ____ means not copying.",
+     "a": "words",
+     "acc": [
+      "Words"
+     ],
+     "lvl": "سهل",
+     "hint": "Your sentences."
+    },
+    {
+     "t": "mc",
+     "q": "A verse is ____.",
+     "o": [
+      "a part of a song or chant",
+      "a kind of food",
+      "a job",
+      "a place"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Songs have verses."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which could be a line in your chant?",
+     "o": [
+      "I wake up early and get ready for school.",
+      "The man is tired.",
+      "StarCraft is a game.",
+      "Seoul is a city."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "About your day."
+    },
+    {
+     "t": "mc",
+     "q": "The man's typical day ends at the ____.",
+     "o": [
+      "station",
+      "office",
+      "mall",
+      "school"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He rushes to the station."
+    },
+    {
+     "t": "mc",
+     "q": "In the morning, the man grabs a cup of ____.",
+     "o": [
+      "coffee",
+      "tea",
+      "water",
+      "juice"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the chant."
+    },
+    {
+     "t": "tf",
+     "q": "Your chant must copy the man's day exactly.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It's about YOUR day."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Tomorrow at eight I'll be back ____.",
+     "a": "again",
+     "acc": [
+      "Again"
+     ],
+     "lvl": "سهل",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "A schedule is ____.",
+     "o": [
+      "a plan of your day",
+      "a song",
+      "a meal",
+      "a job"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Times and activities."
+    },
+    {
+     "t": "tf",
+     "q": "A chorus comes only once in a chant.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It repeats."
+    }
+   ],
+   "summary": [
+    "Write about the man's typical day in your own words",
+    "Morning, work, the boss, the evening train",
+    "Project: two or three verses about YOUR typical day",
+    "Include a chorus that repeats"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), read the chant again (5 min), write about the man's day (15 min), write your own verses with a chorus (15 min), share (5 min)",
+    "misconceptions": "Copying the chant word for word; missing the chorus",
+    "diff": "Support: the writing steps. Challenge: perform your chant for the class"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
