@@ -1,0 +1,1660 @@
+{
+  "9": [
+    {
+      "id": "g9en_06_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Listen and Discuss: Quality of Life",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 58-59, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Say what makes a good quality of life in a town",
+        "Read clues and guess the cities and countries",
+        "Use comparatives and superlatives from the article",
+        "Rank quality-of-life indicators"
+      ],
+      "hook": {
+        "q": "What do people mean when they say a town has a good quality of life?",
+        "a": "For example: clean air, safety, good schools, and green areas."
+      },
+      "vocab": [
+        [
+          "efficient",
+          "working well and fast"
+        ],
+        [
+          "punctual",
+          "always on time"
+        ],
+        [
+          "fare",
+          "the price of a trip"
+        ],
+        [
+          "commuter",
+          "a person who travels to work every day"
+        ],
+        [
+          "approximately",
+          "about, nearly"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Guess the places (A Japan, B Hong Kong)",
+          "b": [
+            "A: The public transportation system is the most efficient in the world; bullet trains travel at 186 miles (300 kilometers) per hour and are extremely punctual. Express train fares are as expensive as airplane fares, but the trip is usually shorter. (Japan)",
+            "B: The city is known to be one of the safest cities in the world; its crime rate is roughly the same as Singapore's, but lower than Tokyo's and Toronto's. (Hong Kong)"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Guess the places (C Cambridge, D Mexico City)",
+          "b": [
+            "C: It is home to one of the oldest and largest universities in the world; the town isn't as quiet as it used to be, but the quality of life is still just as good; a quarter of the population cycles around town. (Cambridge, England)",
+            "D: Surveys show the city has the worst traffic in the world - worse than Sao Paulo; the average commuter spends four hours in traffic per day; about 6 million vehicles carry 22 million people. (Mexico City)"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Quality-of-life indicators",
+          "b": [
+            "Cost of living, cost of housing, clean air/air quality",
+            "Low crime rate, green areas",
+            "Hospitals, schools, public transportation",
+            "Culture and recreation"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Bullet trains in Japan travel at ____ per hour.",
+          "o": [
+            "186 miles (300 km)",
+            "100 miles",
+            "500 km",
+            "60 miles"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Extremely punctual too."
+        },
+        {
+          "t": "fill",
+          "q": "Hong Kong's crime rate is roughly the same as ____'s.",
+          "a": "Singapore",
+          "acc": [
+            "Singapore's"
+          ],
+          "lvl": "متوسط",
+          "hint": "But lower than Tokyo's."
+        },
+        {
+          "t": "mc",
+          "q": "A quarter of the population cycles in:",
+          "o": [
+            "Cambridge",
+            "Hong Kong",
+            "Mexico City",
+            "Tokyo"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The university town."
+        },
+        {
+          "t": "mc",
+          "q": "The average commuter in Mexico City spends ____ in traffic per day.",
+          "o": [
+            "four hours",
+            "one hour",
+            "30 minutes",
+            "eight hours"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The worst traffic in the world."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "In Japan, express train fares are as expensive as airplane fares.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "But the train trip is shorter."
+        },
+        {
+          "t": "fill",
+          "q": "Mexico City has approximately ____ million vehicles.",
+          "a": "6",
+          "acc": [
+            "6",
+            "six"
+          ],
+          "lvl": "متوسط",
+          "hint": "Carrying 22 million people."
+        },
+        {
+          "t": "mc",
+          "q": "Which is NOT a quality-of-life indicator?",
+          "o": [
+            "Fast food",
+            "Clean air",
+            "Schools",
+            "Green areas"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Check the chart."
+        },
+        {
+          "t": "tf",
+          "q": "Cambridge is quieter now than it used to be.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It isn't as quiet as it used to be."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The trains are extremely ____; they are always on time.",
+          "a": "punctual",
+          "acc": [
+            "Punctual"
+          ],
+          "lvl": "متوسط",
+          "hint": "On time."
+        },
+        {
+          "t": "mc",
+          "q": "Hong Kong's crime rate is ____ than Tokyo's.",
+          "o": [
+            "lower",
+            "higher",
+            "the same as",
+            "double"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "One of the safest cities."
+        },
+        {
+          "t": "tf",
+          "q": "Sao Paulo's traffic is better than Mexico City's.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Mexico City's is worse."
+        }
+      ],
+      "summary": "Guess four places from clues: Japan (the most efficient public transportation; 300 km/h bullet trains), Hong Kong (one of the safest cities; crime rate like Singapore's), Cambridge (one of the oldest universities; a quarter of the people cycle), and Mexico City (the worst traffic in the world; four hours a day in traffic, 6 million vehicles). Then rank quality-of-life indicators: cost of living, clean air, low crime, green areas, hospitals, schools, transportation, culture.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 58-59",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: quality of life",
+          "Read the clues and guess the places",
+          "Quick Check: comparatives and true/false",
+          "Pair Work and ranking indicators",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking bullet trains are faster than sound",
+          "Believing Cambridge has a noise problem from the text"
+        ],
+        "diff": "Stronger students write three clues for their own city for a partner to guess"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_06_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Grammar: Comparatives, Superlatives, As...As, Indirect Questions",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 60-61, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Form comparatives and superlatives of adjectives",
+        "Use less/the least and irregular forms good/better/best, bad/worse/worst",
+        "Compare with as...as and just as...as",
+        "Ask indirect questions with Do you know and Could you tell me"
+      ],
+      "hook": {
+        "q": "Which is faster, the bus or the train?",
+        "a": "Trains are faster than buses."
+      },
+      "vocab": [
+        [
+          "comparative",
+          "comparing two: faster than"
+        ],
+        [
+          "superlative",
+          "the top of all: the fastest"
+        ],
+        [
+          "irregular",
+          "not following the rule: good/better/best"
+        ],
+        [
+          "indirect question",
+          "a question inside a question: Do you know where the bank is?"
+        ],
+        [
+          "inversion",
+          "switching the subject and verb order"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Comparative and superlative",
+          "head": [
+            "Adjective",
+            "Comparative",
+            "Superlative"
+          ],
+          "rows": [
+            [
+              "fast",
+              "faster than",
+              "the fastest"
+            ],
+            [
+              "expensive",
+              "more expensive than",
+              "the most expensive"
+            ],
+            [
+              "good",
+              "better than",
+              "the best"
+            ],
+            [
+              "bad",
+              "worse than",
+              "the worst"
+            ],
+            [
+              "less/least",
+              "less expensive than",
+              "the least expensive"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Comparisons with as...as",
+          "b": [
+            "Use as...as to say two things are the same or different; use just for emphasis.",
+            "In Japan, trains are as expensive as planes.",
+            "This hostel is just as comfortable as the hotel, and it doesn't cost as much.",
+            "Our neighborhood isn't as noisy as our old one, and it isn't as dangerous."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Indirect questions: no inversion",
+          "head": [
+            "Direct",
+            "Indirect"
+          ],
+          "rows": [
+            [
+              "Where is the nearest bank?",
+              "Do you know where the nearest bank is?"
+            ],
+            [
+              "When does the store open?",
+              "Do you know when the store opens?"
+            ],
+            [
+              "Where can I get good pizza?",
+              "Could you tell me where I can get good pizza?"
+            ],
+            [
+              "Who planned this town?",
+              "Could you tell me who planned this town?"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "From the conversation (exercise D)",
+          "b": [
+            "What is the best restaurant in town? I think it's Antonio's.",
+            "Antonio's isn't as good as Gino's. Gino's has better pasta than Antonio's.",
+            "It's the most popular restaurant in town, but still not the best place to eat.",
+            "No one's cooking is as good as my mom's."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Planes are ____ means of transport.",
+          "o": [
+            "the fastest",
+            "faster",
+            "fastest than",
+            "the fast"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The superlative."
+        },
+        {
+          "t": "fill",
+          "q": "Gino's has ____ pasta than Antonio's.",
+          "a": "better",
+          "acc": [
+            "Better"
+          ],
+          "lvl": "سهل",
+          "hint": "good → better."
+        },
+        {
+          "t": "mc",
+          "q": "The subway is ____ expensive way to travel.",
+          "o": [
+            "the least",
+            "the less",
+            "less",
+            "least than"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The superlative of less."
+        },
+        {
+          "t": "mc",
+          "q": "Do you know where the nearest bank ____?",
+          "o": [
+            "is",
+            "is it",
+            "it is?",
+            "be"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "No inversion in indirect questions."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Just as...as' means the two things are:",
+          "o": [
+            "the same",
+            "very different",
+            "opposite",
+            "unrelated"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The hostel is just as comfortable as the hotel."
+        },
+        {
+          "t": "tf",
+          "q": "'Bad' becomes 'worse' in the comparative.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Irregular form."
+        },
+        {
+          "t": "fill",
+          "q": "Could you tell me when the store ____?",
+          "a": "opens",
+          "acc": [
+            "Opens"
+          ],
+          "lvl": "متوسط",
+          "hint": "No inversion."
+        },
+        {
+          "t": "mc",
+          "q": "Many people say Sao Paulo has the ____ traffic in the world.",
+          "o": [
+            "worst",
+            "worse",
+            "baddest",
+            "most bad"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "bad → worst."
+        },
+        {
+          "t": "tf",
+          "q": "In Japan, trains are as expensive as planes.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the as...as examples."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "My hometown has the ____ air of all the towns. (clean)",
+          "a": "cleanest",
+          "acc": [
+            "Cleanest"
+          ],
+          "lvl": "متوسط",
+          "hint": "The superlative."
+        },
+        {
+          "t": "mc",
+          "q": "Which indirect question is correct?",
+          "o": [
+            "Do you know what time the bus arrives?",
+            "Do you know what time does the bus arrive?",
+            "Do you know arrives the bus?",
+            "Do you know the bus arrives what time?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "No inversion."
+        },
+        {
+          "t": "tf",
+          "q": "Housing is usually more expensive in the country than in the city.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It's usually less expensive."
+        }
+      ],
+      "summary": "Comparatives and superlatives: Trains are faster than buses; planes are the fastest; the subway is the least expensive way to travel; good/better/the best, bad/worse/the worst. Comparisons with as...as (just for emphasis): trains in Japan are as expensive as planes; this hostel is just as comfortable as the hotel. Indirect questions have no inversion: Do you know where the nearest bank is? Could you tell me when the store opens?",
+      "teacher": {
+        "materials": [
+          "Student Book pages 60-61",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the article's comparatives",
+          "Present the forms table and as...as",
+          "Present indirect questions",
+          "Exercises A-D",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Writing 'more faster'",
+          "Keeping inversion in indirect questions"
+        ],
+        "diff": "Stronger students write four indirect questions to ask a visitor about their city"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_06_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Listening: Garbage and Recycling + Intonation",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 62, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Choose the best place for a student to live from ads",
+        "Understand a news story about garbage and recycling",
+        "Use rising intonation for indirect questions and falling for information questions",
+        "Talk about changes in my town"
+      ],
+      "hook": {
+        "q": "What should Yousef look for in a place to live?",
+        "a": "A small, quiet place in a good neighborhood that he can afford."
+      },
+      "vocab": [
+        [
+          "furnished",
+          "with furniture"
+        ],
+        [
+          "studio apartment",
+          "one-room apartment"
+        ],
+        [
+          "recyclable",
+          "able to be used again"
+        ],
+        [
+          "coupon",
+          "a ticket that gives you something"
+        ],
+        [
+          "stadium",
+          "a large sports ground"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Language in Context: Yousef's choices",
+          "b": [
+            "Yousef wants a small, quiet place in a good neighborhood; he has a motorcycle, is a student with a part-time job, and earns about $1,500 a month.",
+            "Large room near university, fully furnished, no parking: $350 a month.",
+            "Small studio apartment, excellent neighborhood, green space, quiet, safe, near shopping and the train station, parking available: $450 a month.",
+            "One-bedroom apartment (third floor, no elevator), near public transportation and park: $700 a month.",
+            "Small house with a garden downtown, near restaurants and sports center: $900 a month."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Listening: garbage and recycling (true or false)",
+          "b": [
+            "The garbage from one week in Mexico City can fill a large stadium.",
+            "The United States doesn't produce as much garbage as Mexico.",
+            "Today, only paper and cans are recyclable.",
+            "About one hundred pounds of recycled paper saves one tree.",
+            "In Curitiba, Brazil, people can get bus coupons when they recycle garbage."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: intonation",
+          "b": [
+            "Indirect question - rising intonation: Do you know where the bus stop is?",
+            "Information question with Where - falling intonation: Where is the museum?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Yousef earns about ____ a month.",
+          "o": [
+            "$1,500",
+            "$450",
+            "$900",
+            "$350"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From his part-time job."
+        },
+        {
+          "t": "fill",
+          "q": "The studio apartment is near the shopping mall and the ____ station.",
+          "a": "train",
+          "acc": [
+            "Train"
+          ],
+          "lvl": "متوسط",
+          "hint": "Two blocks away."
+        },
+        {
+          "t": "mc",
+          "q": "Which place has parking available?",
+          "o": [
+            "The studio apartment",
+            "The room near the university",
+            "The one-bedroom apartment",
+            "None"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Below the building."
+        },
+        {
+          "t": "mc",
+          "q": "In Curitiba, Brazil, people get ____ when they recycle.",
+          "o": [
+            "bus coupons",
+            "money only",
+            "trees",
+            "food"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the listening."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "About one hundred pounds of recycled paper saves one tree.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the news story."
+        },
+        {
+          "t": "fill",
+          "q": "Do you know where the bus stop is? This question has ____ intonation.",
+          "a": "rising",
+          "acc": [
+            "Rising"
+          ],
+          "lvl": "متوسط",
+          "hint": "Indirect questions go up."
+        },
+        {
+          "t": "mc",
+          "q": "'Where is the museum?' has ____ intonation.",
+          "o": [
+            "falling",
+            "rising",
+            "flat",
+            "no"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Information questions go down."
+        },
+        {
+          "t": "tf",
+          "q": "Today, only paper and cans are recyclable.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "More things are recyclable now."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A furnished apartment has ____.",
+          "a": "furniture",
+          "acc": [
+            "Furniture"
+          ],
+          "lvl": "سهل",
+          "hint": "Chairs, beds, tables."
+        },
+        {
+          "t": "mc",
+          "q": "The class vote is about:",
+          "o": [
+            "which place is best for Yousef",
+            "the best restaurant",
+            "the best team",
+            "the best film"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Step 2 of the activity."
+        },
+        {
+          "t": "tf",
+          "q": "The garbage of one week in Mexico City can fill a large stadium.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the listening."
+        }
+      ],
+      "summary": "Help Yousef choose a home: a $350 furnished room near the university (no parking), a $450 studio in an excellent quiet neighborhood near the train (parking available), a $700 one-bedroom apartment (no elevator), or a $900 downtown house with a garden. Listening: a news story about garbage and recycling - Mexico City's weekly garbage could fill a stadium, 100 pounds of recycled paper saves a tree, and Curitiba, Brazil gives bus coupons for recycling. Pronunciation: rising intonation for indirect questions, falling for information questions.",
+      "teacher": {
+        "materials": [
+          "Student Book page 62",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Read the four rental ads and choose for Yousef",
+          "Class vote",
+          "Listening: true or false",
+          "Intonation practice",
+          "About You: changes in your town"
+        ],
+        "misconceptions": [
+          "Choosing the most expensive place automatically",
+          "Using rising intonation for Where questions"
+        ],
+        "diff": "Stronger students write an ad for an apartment in their neighborhood"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_06_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Conversation: In the Suburbs",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 63, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation about two neighborhoods",
+        "Describe the good and bad sides of a place to live",
+        "Use Real Talk: a bit, run down, Definitely, you can't have it all",
+        "Talk about my own neighborhood"
+      ],
+      "hook": {
+        "q": "What do you like and dislike about your neighborhood?",
+        "a": "For example: I like the parks, but I dislike the traffic."
+      },
+      "vocab": [
+        [
+          "suburbs",
+          "areas outside the city center"
+        ],
+        [
+          "to renovate",
+          "to fix and make new again"
+        ],
+        [
+          "cozy",
+          "warm and comfortable"
+        ],
+        [
+          "to commute",
+          "to travel to work or school every day"
+        ],
+        [
+          "facilities",
+          "useful places: parks, malls, stores"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Adel's place in the suburbs",
+          "b": [
+            "Adel has lived in the suburbs since he started college, about two years ago.",
+            "The apartment was a bit run down, so he had to renovate it; now it's nice and cozy.",
+            "The neighborhood is quiet and safe, with nice neighbors, parks, supermarkets, and a mall.",
+            "The only thing is that he spends a lot of time commuting to college. But you can't have it all."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Faris's place near the stadium",
+          "b": [
+            "Faris lives about two blocks from the Rangers' stadium.",
+            "He often can't find a place to park, and there's sometimes a lot of noise because of the games.",
+            "Adel asks: Why don't you find another place and move out?"
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: Faris's response",
+          "steps": [
+            "1 It's close to my college.",
+            "2 I guess I'm used to it.",
+            "3 Now I'm a Rangers fan.",
+            "4 Your idea: write your own ending."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "a bit = a little",
+            "run down = in need of fixing/not looked after",
+            "Definitely! = an expression that shows strong agreement",
+            "The only thing is that... = used to introduce a problem",
+            "you can't have it all = everything has something negative"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How long has Adel lived in the suburbs?",
+          "o": [
+            "About two years",
+            "Six months",
+            "Ten years",
+            "All his life"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Since he started college."
+        },
+        {
+          "t": "fill",
+          "q": "The apartment was a bit run down, so he had to ____ it.",
+          "a": "renovate",
+          "acc": [
+            "Renovate"
+          ],
+          "lvl": "متوسط",
+          "hint": "Fix it."
+        },
+        {
+          "t": "mc",
+          "q": "What doesn't Adel like about the suburbs?",
+          "o": [
+            "Commuting to college",
+            "The neighbors",
+            "The noise",
+            "The mall"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The only thing is that..."
+        },
+        {
+          "t": "mc",
+          "q": "Faris lives near:",
+          "o": [
+            "the Rangers' stadium",
+            "the airport",
+            "the beach",
+            "the university"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Two blocks away."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What doesn't Faris like about his place?",
+          "o": [
+            "Parking problems and noise from the games",
+            "The rent",
+            "The neighbors",
+            "The size"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Because of the stadium."
+        },
+        {
+          "t": "tf",
+          "q": "Adel's neighborhood is dangerous.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It's quiet and safe."
+        },
+        {
+          "t": "fill",
+          "q": "You can't have it ____.",
+          "a": "all",
+          "acc": [
+            "All"
+          ],
+          "lvl": "متوسط",
+          "hint": "Everything has something negative."
+        },
+        {
+          "t": "mc",
+          "q": "'Run down' means:",
+          "o": [
+            "in need of fixing",
+            "very modern",
+            "very big",
+            "very clean"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Adel has nice neighbors.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "He's glad he moved there."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I spend a lot of time ____ to college.",
+          "a": "commuting",
+          "acc": [
+            "Commuting"
+          ],
+          "lvl": "متوسط",
+          "hint": "Traveling every day."
+        },
+        {
+          "t": "mc",
+          "q": "A good ending for Faris:",
+          "o": [
+            "Now I'm a Rangers fan.",
+            "I hate football.",
+            "I'm moving tomorrow.",
+            "I never watch games."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A positive reason to stay."
+        },
+        {
+          "t": "tf",
+          "q": "Faris's place is quiet at night.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "There's noise from the games."
+        }
+      ],
+      "summary": "Adel has lived in the suburbs for about two years; he renovated his run-down apartment, and now it's cozy in a quiet, safe neighborhood with parks and a mall - but he spends a lot of time commuting to college. Faris lives two blocks from the Rangers' stadium and can't find parking and hears game noise; Adel asks why he doesn't move out. Real Talk: a bit, run down, Definitely!, the only thing is that, you can't have it all. Students talk about their own neighborhoods.",
+      "teacher": {
+        "materials": [
+          "Student Book page 63",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: your neighborhood",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn: neighborhood discussion"
+        ],
+        "misconceptions": [
+          "Thinking Adel dislikes his neighbors",
+          "Reading 'you can't have it all' as 'you can have everything'"
+        ],
+        "diff": "Stronger students write three sentences about their neighborhood with 'the only thing is that'"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_06_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Reading: The Bride of the Red Sea",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 64-65, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about Jeddah as a global city",
+        "Choose meanings of words from context",
+        "Mark what a visitor can do in Jeddah",
+        "Discuss which city I would like to live in"
+      ],
+      "hook": {
+        "q": "Which cities in the Middle East do you think have the best quality of life? Why?",
+        "a": "For example: Jeddah, because of its culture, education, and the Corniche."
+      },
+      "vocab": [
+        [
+          "consecutive",
+          "in an unbroken series"
+        ],
+        [
+          "aspects",
+          "features"
+        ],
+        [
+          "gateway",
+          "an entrance way"
+        ],
+        [
+          "pilgrims",
+          "people traveling for Hajj"
+        ],
+        [
+          "souq",
+          "a traditional market"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "A global city",
+          "b": [
+            "For 20 consecutive years, Jeddah has been named a 'global city' by the GaWC for offering a high quality of life to its citizens.",
+            "Residents and visitors point out its cultural diversity, modern architecture and engineering, rich cultural heritage, and high quality of education.",
+            "Jeddah is a leading destination for international students and the gateway to the Holy City of Makkah, hosting millions of pilgrims on their way to Hajj every year."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Landmarks and art",
+          "b": [
+            "King Fahd's Fountain, the highest fountain in the world, jets water as high as 312 meters and can be seen from nearly everywhere in the city.",
+            "Other landmarks: the NCB Tower, the IDB Tower, and the Jeddah Municipality Tower; the planned 1,000-meter Kingdom Tower would be the world's tallest building.",
+            "During the 1980s many works of art were introduced into public areas, making Jeddah one of the largest open-air galleries in the world.",
+            "Bayt Naseef in Al-Balad was home to the wealthy merchant family who hosted King Abdulaziz Ibn Saud in 1925; today it houses a historic museum."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Al-Balad and recreation",
+          "b": [
+            "The historic center of Al-Balad blends traditional houses and modern glass skyscrapers, with traditional souqs and designer boutiques; huge efforts are being made to preserve its historical architecture.",
+            "Jeddah is famous for recreation: football and athletic clubs, the Corniche with its restaurants and beach, an amusement park, and the coral reefs of the Red Sea, popular with scuba divers."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'For 20 consecutive years' means:",
+          "o": [
+            "an unbroken series of years",
+            "recent years",
+            "future years",
+            "leap years"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Line 1 context."
+        },
+        {
+          "t": "fill",
+          "q": "King Fahd's Fountain jets water as high as ____ meters.",
+          "a": "312",
+          "acc": [
+            "312",
+            "three hundred twelve"
+          ],
+          "lvl": "متوسط",
+          "hint": "The highest in the world."
+        },
+        {
+          "t": "mc",
+          "q": "Jeddah is the gateway to:",
+          "o": [
+            "the Holy City of Makkah",
+            "Riyadh",
+            "Abha",
+            "Dammam"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Millions of pilgrims pass through."
+        },
+        {
+          "t": "mc",
+          "q": "Bayt Naseef today houses:",
+          "o": [
+            "a historic museum",
+            "a mall",
+            "a stadium",
+            "a university"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In Al-Balad."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which can a visitor NOT do yet according to the article?",
+          "o": [
+            "Visit the finished Kingdom Tower",
+            "See King Fahd's Fountain",
+            "Shop in Al-Balad",
+            "Meet people from different cultures"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It is only planned."
+        },
+        {
+          "t": "tf",
+          "q": "A light breeze cools the coast in the Corniche area.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Visitors eat and relax there."
+        },
+        {
+          "t": "fill",
+          "q": "Al-Balad's marketplace combines traditional souqs and designer ____.",
+          "a": "boutiques",
+          "acc": [
+            "Boutiques"
+          ],
+          "lvl": "متوسط",
+          "hint": "Modern shops."
+        },
+        {
+          "t": "mc",
+          "q": "'A leading destination' means:",
+          "o": [
+            "most important",
+            "winning",
+            "popular only",
+            "far"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Context meaning."
+        },
+        {
+          "t": "tf",
+          "q": "Jeddah is called the Bride of the Red Sea.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The title."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The coral reefs of the Red Sea are popular with scuba ____.",
+          "a": "divers",
+          "acc": [
+            "Divers"
+          ],
+          "lvl": "سهل",
+          "hint": "Underwater swimmers."
+        },
+        {
+          "t": "mc",
+          "q": "The article says Jeddah's art makes it one of the largest ____ galleries in the world.",
+          "o": [
+            "open-air",
+            "indoor",
+            "private",
+            "underground"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Sculptures in the streets."
+        },
+        {
+          "t": "tf",
+          "q": "Huge efforts are being made to destroy Al-Balad's architecture.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "To preserve it."
+        }
+      ],
+      "summary": "The Bride of the Red Sea: Jeddah has been named a 'global city' by the GaWC for 20 consecutive years for its high quality of life - cultural diversity, modern architecture, rich heritage, and quality education. It is the gateway to Makkah for millions of pilgrims. Landmarks include King Fahd's Fountain (312 meters, the world's highest) and the planned 1,000-meter Kingdom Tower; 1980s artworks made it one of the largest open-air galleries in the world. Al-Balad blends traditional souqs with designer boutiques near historic Bayt Naseef, and the Corniche and Red Sea coral reefs offer recreation.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 64-65",
+          "Photos of Jeddah",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: best cities in the Middle East",
+          "Read the article in sections",
+          "After Reading: context meanings and visitor activities",
+          "Discussion: a city you'd like to live in",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking Kingdom Tower is finished",
+          "Believing Bayt Naseef shows modern sculptures"
+        ],
+        "diff": "Stronger students write three sentences comparing Jeddah with their city"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_06_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Writing: My City and Vision 2030 + Essay Paragraphs",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 66, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Chart the assets and aims of Saudi Arabia",
+        "Read an extract from Vision 2030 and identify assets and aims",
+        "Organize an essay: introduction, body, conclusion",
+        "Write an essay about the aims of my city or neighborhood"
+      ],
+      "hook": {
+        "q": "What are the greatest assets of Saudi Arabia?",
+        "a": "For example: its natural resources, its people, and its location between three continents."
+      },
+      "vocab": [
+        [
+          "asset",
+          "an advantage or benefit a place has"
+        ],
+        [
+          "aim",
+          "a goal for the future"
+        ],
+        [
+          "extract",
+          "a part taken from a longer text"
+        ],
+        [
+          "topic sentence",
+          "the sentence that gives a paragraph's main idea"
+        ],
+        [
+          "conclusion",
+          "the paragraph that sums up the essay"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Vision 2030 extract: assets",
+          "b": [
+            "Saudi Arabia has many natural resources, such as oil, gold and other valuable minerals.",
+            "More importantly, it is blessed with the strength and potential of its people.",
+            "The families of Saudi Arabia are a strong and important part of society; the country is rich in culture.",
+            "Saudi Arabia is blessed with a good location - in between Africa, Asia and Europe - and a beautiful natural environment with a stable climate."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Vision 2030 extract: aims",
+          "b": [
+            "More cultural events and activities will be organized; there will be more libraries, galleries, museums, and sports facilities.",
+            "Health care and education will be available to all citizens.",
+            "A high-quality educational system will meet the needs of the job market.",
+            "Telecommunications and information technology will be developed, and tourism will be developed to attract visitors."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Writing Corner: essay organization",
+          "steps": [
+            "Essays begin with an introductory paragraph that presents the main idea.",
+            "The main body may have one or many paragraphs; each focuses on a specific topic, usually with a topic sentence.",
+            "At the end, a conclusion sums up the main idea of the essay."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "An asset is:",
+          "o": [
+            "an advantage a place has",
+            "a problem",
+            "a plan",
+            "a person"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like natural resources."
+        },
+        {
+          "t": "fill",
+          "q": "Saudi Arabia lies between Africa, Asia, and ____.",
+          "a": "Europe",
+          "acc": [
+            "europe"
+          ],
+          "lvl": "سهل",
+          "hint": "A blessed location."
+        },
+        {
+          "t": "mc",
+          "q": "The first paragraph of an essay:",
+          "o": [
+            "presents the main idea",
+            "sums up",
+            "gives examples only",
+            "asks questions"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The introduction."
+        },
+        {
+          "t": "mc",
+          "q": "Which is an aim in the extract?",
+          "o": [
+            "There will be more libraries and museums.",
+            "Saudi Arabia has oil.",
+            "Families are strong.",
+            "The location is good."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A future goal."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A paragraph in the body usually has:",
+          "o": [
+            "a topic sentence",
+            "a title",
+            "a rhyme",
+            "a picture"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It develops a specific topic."
+        },
+        {
+          "t": "tf",
+          "q": "The conclusion sums up the main idea of the essay.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The last paragraph."
+        },
+        {
+          "t": "fill",
+          "q": "The country is rich in ____; more cultural events will be organized.",
+          "a": "culture",
+          "acc": [
+            "Culture"
+          ],
+          "lvl": "سهل",
+          "hint": "From the extract."
+        },
+        {
+          "t": "mc",
+          "q": "In exercise A, your chart is organized around:",
+          "o": [
+            "themes like Education and Tourism",
+            "names",
+            "dates",
+            "prices"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Family and Community, Environment, etc."
+        },
+        {
+          "t": "tf",
+          "q": "The extract says health care and education will be available to all citizens.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From Vision 2030."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Each body paragraph focuses on a specific ____.",
+          "a": "topic",
+          "acc": [
+            "Topic"
+          ],
+          "lvl": "متوسط",
+          "hint": "With a topic sentence."
+        },
+        {
+          "t": "mc",
+          "q": "Your essay should include:",
+          "o": [
+            "how good citizens can help achieve the aims",
+            "only problems",
+            "only history",
+            "nothing personal"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Exercise C."
+        },
+        {
+          "t": "tf",
+          "q": "The Vision 2030 text was drafted as instructed by King Salman bin Abdulaziz Al Saud.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "The note under the extract."
+        }
+      ],
+      "summary": "Create a chart of Saudi Arabia's assets and aims around themes like Family and Community, Education, Environment, Culture, Transportation, and Tourism. Read the Vision 2030 extract: circle the assets (natural resources, strong people and families, rich culture, a location between Africa, Asia and Europe) and underline the aims (more libraries, galleries and museums, health care and education for all, a job-market education system, developed technology and tourism). Writing Corner: essays have an introduction with the main idea, body paragraphs each with a topic sentence, and a conclusion. Write an essay about the aims of your city or neighborhood.",
+      "teacher": {
+        "materials": [
+          "Student Book page 66",
+          "Chart paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Exercise A: assets and aims chart",
+          "Read the Vision 2030 extract; circle and underline",
+          "Present essay organization",
+          "Exercise C: city chart and essay",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Mixing assets (now) with aims (future)",
+          "Writing body paragraphs without a topic sentence"
+        ],
+        "diff": "Stronger students add a paragraph on how citizens can help achieve the aims"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_06_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 6: Do You Know Where It Is?",
+      "title": "Project: Present a City + The Definite Article",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 6: Do You Know Where It Is?, pages 65-67, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Present the features of a town or city in a group",
+        "Use the for specific, known, and one-of-a-kind nouns",
+        "Use the with superlatives, oceans, seas, rivers, and deserts",
+        "Know when not to use the"
+      ],
+      "hook": {
+        "q": "Which city in the world would you present to the class?",
+        "a": "For example: Jeddah, because of the Corniche and Al-Balad."
+      },
+      "vocab": [
+        [
+          "definite article",
+          "the word 'the'"
+        ],
+        [
+          "specific",
+          "particular, known"
+        ],
+        [
+          "one of a kind",
+          "the only one: the sun"
+        ],
+        [
+          "proper name",
+          "a name: Fahd, Dubai"
+        ],
+        [
+          "mountain range",
+          "a line of mountains: the Alps"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: present a city",
+          "steps": [
+            "Work in groups. Select a town or city in your country or in the world.",
+            "Present its features to the class.",
+            "Say why you chose it."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "When to use the",
+          "b": [
+            "For specific objects or people introduced before or known: He is a tourist. The tourist is in Jeddah.",
+            "With the superlative: Planes are the fastest means of transport.",
+            "For objects that are one of a kind: the Earth, the sun, the moon, the sky, the stars, the sea.",
+            "With oceans, seas, rivers, mountain ranges, deserts, groups of states, and monuments: the Red Sea, the Amazon, the Alps, the Arabian Desert, the United States, the Eiffel Tower, the National Museum."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "When NOT to use the",
+          "b": [
+            "With plural or noncount nouns when talking in general: Technology is used in classrooms.",
+            "With proper names, possessive adjectives, months, days of the week, meals, games, and sports: Fahd is my brother. Let's play tennis after lunch.",
+            "With home, school, work, business, and vacation used for their purpose: He is in Dubai on business."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "From the exercise",
+          "b": [
+            "When the sun goes down at night, you can see the moon and the stars.",
+            "The Burj Khalifa in Dubai is the tallest building in the world.",
+            "The Great Pyramid of Giza is one of the Seven Wonders of the Ancient World.",
+            "The coral reefs in the Red Sea are a popular destination for scuba divers."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Planes are ____ fastest means of transport.",
+          "o": [
+            "the",
+            "a",
+            "an",
+            "no article"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The with superlatives."
+        },
+        {
+          "t": "fill",
+          "q": "He is a tourist. ____ tourist is in Jeddah.",
+          "a": "The",
+          "acc": [
+            "the"
+          ],
+          "lvl": "متوسط",
+          "hint": "Introduced before."
+        },
+        {
+          "t": "mc",
+          "q": "Which takes 'the'?",
+          "o": [
+            "the Red Sea",
+            "the Fahd",
+            "the tennis",
+            "the lunch"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Names of seas."
+        },
+        {
+          "t": "mc",
+          "q": "He is in Dubai on ____ business.",
+          "o": [
+            "no article",
+            "the",
+            "a",
+            "an"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Business for its purpose."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "____ Burj Khalifa is ____ tallest building in the world.",
+          "o": [
+            "The / the",
+            "A / the",
+            "The / a",
+            "No article / the"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Monument + superlative."
+        },
+        {
+          "t": "tf",
+          "q": "We say 'the Amazon' and 'the Alps'.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Rivers and mountain ranges."
+        },
+        {
+          "t": "fill",
+          "q": "____ technology is used in classrooms. (in general - write 'none' if no article)",
+          "a": "none",
+          "acc": [
+            "None",
+            "no article",
+            "-"
+          ],
+          "lvl": "متوسط",
+          "hint": "Noncount in general."
+        },
+        {
+          "t": "mc",
+          "q": "The Great Pyramid of Giza is one of the Seven Wonders of ____ Ancient World.",
+          "o": [
+            "the",
+            "a",
+            "an",
+            "no article"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A known group."
+        },
+        {
+          "t": "tf",
+          "q": "We use 'the' with meals like lunch.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "after lunch - no the."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "When ____ sun goes down, you can see the moon.",
+          "a": "the",
+          "acc": [
+            "The"
+          ],
+          "lvl": "سهل",
+          "hint": "One of a kind."
+        },
+        {
+          "t": "mc",
+          "q": "Which is correct?",
+          "o": [
+            "The coral reefs in the Red Sea are popular.",
+            "The coral reefs in Red Sea are popular.",
+            "Coral reefs in the Red Sea the are popular.",
+            "The Red Sea the coral reefs."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "the + sea name."
+        },
+        {
+          "t": "tf",
+          "q": "In the project you must say why you chose your city.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Step 3."
+        }
+      ],
+      "summary": "Project: in groups, select a town or city, present its features, and say why you chose it. Form, Meaning and Function: use the for specific or known nouns (the tourist), superlatives (the fastest), one-of-a-kind things (the sun, the Earth), and oceans, seas, rivers, mountain ranges, deserts, state groups, and monuments (the Red Sea, the United States, the Eiffel Tower). Do not use the with general plural/noncount nouns (Technology is used in classrooms), proper names, months, days, meals, sports, or home/school/work/business/vacation for their purpose.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 65-67",
+          "Poster paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the city project",
+          "Present the rules for the",
+          "Exercise A: add the where needed",
+          "Exercise B: a, an, or the",
+          "Groups prepare presentations and wrap up"
+        ],
+        "misconceptions": [
+          "Adding the to proper names",
+          "Dropping the before superlatives"
+        ],
+        "diff": "Stronger students write five sentences about their city using the correctly four ways"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
