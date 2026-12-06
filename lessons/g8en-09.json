@@ -1,0 +1,1696 @@
+{
+ "8": [
+  {
+   "id": "g8en_09_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Free-Time Activities and Chores",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, pages 78-79, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name free-time activities: go shopping, go bowling, go swimming, go for a drive",
+    "Name chores: clean your room, mow the lawn, do the laundry, dust, wash the dishes, take out the garbage",
+    "Make and respond to suggestions: Let's go for a drive. Good idea!",
+    "Talk about obligations: I can't. I have to babysit."
+   ],
+   "hook": {
+    "q": "What should we do this evening?",
+    "a": "Why don't we hang out at the mall? Good idea!"
+   },
+   "vocab": [
+    [
+     "free time",
+     "time when you don't have to work or study"
+    ],
+    [
+     "chore",
+     "a job you have to do around the house"
+    ],
+    [
+     "hang out",
+     "spend free time with friends"
+    ],
+    [
+     "laundry",
+     "clothes that need washing"
+    ],
+    [
+     "babysit",
+     "take care of a child"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Free-time activities",
+     "b": [
+      "Things you do for fun: go shopping, go bowling, go for a drive, go swimming.",
+      "Your ideas: go cycling, go fishing, play football."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Chores",
+     "b": [
+      "Things you have to do around the house (obligations):",
+      "clean your room, mow the lawn, do the laundry,",
+      "dust, wash the dishes, take out the garbage."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Make suggestions",
+     "b": [
+      "What should we do this evening? Why don't we hang out at the mall? Good idea!",
+      "Come on, Josh. Let's go for a ride. I can't. I have to clean my room.",
+      "Why don't you do it later?",
+      "What should we do on the weekend? Let's go for a drive along the ocean. OK. Good idea.",
+      "What do you want to do tonight? Why don't we stay home and watch a film on TV?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Obligations",
+     "b": [
+      "What do you have to do today? I have to do the laundry.",
+      "Let's go to the mall. I can't. I have to babysit."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Badr suggests they hang out at ____.",
+     "o": [
+      "the mall",
+      "the beach",
+      "the park",
+      "school"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "Josh can't go for a ride because he has to ____.",
+     "o": [
+      "clean his room",
+      "go shopping",
+      "study English",
+      "wash the car"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a chore?",
+     "o": [
+      "do the laundry",
+      "go bowling",
+      "go swimming",
+      "hang out"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Around the house."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a free-time activity?",
+     "o": [
+      "go bowling",
+      "wash the dishes",
+      "dust",
+      "mow the lawn"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For fun."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Mow the lawn means to cut the ____.",
+     "o": [
+      "grass",
+      "trees",
+      "hair",
+      "bread"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The lawn."
+    },
+    {
+     "t": "mc",
+     "q": "Take out the garbage means to ____.",
+     "o": [
+      "carry the trash outside",
+      "clean the dishes",
+      "wash clothes",
+      "buy food"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Trash."
+    },
+    {
+     "t": "mc",
+     "q": "What do you have to do today? I have to ____.",
+     "o": [
+      "do the laundry",
+      "go swimming",
+      "watch TV",
+      "play"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "An obligation."
+    },
+    {
+     "t": "mc",
+     "q": "Let's go to the mall. I can't. I have to ____.",
+     "o": [
+      "babysit",
+      "go bowling",
+      "hang out",
+      "shop"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Take care of a child."
+    },
+    {
+     "t": "fill",
+     "q": "Why don't we hang ____ at the mall?",
+     "a": "out",
+     "acc": [
+      "Out"
+     ],
+     "lvl": "متوسط",
+     "hint": "Spend time."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Chores are things you ____ to do around the house.",
+     "a": "have",
+     "acc": [
+      "Have"
+     ],
+     "lvl": "سهل",
+     "hint": "Obligations."
+    },
+    {
+     "t": "mc",
+     "q": "To accept a suggestion you can say ____.",
+     "o": [
+      "Good idea!",
+      "Sorry, I can't",
+      "Maybe another time",
+      "I have to study"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Yes answer."
+    },
+    {
+     "t": "tf",
+     "q": "Go swimming is a chore.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Free time."
+    }
+   ],
+   "summary": [
+    "Free time: go shopping, bowling, swimming, for a drive",
+    "Chores: clean your room, mow the lawn, do the laundry",
+    "Suggestions: Let's... Why don't we...? Good idea!",
+    "Obligations: I can't. I have to babysit."
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), activities and chores (12 min), suggestions (10 min), Quick Check (8 min), pair work (10 min)",
+    "misconceptions": "Chore vs free-time activity; have to for fun things",
+    "diff": "Support: the two lists. Challenge: add three activities and three chores of your own"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_09_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Grammar: Suggestions, Go + -ing, Have To",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, pages 80-81, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make suggestions with should, Why don't/doesn't...? and Let's",
+    "Accept: Sure, That sounds good. Refuse politely: Sorry, I can't",
+    "Use go + verb-ing for activities: go cycling, go hiking",
+    "Use have to/had to for obligation"
+   ],
+   "hook": {
+    "q": "I'm cold. Make a suggestion.",
+    "a": "Why don't you put on a sweater?"
+   },
+   "vocab": [
+    [
+     "suggestion",
+     "an idea about what to do"
+    ],
+    [
+     "excuse",
+     "a reason you give for not doing something"
+    ],
+    [
+     "relative",
+     "a family member"
+    ],
+    [
+     "amusement park",
+     "a place with rides and games"
+    ],
+    [
+     "horseback riding",
+     "riding a horse"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Should for suggestions",
+     "b": [
+      "Use should to ask for and give suggestions.",
+      "What should we do tonight? I don't care.",
+      "What color sweater should I buy? You should buy the green one."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Why don't...? and Let's",
+     "b": [
+      "I'm cold. Why don't you put on a sweater?",
+      "She's tired. Why doesn't she take a rest?",
+      "Let's go out for dinner. Yeah. Good idea.",
+      "Why don't we order a pizza? No. Let's eat out instead.",
+      "To accept: OK; That's a good idea; Sure; All right; That sounds good.",
+      "To refuse politely: Sorry, I can't; Thanks, but maybe another time; Let's... instead."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Go + verb-ing",
+     "b": [
+      "Go + verb + -ing is used for many free-time activities.",
+      "go cycling, go hiking, go skiing, go surfing, go horseback riding.",
+      "He goes swimming three times a week, and he sometimes goes hiking on the weekend."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Have to / had to",
+     "b": [
+      "Use have to/had to to express obligation.",
+      "Let's go to the mall. I can't. I have to do my homework.",
+      "Why didn't you do your homework? I had to visit a relative in hospital."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "She's tired. Why doesn't she ____?",
+     "o": [
+      "take a rest",
+      "go running",
+      "work more",
+      "eat candy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Tired."
+    },
+    {
+     "t": "mc",
+     "q": "Why don't we order a pizza? No. Let's eat out ____.",
+     "o": [
+      "instead",
+      "also",
+      "too",
+      "ago"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A different idea."
+    },
+    {
+     "t": "mc",
+     "q": "To politely refuse a suggestion you say ____.",
+     "o": [
+      "Sorry, I can't",
+      "Good idea",
+      "Sure",
+      "All right"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Refuse."
+    },
+    {
+     "t": "mc",
+     "q": "Which activity uses go + -ing?",
+     "o": [
+      "go hiking",
+      "go homework",
+      "go dinner",
+      "go tired"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Activities."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "He goes ____ three times a week.",
+     "o": [
+      "swimming",
+      "swim",
+      "swam",
+      "swims"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "go + -ing."
+    },
+    {
+     "t": "mc",
+     "q": "I can't go out. I ____ do my homework.",
+     "o": [
+      "have to",
+      "had",
+      "having",
+      "has to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Obligation, I."
+    },
+    {
+     "t": "mc",
+     "q": "Why didn't you do your homework? I ____ visit a relative in hospital.",
+     "o": [
+      "had to",
+      "have to",
+      "has to",
+      "must to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past."
+    },
+    {
+     "t": "mc",
+     "q": "Omar can't play tennis today because he has to ____.",
+     "o": [
+      "study for a test",
+      "go swimming",
+      "watch TV",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The excuse."
+    },
+    {
+     "t": "fill",
+     "q": "Let's go bowling. That sounds ____.",
+     "a": "good",
+     "acc": [
+      "Good",
+      "nice",
+      "great"
+     ],
+     "lvl": "سهل",
+     "hint": "Accept."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Why don't you put on a ____? I'm cold.",
+     "a": "sweater",
+     "acc": [
+      "Sweater",
+      "jacket"
+     ],
+     "lvl": "سهل",
+     "hint": "Cold."
+    },
+    {
+     "t": "mc",
+     "q": "I have to study English goes on the ____ list.",
+     "o": [
+      "Things I Have to Do",
+      "Free-Time Activities",
+      "Fun",
+      "Weekend plans"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Obligation."
+    },
+    {
+     "t": "tf",
+     "q": "Had to is the past of have to.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the grammar."
+    }
+   ],
+   "summary": [
+    "Suggestions: should, Why don't/doesn't...?, Let's",
+    "Accept: Sure, That sounds good; refuse: Sorry, I can't",
+    "Go + -ing: go cycling, go hiking, go skiing",
+    "Have to / had to for obligation"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), should and Why don't (10 min), go + -ing (8 min), have to/had to (10 min), excuses exercise (12 min)",
+    "misconceptions": "go to swimming; must to; Why don't she",
+    "diff": "Support: the examples. Challenge: plan a to-do list for the week and compare"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_09_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Listening: Invitations and Excuses + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, pages 81-82, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to invitations and match the excuses",
+    "Practice the reduction of have to",
+    "Talk about things you have to do today and yesterday",
+    "Say what you usually have to do"
+   ],
+   "hook": {
+    "q": "What do you have to do today?",
+    "a": "I have to clean my room and do my homework."
+   },
+   "vocab": [
+    [
+     "invitation",
+     "asking someone to come somewhere"
+    ],
+    [
+     "reduce",
+     "say a word in a shorter way"
+    ],
+    [
+     "uncle",
+     "your parent's brother"
+    ],
+    [
+     "stay home",
+     "not go out"
+    ],
+    [
+     "usually",
+     "most of the time"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: match the excuses",
+     "b": [
+      "Saeed is inviting friends to go out. Listen to the invitations.",
+      "Match each friend to his excuse: has to babysit, has to clean his bedroom, has to visit his uncle in the hospital, has to study for a test.",
+      "Imad, Khalid, Jabir, Majid: what is each one's excuse?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: have to",
+     "b": [
+      "Listen to the reduction of have + to.",
+      "What do you have to do today? I have to clean my room.",
+      "Do you have to stay home tonight? Yes. We have to do a lot of homework."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What things do you have to do today?",
+      "What things did you have to do yesterday?",
+      "What things do you usually have to do?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "An excuse is ____.",
+     "o": [
+      "a reason you give for not doing something",
+      "an invitation",
+      "a chore",
+      "a plan"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A reason."
+    },
+    {
+     "t": "mc",
+     "q": "Has to visit his uncle in the ____ is one excuse.",
+     "o": [
+      "hospital",
+      "mall",
+      "park",
+      "school"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the listening."
+    },
+    {
+     "t": "mc",
+     "q": "Do you have to stay home tonight? Yes. We have to do a lot of ____.",
+     "o": [
+      "homework",
+      "shopping",
+      "swimming",
+      "driving"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "What do you have ____ do today?",
+     "a": "to",
+     "acc": [
+      "To"
+     ],
+     "lvl": "سهل",
+     "hint": "have + to."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Usually means ____.",
+     "o": [
+      "most of the time",
+      "never",
+      "once",
+      "tomorrow"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A habit."
+    },
+    {
+     "t": "mc",
+     "q": "What things did you have to do yesterday? I had to ____.",
+     "o": [
+      "wash the dishes",
+      "will go out",
+      "going to play",
+      "hang out"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past obligation."
+    },
+    {
+     "t": "mc",
+     "q": "In fast speech, have to sounds like ____.",
+     "o": [
+      "hafta",
+      "have two",
+      "half",
+      "haves"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The reduction."
+    },
+    {
+     "t": "tf",
+     "q": "An invitation asks someone to come somewhere.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the lesson."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I can't go. I have to ____ for a test.",
+     "a": "study",
+     "acc": [
+      "Study"
+     ],
+     "lvl": "سهل",
+     "hint": "The excuse."
+    },
+    {
+     "t": "mc",
+     "q": "Babysit means to ____.",
+     "o": [
+      "take care of a child",
+      "clean the house",
+      "cook dinner",
+      "wash clothes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A child."
+    },
+    {
+     "t": "tf",
+     "q": "Had to is for the present.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Past."
+    }
+   ],
+   "summary": [
+    "Listening: four friends, four excuses",
+    "Pronunciation: have to reduced in fast speech",
+    "Talk about today's, yesterday's and usual obligations",
+    "Excuses: babysit, clean, study, visit a relative"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and matching (15 min), pronunciation (8 min), About You discussion (17 min)",
+    "misconceptions": "have to as a possession verb",
+    "diff": "Support: the excuse list. Challenge: invent two new excuses"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_09_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Conversation: Cycling to the Beach",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, page 82, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about an invitation",
+    "Give excuses politely",
+    "Use Real Talk: come on, let down",
+    "Choose Yahya's ending and invite a friend out"
+   ],
+   "hook": {
+    "q": "What excuse does Yahya give Fahd?",
+    "a": "He has to take care of his little brother."
+   },
+   "vocab": [
+    [
+     "plans",
+     "things you decided to do"
+    ],
+    [
+     "take care of",
+     "watch and help someone"
+    ],
+    [
+     "get in trouble",
+     "be punished for doing something wrong"
+    ],
+    [
+     "ride a bike",
+     "cycle"
+    ],
+    [
+     "disappoint",
+     "make someone sad by not doing what they hoped"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Fahd: Hi, Yahya. Do you have plans for Saturday?",
+      "Yahya: Yeah, I'm kind of busy. I have things to do at home.",
+      "Fahd: Oh, come on! Let's go cycling to the beach. The weather's great.",
+      "Yahya: That sounds like fun, Fahd. But ... I have to take care of my little brother.",
+      "Fahd: I'm good with kids. He can come with us.",
+      "Yahya: But, I don't want to get in trouble! Well ... er ... I don't know if my parents ..."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "come on = used to encourage someone to do something.",
+      "let down = disappoint someone."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending",
+     "b": [
+      "What excuse does Yahya give? Choose or make your own.",
+      "1. The problem is, my brother can't ride a bike.",
+      "2. We won't have fun if my little brother is around.",
+      "3. I can't let down my parents.",
+      "4. Your idea."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Invite a friend to go out.",
+      "Make suggestions: Let's go to the beach. Why don't we go cycling?",
+      "Agree on a meeting place: Let's meet at the mall at 4 o'clock."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Fahd want to do?",
+     "o": [
+      "Go cycling to the beach",
+      "Stay home",
+      "Go shopping",
+      "Study"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Why doesn't Yahya want to go at first?",
+     "o": [
+      "He has things to do at home",
+      "He is sick",
+      "He has no bike",
+      "It is raining"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Kind of busy."
+    },
+    {
+     "t": "mc",
+     "q": "Yahya has to take care of his ____.",
+     "o": [
+      "little brother",
+      "dog",
+      "grandmother",
+      "house"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Fahd says he is good with ____.",
+     "o": [
+      "kids",
+      "bikes",
+      "cooking",
+      "swimming"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The brother can come."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Come on is used to ____.",
+     "o": [
+      "encourage someone to do something",
+      "say goodbye",
+      "refuse",
+      "apologize"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Let down means to ____.",
+     "o": [
+      "disappoint someone",
+      "help someone",
+      "call someone",
+      "meet someone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "I don't want to get in trouble means he doesn't want ____.",
+     "o": [
+      "to be punished",
+      "to swim",
+      "to ride",
+      "to eat"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Trouble."
+    },
+    {
+     "t": "mc",
+     "q": "Yahya's real feeling: I really want to ____.",
+     "o": [
+      "go to the beach",
+      "stay home",
+      "study",
+      "babysit"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "plans",
+      "Do",
+      "have",
+      "you",
+      "Saturday",
+      "for"
+     ],
+     "a": [
+      "Do",
+      "you",
+      "have",
+      "plans",
+      "for",
+      "Saturday"
+     ],
+     "lvl": "متوسط",
+     "hint": "Do first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "That sounds like fun, but I have to take care ____ my little brother.",
+     "a": "of",
+     "acc": [
+      "Of"
+     ],
+     "lvl": "متوسط",
+     "hint": "take care..."
+    },
+    {
+     "t": "mc",
+     "q": "A good excuse for not going out: ____.",
+     "o": [
+      "I have to study for a test",
+      "The weather is great",
+      "Let's go",
+      "Sure, good idea"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "An obligation."
+    },
+    {
+     "t": "tf",
+     "q": "Fahd says Yahya's brother can come with them.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He can come with us."
+    }
+   ],
+   "summary": [
+    "Fahd invites Yahya to cycle to the beach",
+    "Yahya has to take care of his little brother",
+    "Real Talk: come on = encourage; let down = disappoint",
+    "Invite a friend and agree on a meeting place"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), your ending and role-play (14 min)",
+    "misconceptions": "come on as literally come",
+    "diff": "Support: the conversation. Challenge: write a fourth ending of your own"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_09_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Reading: Someone Has to Do It!",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, page 83, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about teens and chores at home",
+    "Say what parents think and what teens think",
+    "Know the general questions about chores",
+    "Discuss how to reach a compromise"
+   ],
+   "hook": {
+    "q": "Parents and teens argue about chores. What's the solution?",
+    "a": "They have to reach a compromise. There has to be common sense on both sides."
+   },
+   "vocab": [
+    [
+     "complain",
+     "say you are not happy about something"
+    ],
+    [
+     "irresponsible",
+     "not doing your duties"
+    ],
+    [
+     "nag",
+     "ask again and again in an annoying way"
+    ],
+    [
+     "conflict",
+     "a fight or disagreement"
+    ],
+    [
+     "compromise",
+     "an agreement where each side gives a little"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The problem",
+     "b": [
+      "Parents often complain that they always have to tell their teenage children to do their chores. Parents think their kids are irresponsible.",
+      "On the other hand, teens feel their parents are always nagging and complaining.",
+      "A major problem is that parents think that teens need to do the chores on their schedule, while the teens think, Why do I have to do it now, when I can do it later?",
+      "This usually leads to unnecessary conflict between teens and their parents."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The general questions",
+     "b": [
+      "Should teens have chores?",
+      "Should teens and parents agree on a list of chores together?",
+      "Should teens have freedom to decide when to do them?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What families do",
+     "b": [
+      "One mother says, My daughter and I make a list of chores each week. That way she can organize her time for schoolwork, housework, and free time, too.",
+      "Another parent only gives his son pocket money after he has done all his chores. He says, No chores, no money. It makes teens responsible for earning their money, rather than just simply giving them an allowance.",
+      "Some teenagers complain, My friends don't have to do chores, so why should I?",
+      "One mom's son wants to do his chores after he goes out with his friends, but then he's usually too tired. Another mother only lets her daughter see her friends after she finishes all the housework."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The solution",
+     "b": [
+      "Teens and parents have to reach a compromise.",
+      "There has to be common sense on both sides, don't you think?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Parents think their teenage kids are ____.",
+     "o": [
+      "irresponsible",
+      "hard-working",
+      "always tired",
+      "too old"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Teens feel their parents are always ____.",
+     "o": [
+      "nagging and complaining",
+      "helping them",
+      "giving money",
+      "sleeping"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The major problem is about ____.",
+     "o": [
+      "when teens do the chores",
+      "money",
+      "school grades",
+      "food"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The schedule."
+    },
+    {
+     "t": "mc",
+     "q": "One mother and her daughter make ____.",
+     "o": [
+      "a list of chores each week",
+      "dinner together",
+      "a garden",
+      "a schedule for TV"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "No chores, no money makes teens ____.",
+     "o": [
+      "responsible for earning their money",
+      "lazy",
+      "rich",
+      "angry at friends"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Earning."
+    },
+    {
+     "t": "mc",
+     "q": "An allowance is ____.",
+     "o": [
+      "money parents give regularly",
+      "a kind of chore",
+      "a school subject",
+      "a list"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Pocket money."
+    },
+    {
+     "t": "mc",
+     "q": "Some teens complain: My friends don't have to do chores, so why ____?",
+     "o": [
+      "should I",
+      "do they",
+      "can we",
+      "am I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The solution is to reach a ____.",
+     "o": [
+      "compromise",
+      "fight",
+      "new house",
+      "punishment"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Agreement."
+    },
+    {
+     "t": "fill",
+     "q": "Why do I have to do it now, when I can do it ____?",
+     "a": "later",
+     "acc": [
+      "Later"
+     ],
+     "lvl": "متوسط",
+     "hint": "Teens think."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Parents and teens have to agree on the kind of chores and ____ the teens have to do them.",
+     "a": "when",
+     "acc": [
+      "When"
+     ],
+     "lvl": "متوسط",
+     "hint": "Time."
+    },
+    {
+     "t": "mc",
+     "q": "Common sense is needed on ____.",
+     "o": [
+      "both sides",
+      "the parents' side only",
+      "the teens' side only",
+      "no side"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Both."
+    },
+    {
+     "t": "tf",
+     "q": "Housework never ends, says the text.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Parents: kids are irresponsible; teens: parents are nagging",
+    "Conflict: do chores now or later",
+    "Ideas: weekly chore lists; no chores, no money",
+    "Solution: reach a compromise, common sense on both sides"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), two lists activity (10 min), After Reading (8 min), discussion (10 min)",
+    "misconceptions": "The text takes one side only; it shows both",
+    "diff": "Support: the two lists. Challenge: write your own compromise plan"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_09_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Writing: Pronouns Link Sentences",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, page 84, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Find what pronouns refer to in a text",
+    "Use pronouns and possessive adjectives to link sentences",
+    "Avoid repeating the same word with pronouns",
+    "Write about how parents and teenagers feel about homework"
+   ],
+   "hook": {
+    "q": "Some teenagers refuse to do their chores. This can often lead to conflict. What does This refer to?",
+    "a": "Teenagers refusing to do their chores."
+   },
+   "vocab": [
+    [
+     "refer to",
+     "point back to a word or idea"
+    ],
+    [
+     "demonstrative",
+     "this, that, these, those"
+    ],
+    [
+     "link",
+     "connect ideas"
+    ],
+    [
+     "repeat",
+     "say the same word again"
+    ],
+    [
+     "socialize",
+     "spend time with people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Subject and object pronouns and possessive adjectives help to link sentences in writing.",
+      "Pronouns and possessive adjectives link ideas in sentences. Most teenagers don't want to do chores when their parents expect them to.",
+      "Pronouns help avoid repeating the same word or words. One mother lets her daughter see her friends after she finishes the housework.",
+      "Demonstrative pronouns like this and that can refer to one word or a whole idea. Some teenagers refuse to do their chores. This can often lead to conflict."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model paragraph",
+     "b": [
+      "Parents often complain that their teenage children spend too much time on the Internet.",
+      "They think that their children should do other activities such as reading books, playing a sport, or doing homework.",
+      "On the other hand, teenagers feel that their parents don't realize the importance of the Internet.",
+      "For many teenagers, the Internet is a way to socialize and stay in touch with their friends. They also use it to do research for school assignments.",
+      "Besides that, teenagers surf the Internet to learn about things that interest them and to learn more about the world in general."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write about homework",
+     "steps": [
+      "Think about how parents feel about homework.",
+      "Think about how teenagers feel about homework.",
+      "Write a paragraph with both points of view.",
+      "Use pronouns and possessive adjectives to link your sentences."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Their teenage children spend too much time on the Internet. Their refers to ____.",
+     "o": [
+      "parents",
+      "teens",
+      "friends",
+      "teachers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Whose children?"
+    },
+    {
+     "t": "mc",
+     "q": "They think that their children should do other activities. They refers to ____.",
+     "o": [
+      "parents",
+      "teenagers",
+      "books",
+      "sports"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Who thinks?"
+    },
+    {
+     "t": "mc",
+     "q": "Teenagers feel that their parents don't realize the importance of the Internet. Their refers to ____.",
+     "o": [
+      "teenagers",
+      "parents",
+      "friends",
+      "teachers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Whose parents?"
+    },
+    {
+     "t": "mc",
+     "q": "They also use it to do research. It refers to ____.",
+     "o": [
+      "the Internet",
+      "research",
+      "school",
+      "homework"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "What do they use?"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Pronouns help avoid ____.",
+     "o": [
+      "repeating the same word",
+      "writing sentences",
+      "using verbs",
+      "making mistakes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "No repetition."
+    },
+    {
+     "t": "mc",
+     "q": "This and that can refer to ____.",
+     "o": [
+      "one word or a whole idea",
+      "only people",
+      "only places",
+      "only verbs"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Demonstratives."
+    },
+    {
+     "t": "mc",
+     "q": "Things that interest them. Them refers to ____.",
+     "o": [
+      "teenagers",
+      "things",
+      "parents",
+      "books"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Who is interested?"
+    },
+    {
+     "t": "mc",
+     "q": "Socialize means to ____.",
+     "o": [
+      "spend time with people",
+      "study alone",
+      "work online",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "With friends."
+    },
+    {
+     "t": "fill",
+     "q": "One mother lets her daughter see her friends after she finishes the housework. She refers to the ____.",
+     "a": "daughter",
+     "acc": [
+      "Daughter"
+     ],
+     "lvl": "متوسط",
+     "hint": "Who finishes?"
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Stay in touch ____ their friends.",
+     "a": "with",
+     "acc": [
+      "With"
+     ],
+     "lvl": "متوسط",
+     "hint": "in touch..."
+    },
+    {
+     "t": "mc",
+     "q": "Pronouns and possessive adjectives ____ sentences in writing.",
+     "o": [
+      "link",
+      "break",
+      "end",
+      "shorten"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Connect."
+    },
+    {
+     "t": "tf",
+     "q": "You should repeat the noun in every sentence.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Use pronouns."
+    }
+   ],
+   "summary": [
+    "Pronouns link sentences and avoid repetition",
+    "this/that can refer to a whole idea",
+    "Find what each pronoun refers to",
+    "Write about parents and teens and homework"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), referents exercise (12 min), model paragraph (8 min), write about homework (10 min)",
+    "misconceptions": "Wrong referent for they/their; repeating nouns",
+    "diff": "Support: the model. Challenge: use at least six pronouns in your paragraph"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_09_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 9: Let's Go Out",
+   "title": "Project: Excuses Survey + Must/Mustn't, Have To/Don't Have To",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, page 85, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use must for obligation and mustn't for forbidden things",
+    "Use have to and don't have to: obligation vs no obligation",
+    "Choose between must, has to, mustn't",
+    "Survey the most common excuses for being late"
+   ],
+   "hook": {
+    "q": "You don't have to iron the socks. What does it mean?",
+    "a": "It isn't necessary. There is no obligation."
+   },
+   "vocab": [
+    [
+     "necessary",
+     "needed, must be done"
+    ],
+    [
+     "forbidden",
+     "not allowed"
+    ],
+    [
+     "uniform",
+     "special clothes for school"
+    ],
+    [
+     "sidewalk",
+     "the walking path beside a road"
+    ],
+    [
+     "due",
+     "must be finished by a time"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Must / mustn't",
+     "b": [
+      "The form of the modal verb must is the same for all subjects. It is followed by the base form of the main verb without to.",
+      "We use must to express obligation and necessity. We must follow the rules. He must stop at the traffic lights.",
+      "We use mustn't to express that something is forbidden or not allowed. You mustn't talk during the test. They mustn't park on the sidewalk."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Have to / don't have to",
+     "b": [
+      "The form of have to changes to agree with the subject. It can also be used in the past tense as had to.",
+      "We use have to to express obligation and necessity. They have to wear uniforms at school. She has to do her chores. I had to clean my room.",
+      "Do we have to be there early? Did you have to work late?",
+      "We use don't have to to say there is NO obligation; it isn't necessary. The past form is didn't have to.",
+      "You don't have to iron the socks. He didn't have to work yesterday."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: excuses survey",
+     "steps": [
+      "Work in a group. Ask your classmates about their most common excuses.",
+      "Ask about: being late to school, arriving home late, not doing their chores, not doing their homework.",
+      "Count the answers for each excuse.",
+      "Report the most common excuses to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Omar ____ do his chores.",
+     "o": [
+      "has to",
+      "have to",
+      "must to",
+      "don't have to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He = has."
+    },
+    {
+     "t": "mc",
+     "q": "You ____ talk during the test. It is forbidden.",
+     "o": [
+      "mustn't",
+      "must",
+      "have to",
+      "don't have to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not allowed."
+    },
+    {
+     "t": "mc",
+     "q": "We ____ go to school yesterday. It was Saturday.",
+     "o": [
+      "didn't have to",
+      "mustn't",
+      "had to",
+      "has to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No obligation, past."
+    },
+    {
+     "t": "mc",
+     "q": "You ____ cross the street when the light is red.",
+     "o": [
+      "mustn't",
+      "must",
+      "have to",
+      "don't have to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Forbidden."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Children ____ eat a healthy breakfast every morning.",
+     "o": [
+      "have to",
+      "has to",
+      "must to",
+      "don't have to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Obligation, plural."
+    },
+    {
+     "t": "mc",
+     "q": "I ____ babysit, so I didn't hang out with my friends yesterday.",
+     "o": [
+      "had to",
+      "have to",
+      "must",
+      "has to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past."
+    },
+    {
+     "t": "mc",
+     "q": "Mother ____ cook tonight because we're going out for dinner.",
+     "o": [
+      "doesn't have to",
+      "mustn't",
+      "has to",
+      "must"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not necessary."
+    },
+    {
+     "t": "mc",
+     "q": "What time do we have to leave for the airport? Our flight's at ____.",
+     "o": [
+      "10 a.m.",
+      "10 p.m.",
+      "noon",
+      "8 a.m."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "fill",
+     "q": "We mustn't forget to take our camera with us on ____.",
+     "a": "vacation",
+     "acc": [
+      "Vacation"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Must is followed by the base form of the verb, without ____.",
+     "a": "to",
+     "acc": [
+      "To"
+     ],
+     "lvl": "متوسط",
+     "hint": "No to."
+    },
+    {
+     "t": "mc",
+     "q": "Don't have to means ____.",
+     "o": [
+      "it isn't necessary",
+      "it is forbidden",
+      "you must",
+      "you can't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No obligation."
+    },
+    {
+     "t": "tf",
+     "q": "Mustn't means the same as don't have to.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Forbidden vs not necessary."
+    }
+   ],
+   "summary": [
+    "Must = obligation; mustn't = forbidden",
+    "Have to = obligation; don't have to = not necessary",
+    "Must + base verb without to; have to changes with the subject",
+    "Project: survey common excuses"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), must/mustn't (10 min), have to/don't have to (10 min), exercises (8 min), excuses survey (12 min)",
+    "misconceptions": "mustn't = don't have to; must to",
+    "diff": "Support: the cards. Challenge: write three class rules with must and mustn't"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
