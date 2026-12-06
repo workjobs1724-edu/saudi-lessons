@@ -1,0 +1,1655 @@
+{
+ "7": [
+  {
+   "id": "g7en_03_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "At the Museum: Things and a/an",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, pages 18-19, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name everyday things: radio, camera, telephone, television, bicycle, car",
+    "Name older inventions: typewriter, washing machine, headphones, calculators",
+    "Ask and answer What's this? and What are those?",
+    "Use a before consonant sounds and an before vowel sounds"
+   ],
+   "hook": {
+    "q": "A friend points at one thing near him and asks: What's this? How do you answer if it is a radio?",
+    "a": "It's a radio. We use a before a consonant sound."
+   },
+   "vocab": [
+    [
+     "museum",
+     "a building where old and interesting things are shown"
+    ],
+    [
+     "guide",
+     "a person who shows visitors around"
+    ],
+    [
+     "invention",
+     "a new thing that someone made for the first time"
+    ],
+    [
+     "souvenir",
+     "a thing you buy to remember a place"
+    ],
+    [
+     "vowel",
+     "the letters a, e, i, o, u"
+    ],
+    [
+     "consonant",
+     "any letter that is not a vowel"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "At the museum",
+     "b": [
+      "Welcome to the museum. My name's Tom. I'm your guide.",
+      "Follow me. Please don't touch anything. And no photographs.",
+      "Things in the museum: airplane, camera, bicycle, telephone, car, typewriter, headphones, calculators, washing machine, television, radio."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Asking about things",
+     "b": [
+      "What's this? It's a radio.",
+      "And what are those? They're calculators.",
+      "What are these? They're key chains.",
+      "I think it's a bicycle. / I don't know."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "a or an",
+     "head": [
+      "Article",
+      "Use before",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "a",
+       "a consonant sound",
+       "a radio, a calculator, a painting"
+      ],
+      [
+       "an",
+       "a vowel sound (a, e, i, o, u)",
+       "an airplane, an English class"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What's this? ____",
+     "o": [
+      "It's a radio.",
+      "They're radios.",
+      "It's radio.",
+      "A radios."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "One thing: it's."
+    },
+    {
+     "t": "mc",
+     "q": "What are those? ____",
+     "o": [
+      "It's a calculator.",
+      "They're calculators.",
+      "That is calculator.",
+      "An calculators."
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Many things: they're."
+    },
+    {
+     "t": "fill",
+     "q": "____ airplane (a/an)",
+     "a": "an",
+     "acc": [
+      "An"
+     ],
+     "lvl": "متوسط",
+     "hint": "a is a vowel."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an old invention?",
+     "o": [
+      "typewriter",
+      "television",
+      "car",
+      "airplane"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "People typed on it before computers."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____ English class",
+     "o": [
+      "an",
+      "a",
+      "the",
+      "two"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "E is a vowel."
+    },
+    {
+     "t": "fill",
+     "q": "____ washing machine (a/an)",
+     "a": "a",
+     "acc": [
+      "A"
+     ],
+     "lvl": "سهل",
+     "hint": "w is a consonant."
+    },
+    {
+     "t": "tf",
+     "q": "We use an before words that begin with a consonant sound.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "We use a."
+    },
+    {
+     "t": "mc",
+     "q": "The museum guide says: Please don't ____ anything.",
+     "o": [
+      "touch",
+      "buy",
+      "eat",
+      "draw"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Keep your hands off."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "are",
+      "What",
+      "those"
+     ],
+     "a": [
+      "What",
+      "are",
+      "those"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "They're key ____. (small rings for keys)",
+     "a": "chains",
+     "acc": [
+      "Chains"
+     ],
+     "lvl": "سهل",
+     "hint": "From the gift shop."
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with a vowel sound?",
+     "o": [
+      "airplane",
+      "bicycle",
+      "camera",
+      "radio"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "a, e, i, o, u."
+    },
+    {
+     "t": "tf",
+     "q": "A souvenir is something you buy to remember a place.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the gift shop."
+    }
+   ],
+   "summary": [
+    "Museum things: airplane, camera, bicycle, telephone, car, typewriter, headphones, calculators, washing machine, television, radio",
+    "What's this? It's a radio. What are those? They're calculators.",
+    "a before consonant sounds, an before vowel sounds"
+   ],
+   "teacher": {
+    "materials": "Student book, pictures of the inventions",
+    "flow": "Warm-up (5 min), listen and discuss (12 min), vocabulary check (8 min), a/an mini-table (8 min), pair work (12 min)",
+    "misconceptions": "Using a before vowel sounds; answering What are those? with it's",
+    "diff": "Support: picture cards with labels. Challenge: name five things in your bag with a/an"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_03_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "Grammar: this/that/these/those and Imperatives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, pages 20-21, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use this and these for things near you",
+    "Use that and those for things far from you",
+    "Give commands and instructions with imperatives",
+    "Pronounce the two th sounds: think and this"
+   ],
+   "hook": {
+    "q": "A bird is in the sky, far from you. Do you say Look at this bird or Look at that bird?",
+    "a": "Look at that bird. Use that for things far from you."
+   },
+   "vocab": [
+    [
+     "demonstrative pronoun",
+     "this, that, these, those: words that point to things"
+    ],
+    [
+     "near",
+     "close to you"
+    ],
+    [
+     "far",
+     "not close to you"
+    ],
+    [
+     "imperative",
+     "a command or instruction: Sit down."
+    ],
+    [
+     "advice",
+     "words that help someone decide: Go out. The weather is good."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "this, that, these, those",
+     "head": [
+      "",
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "near",
+       "this",
+       "these"
+      ],
+      [
+       "far",
+       "that",
+       "those"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Near or far?",
+     "b": [
+      "This school is near to my house. / I want to buy this goldfish.",
+      "That park is far away from my house. / Look at that bird in the sky!",
+      "These chairs in my class are red. / I don't like these flowers in my room.",
+      "Those chairs in the other class are blue. / I like those trees in the park."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Imperatives",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "Sit down. / Please sit down.",
+       "Don't sit down. / Please don't sit down."
+      ],
+      [
+       "Come in. / Please come in.",
+       "Don't come in. / Please don't come in."
+      ],
+      [
+       "Buy those posters. They're nice.",
+       "Don't buy that painting. It's strange."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: two th sounds",
+     "b": [
+      "th sound 1: think, tenth, thanks.",
+      "th sound 2: this, that, these, those, they.",
+      "Listen and practice the two sounds."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ chairs in my class are red. (near)",
+     "o": [
+      "These",
+      "Those",
+      "That",
+      "Them"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Near + plural."
+    },
+    {
+     "t": "mc",
+     "q": "Look at ____ bird in the sky! (far)",
+     "o": [
+      "this",
+      "that",
+      "these",
+      "them"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Far + singular."
+    },
+    {
+     "t": "fill",
+     "q": "Please ____ sit down. (negative)",
+     "a": "don't",
+     "acc": [
+      "Don't",
+      "do not"
+     ],
+     "lvl": "متوسط",
+     "hint": "The negative imperative."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the th sound of think?",
+     "o": [
+      "thanks",
+      "this",
+      "they",
+      "those"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Same group as think."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____ chairs in the other class are blue. (far)",
+     "o": [
+      "These",
+      "Those",
+      "This",
+      "That"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Far + plural."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an imperative?",
+     "o": [
+      "Don't touch.",
+      "I am touching.",
+      "He touched.",
+      "They touch."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A command."
+    },
+    {
+     "t": "fill",
+     "q": "____ park is far away from my house. (singular)",
+     "a": "That",
+     "acc": [
+      "that"
+     ],
+     "lvl": "سهل",
+     "hint": "Far + singular."
+    },
+    {
+     "t": "tf",
+     "q": "We say please to make an imperative polite.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Please sit down."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "take",
+      "Don't",
+      "photographs"
+     ],
+     "a": [
+      "Don't",
+      "take",
+      "photographs"
+     ],
+     "lvl": "سهل",
+     "hint": "Don't first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Don't use cell phones is ____.",
+     "o": [
+      "a negative imperative",
+      "a question",
+      "a greeting",
+      "advice about weather"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Don't + verb."
+    },
+    {
+     "t": "fill",
+     "q": "I don't like ____ flowers in my room. (near, plural)",
+     "a": "these",
+     "acc": [
+      "These"
+     ],
+     "lvl": "متوسط",
+     "hint": "Near + plural."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the th sound of this?",
+     "o": [
+      "they",
+      "think",
+      "tenth",
+      "thanks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Same group as this."
+    }
+   ],
+   "summary": [
+    "this/these = near; that/those = far",
+    "Singular: this, that; plural: these, those",
+    "Imperatives give commands and advice: Sit down. Don't touch.",
+    "Two th sounds: think and this"
+   ],
+   "teacher": {
+    "materials": "Student book, classroom objects",
+    "flow": "Warm-up (5 min), demonstratives table (12 min), imperatives (10 min), th pronunciation (6 min), draw and guess game (12 min)",
+    "misconceptions": "Mixing these and those; forgetting don't in negative imperatives",
+    "diff": "Support: point to near and far objects. Challenge: give four imperatives for a museum"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_03_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "Listening and About You",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, page 21, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to a museum tour and circle the things the visitors see",
+    "Talk about what is in your backpack or bag",
+    "Talk about what is on your desk"
+   ],
+   "hook": {
+    "q": "Your friend asks: What's in your backpack? Name three things you can say.",
+    "a": "For example: books, a notebook and a pen. Use the words from the unit for things you carry."
+   },
+   "vocab": [
+    [
+     "backpack",
+     "a bag you carry on your back"
+    ],
+    [
+     "tour",
+     "a visit with a guide"
+    ],
+    [
+     "exhibit",
+     "a thing shown in a museum"
+    ],
+    [
+     "circle",
+     "to draw a line around the answer"
+    ],
+    [
+     "desk",
+     "a table you study at"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: on the tour",
+     "b": [
+      "Mark and Andy are on a tour of the museum.",
+      "Listen and circle the things they see.",
+      "Things to listen for: airplane, camera, bicycle, telephone, car, typewriter, headphones, calculators, washing machine, television, radio."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What's in your backpack or bag?",
+      "What's on your desk?",
+      "Answer with a/an for one thing: a pen, an eraser.",
+      "Answer with plural words for many things: books, key chains."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "How to do the listening",
+     "steps": [
+      "Read the list of things before you listen.",
+      "Listen for the names of things.",
+      "Circle each thing Mark and Andy see.",
+      "Check: say the things in full sentences. They see a bicycle."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What's on your desk? A good answer is ____.",
+     "o": [
+      "A pen and a notebook.",
+      "It's far.",
+      "They're at the museum.",
+      "On Mondays."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Name things."
+    },
+    {
+     "t": "tf",
+     "q": "In the listening, you circle the things Mark and Andy see.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Circle what they see."
+    },
+    {
+     "t": "fill",
+     "q": "What's in your ____? (a bag on your back)",
+     "a": "backpack",
+     "acc": [
+      "Backpack",
+      "bag"
+     ],
+     "lvl": "سهل",
+     "hint": "You carry it on your back."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which answer uses a/an correctly?",
+     "o": [
+      "an eraser",
+      "a eraser",
+      "an pen",
+      "a apple"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "e is a vowel."
+    },
+    {
+     "t": "fill",
+     "q": "Mark and Andy are on a ____ of the museum.",
+     "a": "tour",
+     "acc": [
+      "Tour"
+     ],
+     "lvl": "متوسط",
+     "hint": "A visit with a guide."
+    },
+    {
+     "t": "tf",
+     "q": "A desk is a table you study at.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "At school or at home."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "in",
+      "What's",
+      "backpack",
+      "your"
+     ],
+     "a": [
+      "What's",
+      "in",
+      "your",
+      "backpack"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "They see a bicycle. The verb is ____.",
+     "o": [
+      "see",
+      "sees",
+      "seeing",
+      "seen"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They + see."
+    },
+    {
+     "t": "fill",
+     "q": "____ the things they see. (draw a line around)",
+     "a": "Circle",
+     "acc": [
+      "circle"
+     ],
+     "lvl": "سهل",
+     "hint": "From the instructions."
+    },
+    {
+     "t": "mc",
+     "q": "Which thing would you NOT find in a backpack?",
+     "o": [
+      "washing machine",
+      "notebook",
+      "pen",
+      "eraser"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Too big."
+    }
+   ],
+   "summary": [
+    "Listen and circle the things on the tour",
+    "Talk about your backpack and your desk",
+    "Use a/an for one thing and plurals for many",
+    "Check your listening with full sentences"
+   ],
+   "teacher": {
+    "materials": "Student book, audio",
+    "flow": "Warm-up (5 min), pre-teach the word list (8 min), listening (12 min), about you pair talk (12 min), exit ticket (8 min)",
+    "misconceptions": "Circling things before listening; mixing a and an",
+    "diff": "Support: word list with pictures. Challenge: write five sentences about your room"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_03_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "Conversation: At the Dinosaur Museum",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, page 22, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about a dinosaur museum",
+    "Use Wow! It's enormous! to show surprise",
+    "Ask What's that? and What are these? about museum objects",
+    "Role-play a museum tour with a partner"
+   ],
+   "hook": {
+    "q": "In the museum, Mike points at some rocks. What does the guide say they really are?",
+    "a": "Fossils. Actually, they're not rocks. They're fossils."
+   },
+   "vocab": [
+    [
+     "dinosaur",
+     "a very big animal that lived millions of years ago"
+    ],
+    [
+     "enormous",
+     "very big"
+    ],
+    [
+     "fossil",
+     "the shape of an old animal or plant in rock"
+    ],
+    [
+     "skeleton",
+     "the bones of a body"
+    ],
+    [
+     "meteor",
+     "a rock from space"
+    ],
+    [
+     "diamond",
+     "a very valuable clear stone"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "What's that? It's a dinosaur. It's a Tyrannosaurus Rex.",
+      "Wow! It's enormous! It's sixty-five million years old.",
+      "What are these rocks? Actually, they're not rocks, Mike. They're fossils.",
+      "Look at this fish. And this is the skeleton of a man."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your endings",
+     "b": [
+      "It's a dinosaur's egg.",
+      "It's a meteor.",
+      "It's a diamond."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn: museum tour",
+     "steps": [
+      "Work with a partner. One is the guide, one is the visitor.",
+      "The visitor asks: What's that? or What are these?",
+      "The guide answers with the name and one fact.",
+      "Use different items from the conversation.",
+      "Change roles and tour again."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "tf",
+     "q": "The skeleton of the dinosaur is small.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It's enormous."
+    },
+    {
+     "t": "mc",
+     "q": "The rocks are really ____.",
+     "o": [
+      "fossils",
+      "diamonds",
+      "eggs",
+      "meteors"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not rocks."
+    },
+    {
+     "t": "mc",
+     "q": "The Tyrannosaurus Rex is ____ years old.",
+     "o": [
+      "sixty-five million",
+      "three million",
+      "twelve million",
+      "one thousand"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A very big number."
+    },
+    {
+     "t": "fill",
+     "q": "Wow! It's ____! (very big)",
+     "a": "enormous",
+     "acc": [
+      "Enormous"
+     ],
+     "lvl": "سهل",
+     "hint": "Very big."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The skeleton's name is ____.",
+     "o": [
+      "Jerry",
+      "Mike",
+      "Tom",
+      "Rex"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His name is Jerry."
+    },
+    {
+     "t": "tf",
+     "q": "The skeleton of the man is three million years old.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From About the Conversation."
+    },
+    {
+     "t": "fill",
+     "q": "Actually, they're not rocks. They're ____.",
+     "a": "fossils",
+     "acc": [
+      "Fossils"
+     ],
+     "lvl": "متوسط",
+     "hint": "Old animals in rock."
+    },
+    {
+     "t": "mc",
+     "q": "Which ending talks about a rock from space?",
+     "o": [
+      "It's a meteor.",
+      "It's a diamond.",
+      "It's a dinosaur's egg.",
+      "It's a fish."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From space."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "this",
+      "What's"
+     ],
+     "a": [
+      "What's",
+      "this"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "It's a Tyrannosaurus ____.",
+     "a": "Rex",
+     "acc": [
+      "rex"
+     ],
+     "lvl": "سهل",
+     "hint": "The famous dinosaur."
+    },
+    {
+     "t": "mc",
+     "q": "A fossil is ____.",
+     "o": [
+      "the shape of an old animal or plant in rock",
+      "a living fish",
+      "a kind of diamond",
+      "a photo"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In rock."
+    },
+    {
+     "t": "tf",
+     "q": "Wow! shows surprise.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A surprised word."
+    }
+   ],
+   "summary": [
+    "What's that? It's a dinosaur. It's enormous!",
+    "They're not rocks. They're fossils.",
+    "Tyrannosaurus Rex: sixty-five million years old",
+    "Role-play a tour with new items: egg, meteor, diamond"
+   ],
+   "teacher": {
+    "materials": "Student book, museum item cards",
+    "flow": "Warm-up (5 min), listen and read (10 min), yes/no check (8 min), role-play tours (15 min), exit ticket (7 min)",
+    "misconceptions": "Answering What's that? with they're; mixing million and thousand",
+    "diff": "Support: item cards with names. Challenge: add one fact to every answer"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_03_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "Reading: Museum of Science",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, page 23, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read an advertisement for a science museum",
+    "Understand special attractions: a heart model, a spacecraft, a submarine",
+    "Talk about museums in your town and country",
+    "Complete sentences about the reading"
+   ],
+   "hook": {
+    "q": "What kinds of things do you see in museums?",
+    "a": "For example: old inventions, skeletons, fossils, paintings and models."
+   },
+   "vocab": [
+    [
+     "science",
+     "the study of the world: space, animals, machines"
+    ],
+    [
+     "technology",
+     "machines and tools people make and use"
+    ],
+    [
+     "attraction",
+     "an interesting thing to see"
+    ],
+    [
+     "interactive",
+     "you can touch and use it"
+    ],
+    [
+     "submarine",
+     "a ship that goes under water"
+    ],
+    [
+     "spacecraft",
+     "a vehicle that travels in space"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Museum of Science",
+     "b": [
+      "The museum has a lot of things from the world of science and technology.",
+      "See over 800 exhibits and over 2,000 interactive units.",
+      "Now open: the Leonardo da Vinci exhibit. Discover the inventions of the famous painter, a man truly before his time."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Special attractions",
+     "b": [
+      "Walk through the six-meter model of a human heart.",
+      "See the first spacecraft to go around the moon!",
+      "Go inside a German submarine from World War II, 1944.",
+      "Omnimax 3-D Theater: Greece. See the film and take a journey back in time to the birthplace of Western civilization."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Discussion",
+     "b": [
+      "Are there museums in your town?",
+      "What's the most famous museum in your country? What is in it?",
+      "What's your favorite museum? What section?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "fill",
+     "q": "The museum has things from the world of ____.",
+     "a": "science and technology",
+     "acc": [
+      "science",
+      "technology"
+     ],
+     "lvl": "سهل",
+     "hint": "Two words."
+    },
+    {
+     "t": "mc",
+     "q": "The six-meter model is of a ____.",
+     "o": [
+      "human heart",
+      "submarine",
+      "spacecraft",
+      "dinosaur"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You walk through it."
+    },
+    {
+     "t": "mc",
+     "q": "The inventions are by ____.",
+     "o": [
+      "Leonardo da Vinci",
+      "Mark",
+      "Van Gogh",
+      "Hameed"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The famous painter."
+    },
+    {
+     "t": "mc",
+     "q": "The film is about ____.",
+     "o": [
+      "Greece",
+      "the moon",
+      "submarines",
+      "dinosaurs"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the 3-D theater."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The museum has over ____ exhibits.",
+     "o": [
+      "800",
+      "8,000",
+      "80",
+      "2,000"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Read the number."
+    },
+    {
+     "t": "tf",
+     "q": "The submarine is from World War I.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "World War II, 1944."
+    },
+    {
+     "t": "fill",
+     "q": "See the first ____ to go around the moon.",
+     "a": "spacecraft",
+     "acc": [
+      "Spacecraft"
+     ],
+     "lvl": "متوسط",
+     "hint": "It travels in space."
+    },
+    {
+     "t": "tf",
+     "q": "Interactive units are things you can touch and use.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Interactive = hands-on."
+    },
+    {
+     "t": "mc",
+     "q": "The German submarine is from ____.",
+     "o": [
+      "1944",
+      "2009",
+      "1448",
+      "1980"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "World War II."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Walk through the six-meter model of a human ____.",
+     "a": "heart",
+     "acc": [
+      "Heart"
+     ],
+     "lvl": "سهل",
+     "hint": "It beats."
+    },
+    {
+     "t": "mc",
+     "q": "A man before his time means Leonardo ____.",
+     "o": [
+      "had ideas earlier than other people",
+      "was always late",
+      "was very old",
+      "lived in the future"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His ideas came early."
+    },
+    {
+     "t": "tf",
+     "q": "The 3-D film takes you to the birthplace of Western civilization.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Greece."
+    }
+   ],
+   "summary": [
+    "The Museum of Science: over 800 exhibits and 2,000 interactive units",
+    "Attractions: heart model, spacecraft, submarine, 3-D film about Greece",
+    "Leonardo da Vinci: a man before his time",
+    "Talk about museums in your town and country"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the advertisement (12 min), complete the sentences (10 min), discussion (12 min), exit ticket (6 min)",
+    "misconceptions": "Reading 800 as 8,000; thinking the submarine is new",
+    "diff": "Support: read the attractions one by one. Challenge: describe a Saudi museum in three sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_03_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "Writing: Describing Museum Objects",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, page 24, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Describe museum objects with adjectives: old, new, modern, big, small, nice, strange, interesting",
+    "Use a or an to introduce a singular noun for the first time",
+    "Use the to talk about a noun for the second time",
+    "Add s to most plural nouns and do not use a/an with them"
+   ],
+   "hook": {
+    "q": "First sentence: The museum has a dinosaur skeleton. Second sentence: The dinosaur skeleton is enormous. Why a first and the second?",
+    "a": "Use a/an to introduce a noun for the first time, and the to talk about it the second time."
+   },
+   "vocab": [
+    [
+     "adjective",
+     "a word that describes: old, big, strange"
+    ],
+    [
+     "indefinite article",
+     "a or an"
+    ],
+    [
+     "definite article",
+     "the"
+    ],
+    [
+     "plural noun",
+     "more than one: fossils, skeletons"
+    ],
+    [
+     "brochure",
+     "a small book with pictures and information"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing corner",
+     "b": [
+      "Use a or an to introduce a singular noun for the first time: The museum has a dinosaur skeleton.",
+      "Use the to talk about a noun for the second time: The dinosaur skeleton is enormous.",
+      "Add s to most plural nouns. Do not use a or an with plural nouns: The museum has many fossils.",
+      "Use the to talk about plural nouns for the second time: The fossils are about 200 million years old."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Describe the objects",
+     "head": [
+      "Object",
+      "Description words"
+     ],
+     "rows": [
+      [
+       "meteorite",
+       "from a crater in the desert"
+      ],
+      [
+       "dinosaur skeletons",
+       "big"
+      ],
+      [
+       "sea dinosaur skeleton",
+       "strange"
+      ],
+      [
+       "elephant skeleton",
+       "enormous, about 12 million years old"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Be a museum guide",
+     "steps": [
+      "Choose a museum you know and your favorite objects.",
+      "Write notes in the chart: object and description.",
+      "Describe the age, size, or where the objects are from.",
+      "Give instructions to the visitors: Follow me. Please don't touch.",
+      "Read your guide text to a partner."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The museum has ____ dinosaur skeleton.",
+     "o": [
+      "a",
+      "an",
+      "the",
+      "—"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "First time, consonant sound."
+    },
+    {
+     "t": "mc",
+     "q": "____ dinosaur skeleton is enormous.",
+     "o": [
+      "A",
+      "An",
+      "The",
+      "—"
+     ],
+     "a": 2,
+     "lvl": "متوسط",
+     "hint": "Second time."
+    },
+    {
+     "t": "fill",
+     "q": "The museum has many ____. (more than one fossil)",
+     "a": "fossils",
+     "acc": [
+      "Fossils"
+     ],
+     "lvl": "سهل",
+     "hint": "Add s."
+    },
+    {
+     "t": "tf",
+     "q": "We use a with plural nouns.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "No a/an with plurals."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word describes age?",
+     "o": [
+      "old",
+      "nice",
+      "big",
+      "small"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "About years."
+    },
+    {
+     "t": "fill",
+     "q": "This skeleton is ____. It isn't a fish. (unusual)",
+     "a": "strange",
+     "acc": [
+      "Strange"
+     ],
+     "lvl": "متوسط",
+     "hint": "Unusual."
+    },
+    {
+     "t": "mc",
+     "q": "The skeleton is about 12 million years old. Here the is used because ____.",
+     "o": [
+      "we talked about the skeleton before",
+      "skeleton starts with s",
+      "it is plural",
+      "it is a name"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Second time."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "touch",
+      "don't",
+      "Please",
+      "it"
+     ],
+     "a": [
+      "Please",
+      "don't",
+      "touch",
+      "it"
+     ],
+     "lvl": "سهل",
+     "hint": "Please first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Welcome to the National Museum. The guide's instruction is ____.",
+     "o": [
+      "Follow me.",
+      "This is a meteorite.",
+      "They're big.",
+      "It isn't a fish."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "An instruction tells visitors what to do."
+    },
+    {
+     "t": "fill",
+     "q": "The meteorite is from a ____ in the desert.",
+     "a": "crater",
+     "acc": [
+      "Crater"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the reading."
+    },
+    {
+     "t": "tf",
+     "q": "A brochure has pictures and information about a place.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Like a museum brochure."
+    }
+   ],
+   "summary": [
+    "Adjectives: old, new, modern, big, small, nice, strange, interesting",
+    "a/an for the first time, the for the second time",
+    "Plurals take s and no a/an: many fossils",
+    "Write like a museum guide: describe objects and give instructions"
+   ],
+   "teacher": {
+    "materials": "Student book, notes chart",
+    "flow": "Warm-up (5 min), writing corner rules (12 min), read the guide text (10 min), notes chart (8 min), write and share (10 min)",
+    "misconceptions": "Using a with plurals; using a for the second mention",
+    "diff": "Support: sentence frames with a/the. Challenge: write a full guide paragraph for a Saudi museum"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_03_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What's That?",
+   "title": "Project: Brochure + the Definite Article the",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 3 What's That?, pages 24-25, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make a brochure for a museum and label the objects",
+    "Use the for specific things already introduced: a tourist, the tourist",
+    "Use the for one-of-a-kind things: the sun, the moon, the sky",
+    "Use the with oceans, seas, rivers, deserts and monuments: the Red Sea"
+   ],
+   "hook": {
+    "q": "Why do we say the sun and the moon but not the Fahd?",
+    "a": "The sun and the moon are one of a kind, so they take the. We do not use the with proper names like Fahd."
+   },
+   "vocab": [
+    [
+     "one of a kind",
+     "the only one: the sun, the moon"
+    ],
+    [
+     "proper name",
+     "the name of a person or place: Fahd, Dubai"
+    ],
+    [
+     "ocean",
+     "a very large sea: the Pacific Ocean"
+    ],
+    [
+     "mountain range",
+     "a line of mountains: the Alps"
+    ],
+    [
+     "monument",
+     "a famous building or statue: the Eiffel Tower"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Project: a museum brochure",
+     "b": [
+      "Make a brochure for a museum.",
+      "Label the objects in it.",
+      "Use drawings or photos from the Internet or magazines."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "When to use the",
+     "b": [
+      "Use the for specific objects or people introduced before: He is a tourist. The tourist is in New York.",
+      "Use the for one-of-a-kind things: the Earth, the sun, the moon, the stars, the sky, the sea.",
+      "Use the with oceans, seas, rivers, mountain ranges, deserts, groups of states and monuments: the Red Sea, the Amazon, the Eiffel Tower, the National Museum, the Arabian Desert, the Alps, the United States, the Pacific Ocean."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "When NOT to use the",
+     "b": [
+      "Not with proper names: Fahd is my brother.",
+      "Not with months, days, meals, games and sports: Let's play tennis after lunch.",
+      "Not with home, school, work, business and vacation used for their purpose: He is in Dubai on business.",
+      "Not with plural nouns in general: Teachers work at schools."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Riyadh is ____ capital of Saudi Arabia.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "—"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One specific capital."
+    },
+    {
+     "t": "mc",
+     "q": "Look in ____ sky! You can see ____ moon.",
+     "o": [
+      "the, the",
+      "a, a",
+      "the, a",
+      "—, —"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One of a kind."
+    },
+    {
+     "t": "tf",
+     "q": "We say the Fahd when we talk about a friend.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "No the with names."
+    },
+    {
+     "t": "fill",
+     "q": "____ Red Sea (article)",
+     "a": "The",
+     "acc": [
+      "the"
+     ],
+     "lvl": "متوسط",
+     "hint": "A sea."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____ Pyramids are in Egypt.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "—"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Famous monuments."
+    },
+    {
+     "t": "mc",
+     "q": "We play ____ football in the park on Saturdays.",
+     "o": [
+      "—",
+      "the",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No the with sports."
+    },
+    {
+     "t": "fill",
+     "q": "____ Nile is in Egypt.",
+     "a": "The",
+     "acc": [
+      "the"
+     ],
+     "lvl": "متوسط",
+     "hint": "A river."
+    },
+    {
+     "t": "tf",
+     "q": "Teachers work at schools needs the before teachers.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "General plural: no the."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "The",
+      "in",
+      "tourist",
+      "York",
+      "New"
+     ],
+     "a": [
+      "The",
+      "tourist",
+      "is",
+      "in",
+      "New",
+      "York"
+     ],
+     "lvl": "متوسط",
+     "hint": "The + specific person."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Spanish is ____ official language of Mexico.",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "—"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One specific language."
+    },
+    {
+     "t": "fill",
+     "q": "He is in Dubai on ____. (work trip)",
+     "a": "business",
+     "acc": [
+      "Business"
+     ],
+     "lvl": "متوسط",
+     "hint": "No the here."
+    },
+    {
+     "t": "mc",
+     "q": "Which takes the?",
+     "o": [
+      "the Pacific Ocean",
+      "the tennis",
+      "the Fahd",
+      "the lunch"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "An ocean."
+    }
+   ],
+   "summary": [
+    "Brochure project: make and label a museum brochure",
+    "the for specific things and one-of-a-kind things",
+    "the with seas, rivers, deserts and monuments",
+    "No the with names, sports, meals, or work/school used for their purpose"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for brochures, old magazines",
+    "flow": "Warm-up (5 min), the rules with examples (15 min), exercises A-B (10 min), brochure project (15 min)",
+    "misconceptions": "Adding the to names and sports; dropping the before seas and rivers",
+    "diff": "Support: a the/no-the sorting chart. Challenge: write five sentences about Saudi Arabia with the"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
