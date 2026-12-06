@@ -1,0 +1,1805 @@
+{
+ "7": [
+  {
+   "id": "g7en_10_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "School Subjects and Friends",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 86-87, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name school subjects and describe them with adjectives",
+    "Ask and answer about favorite subjects",
+    "Describe classmates: what they look like and what they are like"
+   ],
+   "hook": {
+    "q": "Carl's favorite subject is history. What does he think of it?",
+    "a": "It's interesting. But he likes math and art more."
+   },
+   "vocab": [
+    [
+     "subject",
+     "a school study area like math or history"
+    ],
+    [
+     "interesting",
+     "not boring"
+    ],
+    [
+     "challenging",
+     "difficult in a good way"
+    ],
+    [
+     "active",
+     "athletic, full of energy"
+    ],
+    [
+     "smart",
+     "intelligent"
+    ],
+    [
+     "exchange student",
+     "a student from another country studying here"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "What's your favorite subject?",
+     "b": [
+      "Carl's favorite subject is history. It's interesting. He likes math and art more. There are too many names and dates in history.",
+      "Adjectives for subjects: interesting, fun, boring, difficult, challenging, easy.",
+      "We say PE for physical education.",
+      "Ask and answer: Do you like math? Yes, I do. It's great. / I think it's difficult."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Carl's school friends",
+     "b": [
+      "Ben is the tall boy with blond hair and blue eyes. He's really active. He's on the school basketball team.",
+      "The boy with glasses is Lee. He's an exchange student from China. He's nice and very smart.",
+      "The thin boy with black hair is Saeed. He runs the library club.",
+      "The boy with short brown hair is Matt. He plays football. He's lots of fun."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Two questions about people",
+     "head": [
+      "Question",
+      "Meaning",
+      "Example answer"
+     ],
+     "rows": [
+      [
+       "What does he/she look like?",
+       "physical appearance",
+       "He's thin. / He wears glasses."
+      ],
+      [
+       "What's he/she like?",
+       "personality",
+       "He's friendly. / He's lots of fun."
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Ben look like?",
+     "o": [
+      "He's tall with blond hair and blue eyes.",
+      "He wears glasses.",
+      "He's thin with black hair.",
+      "He has short brown hair."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Basketball team."
+    },
+    {
+     "t": "mc",
+     "q": "Lee is an exchange student from ____.",
+     "o": [
+      "China",
+      "Japan",
+      "Egypt",
+      "Spain"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He wears glasses."
+    },
+    {
+     "t": "mc",
+     "q": "What's Saeed like? He ____ the library club.",
+     "o": [
+      "runs",
+      "plays",
+      "teaches",
+      "designs"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "runs = manages."
+    },
+    {
+     "t": "fill",
+     "q": "We say ____ for physical education.",
+     "a": "PE",
+     "acc": [
+      "pe",
+      "P.E."
+     ],
+     "lvl": "سهل",
+     "hint": "Two letters."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which question asks about personality?",
+     "o": [
+      "What's he like?",
+      "What does he look like?",
+      "What does he do?",
+      "How old is he?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Personality, not appearance."
+    },
+    {
+     "t": "mc",
+     "q": "History has too many ____ and dates for Carl.",
+     "o": [
+      "names",
+      "numbers",
+      "experiments",
+      "games"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "names and dates."
+    },
+    {
+     "t": "tf",
+     "q": "Matt plays football and he's lots of fun.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Short brown hair."
+    },
+    {
+     "t": "fill",
+     "q": "An ____ student is from another country.",
+     "a": "exchange",
+     "acc": [
+      "Exchange"
+     ],
+     "lvl": "متوسط",
+     "hint": "ex____"
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "like",
+      "does",
+      "What",
+      "he",
+      "look"
+     ],
+     "a": [
+      "What",
+      "does",
+      "he",
+      "look",
+      "like"
+     ],
+     "lvl": "متوسط",
+     "hint": "Appearance question."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Saeed is ____.",
+     "o": [
+      "thin with black hair",
+      "tall and blond",
+      "short with brown hair",
+      "wearing glasses"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The library club boy."
+    },
+    {
+     "t": "mc",
+     "q": "Which adjective means athletic and full of energy?",
+     "o": [
+      "active",
+      "smart",
+      "boring",
+      "difficult"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On the basketball team."
+    },
+    {
+     "t": "mc",
+     "q": "Describe a classmate: What does she look like? ____",
+     "o": [
+      "She's tall and has brown eyes.",
+      "She's friendly.",
+      "She likes math.",
+      "She's a student."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Appearance."
+    }
+   ],
+   "summary": [
+    "Subject adjectives: interesting, fun, boring, difficult, challenging, easy",
+    "PE = physical education",
+    "What does he look like? = appearance. What's he like? = personality",
+    "Ben: tall, blond, active. Lee: glasses, smart, from China. Saeed: thin, library club. Matt: short brown hair, football"
+   ],
+   "teacher": {
+    "materials": "Student book, picture of the school friends",
+    "flow": "Warm-up subjects brainstorm (5 min), Listen and Discuss (10 min), friends descriptions (12 min), pair work describe classmates (12 min), exit ticket (6 min)",
+    "misconceptions": "Confusing look like and be like; using he for she",
+    "diff": "Support: adjective bank on the board. Challenge: describe two classmates without names for others to guess"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_10_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "Grammar: Simple Present Questions and Adjectives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 88, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make simple present statements, negatives, and questions",
+    "Use do/does and don't/doesn't with short answers",
+    "Add -ies to verbs ending in y and -es to verbs ending in ch and sh",
+    "Place adjectives before nouns or after the verb be"
+   ],
+   "hook": {
+    "q": "Complete the short answer: Does Ahmed take Spanish? Yes, he ____.",
+    "a": "does."
+   },
+   "vocab": [
+    [
+     "negative",
+     "a sentence with no or not"
+    ],
+    [
+     "short answer",
+     "Yes, I do. / No, he doesn't."
+    ],
+    [
+     "schedule",
+     "a timetable of classes"
+    ],
+    [
+     "strict",
+     "making students follow rules"
+    ],
+    [
+     "beard",
+     "hair on a man's face"
+    ],
+    [
+     "period",
+     "a class time in a school day"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Statements and negatives",
+     "head": [
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Affirmative: I/You/We/They",
+       "They speak English."
+      ],
+      [
+       "Affirmative: He/She",
+       "She speaks English."
+      ],
+      [
+       "Negative: I/You/We/They",
+       "They don't speak English."
+      ],
+      [
+       "Negative: He/She",
+       "He doesn't speak English."
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Questions and short answers",
+     "head": [
+      "Question",
+      "Short answer +",
+      "Short answer -"
+     ],
+     "rows": [
+      [
+       "Do you speak English?",
+       "Yes, I do.",
+       "No, I don't."
+      ],
+      [
+       "Do they speak English?",
+       "Yes, they do.",
+       "No, they don't."
+      ],
+      [
+       "Does he speak English?",
+       "Yes, he does.",
+       "No, he doesn't."
+      ],
+      [
+       "Does she speak English?",
+       "Yes, she does.",
+       "No, she doesn't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Spelling and adjectives",
+     "b": [
+      "Some verbs that end in y change to -ies: study - studies.",
+      "Verbs that end in ch and sh add -es: teach - teaches, brush - brushes.",
+      "In English, adjectives go before nouns: Uncle Peter has a long beard.",
+      "Adjectives also go after the verb be: History is interesting."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Does Ahmed take Spanish? No, he ____.",
+     "o": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "he: does."
+    },
+    {
+     "t": "mc",
+     "q": "Mr. Dobbs ____ math.",
+     "o": [
+      "teaches",
+      "teach",
+      "teachs",
+      "teaching"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "ch: + es."
+    },
+    {
+     "t": "mc",
+     "q": "My sister ____ French every day.",
+     "o": [
+      "studies",
+      "studys",
+      "study",
+      "studying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "y: ies."
+    },
+    {
+     "t": "fill",
+     "q": "History ____ interesting.",
+     "a": "is",
+     "acc": [
+      "are"
+     ],
+     "lvl": "سهل",
+     "hint": "After be."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____ they speak English? Yes, they do.",
+     "o": [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "they: do."
+    },
+    {
+     "t": "fill",
+     "q": "He doesn't ____ science.",
+     "a": "teach",
+     "acc": [
+      "teaches"
+     ],
+     "lvl": "متوسط",
+     "hint": "After doesn't: base verb."
+    },
+    {
+     "t": "tf",
+     "q": "Adjectives go before nouns: a long beard.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "long before beard."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "speak",
+      "you",
+      "Do",
+      "English"
+     ],
+     "a": [
+      "Do",
+      "you",
+      "speak",
+      "English"
+     ],
+     "lvl": "سهل",
+     "hint": "Do first."
+    },
+    {
+     "t": "mc",
+     "q": "What subject does Ahmed have three times a week? Look at the schedule: English, History, Math, French, Science.",
+     "o": [
+      "Math",
+      "Art",
+      "PE",
+      "Music"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Count the marks."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Mr. Al-Halawi teaches ____.",
+     "o": [
+      "history",
+      "math",
+      "science",
+      "French"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Check the schedule."
+    },
+    {
+     "t": "fill",
+     "q": "She ____ (brush) her hair every morning.",
+     "a": "brushes",
+     "acc": [
+      "brushs"
+     ],
+     "lvl": "متوسط",
+     "hint": "sh: + es."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "He has a long beard.",
+      "He has a beard long.",
+      "He have a long beard.",
+      "He having a long beard."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Adjective before noun."
+    }
+   ],
+   "summary": [
+    "He/She: speaks, doesn't speak, Does he speak? Yes, he does. / No, he doesn't.",
+    "y: study - studies; ch/sh: teach - teaches, brush - brushes",
+    "Adjectives before nouns (a long beard) or after be (History is interesting)",
+    "Schedule words: period, subject, teacher"
+   ],
+   "teacher": {
+    "materials": "Student book, Ahmed's schedule chart",
+    "flow": "Warm-up (5 min), statements and negatives table (10 min), questions and short answers (12 min), spelling rules + adjectives (10 min), exercise A with the schedule (8 min)",
+    "misconceptions": "Using does with I/they; keeping -s after doesn't (doesn't teaches)",
+    "diff": "Support: do/does sorting cards. Challenge: write six questions about the schedule with short answers"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_10_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "Listening and Pronunciation: Descriptions and -es Endings",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 89, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Complete a description of a school schedule and teachers",
+    "Listen to descriptions of people and answer yes or no",
+    "Pronounce -es verb endings"
+   ],
+   "hook": {
+    "q": "Mr. Smith teaches English. He has ____ hair and blue eyes.",
+    "a": "Read the description in the book: short blond hair and blue eyes."
+   },
+   "vocab": [
+    [
+     "description",
+     "words that tell what someone or something is like"
+    ],
+    [
+     "jacket",
+     "a short coat"
+    ],
+    [
+     "tie",
+     "cloth worn around the neck with a shirt"
+    ],
+    [
+     "visitor",
+     "a person who comes to visit"
+    ],
+    [
+     "laptop",
+     "a small computer you can carry"
+    ],
+    [
+     "match",
+     "to be the same as"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ahmed's description",
+     "b": [
+      "I have classes from Sunday to Thursday, and I have six teachers.",
+      "Mr. Smith teaches English. He gives a lot of homework. Mr. Al-Halawi is the history teacher. Mr. Dobbs teaches math. He always wears a jacket and tie, and he's a very good teacher.",
+      "Mr. Fat'hi and Mr. Al-Jahawi teach science. They are very strict.",
+      "French is my favorite subject, and Mr. Morris is our teacher. He's a lot of fun. We speak French in class, and I send emails to my friends in Canada in French."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: meeting visitors at the airport",
+     "steps": [
+      "You are meeting two visitors, Ted and Seth, at the airport. You don't know what they look like.",
+      "Listen to the descriptions.",
+      "Answer yes or no for each sentence: Ted has black hair. / Ted is tall. / Seth wears glasses. / Seth always carries a camera.",
+      "Check your answers with a partner."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: -es endings",
+     "b": [
+      "Mr. Robinson teaches geography.",
+      "Kerry watches TV every night.",
+      "The description matches the photo.",
+      "Fred uses the library all the time.",
+      "Listen to the -es endings of the words. Then practice."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Ahmed has classes from ____.",
+     "o": [
+      "Sunday to Thursday",
+      "Monday to Friday",
+      "Saturday to Wednesday",
+      "Every day"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The school week in KSA."
+    },
+    {
+     "t": "mc",
+     "q": "Mr. Dobbs always wears ____.",
+     "o": [
+      "a jacket and tie",
+      "glasses",
+      "a uniform",
+      "a cap"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The math teacher."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the -es ending in the pronunciation list?",
+     "o": [
+      "teaches",
+      "works",
+      "plays",
+      "writes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "ch + es."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Ahmed's favorite subject is ____.",
+     "o": [
+      "French",
+      "English",
+      "math",
+      "science"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Mr. Morris is the teacher."
+    },
+    {
+     "t": "tf",
+     "q": "Mr. Fat'hi and Mr. Al-Jahawi are very strict.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "The science teachers."
+    },
+    {
+     "t": "fill",
+     "q": "I send emails to my friends in Canada in ____.",
+     "a": "French",
+     "acc": [
+      "french"
+     ],
+     "lvl": "متوسط",
+     "hint": "His favorite subject."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening, you answer ____.",
+     "o": [
+      "yes or no",
+      "with full sentences",
+      "with numbers",
+      "with names"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Two choices."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Ahmed has ____ teachers.",
+     "o": [
+      "six",
+      "five",
+      "four",
+      "seven"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Count them."
+    },
+    {
+     "t": "fill",
+     "q": "Mr. Robinson teaches ____.",
+     "a": "geography",
+     "acc": [
+      "Geography"
+     ],
+     "lvl": "سهل",
+     "hint": "Pronunciation sentence."
+    },
+    {
+     "t": "mc",
+     "q": "Kerry ____ TV every night.",
+     "o": [
+      "watches",
+      "watchs",
+      "watch",
+      "watching"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "ch + es."
+    }
+   ],
+   "summary": [
+    "Ahmed's week: Sunday to Thursday, six teachers",
+    "Teachers: Smith (English), Al-Halawi (history), Dobbs (math), Fat'hi and Al-Jahawi (science), Morris (French)",
+    "Listening: identify visitors from descriptions",
+    "-es endings: teaches, watches, matches, uses"
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio",
+    "flow": "Warm-up (5 min), complete Ahmed's description (12 min), listening at the airport (12 min), pronunciation practice (10 min), exit ticket (6 min)",
+    "misconceptions": "Pronouncing -es like -s in all verbs; mixing up teachers and subjects",
+    "diff": "Support: read the description aloud in pairs. Challenge: describe a teacher for a partner to name"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_10_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "Conversation: What's Your Favorite Subject?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 90, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about favorite subjects and teachers",
+    "Talk about favorite subjects and give reasons",
+    "Use Real Talk: cool = great"
+   ],
+   "hook": {
+    "q": "What is Faris's favorite subject? Why?",
+    "a": "Science. He thinks it's cool, and he loves the experiments."
+   },
+   "vocab": [
+    [
+     "prefer",
+     "to like one thing more than another"
+    ],
+    [
+     "fascinating",
+     "very interesting"
+    ],
+    [
+     "clearly",
+     "in a way that is easy to understand"
+    ],
+    [
+     "cool",
+     "great (informal)"
+    ],
+    [
+     "schedule",
+     "a timetable of classes"
+    ],
+    [
+     "activity",
+     "something you do in class"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Faris's favorite subject is science. He thinks it's cool. He loves the experiments.",
+      "Hashim prefers history. It's fascinating.",
+      "Faris's favorite teacher is the math teacher. He explains things clearly and also makes math fun!",
+      "Hashim likes Mr. Huston, the English teacher."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your Ending and Real Talk",
+     "b": [
+      "What does Hashim say about Mr. Huston? 1 His classes are interesting. He organizes great activities. 2 He speaks English in class. I learn a lot. 3 He doesn't give a lot of homework.",
+      "Real Talk: cool = great.",
+      "About the Conversation: What are your teachers like this year?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your Turn: class survey",
+     "steps": [
+      "Work in a group. Ask: What's your favorite subject? Why?",
+      "Complete the chart: Name, Subject, Why?",
+      "Compare your answers with other groups.",
+      "About You: Do you have lots of homework? What's your school schedule like? Who's your best friend at school?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Faris's favorite subject is ____.",
+     "o": [
+      "science",
+      "history",
+      "math",
+      "English"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Experiments!"
+    },
+    {
+     "t": "mc",
+     "q": "Hashim prefers history because it's ____.",
+     "o": [
+      "fascinating",
+      "easy",
+      "short",
+      "boring"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very interesting."
+    },
+    {
+     "t": "mc",
+     "q": "Real Talk: cool means ____.",
+     "o": [
+      "great",
+      "cold",
+      "bad",
+      "slow"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Informal word."
+    },
+    {
+     "t": "fill",
+     "q": "The math teacher explains things ____.",
+     "a": "clearly",
+     "acc": [
+      "clear"
+     ],
+     "lvl": "متوسط",
+     "hint": "adverb."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Why does Faris like the math teacher?",
+     "o": [
+      "He explains things clearly and makes math fun.",
+      "He gives a lot of homework.",
+      "He is very strict.",
+      "He plays football."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two reasons."
+    },
+    {
+     "t": "tf",
+     "q": "Hashim's favorite teacher is the English teacher.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Mr. Huston."
+    },
+    {
+     "t": "fill",
+     "q": "I ____ history to science. I like it more.",
+     "a": "prefer",
+     "acc": [
+      "Prefer"
+     ],
+     "lvl": "متوسط",
+     "hint": "like more."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "favorite",
+      "your",
+      "What's",
+      "subject"
+     ],
+     "a": [
+      "What's",
+      "your",
+      "favorite",
+      "subject"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which is a good ending for Hashim?",
+     "o": [
+      "His classes are interesting. He organizes great activities.",
+      "I don't know what I want to be.",
+      "He makes the best sandwiches.",
+      "Traffic is bad in the morning."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "About Mr. Huston."
+    },
+    {
+     "t": "mc",
+     "q": "prefer means ____.",
+     "o": [
+      "to like one thing more than another",
+      "to hate something",
+      "to study hard",
+      "to teach"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Like more."
+    },
+    {
+     "t": "fill",
+     "q": "Faris loves the ____ in science class.",
+     "a": "experiments",
+     "acc": [
+      "experiment"
+     ],
+     "lvl": "سهل",
+     "hint": "Science activities."
+    }
+   ],
+   "summary": [
+    "Faris: science - cool - experiments. Hashim: history - fascinating",
+    "Favorite teacher: math teacher explains clearly and makes math fun",
+    "Real Talk: cool = great",
+    "Survey: Name, Subject, Why?"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio, survey chart",
+    "flow": "Warm-up (5 min), listen and read (10 min), About the Conversation (10 min), Your Turn survey (12 min), exit ticket (8 min)",
+    "misconceptions": "Using cool as cold; answering Why? with a subject instead of a reason",
+    "diff": "Support: sentence frames. Challenge: report two classmates' answers to the class"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_10_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "Reading: School Clubs",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 91, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read and understand a text about school clubs",
+    "Match activities to the right clubs",
+    "Talk about the goal of a school club"
+   ],
+   "hook": {
+    "q": "What is the goal of a school club?",
+    "a": "A club helps students explore their interests, learn to work with others, and just have fun."
+   },
+   "vocab": [
+    [
+     "club",
+     "a group of students with the same interest"
+    ],
+    [
+     "explore",
+     "to find out and learn about"
+    ],
+    [
+     "experiment",
+     "a science test"
+    ],
+    [
+     "excavate",
+     "to dig to find old things"
+    ],
+    [
+     "poetry",
+     "poems"
+    ],
+    [
+     "audience",
+     "people who watch a play"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Why school clubs?",
+     "b": [
+      "Students make friends with other students that share the same interests.",
+      "A club helps students explore their interests, learn to work with others - and just have fun.",
+      "Come and check it out! Visit one of the clubs and spend an afternoon doing what you like most."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "The clubs",
+     "head": [
+      "Club",
+      "What members do"
+     ],
+     "rows": [
+      [
+       "Science Club",
+       "Students organize their own experiments. Science is cool!"
+      ],
+      [
+       "Archaeology Club",
+       "Students learn how to excavate archaeological findings and organize expeditions in the desert every spring."
+      ],
+      [
+       "Poetry Club",
+       "Students learn and recite traditional and modern poetry, write poetry, and organize poetry readings."
+      ],
+      [
+       "Computer Club",
+       "Members learn about and use lots of computer programs, from spreadsheets to games. Some even design their own programs."
+      ],
+      [
+       "Drama Club",
+       "Members learn the basics of acting and act in plays in front of student audiences."
+      ],
+      [
+       "Football Club",
+       "Members practice and compete for the school team and help organize games with other school teams."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "After Reading: write the club",
+     "b": [
+      "word processing: Computer Club",
+      "acting: Drama Club",
+      "visit archaeological sites: Archaeology Club",
+      "present poetry: Poetry Club",
+      "play for the school team: Football Club",
+      "use chemicals: Science Club"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "In which club do students organize their own experiments?",
+     "o": [
+      "Science Club",
+      "Drama Club",
+      "Poetry Club",
+      "Football Club"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Chemicals!"
+    },
+    {
+     "t": "mc",
+     "q": "The Archaeology Club organizes expeditions in the desert every ____.",
+     "o": [
+      "spring",
+      "summer",
+      "week",
+      "day"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A season."
+    },
+    {
+     "t": "mc",
+     "q": "Acting in plays in front of student audiences is the ____.",
+     "o": [
+      "Drama Club",
+      "Poetry Club",
+      "Computer Club",
+      "Science Club"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On stage."
+    },
+    {
+     "t": "fill",
+     "q": "Students learn and recite traditional and modern ____.",
+     "a": "poetry",
+     "acc": [
+      "Poetry"
+     ],
+     "lvl": "سهل",
+     "hint": "Poems."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A club helps students ____.",
+     "o": [
+      "explore their interests and learn to work with others",
+      "do homework only",
+      "sleep in class",
+      "watch TV"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The goal."
+    },
+    {
+     "t": "mc",
+     "q": "Some Computer Club members even design their own ____.",
+     "o": [
+      "programs",
+      "plays",
+      "poems",
+      "teams"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Code!"
+    },
+    {
+     "t": "tf",
+     "q": "Football Club members compete for the school team.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "practice + compete."
+    },
+    {
+     "t": "fill",
+     "q": "Members of the Drama Club learn the basics of ____.",
+     "a": "acting",
+     "acc": [
+      "act"
+     ],
+     "lvl": "متوسط",
+     "hint": "act + ing."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "friends",
+      "make",
+      "Students",
+      "the same interests",
+      "with"
+     ],
+     "a": [
+      "Students",
+      "make",
+      "friends",
+      "with",
+      "the same interests"
+     ],
+     "lvl": "متوسط",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Word processing is an activity of the ____.",
+     "o": [
+      "Computer Club",
+      "Poetry Club",
+      "Science Club",
+      "Drama Club"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Programs."
+    },
+    {
+     "t": "fill",
+     "q": "Club members organize ____ in the desert every spring.",
+     "a": "expeditions",
+     "acc": [
+      "expedition"
+     ],
+     "lvl": "متوسط",
+     "hint": "Trips to dig."
+    },
+    {
+     "t": "mc",
+     "q": "Which club is right for a student who says: Science is cool?",
+     "o": [
+      "Science Club",
+      "Drama Club",
+      "Poetry Club",
+      "Football Club"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Cool science."
+    }
+   ],
+   "summary": [
+    "Goal of a club: explore interests, work with others, have fun",
+    "Six clubs: Science, Archaeology, Poetry, Computer, Drama, Football",
+    "Match activities: word processing - Computer; acting - Drama; chemicals - Science",
+    "Archaeology: excavate findings + desert expeditions every spring"
+   ],
+   "teacher": {
+    "materials": "Student book, club posters",
+    "flow": "Before Reading (5 min), read the text (12 min), After Reading matching (10 min), discussion: our school clubs (10 min), exit ticket (8 min)",
+    "misconceptions": "Thinking a club is only for fun; confusing excavate and explore",
+    "diff": "Support: club picture cards. Challenge: say which club you want to join and why"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_10_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "Writing: Describe a Person + Sentence Basics",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 92, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Distinguish What does he look like? / What is he like? / What does he like?",
+    "Read a model description of a person",
+    "Write sentences with a subject and a verb, joining two verbs with and",
+    "Write a description of a person you know"
+   ],
+   "hook": {
+    "q": "Match: What does he like?",
+    "a": "He's interested in technology. / His favorite subject is math."
+   },
+   "vocab": [
+    [
+     "appearance",
+     "how a person looks"
+    ],
+    [
+     "character",
+     "a person's personality"
+    ],
+    [
+     "build",
+     "the shape of the body: thin, medium build"
+    ],
+    [
+     "cheerful",
+     "happy and friendly"
+    ],
+    [
+     "smile",
+     "a happy look on the face"
+    ],
+    [
+     "writer",
+     "a person who writes books or stories"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Three questions, three answers",
+     "head": [
+      "Question",
+      "It asks about",
+      "Answers"
+     ],
+     "rows": [
+      [
+       "What does he look like?",
+       "appearance",
+       "He wears glasses. / He's tall and thin."
+      ],
+      [
+       "What is he like?",
+       "character",
+       "He's a lot of fun. / He's friendly with everyone."
+      ],
+      [
+       "What does he like?",
+       "interests",
+       "He's interested in technology. / His favorite subject is math."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "A model description: Ali",
+     "b": [
+      "My cousin, Ali, is a college student. He has brown eyes and curly black hair. He's quite tall and has a medium build. He also has a very nice smile.",
+      "Ali is a lot of fun and likes to make his friends laugh. People like him because he is cheerful and friendly.",
+      "Ali is interested in languages, so he studies English and French. He wants to be a writer.",
+      "He is also an active student and runs the Young Writers club at his college."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Every sentence has a subject and a verb.",
+      "When a sentence has one subject and two verbs connected with and, it is not necessary to repeat the subject.",
+      "Fahd is athletic and plays football.",
+      "He is tall and has brown eyes."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Ali look like?",
+     "o": [
+      "He has brown eyes and curly black hair.",
+      "He's a lot of fun.",
+      "He's interested in languages.",
+      "He wants to be a writer."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Appearance."
+    },
+    {
+     "t": "mc",
+     "q": "What is Ali like?",
+     "o": [
+      "He's cheerful and friendly.",
+      "He's quite tall.",
+      "He studies English and French.",
+      "He's a college student."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Character."
+    },
+    {
+     "t": "mc",
+     "q": "What does Ali like?",
+     "o": [
+      "He's interested in languages.",
+      "He has a nice smile.",
+      "He's tall and thin.",
+      "He wears glasses."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Interests."
+    },
+    {
+     "t": "fill",
+     "q": "Every sentence has a subject and a ____.",
+     "a": "verb",
+     "acc": [
+      "Verb"
+     ],
+     "lvl": "سهل",
+     "hint": "S + V."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Ali runs the ____ club at his college.",
+     "o": [
+      "Young Writers",
+      "Football",
+      "Drama",
+      "Computer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He wants to be a writer."
+    },
+    {
+     "t": "fill",
+     "q": "Fahd is athletic and ____ football.",
+     "a": "plays",
+     "acc": [
+      "play"
+     ],
+     "lvl": "متوسط",
+     "hint": "He = Fahd."
+    },
+    {
+     "t": "tf",
+     "q": "We must repeat the subject before the second verb with and.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not necessary."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "He is tall and has brown eyes.",
+      "He tall and has brown eyes.",
+      "He is tall and have brown eyes.",
+      "He being tall and has brown eyes."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "subject + verb, no repeat."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "a",
+      "has",
+      "Ali",
+      "medium build"
+     ],
+     "a": [
+      "Ali",
+      "has",
+      "a",
+      "medium build"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Ali is interested in languages, ____ he studies English and French.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "or"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A result."
+    },
+    {
+     "t": "fill",
+     "q": "Ali is a lot of fun and likes to make his friends ____.",
+     "a": "laugh",
+     "acc": [
+      "laughs"
+     ],
+     "lvl": "متوسط",
+     "hint": "make + base verb."
+    },
+    {
+     "t": "mc",
+     "q": "People like Ali because he is ____.",
+     "o": [
+      "cheerful and friendly",
+      "tall and thin",
+      "a writer",
+      "an exchange student"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Character."
+    }
+   ],
+   "summary": [
+    "look like = appearance; be like = character; like = interests",
+    "Model: Ali - brown eyes, curly black hair, tall, medium build, cheerful, friendly, languages",
+    "Sentence = subject + verb; two verbs with and, no repeated subject",
+    "Plan with a chart (eyes/hair, height/build, character, interests), then write"
+   ],
+   "teacher": {
+    "materials": "Student book, description chart",
+    "flow": "Warm-up three questions (8 min), read the model (10 min), Writing Corner (8 min), chart + write a description (14 min), exit ticket (5 min)",
+    "misconceptions": "Answering What does he like? with an appearance; repeating the subject with and",
+    "diff": "Support: fill-in description frame. Challenge: write about a family member in 6-8 sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_10_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What's School Like?",
+   "title": "Project: Club Advertisement + Intensifiers and -ed/-ing Adjectives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 10 What's School Like?, pages 92-93, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use intensifiers very, quite, really, pretty, extremely before adjectives",
+    "Use -ed adjectives for feelings and -ing adjectives for causes",
+    "Make an advertisement for a school club in a group"
+   ],
+   "hook": {
+    "q": "Complete: Science is a really ____ subject. (interest)",
+    "a": "interesting. The subject causes the feeling: -ing."
+   },
+   "vocab": [
+    [
+     "intensifier",
+     "an adverb that makes an adjective stronger"
+    ],
+    [
+     "extremely",
+     "very, very"
+    ],
+    [
+     "excited",
+     "feeling happy about something"
+    ],
+    [
+     "bored",
+     "feeling not interested"
+    ],
+    [
+     "frightening",
+     "causing fear"
+    ],
+    [
+     "advertisement",
+     "a poster or text that tells people about something"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Intensifiers",
+     "head": [
+      "Intensifier",
+      "Example"
+     ],
+     "rows": [
+      [
+       "very",
+       "Ali is very tall."
+      ],
+      [
+       "quite",
+       "Faisal is quite short. / Faisal is quite an intelligent student."
+      ],
+      [
+       "really",
+       "Science is a really interesting subject."
+      ],
+      [
+       "pretty",
+       "Science is pretty interesting."
+      ],
+      [
+       "extremely",
+       "Ali is an extremely active student."
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "-ed and -ing adjectives",
+     "head": [
+      "Adjective",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "-ed: excited, bored, tired, interested, annoyed, worried, frightened, confused",
+       "describe how a person feels or reacts",
+       "I'm never bored in science class."
+      ],
+      [
+       "-ing: exciting, boring, tiring, interesting, annoying, worrying, frightening, confusing",
+       "describe what causes the feeling",
+       "The experiments are very interesting."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: club advertisement",
+     "steps": [
+      "Work in a group. Choose a school club.",
+      "Make an advertisement for the club.",
+      "Use intensifiers: The Science Club is really exciting!",
+      "Present your advertisement to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We're really ____ because our team is winning the game.",
+     "o": [
+      "excited",
+      "exciting",
+      "excite",
+      "excites"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A feeling: -ed."
+    },
+    {
+     "t": "mc",
+     "q": "This math problem is quite ____. Can you help me?",
+     "o": [
+      "confusing",
+      "confused",
+      "confuse",
+      "confuses"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The problem causes the feeling."
+    },
+    {
+     "t": "mc",
+     "q": "Intensifiers normally go ____ the adjective.",
+     "o": [
+      "before",
+      "after",
+      "inside",
+      "without"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "very tall."
+    },
+    {
+     "t": "fill",
+     "q": "Faisal is quite ____ intelligent student.",
+     "a": "an",
+     "acc": [
+      "a"
+     ],
+     "lvl": "متوسط",
+     "hint": "quite + an before singular noun."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I'm never ____ in science class.",
+     "o": [
+      "bored",
+      "boring",
+      "bore",
+      "bores"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A feeling."
+    },
+    {
+     "t": "mc",
+     "q": "History isn't boring. It's quite a ____ subject.",
+     "o": [
+      "fascinating",
+      "fascinated",
+      "fascinate",
+      "fascinates"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The subject causes it."
+    },
+    {
+     "t": "fill",
+     "q": "Ali is an ____ active student.",
+     "a": "extremely",
+     "acc": [
+      "extreme"
+     ],
+     "lvl": "سهل",
+     "hint": "Intensifier adverb."
+    },
+    {
+     "t": "tf",
+     "q": "Adjectives with -ing describe how a person feels.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "-ing = the cause."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "Math",
+      "difficult",
+      "quite",
+      "subject",
+      "a"
+     ],
+     "a": [
+      "Math",
+      "is",
+      "quite",
+      "a",
+      "difficult",
+      "subject"
+     ],
+     "lvl": "متوسط",
+     "hint": "Intensifier before adjective."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Sabah feels extremely ____, so she wants to stay home and relax.",
+     "o": [
+      "tired",
+      "tiring",
+      "tire",
+      "tires"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "She feels it."
+    },
+    {
+     "t": "mc",
+     "q": "I don't like to watch ____ films. I prefer comedies.",
+     "o": [
+      "frightening",
+      "frightened",
+      "frighten",
+      "frights"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Films cause fear."
+    },
+    {
+     "t": "fill",
+     "q": "Football is a very ____ sport.",
+     "a": "exciting",
+     "acc": [
+      "excited"
+     ],
+     "lvl": "متوسط",
+     "hint": "The sport causes the feeling."
+    }
+   ],
+   "summary": [
+    "Intensifiers before adjectives: very, quite, really, pretty, extremely",
+    "quite + a/an + adjective + noun: quite an intelligent student",
+    "-ed = how a person feels; -ing = what causes the feeling",
+    "Project: make and present a club advertisement"
+   ],
+   "teacher": {
+    "materials": "Student book, poster paper",
+    "flow": "Warm-up (5 min), intensifiers table (10 min), -ed/-ing table (12 min), exercises A-B (8 min), project work (10 min)",
+    "misconceptions": "Using -ed for things and -ing for people; placing the intensifier after the adjective",
+    "diff": "Support: -ed/-ing picture sort. Challenge: describe three subjects with different intensifiers"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}

@@ -1,0 +1,1846 @@
+{
+ "7": [
+  {
+   "id": "g7en_09_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Jobs: What Do They Do?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 78-79, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name common jobs and what people do in them",
+    "Ask and answer about jobs with What do/does ... do?",
+    "Talk about what people want to be"
+   ],
+   "hook": {
+    "q": "Majid plays tennis. What is the name of his dream job?",
+    "a": "A tennis player."
+   },
+   "vocab": [
+    [
+     "job",
+     "the work a person does"
+    ],
+    [
+     "designer",
+     "a person who designs things like gadgets"
+    ],
+    [
+     "mechanic",
+     "a person who repairs cars and machines"
+    ],
+    [
+     "lawyer",
+     "a person who works with the law"
+    ],
+    [
+     "tennis player",
+     "a person who plays tennis as a job"
+    ],
+    [
+     "gadget",
+     "a small high-tech tool or device"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Two boys, two dreams",
+     "b": [
+      "Adnan is 14. His interests are technology, gadgets, and high-tech design. He wants to become a high-tech designer.",
+      "Majid is 14. His interests are sports, video games, and tennis. He wants to become a famous tennis player.",
+      "Majid's father is a doctor, but he likes to cook. He makes the best sandwiches!",
+      "Adnan's father is a mechanic. But he always carries a briefcase, and people think he's a lawyer!"
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "What's the name of the job?",
+     "head": [
+      "What the person does",
+      "Job"
+     ],
+     "rows": [
+      [
+       "plays tennis",
+       "tennis player"
+      ],
+      [
+       "works in a hospital",
+       "doctor"
+      ],
+      [
+       "teaches at a school",
+       "teacher"
+      ],
+      [
+       "designs new gadgets",
+       "designer"
+      ],
+      [
+       "repairs cars",
+       "mechanic"
+      ],
+      [
+       "works with the law",
+       "lawyer"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "What does Majid do? He's a student. He goes to school.",
+      "What do you do? I'm a student. I study at school.",
+      "What do you want to be? I want to be a designer.",
+      "What does your father do? He's a doctor."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "He works in a hospital. What is his job?",
+     "o": [
+      "doctor",
+      "teacher",
+      "mechanic",
+      "designer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sick people go there."
+    },
+    {
+     "t": "mc",
+     "q": "Adnan wants to become a ____.",
+     "o": [
+      "high-tech designer",
+      "tennis player",
+      "doctor",
+      "lawyer"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "His interests are technology and gadgets."
+    },
+    {
+     "t": "fill",
+     "q": "What ____ your father do? He's a mechanic.",
+     "a": "does",
+     "acc": [
+      "Does"
+     ],
+     "lvl": "متوسط",
+     "hint": "Third person: does."
+    },
+    {
+     "t": "mc",
+     "q": "People think Adnan's father is a lawyer because ____.",
+     "o": [
+      "he always carries a briefcase",
+      "he works in a hospital",
+      "he likes to cook",
+      "he plays tennis"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The briefcase!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Majid wants to become a famous ____.",
+     "o": [
+      "tennis player",
+      "designer",
+      "doctor",
+      "teacher"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "His favorite sport."
+    },
+    {
+     "t": "fill",
+     "q": "She ____ at a school. She's a teacher.",
+     "a": "teaches",
+     "acc": [
+      "teachs"
+     ],
+     "lvl": "متوسط",
+     "hint": "Third person: teach + es."
+    },
+    {
+     "t": "tf",
+     "q": "Adnan is interested in technology and gadgets.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Read the profile."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "does",
+      "What",
+      "he",
+      "do"
+     ],
+     "a": [
+      "What",
+      "does",
+      "he",
+      "do"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    },
+    {
+     "t": "mc",
+     "q": "A person who designs new gadgets is a ____.",
+     "o": [
+      "designer",
+      "mechanic",
+      "doctor",
+      "player"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "design + er."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "What does Majid's father do?",
+     "o": [
+      "He's a doctor.",
+      "He's a teacher.",
+      "He's a lawyer.",
+      "He's a mechanic."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He works with sick people."
+    },
+    {
+     "t": "fill",
+     "q": "A ____ repairs cars and machines.",
+     "a": "mechanic",
+     "acc": [
+      "Mechanic"
+     ],
+     "lvl": "سهل",
+     "hint": "Cars!"
+    },
+    {
+     "t": "mc",
+     "q": "What do you want to be?",
+     "o": [
+      "I want to be a designer.",
+      "I'm 14.",
+      "I like tennis.",
+      "Yes, I do."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A job answer."
+    }
+   ],
+   "summary": [
+    "Jobs: doctor, teacher, mechanic, lawyer, designer, tennis player",
+    "What do/does ... do? asks about a job",
+    "want to be + job: a dream job",
+    "Adnan: high-tech designer. Majid: tennis player"
+   ],
+   "teacher": {
+    "materials": "Student book, job flashcards",
+    "flow": "Warm-up jobs brainstorm (5 min), profiles of Adnan and Majid (10 min), jobs table (10 min), pair work ask and answer (12 min), exit ticket (8 min)",
+    "misconceptions": "Answering What do you do? with an age or a hobby; forgetting -s with he/she",
+    "diff": "Support: job picture cards. Challenge: talk about three family members' jobs"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_09_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Grammar: Simple Present and Questions with What",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 80, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the simple present tense for actions that happen all the time",
+    "Add -s or -es to verbs with he, she, and it",
+    "Ask and answer questions with What do/does ... do?",
+    "Ask and answer with What do you want to be?"
+   ],
+   "hook": {
+    "q": "Complete: He ____ for an airline. (work)",
+    "a": "works. Add -s with he, she, it."
+   },
+   "vocab": [
+    [
+     "simple present",
+     "a tense for actions that happen all the time or usually"
+    ],
+    [
+     "affirmative",
+     "a positive sentence"
+    ],
+    [
+     "third person",
+     "he, she, or it"
+    ],
+    [
+     "airline",
+     "a company with planes"
+    ],
+    [
+     "reporter",
+     "a person who writes for a newspaper"
+    ],
+    [
+     "chef",
+     "a person who cooks in a restaurant"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Simple present: affirmative",
+     "head": [
+      "Person",
+      "Verb",
+      "Example"
+     ],
+     "rows": [
+      [
+       "I / You / We / They",
+       "work",
+       "They work for an airline."
+      ],
+      [
+       "He / She",
+       "works",
+       "He works for an airline."
+      ],
+      [
+       "He / She",
+       "cooks / writes / takes / makes / cuts / plays",
+       "She cooks in a restaurant."
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Questions with What",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "What do you do?",
+       "I'm a reporter."
+      ],
+      [
+       "What do they do?",
+       "They're football players."
+      ],
+      [
+       "What does he do?",
+       "He's a bus driver."
+      ],
+      [
+       "What does she do?",
+       "She works in a clinic."
+      ],
+      [
+       "What do you want to be?",
+       "I want to be a doctor."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Good to know",
+     "b": [
+      "Use the simple present for actions that happen all the time or usually occur.",
+      "What do you do? usually means: What's your job?",
+      "With he/she: cook-cooks, write-writes, take-takes, make-makes, cut-cuts, play-plays, work-works.",
+      "Example: My father is a doctor. He works in a clinic."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "She ____ in a clinic.",
+     "o": [
+      "works",
+      "work",
+      "working",
+      "worker"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Third person -s."
+    },
+    {
+     "t": "mc",
+     "q": "What ____ they do? They're football players.",
+     "o": [
+      "do",
+      "does",
+      "is",
+      "are"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They: do."
+    },
+    {
+     "t": "fill",
+     "q": "What do you want to ____? I want to be a teacher.",
+     "a": "be",
+     "acc": [
+      "Be"
+     ],
+     "lvl": "سهل",
+     "hint": "be!"
+    },
+    {
+     "t": "mc",
+     "q": "What do you do? usually means ____.",
+     "o": [
+      "What's your job?",
+      "How are you?",
+      "Where do you live?",
+      "What are you doing now?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "FYI in the book."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "He ____ shoes in a store.",
+     "o": [
+      "sells",
+      "sell",
+      "selling",
+      "sale"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He: sell + s."
+    },
+    {
+     "t": "mc",
+     "q": "What ____ your father do? He's a doctor.",
+     "o": [
+      "does",
+      "do",
+      "is",
+      "are"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Father: he."
+    },
+    {
+     "t": "tf",
+     "q": "We use the simple present for actions that happen all the time.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "All the time or usually."
+    },
+    {
+     "t": "fill",
+     "q": "I want to be a chef and ____ in an elegant restaurant.",
+     "a": "work",
+     "acc": [
+      "works"
+     ],
+     "lvl": "متوسط",
+     "hint": "After to: base verb."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "do",
+      "What",
+      "you",
+      "do"
+     ],
+     "a": [
+      "What",
+      "do",
+      "you",
+      "do"
+     ],
+     "lvl": "سهل",
+     "hint": "What + do + you + do."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "They ____ for a famous football team.",
+     "o": [
+      "play",
+      "plays",
+      "playing",
+      "played"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "They: no -s."
+    },
+    {
+     "t": "fill",
+     "q": "What does she do? She ____ for a magazine.",
+     "a": "writes",
+     "acc": [
+      "write"
+     ],
+     "lvl": "متوسط",
+     "hint": "She: write + s."
+    },
+    {
+     "t": "mc",
+     "q": "____ do you want to be? A doctor.",
+     "o": [
+      "What",
+      "Who",
+      "Where",
+      "When"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A job: what."
+    }
+   ],
+   "summary": [
+    "Simple present = actions that happen all the time or usually",
+    "he/she/it: verb + s (cooks, writes, works)",
+    "What do/does + subject + do?",
+    "What do you want to be? + I want to be a ..."
+   ],
+   "teacher": {
+    "materials": "Student book, verb cards",
+    "flow": "Warm-up (5 min), affirmative table (10 min), questions table (10 min), exercises A (12 min), exit ticket (8 min)",
+    "misconceptions": "Adding -s with I/you/they; using does with they",
+    "diff": "Support: -s/-es sorting cards. Challenge: write five questions about family jobs"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_09_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Listening and Pronunciation: Job Endings /s/ and /z/",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 81, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen for details about people's jobs and places of work",
+    "Ask and answer about the jobs of people in pictures",
+    "Pronounce third-person verb endings /s/ and /z/"
+   ],
+   "hook": {
+    "q": "Pierre cooks in a restaurant. Is the ending of cooks /s/ or /z/?",
+    "a": "/s/. cooks ends with the /s/ sound."
+   },
+   "vocab": [
+    [
+     "cyclist",
+     "a person who rides a bike in races"
+    ],
+    [
+     "waiter",
+     "a person who serves food in a restaurant"
+    ],
+    [
+     "cameraman",
+     "a person who films the news"
+    ],
+    [
+     "bus driver",
+     "a person who drives a bus"
+    ],
+    [
+     "carpenter",
+     "a person who makes furniture"
+    ],
+    [
+     "local",
+     "from your area or town"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Ask and answer about jobs",
+     "head": [
+      "Person",
+      "Job",
+      "What he/she does"
+     ],
+     "rows": [
+      [
+       "Ali",
+       "cyclist",
+       "He cycles for the local cycling team."
+      ],
+      [
+       "Fatima",
+       "teacher",
+       "She works at a school."
+      ],
+      [
+       "Mike",
+       "waiter",
+       "He works in a restaurant."
+      ],
+      [
+       "Ibrahim",
+       "cameraman",
+       "He films the news."
+      ],
+      [
+       "Fahd",
+       "carpenter",
+       "He makes furniture."
+      ],
+      [
+       "Amina",
+       "doctor",
+       "She works in a hospital."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listen and complete the chart",
+     "steps": [
+      "Listen to each person talk about his job.",
+      "Write the name: Omar, Lee, David, Robert.",
+      "Write the job for each person.",
+      "Write the place of work for each person."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: verb endings",
+     "b": [
+      "/s/ sound: Mr. Penn writes for a magazine. Mr. Chang works in a bank. Pierre cooks in a restaurant.",
+      "/z/ sound: John sells cameras in a store. My father drives a bus. My brother plays volleyball.",
+      "Listen to the ending of each verb. Then practice saying the sentences."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Ali do?",
+     "o": [
+      "He's a cyclist.",
+      "He's a waiter.",
+      "He's a teacher.",
+      "He's a carpenter."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He cycles for the local team."
+    },
+    {
+     "t": "mc",
+     "q": "Fahd makes furniture. He is a ____.",
+     "o": [
+      "carpenter",
+      "cameraman",
+      "waiter",
+      "driver"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Wood work."
+    },
+    {
+     "t": "mc",
+     "q": "Which verb has the /s/ ending?",
+     "o": [
+      "works",
+      "sells",
+      "drives",
+      "plays"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Say it aloud."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Amina works in a hospital. She is a ____.",
+     "o": [
+      "doctor",
+      "teacher",
+      "waiter",
+      "cyclist"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hospital."
+    },
+    {
+     "t": "fill",
+     "q": "Ibrahim is a cameraman. He ____ the news.",
+     "a": "films",
+     "acc": [
+      "film"
+     ],
+     "lvl": "متوسط",
+     "hint": "He: film + s."
+    },
+    {
+     "t": "mc",
+     "q": "Which verb has the /z/ ending?",
+     "o": [
+      "plays",
+      "writes",
+      "works",
+      "cooks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Say it aloud."
+    },
+    {
+     "t": "tf",
+     "q": "A cameraman films the news.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Camera = films."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Mike works in a restaurant. He is a ____.",
+     "o": [
+      "waiter",
+      "doctor",
+      "teacher",
+      "mechanic"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He serves food."
+    },
+    {
+     "t": "fill",
+     "q": "My father ____ a bus.",
+     "a": "drives",
+     "acc": [
+      "drive"
+     ],
+     "lvl": "سهل",
+     "hint": "He: drive + s."
+    },
+    {
+     "t": "mc",
+     "q": "The ending of writes sounds like ____.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/iz/",
+      "/t/"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "writes = /s/."
+    }
+   ],
+   "summary": [
+    "Ask and answer: What does Ali do? He's a cyclist.",
+    "Jobs: cyclist, waiter, cameraman, bus driver, carpenter, doctor",
+    "Listening chart: name, job, place of work",
+    "Endings /s/: writes, works, cooks. Endings /z/: sells, drives, plays"
+   ],
+   "teacher": {
+    "materials": "Student book, audio for listening, job picture cards",
+    "flow": "Warm-up (5 min), pair work ask and answer (12 min), listening chart (12 min), pronunciation practice (10 min), exit ticket (6 min)",
+    "misconceptions": "Mixing /s/ and /z/ endings; answering with the place when asked about the job",
+    "diff": "Support: read the chart aloud first. Challenge: describe two more people and their jobs"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_09_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Conversation: What Do You Want to Be?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 82, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about future jobs",
+    "Talk about what you are good at and interested in",
+    "Ask classmates about their family members' jobs"
+   ],
+   "hook": {
+    "q": "Adel wants to be a flight attendant. Why?",
+    "a": "Because he likes to travel and meet lots of different people."
+   },
+   "vocab": [
+    [
+     "flight attendant",
+     "a person who works on a plane and helps passengers"
+    ],
+    [
+     "future",
+     "the time after now"
+    ],
+    [
+     "be good with",
+     "to use something well, like computers"
+    ],
+    [
+     "high-tech",
+     "using advanced technology"
+    ],
+    [
+     "architecture",
+     "the design of buildings"
+    ],
+    [
+     "advertising",
+     "making ads for products"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Adel is still in school. Steve doesn't know what he wants to be.",
+      "Steve is good with computers and likes high-tech stuff, but he's also interested in art and design.",
+      "Adel wants to be a flight attendant. He likes to travel and meet lots of different people.",
+      "Your Ending: What does Adel say to Steve? 1 How about architecture? 2 Work as a website designer. 3 How about a job in advertising?"
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "About the conversation",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "What do Adel and Steve do?",
+       "They are students."
+      ],
+      [
+       "What does Adel want to be?",
+       "A flight attendant."
+      ],
+      [
+       "What is Steve good at?",
+       "Computers and high-tech stuff."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your Turn",
+     "b": [
+      "Ask your classmates about family jobs: What does your father, mother, brother, or sister do?",
+      "About You: What do you want to be in the future? Discuss in a group. Say why.",
+      "Example: I want to be a website designer because I'm good with computers."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Adel want to be?",
+     "o": [
+      "A flight attendant.",
+      "A website designer.",
+      "A doctor.",
+      "An architect."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He likes to travel."
+    },
+    {
+     "t": "mc",
+     "q": "Steve is good with ____.",
+     "o": [
+      "computers",
+      "cars",
+      "food",
+      "sports"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "High-tech stuff."
+    },
+    {
+     "t": "fill",
+     "q": "What do you want to ____ in the future?",
+     "a": "be",
+     "acc": [
+      "do"
+     ],
+     "lvl": "سهل",
+     "hint": "be = become."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a good ending for Adel to say to Steve?",
+     "o": [
+      "Work as a website designer.",
+      "I like sandwiches.",
+      "He's a mechanic.",
+      "Traffic is bad."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Steve likes computers and design."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Adel wants to be a flight attendant because he likes to ____.",
+     "o": [
+      "travel and meet different people",
+      "cook food",
+      "repair cars",
+      "teach children"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Travel + people."
+    },
+    {
+     "t": "tf",
+     "q": "Steve knows exactly what he wants to be.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He doesn't know."
+    },
+    {
+     "t": "fill",
+     "q": "I'm good ____ computers.",
+     "a": "with",
+     "acc": [
+      "at",
+      "in"
+     ],
+     "lvl": "متوسط",
+     "hint": "good with + thing."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "want",
+      "you",
+      "What",
+      "be",
+      "to",
+      "do"
+     ],
+     "a": [
+      "What",
+      "do",
+      "you",
+      "want",
+      "to",
+      "be"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Adel and Steve are ____.",
+     "o": [
+      "students",
+      "teachers",
+      "doctors",
+      "designers"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Still in school."
+    },
+    {
+     "t": "mc",
+     "q": "Steve is interested in art and ____.",
+     "o": [
+      "design",
+      "sport",
+      "cooking",
+      "history"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "art and ____"
+    },
+    {
+     "t": "fill",
+     "q": "A flight attendant works on a ____.",
+     "a": "plane",
+     "acc": [
+      "airplane"
+     ],
+     "lvl": "سهل",
+     "hint": "In the sky!"
+    }
+   ],
+   "summary": [
+    "Adel: wants to be a flight attendant (travel + people)",
+    "Steve: good with computers, interested in art and design",
+    "Ask: What does your father/mother/brother/sister do?",
+    "Discuss: What do you want to be in the future? Say why"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio",
+    "flow": "Warm-up (5 min), listen and read the conversation (12 min), About the Conversation questions (10 min), Your Turn class survey (12 min), exit ticket (6 min)",
+    "misconceptions": "Using good at with objects (good with computers); confusing want to be and job now",
+    "diff": "Support: sentence frames on the board. Challenge: suggest two jobs for a classmate with reasons"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_09_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Reading: Follow Your Dream",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 83, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read and understand a text about a boy's football dream",
+    "Answer comprehension questions about the text",
+    "Discuss opinions about following a dream"
+   ],
+   "hook": {
+    "q": "Where is Omar going this summer?",
+    "a": "To the Al-Watani Football School."
+   },
+   "vocab": [
+    [
+     "professional",
+     "doing a sport or job for money"
+    ],
+    [
+     "striker",
+     "a football player who scores goals"
+    ],
+    [
+     "coach",
+     "a person who trains a team"
+    ],
+    [
+     "potential",
+     "the ability to become very good"
+    ],
+    [
+     "fan",
+     "a person who loves a team"
+    ],
+    [
+     "support",
+     "to help and encourage"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Follow Your Dream",
+     "b": [
+      "Omar Hamdan lives in Tabuk. He is sixteen years old, and he's on the school football team.",
+      "Omar is a very good player, and he's the team's top striker this season.",
+      "Omar wants to be a professional football player. The coach thinks he has potential.",
+      "Omar is an Al-Watani fan, and his dream is to play for Al-Watani one day."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The Football School and his parents",
+     "b": [
+      "This summer Omar is going to the Al-Watani Football School. There, boys learn the techniques of football and how to work as a team. They also have a chance to meet their favorite star players.",
+      "Omar is really excited. His parents support him, but they want him to go to a university.",
+      "They say: Football is OK, but you need to think about your future. Not many people become professional players who make a lot of money. And professional football players have a very short career.",
+      "But Omar loves football, and he wants to follow his dream."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "After Reading",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "Where does Omar live?",
+       "In Tabuk."
+      ],
+      [
+       "Who does he play for?",
+       "The school football team."
+      ],
+      [
+       "What kind of player is he?",
+       "The team's top striker."
+      ],
+      [
+       "What does he want to be?",
+       "A professional football player."
+      ],
+      [
+       "Where is he going in the summer?",
+       "To the Al-Watani Football School."
+      ],
+      [
+       "What do his parents think?",
+       "They support him, but they want him to go to a university."
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Omar lives in ____.",
+     "o": [
+      "Tabuk",
+      "Jeddah",
+      "Riyadh",
+      "Cairo"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A city in the north."
+    },
+    {
+     "t": "mc",
+     "q": "Omar is the team's top ____ this season.",
+     "o": [
+      "striker",
+      "goalkeeper",
+      "coach",
+      "fan"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He scores goals."
+    },
+    {
+     "t": "mc",
+     "q": "Omar's parents want him to ____.",
+     "o": [
+      "go to a university",
+      "leave school",
+      "play for another team",
+      "stop football now"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Think about your future."
+    },
+    {
+     "t": "tf",
+     "q": "The coach thinks Omar has potential.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "potential = can become very good."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Omar's dream is to play for ____ one day.",
+     "o": [
+      "Al-Watani",
+      "Al-Hilal",
+      "Barcelona",
+      "the school team"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He is their fan."
+    },
+    {
+     "t": "mc",
+     "q": "At the Football School, boys learn ____.",
+     "o": [
+      "football techniques and teamwork",
+      "how to be doctors",
+      "how to design gadgets",
+      "how to cook"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "techniques + team work."
+    },
+    {
+     "t": "fill",
+     "q": "Professional football players have a very short ____.",
+     "a": "career",
+     "acc": [
+      "job"
+     ],
+     "lvl": "متوسط",
+     "hint": "A working life in a job."
+    },
+    {
+     "t": "mc",
+     "q": "Why do Omar's parents worry?",
+     "o": [
+      "Not many people become professional players who make a lot of money.",
+      "Football is dangerous.",
+      "He is too young.",
+      "He doesn't like football."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Money + short career."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "wants",
+      "Omar",
+      "dream",
+      "his",
+      "to follow"
+     ],
+     "a": [
+      "Omar",
+      "wants",
+      "to follow",
+      "his",
+      "dream"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Omar is ____ years old.",
+     "o": [
+      "sixteen",
+      "fourteen",
+      "twelve",
+      "eighteen"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "16."
+    },
+    {
+     "t": "fill",
+     "q": "The ____ thinks Omar has potential.",
+     "a": "coach",
+     "acc": [
+      "Coach"
+     ],
+     "lvl": "سهل",
+     "hint": "He trains the team."
+    },
+    {
+     "t": "mc",
+     "q": "Discussion: Omar wants to follow his dream. His parents ____.",
+     "o": [
+      "support him but want him to go to university",
+      "don't support him at all",
+      "want him to stop school",
+      "want him to be a doctor"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Both ideas are true."
+    }
+   ],
+   "summary": [
+    "Omar Hamdan: 16, from Tabuk, top striker of the school team",
+    "Dream: professional player for Al-Watani",
+    "Summer: Al-Watani Football School (techniques + teamwork + star players)",
+    "Parents: support him, but want university; short career, not many make money"
+   ],
+   "teacher": {
+    "materials": "Student book, reading text",
+    "flow": "Before Reading prediction (5 min), read the text (12 min), After Reading questions (12 min), discussion (10 min), exit ticket (6 min)",
+    "misconceptions": "Thinking Omar's parents are against football; confusing striker and goalkeeper",
+    "diff": "Support: glossary cards. Challenge: write three sentences: do you agree with Omar's parents? Why?"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_09_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Writing: My Dream Job + because, so, and, but",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 84, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a model text about a dream job",
+    "Use because for reasons and so for results",
+    "Use and for similar ideas and but for contrasting ideas",
+    "Write about your dream job"
+   ],
+   "hook": {
+    "q": "Khalid wants to be a science teacher. Why?",
+    "a": "Because he's really interested in chemistry and physics, and he likes to do experiments."
+   },
+   "vocab": [
+    [
+     "grow up",
+     "to become an adult"
+    ],
+    [
+     "rewarding",
+     "giving a good feeling, worth doing"
+    ],
+    [
+     "experiment",
+     "a science test to learn something"
+    ],
+    [
+     "primary school",
+     "a school for young children"
+    ],
+    [
+     "education",
+     "learning and teaching"
+    ],
+    [
+     "reason",
+     "why something happens"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Khalid's dream job",
+     "b": [
+      "People always ask me: What do you want to be when you grow up? I tell them that I want to be a teacher.",
+      "My parents are teachers and they are very happy with their jobs. My father teaches math at a college, and my mother teaches at a primary school.",
+      "I want to be a science teacher at a high school. I'm really interested in chemistry and physics, and I like to do experiments.",
+      "I like to help my younger brothers with their homework, so I think I can be a good teacher. When I explain things to them, they usually understand.",
+      "A teacher's job is important because education is important. It's a difficult job sometimes, but it's rewarding when students learn from you."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Writing Corner",
+     "head": [
+      "Word",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "because",
+       "to explain why (a reason)",
+       "I want to be a pilot because I'm interested in planes."
+      ],
+      [
+       "so",
+       "to explain a result",
+       "I'm interested in planes, so I want to be a pilot."
+      ],
+      [
+       "and",
+       "to connect similar ideas",
+       "I like chemistry and physics."
+      ],
+      [
+       "but",
+       "to connect contrasting ideas",
+       "I like chemistry, but I don't like history."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write about your dream job",
+     "steps": [
+      "Make notes in the chart: My dream job. Why I like this job (3 ideas). Why I think I can do this job. One thing I don't like about it.",
+      "Write about your dream job using your notes and ideas from this unit.",
+      "Use because, so, and, and but in your writing."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Khalid's father teaches ____ at a college.",
+     "o": [
+      "math",
+      "science",
+      "English",
+      "history"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Numbers!"
+    },
+    {
+     "t": "mc",
+     "q": "We use ____ to explain why.",
+     "o": [
+      "because",
+      "so",
+      "and",
+      "but"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A reason."
+    },
+    {
+     "t": "mc",
+     "q": "I'm interested in planes, ____ I want to be a pilot.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "or"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A result."
+    },
+    {
+     "t": "fill",
+     "q": "What do you want to be when you grow ____?",
+     "a": "up",
+     "acc": [
+      "Up"
+     ],
+     "lvl": "سهل",
+     "hint": "grow __"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Khalid thinks he can be a good teacher because ____.",
+     "o": [
+      "he helps his younger brothers and they understand",
+      "his parents are rich",
+      "he likes football",
+      "he is sixteen"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Explaining + understanding."
+    },
+    {
+     "t": "fill",
+     "q": "I really like chemistry ____ physics.",
+     "a": "and",
+     "acc": [
+      "but"
+     ],
+     "lvl": "سهل",
+     "hint": "Similar ideas."
+    },
+    {
+     "t": "mc",
+     "q": "I like chemistry, ____ I don't like history.",
+     "o": [
+      "but",
+      "and",
+      "so",
+      "because"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Contrast."
+    },
+    {
+     "t": "tf",
+     "q": "Khalid says teaching is always easy.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Difficult sometimes, but rewarding."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "because",
+      "job",
+      "important",
+      "A teacher's",
+      "is",
+      "education is important"
+     ],
+     "a": [
+      "A teacher's",
+      "job",
+      "is",
+      "important",
+      "because",
+      "education is important"
+     ],
+     "lvl": "متوسط",
+     "hint": "Reason at the end."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Rewarding here means ____.",
+     "o": [
+      "giving a good feeling when students learn from you",
+      "paying a lot of money",
+      "very easy",
+      "very short"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Students learn from you."
+    },
+    {
+     "t": "fill",
+     "q": "Khalid's mother teaches at a ____ school.",
+     "a": "primary",
+     "acc": [
+      "Primary"
+     ],
+     "lvl": "سهل",
+     "hint": "Young children."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "He wants to be a pilot because he's interested in planes.",
+      "He wants to be a pilot so he's interested in planes.",
+      "Because he's interested in planes, so he's a pilot.",
+      "He wants be pilot."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Reason: because."
+    }
+   ],
+   "summary": [
+    "Model text: Khalid wants to be a science teacher (chemistry, physics, experiments)",
+    "because = reason; so = result",
+    "and = similar ideas; but = contrasting ideas",
+    "Plan with the chart, then write about your dream job"
+   ],
+   "teacher": {
+    "materials": "Student book, dream job chart",
+    "flow": "Read the model (10 min), Writing Corner rules (10 min), notes in the chart (8 min), write the paragraph (12 min), share and exit ticket (5 min)",
+    "misconceptions": "Swapping because and so; starting a sentence with because and stopping",
+    "diff": "Support: sentence starters. Challenge: write 8 sentences using all four connectors"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_09_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "What Do You Do?",
+   "title": "Project: Good and Bad Jobs + Why, Because, So",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 9 What Do You Do?, pages 84-85, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use why to ask for a reason and because to answer",
+    "Use because for a reason and so for a result",
+    "Make a list of good and bad jobs and decide on the best and worst in a group"
+   ],
+   "hook": {
+    "q": "Why does he want to be an architect? Complete the answer: ____ he likes to design houses.",
+    "a": "Because. because answers why."
+   },
+   "vocab": [
+    [
+     "why",
+     "a question word for a reason"
+    ],
+    [
+     "because",
+     "a conjunction that tells a reason"
+    ],
+    [
+     "so",
+     "a conjunction that tells a result"
+    ],
+    [
+     "architect",
+     "a person who designs buildings"
+    ],
+    [
+     "nurse",
+     "a person who helps sick people in a hospital"
+    ],
+    [
+     "law",
+     "the rules of a country; to study it: law"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Why / Because",
+     "head": [
+      "Question with why",
+      "Answer with because"
+     ],
+     "rows": [
+      [
+       "Why is he taking a nap?",
+       "Because he's tired."
+      ],
+      [
+       "Why do you want to stay home?",
+       "Because it's cold and rainy."
+      ],
+      [
+       "Why does he want to be an architect?",
+       "Because he likes to design houses."
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Because / So",
+     "head": [
+      "Sentence with because (reason)",
+      "Sentence with so (result)"
+     ],
+     "rows": [
+      [
+       "He's taking a nap because he's tired.",
+       "He's tired, so he's taking a nap."
+      ],
+      [
+       "He wants to be a carpenter because he likes to build houses.",
+       "He likes to build houses, so he wants to be a carpenter."
+      ],
+      [
+       "The children aren't going to school today because it's Saturday.",
+       "It's Saturday, so the children aren't going to school today."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: good and bad jobs",
+     "steps": [
+      "Think: what do you think are good and bad jobs?",
+      "Make a list and compare it in a group.",
+      "As a group, decide on the best and worst jobs.",
+      "Tell the class: Badria wants to be a teacher because she likes to work with children. / Badria likes to work with children, so she wants to be a teacher."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We use ____ to ask for a reason.",
+     "o": [
+      "why",
+      "so",
+      "and",
+      "but"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A question word."
+    },
+    {
+     "t": "mc",
+     "q": "He's interested in computers, ____ he wants to design software.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "or"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A result."
+    },
+    {
+     "t": "fill",
+     "q": "Why do you want to be a nurse? ____ I want to help sick people.",
+     "a": "Because",
+     "acc": [
+      "because"
+     ],
+     "lvl": "سهل",
+     "hint": "Answer to why."
+    },
+    {
+     "t": "mc",
+     "q": "He wants to be a lawyer, ____ he's studying law at university.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "and"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Result: he studies law."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Choose the correct question: Because he likes to cook.",
+     "o": [
+      "Why does he want to be a chef?",
+      "What does he cook?",
+      "Where does he work?",
+      "When does he cook?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Cook = chef."
+    },
+    {
+     "t": "fill",
+     "q": "The car has a problem, ____ the mechanic is checking it out.",
+     "a": "so",
+     "acc": [
+      "because"
+     ],
+     "lvl": "متوسط",
+     "hint": "Result."
+    },
+    {
+     "t": "tf",
+     "q": "We use so to tell a reason.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "so = result; because = reason."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "wants",
+      "She",
+      "be",
+      "to",
+      "a nurse"
+     ],
+     "a": [
+      "She",
+      "wants",
+      "to",
+      "be",
+      "a nurse"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Because it's cold and rainy answers the question ____.",
+     "o": [
+      "Why do you want to stay home?",
+      "What is the weather?",
+      "Where do you live?",
+      "How are you?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "why = reason."
+    },
+    {
+     "t": "fill",
+     "q": "Badria likes to work with children, ____ she wants to be a teacher.",
+     "a": "so",
+     "acc": [
+      "because"
+     ],
+     "lvl": "متوسط",
+     "hint": "Result."
+    },
+    {
+     "t": "mc",
+     "q": "In the project, your group decides on ____.",
+     "o": [
+      "the best and worst jobs",
+      "the school schedule",
+      "a football team",
+      "a chant"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Good and bad jobs."
+    }
+   ],
+   "summary": [
+    "why asks for a reason; because answers",
+    "because + reason; so + result",
+    "Jobs: architect, chef, doctor, flight attendant, mechanic, teacher, nurse, lawyer",
+    "Project: list good and bad jobs, then decide the best and worst as a group"
+   ],
+   "teacher": {
+    "materials": "Student book, chart for interviews",
+    "flow": "Warm-up (5 min), why/because table (10 min), because/so table (10 min), exercises A-B (10 min), project group work (10 min)",
+    "misconceptions": "Answering a why question with so; using because and so in the same sentence",
+    "diff": "Support: matching cards why-because. Challenge: interview four classmates and report with because and so"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
