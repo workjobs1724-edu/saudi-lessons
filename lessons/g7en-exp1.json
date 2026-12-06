@@ -1,0 +1,1010 @@
+{
+ "7": [
+  {
+   "id": "g7en_exp1_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Language Review: Units 1-4",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, pages 34-35, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Sort words into groups: museum items, pets and animals, words to describe",
+    "Make questions with What, When, Where, Who and How",
+    "Choose the correct responses to greetings and statements",
+    "Complete a conversation between a tour guide and tourists"
+   ],
+   "hook": {
+    "q": "Question: Thank you. Which response is correct: Take care or You're welcome?",
+    "a": "You're welcome."
+   },
+   "vocab": [
+    [
+     "review",
+     "to look again at things you learned"
+    ],
+    [
+     "column",
+     "a vertical list in a chart"
+    ],
+    [
+     "describe",
+     "to say what something is like: big, modern, famous"
+    ],
+    [
+     "command",
+     "an order: Go to the window."
+    ],
+    [
+     "blindfold",
+     "a cloth that covers the eyes"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Sort the words",
+     "head": [
+      "Museum items",
+      "Pets/Animals",
+      "Words to describe"
+     ],
+     "rows": [
+      [
+       "painting",
+       "turtle",
+       "modern"
+      ],
+      [
+       "skeleton",
+       "rabbit",
+       "hot"
+      ],
+      [
+       "meteor",
+       "parrot",
+       "famous"
+      ],
+      [
+       "fossil",
+       "cat",
+       "enormous"
+      ],
+      [
+       "dinosaur",
+       "mouse",
+       "big"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Question words review",
+     "b": [
+      "What is your nationality? I am Saudi.",
+      "Where are your friends from? My friends are from Jordan.",
+      "How old is your partner? He is twelve.",
+      "Who is your best friend? His name is Omar.",
+      "What is this in your backpack? It is a calculator."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Choose the correct response",
+     "head": [
+      "Question/Statement",
+      "Response"
+     ],
+     "rows": [
+      [
+       "How's it going?",
+       "Not bad."
+      ],
+      [
+       "See you tomorrow.",
+       "Goodbye."
+      ],
+      [
+       "Good evening, Mrs. White.",
+       "Good evening."
+      ],
+      [
+       "Thank you.",
+       "You're welcome."
+      ],
+      [
+       "Is this your first time here?",
+       "Yes, it is."
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which group does skeleton belong to?",
+     "o": [
+      "Museum items",
+      "Pets/Animals",
+      "Words to describe",
+      "Countries"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You see it in a museum."
+    },
+    {
+     "t": "mc",
+     "q": "____ are your friends from?",
+     "o": [
+      "Where",
+      "What",
+      "Who",
+      "How"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A place."
+    },
+    {
+     "t": "mc",
+     "q": "Thank you. ____",
+     "o": [
+      "You're welcome.",
+      "Not bad.",
+      "Good evening.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The polite reply."
+    },
+    {
+     "t": "fill",
+     "q": "____ old is your partner?",
+     "a": "How",
+     "acc": [
+      "how"
+     ],
+     "lvl": "سهل",
+     "hint": "Age."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word describes: ____ skeleton (very big)",
+     "o": [
+      "enormous",
+      "modern",
+      "hot",
+      "famous"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very big."
+    },
+    {
+     "t": "mc",
+     "q": "____ is your best friend? His name is Omar.",
+     "o": [
+      "Who",
+      "Where",
+      "When",
+      "How"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A person."
+    },
+    {
+     "t": "fill",
+     "q": "A: Are you Omar? B: Yes, I ____.",
+     "a": "am",
+     "acc": [
+      "Am"
+     ],
+     "lvl": "متوسط",
+     "hint": "Short answer with be."
+    },
+    {
+     "t": "mc",
+     "q": "This ____ my family. Those ____ my children over there.",
+     "o": [
+      "is, are",
+      "are, is",
+      "is, is",
+      "are, are"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "this + is, those + are."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "old",
+      "How",
+      "they",
+      "are"
+     ],
+     "a": [
+      "How",
+      "old",
+      "are",
+      "they"
+     ],
+     "lvl": "سهل",
+     "hint": "Question words first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which is a command?",
+     "o": [
+      "Go to the window.",
+      "The window is open.",
+      "I like windows.",
+      "Windows are big."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It tells someone to do something."
+    },
+    {
+     "t": "fill",
+     "q": "Is this your first time here? Yes, it ____.",
+     "a": "is",
+     "acc": [
+      "Is"
+     ],
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "tf",
+     "q": "A parrot belongs to the museum items group.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It's an animal."
+    }
+   ],
+   "summary": [
+    "Sort words: museum items, animals, describing words",
+    "Question words: What, When, Where, Who, How old",
+    "Correct responses: Thank you. You're welcome.",
+    "Tour guide conversation: This is my family. Those are my children."
+   ],
+   "teacher": {
+    "materials": "Student book, word cards, a blindfold",
+    "flow": "Warm-up sort (8 min), question words (10 min), responses (8 min), guide conversation (10 min), guess-what-it-is game (9 min)",
+    "misconceptions": "Mixing Who and Where; using is with those",
+    "diff": "Support: sort in pairs. Challenge: write six commands for another group"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp1_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Reading: Win a Free Trip to the Caribbean",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, page 36, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a contest advertisement about the Dominican Republic",
+    "Complete a questionnaire with facts about the country",
+    "Complete an entry form with personal information",
+    "Answer yes/no questions about the reading"
+   ],
+   "hook": {
+    "q": "A contest says: Mark all the correct answers and win a free trip. What must you do to enter?",
+    "a": "Mark the correct answers and complete the form with your name, address, age, telephone and email."
+   },
+   "vocab": [
+    [
+     "contest",
+     "a game you can win"
+    ],
+    [
+     "prize",
+     "what you win: a free trip"
+    ],
+    [
+     "entry",
+     "one form sent to a contest"
+    ],
+    [
+     "at random",
+     "by chance, not by choice"
+    ],
+    [
+     "island",
+     "land with water all around: Hispaniola"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The contest",
+     "b": [
+      "Win a Free Trip to the Caribbean!",
+      "This is a special contest from Caribbean Cruises. Mark all the correct answers, and win a free trip on one of our ships!",
+      "You can win a trip from Miami to the Dominican Republic.",
+      "We choose one entry at random, and that is the winner."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "The answers",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "The capital of the Dominican Republic",
+       "Santo Domingo"
+      ],
+      [
+       "The national sport",
+       "Baseball"
+      ],
+      [
+       "The official language",
+       "Spanish"
+      ],
+      [
+       "The island",
+       "Hispaniola"
+      ],
+      [
+       "The principal industry",
+       "tourism"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Enter the contest",
+     "steps": [
+      "Read the ad carefully.",
+      "Mark all the correct answers.",
+      "Complete the form: name, address, age, telephone, email.",
+      "Send it to: Win-a-Trip Contest, P.O. Box 247, Miami, FL 33156."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The prize for the winner is ____.",
+     "o": [
+      "a free trip",
+      "money",
+      "a ship",
+      "a car"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Win a free trip."
+    },
+    {
+     "t": "tf",
+     "q": "Caribbean Cruises is an airline.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Ships, not planes."
+    },
+    {
+     "t": "mc",
+     "q": "The capital of the Dominican Republic is ____.",
+     "o": [
+      "Santo Domingo",
+      "Santiago",
+      "San Juan",
+      "Miami"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the answers."
+    },
+    {
+     "t": "fill",
+     "q": "The official language is ____.",
+     "a": "Spanish",
+     "acc": [
+      "spanish"
+     ],
+     "lvl": "سهل",
+     "hint": "Not English."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The Dominican Republic is on the island of ____.",
+     "o": [
+      "Hispaniola",
+      "Puerto Rico",
+      "Jamaica",
+      "Cuba"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the answers."
+    },
+    {
+     "t": "tf",
+     "q": "The contest is about essay writing.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "You mark answers."
+    },
+    {
+     "t": "mc",
+     "q": "The principal industry is ____.",
+     "o": [
+      "tourism",
+      "coconuts",
+      "pineapples",
+      "football"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Visitors come for the beaches."
+    },
+    {
+     "t": "tf",
+     "q": "You need to complete your personal information.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The form."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "trip",
+      "a",
+      "Win",
+      "free"
+     ],
+     "a": [
+      "Win",
+      "a",
+      "free",
+      "trip"
+     ],
+     "lvl": "سهل",
+     "hint": "The ad's title."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The national sport is ____.",
+     "a": "Baseball",
+     "acc": [
+      "baseball"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not football."
+    },
+    {
+     "t": "mc",
+     "q": "At random means ____.",
+     "o": [
+      "by chance",
+      "by age",
+      "by name",
+      "by city"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Luck."
+    },
+    {
+     "t": "mc",
+     "q": "The trip is from Miami to ____.",
+     "o": [
+      "the Dominican Republic",
+      "Jamaica",
+      "Spain",
+      "Brazil"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the ad."
+    }
+   ],
+   "summary": [
+    "Contest: mark the answers, win a free trip to the Dominican Republic",
+    "Facts: capital Santo Domingo, sport baseball, language Spanish, island Hispaniola, industry tourism",
+    "Complete the entry form with your personal information",
+    "The winner is chosen at random"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the ad (10 min), questionnaire (12 min), entry form (8 min), yes/no check (10 min)",
+    "misconceptions": "Thinking the best essay wins; skipping the personal information",
+    "diff": "Support: answer the questionnaire together. Challenge: write three facts about the Caribbean Sea"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp1_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Writing: About Your Country",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, page 37, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Complete a paragraph about the Dominican Republic",
+    "Write about your country: where it is, its capital and language",
+    "Write about a famous place and a popular sport in your country",
+    "Use the contest form information to help you write"
+   ],
+   "hook": {
+    "q": "What four facts does the paragraph about the Dominican Republic need?",
+    "a": "Where it is (on the island of Hispaniola), its capital (Santo Domingo), its official language (Spanish) and what it is famous for (beaches and tourism)."
+   },
+   "vocab": [
+    [
+     "paragraph",
+     "a group of sentences about one idea"
+    ],
+    [
+     "destination",
+     "a place people travel to"
+    ],
+    [
+     "official language",
+     "the language of the government and schools"
+    ],
+    [
+     "popular",
+     "liked by many people"
+    ],
+    [
+     "industry",
+     "the work that makes money for a country"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Complete the paragraph",
+     "b": [
+      "The Dominican Republic is on the island of Hispaniola. Also on the island is Haiti.",
+      "The island is in the Caribbean Sea.",
+      "The capital of the Dominican Republic is Santo Domingo, and Spanish is the official language.",
+      "The beaches at Punta Cana and Puerto Plata are famous.",
+      "The country is a favorite destination for tourists."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Questions for your country",
+     "b": [
+      "Where is your country? What countries is it near?",
+      "What is the capital of your country?",
+      "What is the official language(s)?",
+      "What is a famous place in your country?",
+      "What sports are popular in your country?",
+      "What is the principal industry?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write about your country",
+     "steps": [
+      "Answer the six questions with your information.",
+      "Start: My country is Saudi Arabia.",
+      "Add: It is near ... The capital is ...",
+      "Add a famous place and a popular sport.",
+      "Finish: My country is famous for ...",
+      "Read your paragraph to a partner."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "fill",
+     "q": "The island is in the ____ Sea.",
+     "a": "Caribbean",
+     "acc": [
+      "caribbean"
+     ],
+     "lvl": "متوسط",
+     "hint": "Where the cruise goes."
+    },
+    {
+     "t": "mc",
+     "q": "Also on the island of Hispaniola is ____.",
+     "o": [
+      "Haiti",
+      "Jamaica",
+      "Cuba",
+      "Miami"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The other country."
+    },
+    {
+     "t": "mc",
+     "q": "The beaches at Punta Cana and Puerto Plata are ____.",
+     "o": [
+      "famous",
+      "small",
+      "cold",
+      "new"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Many people know them."
+    },
+    {
+     "t": "tf",
+     "q": "A destination is a place people travel to.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Tourists go there."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "fill",
+     "q": "My country is ____. It is near ____.",
+     "a": "Saudi Arabia",
+     "acc": [
+      "saudi arabia"
+     ],
+     "lvl": "سهل",
+     "hint": "Your country."
+    },
+    {
+     "t": "mc",
+     "q": "Which question asks about sport?",
+     "o": [
+      "What sports are popular in your country?",
+      "Where is your country?",
+      "What is the capital?",
+      "What is the official language?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sports."
+    },
+    {
+     "t": "tf",
+     "q": "The official language of the Dominican Republic is English.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Spanish."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "The",
+      "Riyadh",
+      "capital"
+     ],
+     "a": [
+      "The",
+      "capital",
+      "is",
+      "Riyadh"
+     ],
+     "lvl": "سهل",
+     "hint": "The capital first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A popular sport is ____. (write about your country)",
+     "a": "football",
+     "acc": [
+      "Football",
+      "soccer"
+     ],
+     "lvl": "سهل",
+     "hint": "A sport many people like."
+    },
+    {
+     "t": "mc",
+     "q": "The principal industry of the Dominican Republic is ____.",
+     "o": [
+      "tourism",
+      "oil",
+      "fishing",
+      "cars"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the contest form."
+    },
+    {
+     "t": "tf",
+     "q": "A paragraph is a group of sentences about one idea.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "One idea."
+    }
+   ],
+   "summary": [
+    "The Dominican Republic: Hispaniola, Santo Domingo, Spanish, famous beaches",
+    "Six questions help you write about your country",
+    "Write: where it is, capital, language, famous place, sport, industry",
+    "Read your paragraph to a partner"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), complete the Dominican paragraph (10 min), answer the six questions (10 min), write your paragraph (15 min), share (5 min)",
+    "misconceptions": "Copying the Dominican facts into their own country paragraph; missing capital letters",
+    "diff": "Support: the six-question frame. Challenge: add two more sentences with because"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp1_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "EXPANSION Units 1-4",
+   "title": "Chant: Orders, Orders Everywhere + School Rules",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-4, pages 38-39, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Chant Orders, Orders Everywhere",
+    "Understand commands: Get up, Brush your teeth, Hurry, Make your bed",
+    "Match command parts: come in, get off the phone, work with a partner",
+    "Prepare a set of school rules that students would like"
+   ],
+   "hook": {
+    "q": "The chant says: Do this, do that, and what for? I'm not a kid anymore. How does the chanter feel about orders?",
+    "a": "Tired of them. The chanter does not like the orders."
+   },
+   "vocab": [
+    [
+     "chant",
+     "words you say again and again with a rhythm"
+    ],
+    [
+     "order",
+     "a command: Do your homework."
+    ],
+    [
+     "rule",
+     "something you must or must not do: Don't run."
+    ],
+    [
+     "broom",
+     "a brush for sweeping the floor"
+    ],
+    [
+     "anymore",
+     "now no longer: I'm not a kid anymore."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The chant",
+     "b": [
+      "Orders, orders, all around. Give me a break. Leave me alone.",
+      "Get up, get up, say hello. Brush your teeth. It's time to go.",
+      "Hurry, hurry. You'll be late. The bus is here. It can't wait.",
+      "Make your bed, clean your room, sweep the floor, use the broom.",
+      "What's that noise? Stop it now. Do your homework. Get off the phone."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Match the parts",
+     "head": [
+      "First part",
+      "Second part"
+     ],
+     "rows": [
+      [
+       "Please ...",
+       "come in."
+      ],
+      [
+       "Get off ...",
+       "the phone."
+      ],
+      [
+       "Work with ...",
+       "a partner."
+      ],
+      [
+       "Close ...",
+       "the door."
+      ],
+      [
+       "Use the broom ...",
+       "to sweep."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: school rules students would like",
+     "steps": [
+      "Work in a group.",
+      "Think about rules students would like.",
+      "Write the rules: Don't give homework. Cell phones are OK.",
+      "Share your rules with the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Please come in and close the ____.",
+     "o": [
+      "door",
+      "phone",
+      "book",
+      "bus"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You close it when you enter."
+    },
+    {
+     "t": "mc",
+     "q": "Get off the ____ means stop talking on it.",
+     "o": [
+      "phone",
+      "bus",
+      "floor",
+      "bed"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You talk on it."
+    },
+    {
+     "t": "tf",
+     "q": "The chanter likes orders.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Give me a break!"
+    },
+    {
+     "t": "fill",
+     "q": "Hurry, hurry. You'll be ____.",
+     "a": "late",
+     "acc": [
+      "Late"
+     ],
+     "lvl": "سهل",
+     "hint": "The bus can't wait."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is an after-school order?",
+     "o": [
+      "Do your homework.",
+      "Open your books.",
+      "Work in groups.",
+      "Find a partner."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "At home."
+    },
+    {
+     "t": "mc",
+     "q": "Work with a ____.",
+     "o": [
+      "partner",
+      "broom",
+      "bus",
+      "break"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Two students."
+    },
+    {
+     "t": "fill",
+     "q": "Use the ____ to sweep.",
+     "a": "broom",
+     "acc": [
+      "Broom"
+     ],
+     "lvl": "سهل",
+     "hint": "A cleaning brush."
+    },
+    {
+     "t": "tf",
+     "q": "The chanter's transportation is a bike.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "The bus."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "your",
+      "Brush",
+      "teeth"
+     ],
+     "a": [
+      "Brush",
+      "your",
+      "teeth"
+     ],
+     "lvl": "سهل",
+     "hint": "The verb first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which rule would students like?",
+     "o": [
+      "Cell phones are OK.",
+      "More homework.",
+      "No breaks.",
+      "Longer classes."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the project."
+    },
+    {
+     "t": "fill",
+     "q": "Don't give ____. (a rule students would like)",
+     "a": "homework",
+     "acc": [
+      "Homework"
+     ],
+     "lvl": "سهل",
+     "hint": "From the project."
+    },
+    {
+     "t": "tf",
+     "q": "The chant has orders from home and from school.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Get up. Open your books."
+    }
+   ],
+   "summary": [
+    "Chant: orders at home and at school",
+    "Commands: Get up, Brush your teeth, Hurry, Make your bed, Get off the phone",
+    "Match: come in, get off the phone, work with a partner, close the door",
+    "Project: write school rules students would like"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), chant along (12 min), matching (8 min), write orders for three situations (10 min), rules project (10 min)",
+    "misconceptions": "Thinking orders need Can you; writing rules as questions",
+    "diff": "Support: chant in groups. Challenge: write two orders you don't like at home and two in class"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
