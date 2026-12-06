@@ -1,0 +1,1699 @@
+{
+ "8": [
+  {
+   "id": "g8en_14_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "At the Family Gathering: Requests and Offers",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, pages 124-125, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make requests: Could you take a photo of us? Sure.",
+    "Offer help: Let me carry that for you.",
+    "Tell people to do things: Will you tell Sarah to bring some snacks?",
+    "Accept and refuse politely"
+   ],
+   "hook": {
+    "q": "Could you do me a favor? How do you agree?",
+    "a": "Sure. Certainly. No problem."
+   },
+   "vocab": [
+    [
+     "favor",
+     "something helpful you do for someone"
+    ],
+    [
+     "gathering",
+     "a meeting of family or friends"
+    ],
+    [
+     "graduation",
+     "finishing school with a ceremony"
+    ],
+    [
+     "snack",
+     "a small amount of food"
+    ],
+    [
+     "napkin",
+     "paper or cloth for your mouth at meals"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Requests at the gathering",
+     "b": [
+      "Could you lower your voice? Certainly.",
+      "Could you take a photo of us? No problem. Sure.",
+      "Would you get me some more coffee? Of course.",
+      "Can I borrow your cell phone? I need to make a quick call.",
+      "Will you tell Sarah to bring some snacks from the kitchen? I'll tell her, and I'll get some napkins, too.",
+      "Excuse me. That's my glass. Oh, I'm sorry. That's OK."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Offers",
+     "b": [
+      "Let me carry that for you. No, that's all right. Thank you.",
+      "Everyone wants you to say something since it's your graduation. Thanks. Of course, I'll say a few words."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Make requests: Will you lend me your camera? Sure. / Certainly. / Sorry, I can't.",
+      "Offer to do things: I'll get some more snacks. Thanks."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does the boy with the camera want?",
+     "o": [
+      "Someone to take a photo of them",
+      "Money",
+      "Food",
+      "A drink"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Could you take a photo?"
+    },
+    {
+     "t": "mc",
+     "q": "What kind of drink would the old man like?",
+     "o": [
+      "More coffee",
+      "Tea",
+      "Juice",
+      "Water"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the page."
+    },
+    {
+     "t": "mc",
+     "q": "What does the girl ask Sarah to bring from the kitchen?",
+     "o": [
+      "Some snacks",
+      "Plates",
+      "Coffee",
+      "Cake"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the page."
+    },
+    {
+     "t": "mc",
+     "q": "What does the boy offer to do for the woman with the cake?",
+     "o": [
+      "Carry it for her",
+      "Eat it",
+      "Buy it",
+      "Cut it"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Let me carry that."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A request is when people ____ help.",
+     "o": [
+      "ask for",
+      "offer",
+      "refuse",
+      "buy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Could you...?"
+    },
+    {
+     "t": "mc",
+     "q": "An offer is when people ____ help.",
+     "o": [
+      "give",
+      "ask for",
+      "refuse",
+      "sell"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Let me..."
+    },
+    {
+     "t": "mc",
+     "q": "Could you lower your voice? means be ____.",
+     "o": [
+      "quieter",
+      "louder",
+      "faster",
+      "slower"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Lower."
+    },
+    {
+     "t": "mc",
+     "q": "A gathering is ____.",
+     "o": [
+      "a meeting of family or friends",
+      "a meal only",
+      "a party for one",
+      "a class"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Family together."
+    },
+    {
+     "t": "fill",
+     "q": "Could you take a photo of us? No ____.",
+     "a": "problem",
+     "acc": [
+      "Problem"
+     ],
+     "lvl": "سهل",
+     "hint": "Agreeing."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Let me carry that ____ you.",
+     "a": "for",
+     "acc": [
+      "For"
+     ],
+     "lvl": "سهل",
+     "hint": "The offer."
+    },
+    {
+     "t": "mc",
+     "q": "To refuse a request politely, say ____.",
+     "o": [
+      "Sorry, I can't",
+      "No way",
+      "Go away",
+      "Never"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Polite."
+    },
+    {
+     "t": "tf",
+     "q": "Will you lend me your camera? is an offer.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A request."
+    }
+   ],
+   "summary": [
+    "Requests: Could you...? Would you...? Can I...? Will you...?",
+    "Offers: Let me carry that. I'll get some napkins.",
+    "Agree: Sure, Certainly, No problem; refuse: Sorry, I can't",
+    "At the family gathering: photos, coffee, snacks"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read the conversations (12 min), requests vs offers (8 min), Quick Check (8 min), pair work (12 min)",
+    "misconceptions": "Request vs offer",
+    "diff": "Support: the cards. Challenge: write two requests and two offers for a party"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_14_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "Grammar: Can/Could/Will/Would + Want/Tell/Ask + Infinitive",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, pages 126-127, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use can, could, will, would for requests",
+    "Use I'll and Let me for offers",
+    "Use want + object + infinitive: I want him to take out the garbage",
+    "Use tell and ask + object + infinitive: Ask Amina to bring some snacks"
+   ],
+   "hook": {
+    "q": "What do you want Omar to do?",
+    "a": "I want him to take out the garbage."
+   },
+   "vocab": [
+    [
+     "lend",
+     "give something for a short time"
+    ],
+    [
+     "borrow",
+     "take something for a short time"
+    ],
+    [
+     "form",
+     "a paper with questions to fill in"
+    ],
+    [
+     "pass",
+     "give something to someone near you"
+    ],
+    [
+     "give a hand",
+     "help"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Requests and offers",
+     "b": [
+      "Use can, could, will, or would for requests. Can/Could/Will/Would you help me?",
+      "Agreeing: Sure. Certainly. Of course. No problem.",
+      "Refusing: Sorry. I can't. Not now. I'm busy.",
+      "Use I'll or Let me when offering to do something. I'll/Let me carry that for you.",
+      "Accepting: Thank you. You're very kind. Refusing: That's all right. Don't worry."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Want + object + infinitive",
+     "b": [
+      "Use want + object noun/pronoun + infinitive to get people to do something.",
+      "What do you want Omar to do? I want him to take out the garbage.",
+      "Rana wants Sabah to lend her 10 riyals.",
+      "The mother wants her children to put away their toys.",
+      "Khalid wants his wife to pass him the salt."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Tell and ask + object + infinitive",
+     "b": [
+      "Ask Amina to bring some snacks.",
+      "Tell her not to be late.",
+      "The receptionist asks Saeed to fill in the form.",
+      "Mr. Jenkins wants Andy to take out the garbage."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "This bag is really heavy. I can't carry it. Request: ____",
+     "o": [
+      "Could you help me with this bag?",
+      "I'll help you.",
+      "Let me carry you.",
+      "Help me now!"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Polite request."
+    },
+    {
+     "t": "mc",
+     "q": "We want to take a photo. We don't have a camera. Request: ____",
+     "o": [
+      "Could you lend us your camera?",
+      "I'll take a photo.",
+      "Give me the camera!",
+      "I want camera."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Borrow."
+    },
+    {
+     "t": "mc",
+     "q": "I'm thirsty. I want something to drink. Request: ____",
+     "o": [
+      "Could you get me some water?",
+      "I'll get you water.",
+      "Water!",
+      "I drink."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Polite."
+    },
+    {
+     "t": "mc",
+     "q": "There are a lot of plates in the kitchen sink. Offer: ____",
+     "o": [
+      "I'll wash them for you.",
+      "Could you wash them?",
+      "Wash them!",
+      "You wash."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I'll = offer."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Your mother is trying to get a can from the top shelf. Offer: ____",
+     "o": [
+      "I'll get it for you.",
+      "Could you get it?",
+      "Get it yourself.",
+      "You can reach."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Offer with I'll."
+    },
+    {
+     "t": "mc",
+     "q": "The mother wants her son to ____.",
+     "o": [
+      "take out the garbage",
+      "watch TV",
+      "play games",
+      "sleep"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "mc",
+     "q": "Khalid wants his wife to pass him the ____.",
+     "o": [
+      "salt",
+      "camera",
+      "phone",
+      "ball"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "mc",
+     "q": "Tell her not to be late. The negative infinitive is ____.",
+     "o": [
+      "not to be",
+      "to not be",
+      "don't be",
+      "no be"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "not + to."
+    },
+    {
+     "t": "fill",
+     "q": "I want him to take out the ____.",
+     "a": "garbage",
+     "acc": [
+      "Garbage",
+      "trash"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the example."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Ask Amina to bring some ____.",
+     "a": "snacks",
+     "acc": [
+      "Snacks"
+     ],
+     "lvl": "سهل",
+     "hint": "From the example."
+    },
+    {
+     "t": "mc",
+     "q": "Would you give me a hand? means ____.",
+     "o": [
+      "help me",
+      "shake hands",
+      "wave",
+      "clap"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Help."
+    },
+    {
+     "t": "tf",
+     "q": "Let me carry that for you is a request.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "An offer."
+    }
+   ],
+   "summary": [
+    "Requests: Can/Could/Will/Would you help me?",
+    "Offers: I'll / Let me carry that for you",
+    "I want him to take out the garbage",
+    "Ask Amina to bring snacks; tell her not to be late"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), requests and offers (10 min), want + object + infinitive (10 min), tell/ask (8 min), exercises (12 min)",
+    "misconceptions": "want + to alone for other people; not to position",
+    "diff": "Support: the examples. Challenge: describe three requests with want"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_14_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "Listening: Answering Machine Messages + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, pages 127-128, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to telephone messages and match them to people",
+    "Practice the reduction of could you and would you",
+    "Talk about messages, calls and keeping in touch",
+    "Say if you reply to messages quickly"
+   ],
+   "hook": {
+    "q": "How do you usually keep in touch with your friends?",
+    "a": "I usually send text messages and call them on the weekend."
+   },
+   "vocab": [
+    [
+     "answering machine",
+     "a machine that records phone messages"
+    ],
+    [
+     "pick up",
+     "take someone in a car"
+    ],
+    [
+     "mask and flippers",
+     "things you wear to swim and dive"
+    ],
+    [
+     "volleyball net",
+     "the net for the game"
+    ],
+    [
+     "keep in touch",
+     "stay in contact"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Jason's messages",
+     "b": [
+      "Listen to the messages from Jason's telephone answering machine. Match each person with his message.",
+      "Jim, Andy, John, Charles left messages.",
+      "One wants Jason to pick him up at 8:00 a.m.",
+      "One asks to borrow Jason's brother's volleyball net.",
+      "One tells Jason to bring a mask and flippers.",
+      "One asks Jason to bring snacks."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: could you / would you",
+     "b": [
+      "Listen to the reduction of could you and would you.",
+      "Could you give me some rice? Would you help me?",
+      "Could you turn off the light? Would you pass me the salt?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Do you often receive text messages or email messages from your friends?",
+      "How do you usually keep in touch with your friends?",
+      "Do you normally return calls quickly?",
+      "Do you remember to reply to messages?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "An answering machine ____.",
+     "o": [
+      "records phone messages",
+      "makes calls",
+      "cooks food",
+      "plays music"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Messages."
+    },
+    {
+     "t": "mc",
+     "q": "Pick him up at 8:00 a.m. means ____.",
+     "o": [
+      "take him in a car",
+      "wake him up",
+      "call him",
+      "visit him"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "By car."
+    },
+    {
+     "t": "mc",
+     "q": "Mask and flippers are for ____.",
+     "o": [
+      "swimming and diving",
+      "football",
+      "cooking",
+      "running"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Water."
+    },
+    {
+     "t": "mc",
+     "q": "Could you in fast speech sounds like ____.",
+     "o": [
+      "couldja",
+      "cold you",
+      "could I",
+      "could we"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Reduction."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Keep in touch means ____.",
+     "o": [
+      "stay in contact",
+      "touch things",
+      "play together",
+      "meet once"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Contact."
+    },
+    {
+     "t": "mc",
+     "q": "Return a call means ____.",
+     "o": [
+      "call back",
+      "end a call",
+      "take a message",
+      "hang up"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Call back."
+    },
+    {
+     "t": "mc",
+     "q": "A volleyball net is used to ____.",
+     "o": [
+      "play volleyball",
+      "fish",
+      "swim",
+      "camp"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The game."
+    },
+    {
+     "t": "fill",
+     "q": "This person asks Jason to bring ____.",
+     "a": "snacks",
+     "acc": [
+      "Snacks"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the listening."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Do you remember to reply ____ messages?",
+     "a": "to",
+     "acc": [
+      "To"
+     ],
+     "lvl": "سهل",
+     "hint": "reply to."
+    },
+    {
+     "t": "mc",
+     "q": "Would you help me? The reduced form joins ____.",
+     "o": [
+      "would and you",
+      "help and me",
+      "would and help",
+      "you and me"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two words."
+    },
+    {
+     "t": "tf",
+     "q": "A request to borrow is an offer.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A request."
+    }
+   ],
+   "summary": [
+    "Listening: four messages, four people",
+    "Pronunciation: could you, would you reduced",
+    "Talk about texts, calls and keeping in touch",
+    "Requests: pick me up, borrow a net, bring snacks"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and matching (15 min), pronunciation (8 min), About You discussion (17 min)",
+    "misconceptions": "pick up = lift with hands (here: by car)",
+    "diff": "Support: the message list. Challenge: write two phone messages"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_14_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "Conversation: Taking a Telephone Message",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, page 128, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the phone conversation between Sultan and Fahd",
+    "Give and take telephone messages",
+    "Use Real Talk: Will you do me a favor? I have no idea.",
+    "Role-play giving a message to a third person"
+   ],
+   "hook": {
+    "q": "What does Ali want Sultan to do?",
+    "a": "If Fahd calls, tell him Ali is not home."
+   },
+   "vocab": [
+    [
+     "message",
+     "words you pass to another person"
+    ],
+    [
+     "favor",
+     "something helpful you do"
+    ],
+    [
+     "free tickets",
+     "tickets that cost nothing"
+    ],
+    [
+     "get back",
+     "return"
+    ],
+    [
+     "in his place",
+     "instead of him"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Ali: Sultan, will you do me a favor? Sultan: Sure. What do you want me to do?",
+      "Ali: If Fahd calls, tell him I'm not home. He always wants help with his homework.",
+      "Fahd calls: Hello. This is Fahd. May I speak to Ali?",
+      "Sultan: Hi, Fahd. My brother's not here.",
+      "Fahd: I have no idea where he is. Did you try his cell phone? Yes, I did. But he doesn't answer.",
+      "Fahd: What time will he be back? Sultan: Can I take a message?",
+      "Fahd: Yes. Please tell him I got free tickets for the football game tonight."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "Will you do me a favor? = Will you help me with something?",
+      "I have no idea. = I don't know."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending",
+     "b": [
+      "What does Sultan say? Choose or make your own.",
+      "1. Could I come with you in his place?",
+      "2. I'll tell Ali to call you when he gets home.",
+      "3. Can you get me a free ticket too?",
+      "4. Your idea."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Role-play a conversation. Practice giving and taking telephone messages with a partner.",
+      "Then give the message to a third person: Fahd called. He got free tickets for the game tonight."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Ali want Sultan to do?",
+     "o": [
+      "Tell Fahd that Ali is not home",
+      "Do his homework",
+      "Buy tickets",
+      "Call Fahd"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The favor."
+    },
+    {
+     "t": "mc",
+     "q": "Why doesn't Ali want to talk to Fahd?",
+     "o": [
+      "Fahd always wants help with his homework",
+      "Fahd is angry",
+      "Fahd is busy",
+      "They had a fight"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What is Fahd calling about?",
+     "o": [
+      "He got free tickets for the football game tonight",
+      "Homework help",
+      "A party",
+      "School"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The message."
+    },
+    {
+     "t": "mc",
+     "q": "What does Fahd want Sultan to do?",
+     "o": [
+      "Tell Ali about the free tickets",
+      "Lend him money",
+      "Do his homework",
+      "Come to the game alone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The message."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Will you do me a favor? means ____.",
+     "o": [
+      "Will you help me with something?",
+      "Will you pay me?",
+      "Will you leave?",
+      "Will you call me?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "I have no idea means ____.",
+     "o": [
+      "I don't know",
+      "I know everything",
+      "Great idea",
+      "I disagree"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Can I take a message? is ____.",
+     "o": [
+      "an offer to help",
+      "a request for money",
+      "a refusal",
+      "goodbye"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Offer."
+    },
+    {
+     "t": "mc",
+     "q": "Free tickets cost ____.",
+     "o": [
+      "nothing",
+      "a lot",
+      "half price",
+      "ten riyals"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Free."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "I",
+      "May",
+      "to",
+      "speak",
+      "Ali"
+     ],
+     "a": [
+      "May",
+      "I",
+      "speak",
+      "to",
+      "Ali"
+     ],
+     "lvl": "متوسط",
+     "hint": "May first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Please tell him I got free tickets for the football game ____.",
+     "a": "tonight",
+     "acc": [
+      "Tonight"
+     ],
+     "lvl": "متوسط",
+     "hint": "This evening."
+    },
+    {
+     "t": "mc",
+     "q": "Get back means ____.",
+     "o": [
+      "return",
+      "leave",
+      "call",
+      "sit"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Return."
+    },
+    {
+     "t": "tf",
+     "q": "Fahd knows where Ali is.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "He has no idea."
+    }
+   ],
+   "summary": [
+    "Ali's favor: tell Fahd he's not home",
+    "Fahd's message: free tickets for tonight's game",
+    "Real Talk: do me a favor; I have no idea",
+    "Role-play taking and passing a message"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (8 min), role-play with a third person (17 min)",
+    "misconceptions": "in his place = at his house",
+    "diff": "Support: the conversation. Challenge: pass a message to a third person correctly"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_14_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "Reading: Dear Daughter",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, page 129, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a note from a mother to her daughter",
+    "Understand the emergency and the favors she asks",
+    "Answer questions about the note",
+    "Discuss how your family helps each other"
+   ],
+   "hook": {
+    "q": "What is the emergency in the note?",
+    "a": "The grandmother fell down the stairs, and she may have a broken hip."
+   },
+   "vocab": [
+    [
+     "emergency",
+     "a sudden dangerous situation"
+    ],
+    [
+     "hip",
+     "the joint at the top of the leg"
+    ],
+    [
+     "iron",
+     "make clothes smooth with heat"
+    ],
+    [
+     "uniform",
+     "special clothes for a team"
+    ],
+    [
+     "condition",
+     "the state of someone's health"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The emergency",
+     "b": [
+      "Dear Farah, I need you to do me a big favor. There's been an emergency, and I have to go to the hospital.",
+      "Your grandmother fell down the stairs, and I'm afraid she may have a broken hip.",
+      "Your brother is going to drive me there as soon as he gets home. I don't know how long I'll be there, so I really need your help tonight."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The favors",
+     "b": [
+      "I didn't have time to finish preparing the meal, so please make dinner for the family. The chicken is ready, it's in the fridge. Just cook it with some rice. Will you also make a salad?",
+      "Your father will be home at about 7 o'clock. He's going to be late because he has a meeting after work.",
+      "Could you also wash Hameed's football uniform? His team has a big game tomorrow. He can't do it because he is taking me to the hospital.",
+      "I did the rest of the laundry this morning, but I didn't have time to iron your father's clothes for tomorrow. Please do that for me. Thanks, dear."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "P.S.",
+     "b": [
+      "Tell Mona and Imad to help you wash up after dinner. And please make sure that they do all their homework.",
+      "Don't let them watch TV until they've finished!",
+      "Ask your father to help Imad with his math if you don't have time.",
+      "Hameed will call you later to let you know about grandmother's condition."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What is the emergency?",
+     "o": [
+      "Grandmother fell down the stairs and may have a broken hip",
+      "A fire",
+      "A car accident",
+      "Father is sick"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the note."
+    },
+    {
+     "t": "mc",
+     "q": "What is Hameed going to do?",
+     "o": [
+      "Drive his mother to the hospital",
+      "Play football",
+      "Cook dinner",
+      "Do homework"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the note."
+    },
+    {
+     "t": "mc",
+     "q": "What does the mother want Farah to do first?",
+     "o": [
+      "Make dinner for the family",
+      "Wash the car",
+      "Go to the hospital",
+      "Buy food"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The meal."
+    },
+    {
+     "t": "mc",
+     "q": "Why can't Hameed wash his uniform?",
+     "o": [
+      "He is taking his mother to the hospital",
+      "He is lazy",
+      "He is at school",
+      "It is clean"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the note."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The chicken is ____.",
+     "o": [
+      "in the fridge",
+      "in the oven",
+      "at the store",
+      "on the table"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ready to cook."
+    },
+    {
+     "t": "mc",
+     "q": "The father will be late because he has ____.",
+     "o": [
+      "a meeting after work",
+      "a game",
+      "a doctor visit",
+      "a trip"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the note."
+    },
+    {
+     "t": "mc",
+     "q": "What should Mona and Imad do after dinner?",
+     "o": [
+      "Help wash up and do all their homework",
+      "Watch TV",
+      "Play outside",
+      "Sleep"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the P.S."
+    },
+    {
+     "t": "mc",
+     "q": "Who will call about grandmother's condition?",
+     "o": [
+      "Hameed",
+      "The father",
+      "A doctor",
+      "Mona"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the note."
+    },
+    {
+     "t": "fill",
+     "q": "Don't let them watch TV until they've ____ their homework.",
+     "a": "finished",
+     "acc": [
+      "Finished",
+      "done"
+     ],
+     "lvl": "متوسط",
+     "hint": "After homework."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "An emergency is a sudden ____ situation.",
+     "a": "dangerous",
+     "acc": [
+      "Dangerous"
+     ],
+     "lvl": "متوسط",
+     "hint": "Sudden and serious."
+    },
+    {
+     "t": "mc",
+     "q": "Iron your father's clothes means make them ____.",
+     "o": [
+      "smooth with heat",
+      "wet",
+      "dirty",
+      "new"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The iron."
+    },
+    {
+     "t": "tf",
+     "q": "The mother did all the laundry in the morning.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "She did the rest, not the ironing."
+    }
+   ],
+   "summary": [
+    "Emergency: grandmother fell, maybe a broken hip",
+    "Farah's favors: make dinner, wash the uniform, iron clothes",
+    "Mona and Imad: wash up, homework, no TV until finished",
+    "Families help each other"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the note (12 min), the favors (8 min), After Reading (10 min), discussion (10 min)",
+    "misconceptions": "Who does what: Farah vs Hameed",
+    "diff": "Support: the cards. Challenge: write a note asking a family member for a favor"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_14_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "Writing: Notes and Polite Favors",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, page 130, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Write short notes from telephone messages",
+    "Be polite when asking for a favor: please",
+    "Apologize and explain when you can't do a favor",
+    "Thank people who help you"
+   ],
+   "hook": {
+    "q": "How do you politely refuse a favor?",
+    "a": "I'm sorry, but I'm busy tonight. How about tomorrow?"
+   },
+   "vocab": [
+    [
+     "note",
+     "a short written message"
+    ],
+    [
+     "necessary",
+     "needed"
+    ],
+    [
+     "polite",
+     "with good manners"
+    ],
+    [
+     "apologize",
+     "say sorry"
+    ],
+    [
+     "refreshments",
+     "drinks and small food"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Be polite when you ask someone for a favor. Use please. Could you please help me with my math homework this evening?",
+      "If you cannot do the favor, you can politely apologize and explain why. I'm sorry, but I'm busy tonight. How about tomorrow?",
+      "When someone does you a favor, you should always thank him/her. Thank you so much for your help. Thanks for helping me."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model note",
+     "b": [
+      "Jason, Jim called. He's bought some refreshments. He wants you to buy some snacks for tomorrow.",
+      "A note includes only the necessary information."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your note",
+     "steps": [
+      "Think of a favor you need: help with homework, borrowing something.",
+      "Write a note asking someone to do you the favor.",
+      "Explain why you need the favor.",
+      "Use polite language: please, thank you."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Jim called. He wants Jason to buy ____.",
+     "o": [
+      "some snacks for tomorrow",
+      "a volleyball net",
+      "tickets",
+      "a mask"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the model."
+    },
+    {
+     "t": "mc",
+     "q": "A note should include only ____.",
+     "o": [
+      "the necessary information",
+      "everything",
+      "long stories",
+      "jokes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Short."
+    },
+    {
+     "t": "mc",
+     "q": "Which is the most polite request?",
+     "o": [
+      "Could you please help me?",
+      "Help me now!",
+      "You must help me.",
+      "Do it!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Please."
+    },
+    {
+     "t": "mc",
+     "q": "When someone does you a favor, you should ____.",
+     "o": [
+      "thank them",
+      "forget it",
+      "ask for more",
+      "say nothing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Thanks."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I'm sorry, but I'm busy tonight. How about tomorrow? This is ____.",
+     "o": [
+      "a polite refusal",
+      "a request",
+      "an offer",
+      "a promise"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Refusing."
+    },
+    {
+     "t": "mc",
+     "q": "Refreshments are ____.",
+     "o": [
+      "drinks and small food",
+      "games",
+      "tickets",
+      "books"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Snacks and drinks."
+    },
+    {
+     "t": "fill",
+     "q": "Thank you so much ____ your help.",
+     "a": "for",
+     "acc": [
+      "For"
+     ],
+     "lvl": "سهل",
+     "hint": "thank you for."
+    },
+    {
+     "t": "mc",
+     "q": "When you can't do a favor, apologize and ____.",
+     "o": [
+      "explain why",
+      "lie",
+      "shout",
+      "leave"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Give a reason."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Could you please help me with my math homework this ____?",
+     "a": "evening",
+     "acc": [
+      "Evening"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the example."
+    },
+    {
+     "t": "mc",
+     "q": "A note is ____.",
+     "o": [
+      "a short written message",
+      "a long letter",
+      "a book",
+      "a speech"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short."
+    },
+    {
+     "t": "tf",
+     "q": "It's polite to ask for a favor without please.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Use please."
+    }
+   ],
+   "summary": [
+    "Notes: only the necessary information",
+    "Ask politely with please",
+    "Refuse with sorry + a reason",
+    "Always thank people for help"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), write notes from messages (12 min), pair favors (8 min), write your note (10 min)",
+    "misconceptions": "Long notes; refusing without a reason",
+    "diff": "Support: the model. Challenge: write a refusal and a thank-you note"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_14_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 14: Could You Do Me a Favor?",
+   "title": "Project: Common Favors + Functions of Will",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Could You Do Me a Favor?, page 131, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Know the functions of will: request, offer, promise, threat, refusal",
+    "Use will for deduction, instant decisions and farewells",
+    "Complete sentences with will/won't",
+    "List the most common favors people ask"
+   ],
+   "hook": {
+    "q": "I'll try harder next time. Which function of will is this?",
+    "a": "A promise."
+   },
+   "vocab": [
+    [
+     "promise",
+     "saying you will surely do something"
+    ],
+    [
+     "threat",
+     "saying you will do something bad if..."
+    ],
+    [
+     "refusal",
+     "saying no"
+    ],
+    [
+     "deduction",
+     "a smart guess from what you know"
+    ],
+    [
+     "farewell",
+     "saying goodbye"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Functions of will",
+     "b": [
+      "Request: Will you help me?",
+      "Offer: I'll help you carry that.",
+      "Promise: I'll be careful. I won't do that again.",
+      "Threat: Stop that or I'll tell mother.",
+      "Refusal: She won't listen to me.",
+      "Deduction: I suppose it'll be a formal event.",
+      "Instant decision: I'll wear my blue dress.",
+      "Farewell: I'll see you tomorrow."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Match the function",
+     "head": [
+      "Sentence",
+      "Function"
+     ],
+     "rows": [
+      [
+       "I'll try harder next time.",
+       "promise"
+      ],
+      [
+       "I won't let you use my bike.",
+       "refusal"
+      ],
+      [
+       "I'll have a chicken burger.",
+       "instant decision"
+      ],
+      [
+       "I'll talk to you later.",
+       "farewell"
+      ],
+      [
+       "Will you explain it again?",
+       "request"
+      ],
+      [
+       "I'll show you how to do it.",
+       "offer"
+      ],
+      [
+       "Stop that or I'll tell the teacher.",
+       "threat"
+      ],
+      [
+       "He won't be home now.",
+       "deduction"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: common favors",
+     "steps": [
+      "In a group, write down the most common favors people ask.",
+      "Examples: borrowing a phone, help with homework, carrying bags.",
+      "Count how often each favor is asked.",
+      "Present your ideas to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "I'll try harder next time.",
+     "o": [
+      "promise",
+      "threat",
+      "request",
+      "refusal"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the table."
+    },
+    {
+     "t": "mc",
+     "q": "I won't let you use my bike.",
+     "o": [
+      "refusal",
+      "offer",
+      "promise",
+      "farewell"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Saying no."
+    },
+    {
+     "t": "mc",
+     "q": "I'll have a chicken burger.",
+     "o": [
+      "instant decision",
+      "deduction",
+      "threat",
+      "request"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Deciding now."
+    },
+    {
+     "t": "mc",
+     "q": "Will you explain it again?",
+     "o": [
+      "request",
+      "offer",
+      "promise",
+      "threat"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Asking."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Stop that or I'll tell the teacher.",
+     "o": [
+      "threat",
+      "promise",
+      "offer",
+      "farewell"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A warning."
+    },
+    {
+     "t": "mc",
+     "q": "He won't be home now.",
+     "o": [
+      "deduction",
+      "refusal",
+      "threat",
+      "offer"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A guess."
+    },
+    {
+     "t": "mc",
+     "q": "I'm sorry that I let you down. I ____ you again. (not disappoint)",
+     "o": [
+      "won't disappoint",
+      "will disappoint",
+      "don't disappoint",
+      "not disappoint"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Promise."
+    },
+    {
+     "t": "mc",
+     "q": "It's hot in here. ____ the air conditioner? (you / turn on)",
+     "o": [
+      "Will you turn on",
+      "You will turn on",
+      "Won't you turn on",
+      "Turn on"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Request."
+    },
+    {
+     "t": "fill",
+     "q": "I'd like to stay, but I have to go now. We'll ____ soon. (talk)",
+     "a": "talk",
+     "acc": [
+      "Talk"
+     ],
+     "lvl": "متوسط",
+     "hint": "Farewell."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The baby won't stop ____. I don't know what to do. (crying)",
+     "a": "crying",
+     "acc": [
+      "Crying"
+     ],
+     "lvl": "متوسط",
+     "hint": "Refusal."
+    },
+    {
+     "t": "mc",
+     "q": "We should wait. He won't want us to start without him. Won't want is ____.",
+     "o": [
+      "deduction",
+      "threat",
+      "offer",
+      "request"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A guess."
+    },
+    {
+     "t": "tf",
+     "q": "I'll see you tomorrow is a threat.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A farewell."
+    }
+   ],
+   "summary": [
+    "Will functions: request, offer, promise, threat, refusal",
+    "Deduction, instant decision, farewell",
+    "I'll show you = offer; stop that or I'll tell = threat",
+    "Project: list the most common favors"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), functions of will (12 min), match exercise (10 min), complete sentences (8 min), project (10 min)",
+    "misconceptions": "Promise vs threat; deduction vs future fact",
+    "diff": "Support: the table. Challenge: create short dialogs for three functions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
