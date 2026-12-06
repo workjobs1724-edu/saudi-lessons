@@ -1,0 +1,1637 @@
+{
+  "9": [
+    {
+      "id": "g9en_11_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Listen and Discuss: Choices and Consequences",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 120-121, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Comment on quotations about choices",
+        "Talk about causes and results with if",
+        "Match vocabulary: fit in, ticket, benefit, scenic",
+        "Answer true or false about the situations"
+      ],
+      "hook": {
+        "q": "If you had to choose between money and free time, which would you take? Why?",
+        "a": "For example: free time, because I can spend it with my family."
+      },
+      "vocab": [
+        [
+          "to fit in",
+          "to be similar to or blend with others"
+        ],
+        [
+          "benefit",
+          "an advantage"
+        ],
+        [
+          "ticket",
+          "a fine, e.g. for speeding"
+        ],
+        [
+          "scenic",
+          "with beautiful views"
+        ],
+        [
+          "conservationist",
+          "a person who protects nature"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The choices in the pictures",
+          "b": [
+            "Victor: If I don't wear cool clothes, I won't fit in. But who cares? He likes his own personal style.",
+            "Fahd: tennis means a lot of traveling away from family, but also visiting countries, meeting people, and learning about cultures.",
+            "Jimmy: If I study for this test, I'll pass - but he'll miss the football match with his friends.",
+            "Sabah: the gold bracelet costs a lot; she'd rather save the money for her daughter's college studies.",
+            "The highway will bring development, but farmers would rather keep the scenic route without traffic and pollution.",
+            "Omar had better not speed, or he might have an accident.",
+            "A resort would generate jobs, but conservationists say it will interfere with the environment."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Vocabulary match",
+          "b": [
+            "to study = to prepare for a test; to fit in = to blend with",
+            "a ticket = a fine; benefit = advantage; scenic = with beautiful views"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pair Work",
+          "b": [
+            "What will happen if Jimmy studies? - He might get a good grade, and he will pass.",
+            "What will the conservationists do if they try to build the resort? - They'll speak out."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'To fit in' means:",
+          "o": [
+            "to blend with others",
+            "to exercise",
+            "to wear tight clothes",
+            "to leave"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "fill",
+          "q": "If I buy the gold bracelet, I'll ____ a lot of money.",
+          "a": "spend",
+          "acc": [
+            "Spend"
+          ],
+          "lvl": "سهل",
+          "hint": "Sabah's choice."
+        },
+        {
+          "t": "mc",
+          "q": "Sabah would rather save money for:",
+          "o": [
+            "her daughter's college studies",
+            "a car",
+            "a holiday",
+            "jewelry"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Her choice."
+        },
+        {
+          "t": "mc",
+          "q": "Conservationists are against the resort because:",
+          "o": [
+            "it will interfere with the environment",
+            "it is too small",
+            "it is far away",
+            "it is expensive"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Their argument."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "If Omar speeds, he might:",
+          "o": [
+            "get a ticket or have an accident",
+            "win a race",
+            "save time only",
+            "arrive early"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Had better not speed."
+        },
+        {
+          "t": "tf",
+          "q": "The farmers want the new highway.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They want to keep the scenic route."
+        },
+        {
+          "t": "fill",
+          "q": "A scenic road has beautiful ____.",
+          "a": "views",
+          "acc": [
+            "Views"
+          ],
+          "lvl": "سهل",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "A benefit of professional tennis for Fahd:",
+          "o": [
+            "meeting interesting people",
+            "no traveling",
+            "no practice",
+            "free tickets"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From quotation B."
+        },
+        {
+          "t": "tf",
+          "q": "If Sabah buys the bracelet, she won't save money.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "True or false."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A ticket for speeding is a ____.",
+          "a": "fine",
+          "acc": [
+            "Fine"
+          ],
+          "lvl": "سهل",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "The Department of Roads says the highway will bring:",
+          "o": [
+            "development",
+            "pollution only",
+            "silence",
+            "fewer jobs"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Their argument."
+        },
+        {
+          "t": "tf",
+          "q": "Victor minds not fitting in.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "But who cares?"
+        }
+      ],
+      "summary": "Choices and consequences: Victor won't wear fashionable clothes to fit in - he likes his own style; Fahd would travel for tennis but miss family; Jimmy would pass his test but miss the football match; Sabah would rather save for college than buy the gold bracelet; farmers would rather keep the scenic route than have a highway; Omar had better not speed; conservationists oppose a resort that would generate jobs but interfere with the environment. Vocabulary: fit in, benefit, ticket, scenic.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 120-121",
+          "Pictures",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: money or free time?",
+          "Read the seven quotations",
+          "Vocabulary match",
+          "True or false comprehension",
+          "Pair Work and wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking had better is past tense advice",
+          "Confusing ticket (fine) with ticket (entry)"
+        ],
+        "diff": "Stronger students invent an eighth choice situation with an if-sentence"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_11_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Grammar: Conditionals, May/Might, and I'd Rather",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 122-123, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use zero conditional for present facts",
+        "Use first conditional with will/going to for future",
+        "Add may/might for possible results",
+        "Express preferences with I'd rather"
+      ],
+      "hook": {
+        "q": "What happens if you heat water to 100 degrees Celsius?",
+        "a": "It boils - a present fact."
+      },
+      "vocab": [
+        [
+          "conditional",
+          "an if-sentence about causes and results"
+        ],
+        [
+          "clause",
+          "a part of a sentence with a verb"
+        ],
+        [
+          "result",
+          "what happens because of something"
+        ],
+        [
+          "preference",
+          "what you like more"
+        ],
+        [
+          "batter",
+          "a mix of flour and water"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Conditionals: facts and future",
+          "head": [
+            "Type",
+            "Pattern",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Present facts",
+              "simple present in both clauses",
+              "If you cook an egg in the microwave, it explodes."
+            ],
+            [
+              "Future facts",
+              "present in if-clause + will/going to",
+              "If Saeed gets the job, he'll be very happy."
+            ],
+            [
+              "Possible results",
+              "may/might in the result clause",
+              "If Noura doesn't do the homework, she may fail the class."
+            ]
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Exercise A: the answers",
+          "steps": [
+            "If you heat water to 100 degrees Celsius, it boils.",
+            "If they climb up to 4,000 meters, they need oxygen.",
+            "If you don't cross its path, the snake won't bite you.",
+            "If we get this 4K television, we'll see the game better.",
+            "If you mix flour and water, you end up with batter.",
+            "If he doesn't obey the speed limit, he gets a ticket."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "I'd rather",
+          "b": [
+            "I'd rather = I would rather, for preferences.",
+            "Do you prefer the scenic route or the highway? - I'd rather drive along the scenic route.",
+            "I'd rather live in the country than live in the city."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Exercise C: match the farm picture",
+          "b": [
+            "If she leaves the food on the ground, the ants will take it.",
+            "If the cow crosses the road, the truck might hit it.",
+            "If the boy doesn't stop hitting their nest, the wasps will sting him.",
+            "If the man catches a fish, he'll be pleased.",
+            "If it rains on the farm, it'll be good for the farmer's crops.",
+            "If the toy plane crashes, the boy won't be happy."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "If you cook an egg in the microwave, it ____.",
+          "o": [
+            "explodes",
+            "explode",
+            "will explodes",
+            "exploding"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Simple present in both clauses."
+        },
+        {
+          "t": "fill",
+          "q": "If Saeed gets the job, he ____ be very happy.",
+          "a": "will",
+          "acc": [
+            "'ll",
+            "Will"
+          ],
+          "lvl": "سهل",
+          "hint": "Future in the result clause."
+        },
+        {
+          "t": "mc",
+          "q": "If Noura doesn't do the homework, she ____ fail. (possible)",
+          "o": [
+            "may",
+            "will",
+            "is",
+            "does"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "may/might for possible."
+        },
+        {
+          "t": "mc",
+          "q": "I'd rather live in the country ____ live in the city.",
+          "o": [
+            "than",
+            "then",
+            "that",
+            "to"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "rather... than."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "If you mix flour and water, you end up with:",
+          "o": [
+            "batter",
+            "bread",
+            "cake",
+            "soup"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From exercise A."
+        },
+        {
+          "t": "tf",
+          "q": "In present facts, both clauses use the simple present.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "The rule."
+        },
+        {
+          "t": "fill",
+          "q": "If the boy hits the nest, the wasps will ____ him.",
+          "a": "sting",
+          "acc": [
+            "Sting"
+          ],
+          "lvl": "متوسط",
+          "hint": "The farm picture."
+        },
+        {
+          "t": "mc",
+          "q": "What happens if they climb to 4,000 meters?",
+          "o": [
+            "They need oxygen",
+            "They get tickets",
+            "They explode",
+            "They sleep"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From exercise A."
+        },
+        {
+          "t": "tf",
+          "q": "I'd rather shows a preference.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "= I would rather."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "If it rains on the farm, it'll be good for the farmer's ____.",
+          "a": "crops",
+          "acc": [
+            "Crops"
+          ],
+          "lvl": "متوسط",
+          "hint": "The farm picture."
+        },
+        {
+          "t": "mc",
+          "q": "Which is a correct first conditional?",
+          "o": [
+            "If he comes, we'll go.",
+            "If he will come, we go.",
+            "If he comes, we would go.",
+            "If he come, we go."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Present + will."
+        },
+        {
+          "t": "tf",
+          "q": "Might means something is certain.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Possible, not certain."
+        }
+      ],
+      "summary": "Conditionals: present facts use the simple present in both clauses (If you cook an egg in the microwave, it explodes); future facts use the present in the if-clause with will or going to in the result (If Saeed gets the job, he'll be happy); may/might shows a possible result (If Noura doesn't do the homework, she may fail). Preferences: I'd rather drive along the scenic route; I'd rather live in the country than in the city.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 122-123",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: water at 100 degrees",
+          "Present the three conditional patterns",
+          "Exercise A: facts",
+          "Exercises C-D: the farm picture",
+          "Exercise E: I'd rather choices"
+        ],
+        "misconceptions": [
+          "Using will in the if-clause",
+          "Omitting than after rather"
+        ],
+        "diff": "Stronger students write three original conditional chains about a rainy day"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_11_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Listening: The Farmers vs. the Highway Department",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 124, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Listen to a radio debate about a new road",
+        "Identify each side's arguments",
+        "Discuss how life choices affect your future",
+        "Practice consonant clusters"
+      ],
+      "hook": {
+        "q": "Should a new highway be built through a scenic farming area?",
+        "a": "For example: no, because people will lose a beautiful, quiet route."
+      },
+      "vocab": [
+        [
+          "representative",
+          "a person who speaks for a group"
+        ],
+        [
+          "issue",
+          "a topic people discuss or argue about"
+        ],
+        [
+          "to pollute",
+          "to make dirty and harmful"
+        ],
+        [
+          "housing",
+          "homes and buildings"
+        ],
+        [
+          "position",
+          "your opinion on an issue"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Arguments in the radio program",
+          "b": [
+            "People will lose a scenic route. (Farmers' Association)",
+            "Few people use the scenic route. (Highway Department)",
+            "Factories will pollute the river; drinking water will be bad. (Farmers)",
+            "The river is polluted already. (Highway)",
+            "The development will create hundreds of jobs. (Highway)",
+            "Farmers won't be able to find new land. (Farmers)"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Language in Context: your future",
+          "b": [
+            "How will these affect your life? go to college, learn English well, save some money, move to another town.",
+            "travel to other countries, get good grades, get a scholarship, get a lot of money.",
+            "Example: If I don't go to college, I might not get a good job."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: consonant clusters",
+          "b": [
+            "sp - speed; tr - traffic; cr - crowd; pr - prefer; gr - grow"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The Farmers' Association says people will lose:",
+          "o": [
+            "a scenic route",
+            "their cars",
+            "jobs",
+            "money"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Their first argument."
+        },
+        {
+          "t": "fill",
+          "q": "The development will create hundreds of ____.",
+          "a": "jobs",
+          "acc": [
+            "Jobs"
+          ],
+          "lvl": "سهل",
+          "hint": "The Highway argument."
+        },
+        {
+          "t": "mc",
+          "q": "The Highway Department says the river:",
+          "o": [
+            "is polluted already",
+            "is clean",
+            "will be cleaned",
+            "has no fish"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Their reply."
+        },
+        {
+          "t": "mc",
+          "q": "A consonant cluster example:",
+          "o": [
+            "sp - speed",
+            "sh - shop",
+            "th - think",
+            "ch - chair"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Pronunciation."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The farmers worry that factories will:",
+          "o": [
+            "pollute the river",
+            "create jobs",
+            "build houses",
+            "grow crops"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "And drinking water will be bad."
+        },
+        {
+          "t": "tf",
+          "q": "If I get good grades, I might get a scholarship.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Language in Context."
+        },
+        {
+          "t": "fill",
+          "q": "Farmers won't be able to find new ____.",
+          "a": "land",
+          "acc": [
+            "Land"
+          ],
+          "lvl": "متوسط",
+          "hint": "Their argument."
+        },
+        {
+          "t": "mc",
+          "q": "An About You question:",
+          "o": [
+            "Have you ever had to make a difficult choice?",
+            "What is your address?",
+            "How old is your car?",
+            "Where is the mall?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "tf",
+          "q": "The Highway Department says few people use the scenic route.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Their argument."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Drinking ____ will be bad, say the farmers.",
+          "a": "water",
+          "acc": [
+            "Water"
+          ],
+          "lvl": "سهل",
+          "hint": "Pollution risk."
+        },
+        {
+          "t": "mc",
+          "q": "In the discussion, you give:",
+          "o": [
+            "reasons for your position",
+            "only yes or no",
+            "a song",
+            "a list of names"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Support one side."
+        },
+        {
+          "t": "tf",
+          "q": "The radio program interviews two representatives.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Farmers and Highway."
+        }
+      ],
+      "summary": "A radio debate: the Farmers' Association argues the new road will destroy a scenic route, factories will pollute the river and drinking water, and farmers won't find new land; the Highway Department answers that few people use the route, the river is polluted already, and the development will create hundreds of jobs. Language in Context: how will going to college, learning English, saving money, and other choices affect your life? Pronunciation: consonant clusters sp, tr, cr, pr, gr.",
+      "teacher": {
+        "materials": [
+          "Student Book page 124",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: the highway question",
+          "Listening: check the arguments",
+          "Listening: Farmer or Highway?",
+          "Discuss your position",
+          "Pronunciation and About You"
+        ],
+        "misconceptions": [
+          "Attributing job arguments to the farmers",
+          "Saying consonant clusters as two separate sounds"
+        ],
+        "diff": "Stronger students write one new argument for each side"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_11_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Conversation: Three Choices for the Weekend",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 125, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation about weekend choices",
+        "Use Real Talk: up in the air, make up your mind",
+        "Give opinions with It seems to me",
+        "Discuss choices and their results"
+      ],
+      "hook": {
+        "q": "What do you do when two friends invite you on the same day?",
+        "a": "For example: I choose one and explain honestly to the other."
+      },
+      "vocab": [
+        [
+          "up in the air",
+          "undecided"
+        ],
+        [
+          "to make up your mind",
+          "to decide"
+        ],
+        [
+          "graduation",
+          "finishing college or school"
+        ],
+        [
+          "airshow",
+          "a show of airplanes flying"
+        ],
+        [
+          "aerobatics",
+          "skilled trick flying"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Faisal's plans are still up in the air: this weekend he has three good choices.",
+            "First, Fahd has just graduated from college and invited him to dinner - if Faisal doesn't go, Fahd is going to be very hurt; he's one of his closest friends.",
+            "Second, Khalid invited him to spend the weekend at his family's house at the beach.",
+            "Third, the airshow is taking place, and Tariq asked him to go - the Saudi Hawks are performing aerobatics.",
+            "Faisal would much rather go to the airshow; if he doesn't go this weekend, he may not get another chance.",
+            "Adel: It seems to me, you should do what you feel like doing - and explain to Fahd and Khalid; they'll understand."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "up in the air = undecided",
+            "make up your mind = decide",
+            "It seems to me = a way to introduce an opinion"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Faisal's plans are 'up in the air', meaning:",
+          "o": [
+            "undecided",
+            "flying",
+            "cancelled",
+            "secret"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "fill",
+          "q": "Fahd has just graduated from ____.",
+          "a": "college",
+          "acc": [
+            "College"
+          ],
+          "lvl": "سهل",
+          "hint": "The dinner invitation."
+        },
+        {
+          "t": "mc",
+          "q": "How many choices does Faisal have?",
+          "o": [
+            "three",
+            "two",
+            "four",
+            "one"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Dinner, beach, airshow."
+        },
+        {
+          "t": "mc",
+          "q": "What will happen if Faisal doesn't go to Fahd's dinner?",
+          "o": [
+            "Fahd will be very hurt",
+            "Nothing",
+            "Fahd will be happy",
+            "The dinner is cancelled"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "One of his closest friends."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Faisal would much rather go to:",
+          "o": [
+            "the airshow",
+            "the dinner",
+            "the beach",
+            "the mall"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His preference."
+        },
+        {
+          "t": "tf",
+          "q": "Khalid invited Faisal to his family's house at the beach.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The second choice."
+        },
+        {
+          "t": "fill",
+          "q": "It seems to ____ you should do what you feel like doing.",
+          "a": "me",
+          "acc": [
+            "Me"
+          ],
+          "lvl": "متوسط",
+          "hint": "An opinion phrase."
+        },
+        {
+          "t": "mc",
+          "q": "Why might Faisal not get another chance at the airshow?",
+          "o": [
+            "It only happens this weekend",
+            "It's too far",
+            "It's expensive",
+            "It's secret"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His reasoning."
+        },
+        {
+          "t": "tf",
+          "q": "'Make up your mind' means decide.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Real Talk."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The Saudi Hawks perform ____ at the airshow.",
+          "a": "aerobatics",
+          "acc": [
+            "Aerobatics"
+          ],
+          "lvl": "متوسط",
+          "hint": "Trick flying."
+        },
+        {
+          "t": "mc",
+          "q": "Adel's advice: explain to Fahd and Khalid, and:",
+          "o": [
+            "they'll understand",
+            "they'll be angry",
+            "never call again",
+            "pay them"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His opinion."
+        },
+        {
+          "t": "tf",
+          "q": "Faisal is one of Fahd's closest friends.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the conversation."
+        }
+      ],
+      "summary": "Faisal has three weekend choices and his plans are up in the air: a graduation dinner with Fahd (who will be hurt if he misses it), a beach weekend with Khalid's family, or the Saudi Hawks airshow with Tariq. He'd much rather go to the airshow because he may not get another chance. Adel's opinion: do what you feel like doing and explain to the others - they'll understand. Real Talk: up in the air, make up your mind, It seems to me.",
+      "teacher": {
+        "materials": [
+          "Student Book page 125",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: two invitations on one day",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn: role-play and discuss"
+        ],
+        "misconceptions": [
+          "Thinking Faisal chose the dinner",
+          "Missing that the airshow is a rare chance"
+        ],
+        "diff": "Stronger students write Faisal's explanation message to Fahd"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_11_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Reading: The Right Choice - The Dürer Brothers",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 126-127, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read the story of Albert and Albrecht Dürer",
+        "Explain expressions in your own words",
+        "Answer true or false about the story",
+        "Discuss: No one ever makes it alone"
+      ],
+      "hook": {
+        "q": "Have you ever had to make a serious decision? What happened?",
+        "a": "For example: choosing my school subjects - I asked my family first."
+      },
+      "vocab": [
+        [
+          "goldsmith",
+          "a person who works with gold"
+        ],
+        [
+          "pact",
+          "an agreement"
+        ],
+        [
+          "to pursue",
+          "to follow a dream or goal"
+        ],
+        [
+          "ambition",
+          "a strong wish to achieve something"
+        ],
+        [
+          "gratitude",
+          "thankfulness"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The pact",
+          "b": [
+            "In the fifteenth century near Nuremberg, a goldsmith worked 18 hours a day to feed his 18 children.",
+            "Two elder sons both dreamed of studying art at the academy, but their father could never afford it.",
+            "The pact: Albert would work in the mines to pay for Albrecht's four years at the academy; then Albrecht would support Albert.",
+            "Albrecht's etchings, woodcuts, and oils were soon better than his professors', and he began earning high fees."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Too late",
+          "b": [
+            "When Albrecht returned, he said: Now, Albert, it is your turn - I will take care of you.",
+            "Albert, crying, said no: four years in the mines had smashed the bones in his fingers, and arthritis meant he could no longer make delicate lines with a pen or brush.",
+            "To show his gratitude, Albrecht drew his brother's abused hands with palms together and fingers stretched skyward - the masterpiece called Hands."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Expressions",
+          "b": [
+            "could not afford = did not have enough money",
+            "to work out a pact = to make an agreement",
+            "to fulfill his ambition = to achieve his dream",
+            "Note: Dürer is a famous artist, but there is no historical confirmation for this inspiring story - it appears to have been recently invented."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The father was a:",
+          "o": [
+            "goldsmith",
+            "tailor",
+            "miner",
+            "teacher"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His profession."
+        },
+        {
+          "t": "fill",
+          "q": "The two brothers both wanted to study ____.",
+          "a": "art",
+          "acc": [
+            "Art"
+          ],
+          "lvl": "سهل",
+          "hint": "At the academy."
+        },
+        {
+          "t": "mc",
+          "q": "Who went to the academy first?",
+          "o": [
+            "Albrecht",
+            "Albert",
+            "the father",
+            "neither"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Albert worked in the mines."
+        },
+        {
+          "t": "mc",
+          "q": "Why couldn't Albert study after four years?",
+          "o": [
+            "His hands were damaged from the mines",
+            "He was too old",
+            "He had no talent",
+            "The academy closed"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Smashed bones and arthritis."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Albrecht's famous drawing is called:",
+          "o": [
+            "Hands",
+            "Brothers",
+            "Mines",
+            "Dreams"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "His masterpiece."
+        },
+        {
+          "t": "tf",
+          "q": "The father had enough money for the academy.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He could never afford it."
+        },
+        {
+          "t": "fill",
+          "q": "Albert worked in the ____ to pay for his brother.",
+          "a": "mines",
+          "acc": [
+            "Mines"
+          ],
+          "lvl": "متوسط",
+          "hint": "The pact."
+        },
+        {
+          "t": "mc",
+          "q": "'To fulfill his ambition' means:",
+          "o": [
+            "to achieve his dream",
+            "to stop working",
+            "to leave home",
+            "to earn money"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Expressions."
+        },
+        {
+          "t": "tf",
+          "q": "The book notes the story has no historical confirmation.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "An inspiring, invented story."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Albrecht drew his brother's hands to show his ____.",
+          "a": "gratitude",
+          "acc": [
+            "Gratitude"
+          ],
+          "lvl": "متوسط",
+          "hint": "Thankfulness."
+        },
+        {
+          "t": "mc",
+          "q": "By graduation, Albrecht's works were:",
+          "o": [
+            "already known and earning high fees",
+            "unknown",
+            "lost",
+            "cheap"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Better than his professors'."
+        },
+        {
+          "t": "tf",
+          "q": "The discussion saying is: No one ever makes it alone.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Group discussion."
+        }
+      ],
+      "summary": "The Right Choice: near fifteenth-century Nuremberg, a goldsmith with 18 children could not afford the art academy, so two talented brothers made a pact - Albert worked in the mines to pay for Albrecht's four years of study. Albrecht became a celebrated artist, but when he returned to support Albert's turn, Albert's hands were smashed and arthritic from the mines: it was too late. Albrecht drew his brother's hands in gratitude - the masterpiece Hands. The book notes the story appears to have been recently invented. Discussion: No one ever makes it alone.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 126-127",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: serious decisions",
+          "Read the story",
+          "After Reading: expressions and true/false",
+          "Explain the brothers' choice in your own words",
+          "Discussion: making it alone"
+        ],
+        "misconceptions": [
+          "Thinking Albert studied first",
+          "Missing that the story is noted as unconfirmed"
+        ],
+        "diff": "Stronger students write a paragraph about someone who helped them succeed"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_11_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Writing: Making Choices + Gerunds",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 128, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read an article about choices and consequences",
+        "Use gerunds as subjects, objects, and after prepositions",
+        "Chart your choices and their consequences",
+        "Write about your own choices"
+      ],
+      "hook": {
+        "q": "What is a 'bad' choice you made that taught you something?",
+        "a": "For example: not studying once - now I always prepare early."
+      },
+      "vocab": [
+        [
+          "choice",
+          "a decision between options"
+        ],
+        [
+          "consequence",
+          "the result of an action"
+        ],
+        [
+          "impact",
+          "an effect"
+        ],
+        [
+          "to trust",
+          "to believe in someone"
+        ],
+        [
+          "responsible",
+          "in charge of your own actions"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The article: Making Choices",
+          "b": [
+            "Your life is a result of the choices you make; some are simple, others have serious consequences.",
+            "Choosing not to wear a jacket may give you a cold; choosing not to study may mean failing the test - but bad choices help you learn good ones.",
+            "Important choices - a career or a university - need careful thought: list the positive and negative aspects before deciding.",
+            "Ask someone you trust for advice: an older family member or a teacher with more life experience can guide you.",
+            "You are responsible for your choices; if a choice is wrong, it's up to you to make it right."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Writing Corner: gerunds",
+          "b": [
+            "Gerunds as subjects: Deciding what to wear is usually of very little consequence.",
+            "Gerunds as objects of verbs: You will consider wearing a jacket.",
+            "Gerunds after prepositions: Make a list before deciding."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Your life is a result of:",
+          "o": [
+            "the choices you make",
+            "luck only",
+            "other people",
+            "money"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The first line."
+        },
+        {
+          "t": "fill",
+          "q": "Choosing not to study may mean ____ the test.",
+          "a": "failing",
+          "acc": [
+            "Failing"
+          ],
+          "lvl": "متوسط",
+          "hint": "A serious consequence."
+        },
+        {
+          "t": "mc",
+          "q": "Gerunds can act as:",
+          "o": [
+            "subjects, objects, and after prepositions",
+            "only subjects",
+            "only verbs",
+            "adjectives"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Writing Corner."
+        },
+        {
+          "t": "mc",
+          "q": "Before an important decision, you should:",
+          "o": [
+            "list the positive and negative aspects",
+            "decide fast",
+            "ask nobody",
+            "guess"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the article."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Deciding what to wear is easy.' Here 'deciding' is the:",
+          "o": [
+            "subject",
+            "object",
+            "verb",
+            "preposition"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Gerund as subject."
+        },
+        {
+          "t": "tf",
+          "q": "Bad choices can help you learn to make good ones.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the article."
+        },
+        {
+          "t": "fill",
+          "q": "Make a list of the positive and negative aspects before ____.",
+          "a": "deciding",
+          "acc": [
+            "Deciding"
+          ],
+          "lvl": "متوسط",
+          "hint": "Gerund after a preposition."
+        },
+        {
+          "t": "mc",
+          "q": "Who can guide you in important choices?",
+          "o": [
+            "an older family member or a teacher",
+            "a stranger",
+            "nobody",
+            "a computer"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Someone you trust."
+        },
+        {
+          "t": "tf",
+          "q": "You are not responsible for your choices, says the article.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "You ARE responsible."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "If a choice is wrong, it's up to you to make it ____.",
+          "a": "right",
+          "acc": [
+            "Right"
+          ],
+          "lvl": "متوسط",
+          "hint": "The last line."
+        },
+        {
+          "t": "mc",
+          "q": "Which sentence has a gerund as an object?",
+          "o": [
+            "You will consider wearing a jacket.",
+            "Running is fun.",
+            "Before leaving, call me.",
+            "He runs fast."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "consider + gerund."
+        },
+        {
+          "t": "tf",
+          "q": "The writing task asks about your choices and their consequences.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Chart and write."
+        }
+      ],
+      "summary": "Read Making Choices: your life is a result of your choices - small ones like wearing a jacket, serious ones like a career or university. List positives and negatives before deciding, ask someone you trust for advice, and remember you are responsible: a wrong choice is yours to make right. Writing Corner: gerunds as subjects (Deciding what to wear is easy), as objects (consider wearing a jacket), and after prepositions (before deciding). Chart your own choices and consequences, then write about them.",
+      "teacher": {
+        "materials": [
+          "Student Book page 128",
+          "Chart paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: a bad choice that taught you",
+          "Read the article and circle the gerunds",
+          "Present the three gerund uses",
+          "Chart: choices and consequences",
+          "Write your paragraph"
+        ],
+        "misconceptions": [
+          "Missing gerunds after prepositions",
+          "Thinking gerunds are verbs in sentences"
+        ],
+        "diff": "Stronger students explain what they learned from one bad choice"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_11_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: Making Choices",
+      "title": "Project: Local Issues + Imaginary Conditionals and Wish",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 127-129, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Role-play radio interviews about a local issue",
+        "Use second conditional for imaginary situations",
+        "Use wish + simple past for unreal wants",
+        "Write wishes for different people"
+      ],
+      "hook": {
+        "q": "If you could travel anywhere in the world, where would you go?",
+        "a": "For example: I'd visit New Zealand to see the mountains."
+      },
+      "vocab": [
+        [
+          "imaginary",
+          "not real, hypothetical"
+        ],
+        [
+          "hypothetical",
+          "imagined, not actual"
+        ],
+        [
+          "scholarship",
+          "money given for study"
+        ],
+        [
+          "to work out",
+          "to exercise at a gym"
+        ],
+        [
+          "environment",
+          "the natural world"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: radio interviews",
+          "steps": [
+            "As a class, discuss local issues like the highway debate.",
+            "Choose an issue and discuss the positive and negative aspects of each side.",
+            "Role-play radio interviews with people who support different sides."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Imaginary conditionals",
+          "b": [
+            "Use the simple past in the if-clause and would in the main clause.",
+            "If they built a new highway, the farmers would be affected.",
+            "If I was/were rich, I wouldn't have to work.",
+            "They'd be happy if they had time to take a vacation."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Wish + simple past",
+          "b": [
+            "For things you want now but probably won't get: They wish they had more time.",
+            "I wish I didn't have to study today.",
+            "Faisal wishes he was/were rich.",
+            "I wish I could speak French.",
+            "Note: be is often were for all subjects in wishes."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Exercise A: match",
+          "b": [
+            "If my family had to move to another city, I'd miss my friends.",
+            "If everyone cared for the environment, there'd be less pollution.",
+            "If he had more work experience, he'd apply for the job.",
+            "If people took the bus more often, there'd be less traffic.",
+            "If he worked out at the gym every day, he'd be in good shape.",
+            "If I could travel anywhere in the world, I'd visit New Zealand."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "If I ____ rich, I wouldn't have to work.",
+          "o": [
+            "were",
+            "am",
+            "will be",
+            "be"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Simple past for imaginary."
+        },
+        {
+          "t": "fill",
+          "q": "They'd be happy if they ____ time for a vacation.",
+          "a": "had",
+          "acc": [
+            "Had"
+          ],
+          "lvl": "متوسط",
+          "hint": "Past in the if-clause."
+        },
+        {
+          "t": "mc",
+          "q": "I wish I ____ speak French.",
+          "o": [
+            "could",
+            "can",
+            "will",
+            "shall"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "wish + past."
+        },
+        {
+          "t": "mc",
+          "q": "If people took the bus more often, there'd be less:",
+          "o": [
+            "traffic",
+            "money",
+            "rain",
+            "food"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the matching."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The contraction of would is:",
+          "o": [
+            "'d",
+            "'ll",
+            "'s",
+            "'re"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "I'd, you'd, they'd."
+        },
+        {
+          "t": "tf",
+          "q": "In wishes, be is often were for all subjects.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "I wish I were..."
+        },
+        {
+          "t": "fill",
+          "q": "If he worked out every day, he'd be in good ____.",
+          "a": "shape",
+          "acc": [
+            "Shape"
+          ],
+          "lvl": "متوسط",
+          "hint": "Exercise at the gym."
+        },
+        {
+          "t": "mc",
+          "q": "Which shows an imaginary situation?",
+          "o": [
+            "If they built a highway, farmers would be affected.",
+            "If it rains, we stay home.",
+            "Water boils at 100 degrees.",
+            "He comes daily."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Past + would."
+        },
+        {
+          "t": "tf",
+          "q": "Wish + simple past is for real situations.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For unreal wants."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I wish I didn't have to ____ today.",
+          "a": "study",
+          "acc": [
+            "Study"
+          ],
+          "lvl": "متوسط",
+          "hint": "From the examples."
+        },
+        {
+          "t": "mc",
+          "q": "Trevor never gets enough sleep. He wishes:",
+          "o": [
+            "he could sleep more",
+            "he had a job",
+            "he worked more",
+            "he was rich"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Exercise C."
+        },
+        {
+          "t": "tf",
+          "q": "The project role-plays radio interviews about a local issue.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Two sides."
+        }
+      ],
+      "summary": "Project: choose a local issue, discuss the positive and negative aspects of each side, and role-play radio interviews with supporters of each side. Form, Meaning and Function: imaginary conditionals use the simple past in the if-clause with would in the main clause (If they built a new highway, the farmers would be affected; If I were rich, I wouldn't have to work); wish + simple past expresses unreal wants (I wish I could speak French; they wish they had more time), with were for all subjects.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 127-129",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the radio interview project",
+          "Present imaginary conditionals",
+          "Present wish + past",
+          "Exercises A-C: match, discuss, write wishes",
+          "Project work time"
+        ],
+        "misconceptions": [
+          "Using present tense in the imaginary if-clause",
+          "Using wish + present"
+        ],
+        "diff": "Stronger students write three wishes about their city"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
