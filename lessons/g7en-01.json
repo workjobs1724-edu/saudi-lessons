@@ -1,0 +1,1759 @@
+{
+ "7": [
+  {
+   "id": "g7en_01_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Greetings and Introductions",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, pages 2-3, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use greetings for different times of day: Good morning, Good afternoon, Good evening, Good night",
+    "Say goodbye with Goodbye, Take care, See you later and Good night",
+    "Introduce yourself and others with this is and Nice to meet you",
+    "Use the titles Mr., Mrs., Miss and Ms. with last names in greetings"
+   ],
+   "hook": {
+    "q": "It is 7:00 pm and you meet your neighbor. What do you say: Good morning, Good afternoon or Good evening?",
+    "a": "Good evening. We use Good evening from about 5 pm to 9 pm."
+   },
+   "vocab": [
+    [
+     "Good morning",
+     "a hello before 12 noon"
+    ],
+    [
+     "Good afternoon",
+     "a hello from noon to about 5 pm"
+    ],
+    [
+     "Good evening",
+     "a hello from about 5 pm to 9 pm"
+    ],
+    [
+     "Good night",
+     "a goodbye at night"
+    ],
+    [
+     "How's it going?",
+     "a friendly way to ask How are you?"
+    ],
+    [
+     "Not bad",
+     "a friendly answer that means OK"
+    ],
+    [
+     "Take care",
+     "a friendly way to say goodbye"
+    ],
+    [
+     "Nice to meet you",
+     "what you say when you meet a new person"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Greetings by time of day",
+     "b": [
+      "Good morning: 7:00 am. Good morning, Mom.",
+      "Good afternoon: 1:00 pm. Good afternoon, Mr. Porter.",
+      "Good evening: 7:00 pm. Good evening, Mr. Lang.",
+      "Good night: 8:00 pm, when leaving or going to bed. Good night, Fatima."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Saying goodbye",
+     "b": [
+      "Goodbye.",
+      "Bye. Take care.",
+      "See you later, Adnan.",
+      "Good night, Mona."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Titles with names",
+     "head": [
+      "Person",
+      "Title",
+      "Example"
+     ],
+     "rows": [
+      [
+       "A man",
+       "Mr.",
+       "Hello, Mr. Porter."
+      ],
+      [
+       "A married woman",
+       "Mrs.",
+       "Good evening, Mrs. Jones."
+      ],
+      [
+       "A single woman",
+       "Miss",
+       "Good morning, Miss Jones."
+      ],
+      [
+       "A woman, married or single",
+       "Ms.",
+       "Hello, Ms. Jones."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Introducing people",
+     "b": [
+      "Asma, this is my friend, Hanan.",
+      "Nice to meet you. / Nice to meet you, too.",
+      "Hi. My name's Tom. / Hello, Tom. I'm Michael, but my friends call me Mike.",
+      "In greetings, use titles with last names only: Hello, Ms. Jones."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "You meet your teacher at 1:00 pm. What do you say?",
+     "o": [
+      "Good morning",
+      "Good afternoon",
+      "Good night",
+      "Goodbye"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "1:00 pm is after noon."
+    },
+    {
+     "t": "mc",
+     "q": "Choose the polite reply to Nice to meet you.",
+     "o": [
+      "Nice to meet you, too",
+      "Good night",
+      "See you later",
+      "Not bad"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Say the same words back."
+    },
+    {
+     "t": "tf",
+     "q": "We use a title with the last name in greetings: Hello, Ms. Jones.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Titles go with last names."
+    },
+    {
+     "t": "fill",
+     "q": "____ name is Tom. (a boy)",
+     "a": "His",
+     "acc": [
+      "his"
+     ],
+     "lvl": "متوسط",
+     "hint": "A boy: his."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "It is 8:00 pm and you are leaving. What do you say?",
+     "o": [
+      "Good morning",
+      "Good afternoon",
+      "Good evening",
+      "Good night"
+     ],
+     "a": 3,
+     "lvl": "سهل",
+     "hint": "A goodbye at night."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a friendly way to ask How are you?",
+     "o": [
+      "How's it going?",
+      "Go away!",
+      "What time is it?",
+      "Sit down."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A friendly question."
+    },
+    {
+     "t": "fill",
+     "q": "Bye. ____ care.",
+     "a": "Take",
+     "acc": [
+      "take"
+     ],
+     "lvl": "سهل",
+     "hint": "A friendly goodbye."
+    },
+    {
+     "t": "mc",
+     "q": "Which title is for a married woman?",
+     "o": [
+      "Mr.",
+      "Mrs.",
+      "Miss",
+      "Ms."
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Married woman."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "name",
+      "My",
+      "Tom",
+      "is"
+     ],
+     "a": [
+      "My",
+      "name",
+      "is",
+      "Tom"
+     ],
+     "lvl": "سهل",
+     "hint": "My first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "See you ____, Adnan.",
+     "a": "later",
+     "acc": [
+      "Later"
+     ],
+     "lvl": "سهل",
+     "hint": "A goodbye phrase."
+    },
+    {
+     "t": "mc",
+     "q": "____, this is my friend, Hanan.",
+     "o": [
+      "Asma",
+      "Good night",
+      "Bye",
+      "Take care"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Say the person's name first."
+    },
+    {
+     "t": "tf",
+     "q": "Good night is a greeting for the morning.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It is a goodbye at night."
+    }
+   ],
+   "summary": [
+    "Use Good morning, Good afternoon, Good evening for the time of day",
+    "Good night is a goodbye at night",
+    "Introduce with this is and answer Nice to meet you with Nice to meet you, too",
+    "Use Mr., Mrs., Miss, Ms. with last names"
+   ],
+   "teacher": {
+    "materials": "Student book, clock-face cards showing times of day",
+    "flow": "Warm-up greetings (5 min), listen and discuss (10 min), titles mini-table (8 min), pair work introductions (12 min), exit ticket (10 min)",
+    "misconceptions": "Using Good night as a greeting when arriving; using a title with a first name only",
+    "diff": "Support: greeting cards with times. Challenge: greet three people at three different times of day"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_01_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Grammar: Verb be and Possessive Adjectives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, pages 4-5, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the verb be in short forms: I'm, you're, he's, she's, we're, they're",
+    "Know that short forms with apostrophes are contractions",
+    "Use possessive adjectives my, your, his and her",
+    "Practice the intonation of What's your name?, How are you? and How's it going?"
+   ],
+   "hook": {
+    "q": "What is the short form of I am, and where does the apostrophe go?",
+    "a": "I'm. The apostrophe takes the place of the letter a in am."
+   },
+   "vocab": [
+    [
+     "contraction",
+     "a short form with an apostrophe, like I'm for I am"
+    ],
+    [
+     "verb be",
+     "am, is, are"
+    ],
+    [
+     "possessive adjective",
+     "a word like my, your, his, her that shows who something belongs to"
+    ],
+    [
+     "principal",
+     "the head of a school"
+    ],
+    [
+     "classmate",
+     "a student in your class"
+    ],
+    [
+     "neighbor",
+     "a person who lives near you"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Verb be: short forms",
+     "head": [
+      "Subject",
+      "Short form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "I",
+       "I'm (I + am)",
+       "I'm John."
+      ],
+      [
+       "You",
+       "You're (you + are)",
+       "You're my friend."
+      ],
+      [
+       "He",
+       "He's (he + is)",
+       "He's Bill."
+      ],
+      [
+       "She",
+       "She's (she + is)",
+       "She's Sue."
+      ],
+      [
+       "We",
+       "We're (we + are)",
+       "We're friends."
+      ],
+      [
+       "They",
+       "They're (they + are)",
+       "They're classmates."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Contractions",
+     "b": [
+      "The short forms with apostrophes (') are contractions.",
+      "I'm = I am, you're = you are, he's = he is.",
+      "Question: Is your name Mona? Yes, it is."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Possessive adjectives",
+     "head": [
+      "Word",
+      "Example"
+     ],
+     "rows": [
+      [
+       "my",
+       "My name is Fatima."
+      ],
+      [
+       "your",
+       "Is your name Mona?"
+      ],
+      [
+       "his",
+       "His name is John."
+      ],
+      [
+       "her",
+       "Her name is Debbie."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: intonation",
+     "b": [
+      "Listen to the intonation, then practice.",
+      "What's your name?",
+      "How are you?",
+      "How's it going?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "fill",
+     "q": "Mr. Albadri ____ the principal.",
+     "a": "is",
+     "acc": [
+      "'s"
+     ],
+     "lvl": "سهل",
+     "hint": "One person: is."
+    },
+    {
+     "t": "mc",
+     "q": "____ Rana Atwan a teacher?",
+     "o": [
+      "Is",
+      "Are",
+      "Am",
+      "Be"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One person: is."
+    },
+    {
+     "t": "mc",
+     "q": "He's a teacher. ____ name is Mr. Farhat.",
+     "o": [
+      "Her",
+      "His",
+      "My",
+      "Your"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A man: his."
+    },
+    {
+     "t": "tf",
+     "q": "We're is the short form of we are.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "we + are."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Matt and Ben ____ classmates.",
+     "o": [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": "Two people: are."
+    },
+    {
+     "t": "fill",
+     "q": "I ____ a student.",
+     "a": "am",
+     "acc": [
+      "'m"
+     ],
+     "lvl": "سهل",
+     "hint": "I + am."
+    },
+    {
+     "t": "mc",
+     "q": "This is Henry. ____ last name is Parker.",
+     "o": [
+      "Her",
+      "His",
+      "My",
+      "Your"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Henry is a man."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "What",
+      "name",
+      "your"
+     ],
+     "a": [
+      "What",
+      "is",
+      "your",
+      "name"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    },
+    {
+     "t": "tf",
+     "q": "Is your name Mona? uses the possessive adjective your.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "your = belonging to you."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "She's a student. ____ name is Aisha.",
+     "a": "Her",
+     "acc": [
+      "her"
+     ],
+     "lvl": "سهل",
+     "hint": "A girl: her."
+    },
+    {
+     "t": "mc",
+     "q": "You ____ my best friend.",
+     "o": [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": "you + are."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a contraction?",
+     "o": [
+      "I'm",
+      "I am",
+      "name",
+      "friend"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short form with apostrophe."
+    }
+   ],
+   "summary": [
+    "be: I'm, you're, he's, she's, we're, they're",
+    "Short forms with apostrophes are contractions",
+    "Possessive adjectives: my, your, his, her",
+    "Practice intonation: What's your name? How are you?"
+   ],
+   "teacher": {
+    "materials": "Student book, contraction cards",
+    "flow": "Warm-up (5 min), verb be table (10 min), possessives (10 min), intonation practice (8 min), exercises A-C (12 min)",
+    "misconceptions": "Mixing is and are; using he's for a girl",
+    "diff": "Support: matching cards subject + be. Challenge: write four sentences with my, your, his, her"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_01_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Listening and About You",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, page 5, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and choose the correct response to greetings and introductions",
+    "Answer questions about yourself: your name, your friends and your family",
+    "Say how you spell your first and last name"
+   ],
+   "hook": {
+    "q": "Someone asks: How are you? Which answer fits better: Not bad or Nice to meet you?",
+    "a": "Not bad. Nice to meet you answers an introduction, not a How are you question."
+   },
+   "vocab": [
+    [
+     "spell",
+     "to say the letters of a word one by one"
+    ],
+    [
+     "first name",
+     "your given name, like Brad"
+    ],
+    [
+     "last name",
+     "your family name"
+    ],
+    [
+     "response",
+     "an answer"
+    ],
+    [
+     "best friend",
+     "your closest friend"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Question and response",
+     "head": [
+      "You hear",
+      "Mark the correct response"
+     ],
+     "rows": [
+      [
+       "Not bad. / Thank you.",
+       "Not bad answers How's it going?"
+      ],
+      [
+       "My name is Brad. / Goodbye.",
+       "My name is Brad answers What's your name?"
+      ],
+      [
+       "Nice to meet you. / Take care.",
+       "Nice to meet you answers an introduction"
+      ],
+      [
+       "Fine, thanks. / I'm OK.",
+       "Both answer How are you?"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "How do you spell your first name?",
+      "How do you spell your last name?",
+      "What do your friends call you?",
+      "What's your best friend's name?",
+      "What's your dad's name? What's your brother's name?",
+      "How are you today?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "How to answer about yourself",
+     "steps": [
+      "Listen to the question carefully.",
+      "Think: is it about a name, a spelling, or a feeling?",
+      "Answer with your own information in a full sentence.",
+      "For spelling, say the letters one by one."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose the best response to How's it going?",
+     "o": [
+      "Not bad",
+      "My name is Brad",
+      "Nice to meet you",
+      "Good night"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A feeling answer."
+    },
+    {
+     "t": "mc",
+     "q": "How do you spell your last name? asks for ____.",
+     "o": [
+      "the letters of your family name",
+      "your age",
+      "your school",
+      "your friend"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Spell = say the letters."
+    },
+    {
+     "t": "tf",
+     "q": "What do your friends call you? asks for your teacher's name.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It asks about you."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Choose the best response to What's your name?",
+     "o": [
+      "Fine, thanks",
+      "My name is Brad",
+      "Take care",
+      "Not bad"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A name answer."
+    },
+    {
+     "t": "fill",
+     "q": "My friends ____ me Mike.",
+     "a": "call",
+     "acc": [
+      "Call"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the book: my friends call me Mike."
+    },
+    {
+     "t": "tf",
+     "q": "Fine, thanks and I'm OK can both answer How are you?",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Both are good answers."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "How",
+      "are",
+      "today"
+     ],
+     "a": [
+      "How",
+      "are",
+      "you",
+      "today"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "How do you ____ your first name?",
+     "a": "spell",
+     "acc": [
+      "Spell"
+     ],
+     "lvl": "سهل",
+     "hint": "Say the letters."
+    },
+    {
+     "t": "mc",
+     "q": "Which question asks about a feeling?",
+     "o": [
+      "How are you today?",
+      "What's your dad's name?",
+      "How do you spell your name?",
+      "What's your last name?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A feeling, not a name."
+    },
+    {
+     "t": "tf",
+     "q": "Your last name is your family name.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Family name."
+    }
+   ],
+   "summary": [
+    "Listen and mark the correct response",
+    "How are you? can be answered Fine, thanks or I'm OK",
+    "Spell means to say the letters one by one",
+    "Answer About You questions with your own information"
+   ],
+   "teacher": {
+    "materials": "Student book, audio for the listening",
+    "flow": "Warm-up (5 min), listening with responses (12 min), about you questions in pairs (15 min), exit ticket (8 min)",
+    "misconceptions": "Answering How are you? with a name; mixing first name and last name",
+    "diff": "Support: response cards to match. Challenge: interview a partner with all eight questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_01_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Conversation: Welcome to Spain",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, page 6, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about meeting someone at the airport",
+    "Use Are you ...? to check a person's name",
+    "Say Welcome to + a place and ask Is this your first time here?",
+    "Make up a similar conversation with a classmate"
+   ],
+   "hook": {
+    "q": "Carlos says Welcome to Spain to Rick. What does Rick say back?",
+    "a": "Thank you."
+   },
+   "vocab": [
+    [
+     "stranger",
+     "a person you do not know"
+    ],
+    [
+     "colleague",
+     "a person you work with"
+    ],
+    [
+     "starving",
+     "very hungry"
+    ],
+    [
+     "welcome",
+     "a warm hello when someone arrives"
+    ],
+    [
+     "first time",
+     "the first visit to a place"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Carlos: Are you Rick Morgan? Rick: Yes.",
+      "Carlos: Hi. I'm Carlos Rodriguez. I'm from your company.",
+      "Rick: Nice to meet you, Carlos. Carlos: Nice to meet you, too.",
+      "Carlos: Welcome to Spain. Rick: Thank you.",
+      "Carlos: So, is this your first time here? Rick: Yes. I'm very excited.",
+      "Rick: I'm starving. The food on planes is terrible."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn: meeting a stranger at the airport",
+     "steps": [
+      "A: Are you (Mr. / Mrs. / Dr.) ______?",
+      "B: Yes.",
+      "A: I'm ______. B: Nice to meet you. A: Nice to meet you, too.",
+      "A: Welcome to ______. B: Thank you.",
+      "A: Is this your first time here? B: Yes. / No."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Carlos works ____.",
+     "o": [
+      "for Rick's company",
+      "at a school",
+      "at the airport",
+      "on a plane"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I'm from your company."
+    },
+    {
+     "t": "fill",
+     "q": "____ to Spain.",
+     "a": "Welcome",
+     "acc": [
+      "welcome"
+     ],
+     "lvl": "سهل",
+     "hint": "A warm hello."
+    },
+    {
+     "t": "tf",
+     "q": "Rick has visited Spain many times before.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It is his first time."
+    },
+    {
+     "t": "mc",
+     "q": "I'm starving means ____.",
+     "o": [
+      "I'm very hungry",
+      "I'm very tired",
+      "I'm very happy",
+      "I'm late"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The food on planes is terrible."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "To check a person's name, Carlos says: ____.",
+     "o": [
+      "Are you Rick Morgan?",
+      "Who are you?",
+      "What is Spain?",
+      "How's it going?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A yes/no question."
+    },
+    {
+     "t": "fill",
+     "q": "Is this your first ____ here?",
+     "a": "time",
+     "acc": [
+      "Time"
+     ],
+     "lvl": "سهل",
+     "hint": "first visit."
+    },
+    {
+     "t": "order",
+     "q": "Put the conversation in order.",
+     "items": [
+      "Carlos: Welcome to Spain.",
+      "Carlos: Are you Rick Morgan?",
+      "Rick: Thank you.",
+      "Rick: Yes."
+     ],
+     "a": [
+      "Carlos: Are you Rick Morgan?",
+      "Rick: Yes.",
+      "Carlos: Welcome to Spain.",
+      "Rick: Thank you."
+     ],
+     "lvl": "متوسط",
+     "hint": "Question, answer, welcome, thanks."
+    },
+    {
+     "t": "tf",
+     "q": "All our colleagues are at the restaurant means the work friends are waiting to eat.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Colleagues = people from work."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Nice to ____ you, Carlos.",
+     "a": "meet",
+     "acc": [
+      "Meet"
+     ],
+     "lvl": "سهل",
+     "hint": "An introduction phrase."
+    },
+    {
+     "t": "mc",
+     "q": "Where does the conversation happen?",
+     "o": [
+      "At the airport",
+      "At school",
+      "In a museum",
+      "At home"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Planes, arrivals."
+    },
+    {
+     "t": "tf",
+     "q": "Rick likes the food on planes.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He says it is terrible."
+    }
+   ],
+   "summary": [
+    "Check a name with Are you ...?",
+    "Say Welcome to + place, answer Thank you",
+    "Ask Is this your first time here?",
+    "Practice the airport conversation with a partner"
+   ],
+   "teacher": {
+    "materials": "Student book, airport role cards",
+    "flow": "Warm-up (5 min), listen and read the conversation (10 min), key phrases (8 min), your turn role play (15 min), exit ticket (7 min)",
+    "misconceptions": "Answering Are you ...? with a full name instead of Yes; forgetting Thank you after Welcome",
+    "diff": "Support: the Your Turn frame on the board. Challenge: extend the conversation with two more lines"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_01_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Reading: A New Student!",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, page 7, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read and understand a conversation between students",
+    "Use expressions: This is ..., Are you from ...?, Welcome ..., See you tomorrow",
+    "Complete a dialog with expressions from a box",
+    "Answer yes/no questions about the reading"
+   ],
+   "hook": {
+    "q": "What do you say when you meet someone for the first time?",
+    "a": "You can say: Hello. My name's ... What's your name? Nice to meet you."
+   },
+   "vocab": [
+    [
+     "new student",
+     "a student on their first day at a school"
+    ],
+    [
+     "expression",
+     "a useful phrase"
+    ],
+    [
+     "dialog",
+     "a written conversation"
+    ],
+    [
+     "wonderful",
+     "very good"
+    ],
+    [
+     "to be from",
+     "to come from a place: I'm from Abha"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "A New Student!",
+     "b": [
+      "Ali: Hi. My name's Ali. What's your name?",
+      "Ahmed: Nice to meet you, Ali. My name's Ahmed.",
+      "Ali: Are you a new student? Ahmed: Yes, today is my first day here.",
+      "Ali: Where are you from? Ahmed: I'm from Abha.",
+      "Ali: Welcome to Riyadh. Ahmed: Thank you. It's a wonderful place."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Useful expressions",
+     "b": [
+      "This is ... (to introduce a person)",
+      "Are you from ...?",
+      "Welcome ... / Welcome to Riyadh.",
+      "How are you today? / Great!",
+      "See you tomorrow. / Take care."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Complete the dialog",
+     "steps": [
+      "Read the whole dialog first.",
+      "Look at each space and read the line after it.",
+      "Choose an expression from the box that fits.",
+      "Check: does the next line answer your expression?",
+      "Read the finished dialog aloud with a partner."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "tf",
+     "q": "Ahmed is a new student.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Today is his first day."
+    },
+    {
+     "t": "mc",
+     "q": "Where is Ahmed from?",
+     "o": [
+      "Abha",
+      "Riyadh",
+      "Jeddah",
+      "Dammam"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "I'm from Abha."
+    },
+    {
+     "t": "mc",
+     "q": "Ali and Ahmed are in ____.",
+     "o": [
+      "Jeddah",
+      "Abha",
+      "Riyadh",
+      "Spain"
+     ],
+     "a": 2,
+     "lvl": "متوسط",
+     "hint": "Welcome to Riyadh."
+    },
+    {
+     "t": "fill",
+     "q": "____ to Riyadh, Ahmed.",
+     "a": "Welcome",
+     "acc": [
+      "welcome"
+     ],
+     "lvl": "سهل",
+     "hint": "A warm hello to a place."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Today is my first day here means Ahmed is ____.",
+     "o": [
+      "a new student",
+      "a teacher",
+      "late",
+      "from Riyadh"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "First day = new."
+    },
+    {
+     "t": "fill",
+     "q": "See you ____. (a goodbye for the next day)",
+     "a": "tomorrow",
+     "acc": [
+      "Tomorrow"
+     ],
+     "lvl": "سهل",
+     "hint": "The next day."
+    },
+    {
+     "t": "tf",
+     "q": "Ali thinks Riyadh is a wonderful place.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Ahmed says it, not Ali."
+    },
+    {
+     "t": "mc",
+     "q": "Omar, this is Ahmed. Here this is is used to ____.",
+     "o": [
+      "introduce a person",
+      "say goodbye",
+      "ask a question",
+      "tell the time"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "An introduction."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "are",
+      "Where",
+      "from"
+     ],
+     "a": [
+      "Where",
+      "are",
+      "you",
+      "from"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Are you a ____ student?",
+     "a": "new",
+     "acc": [
+      "New"
+     ],
+     "lvl": "سهل",
+     "hint": "First day at school."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a goodbye expression?",
+     "o": [
+      "See you tomorrow",
+      "Nice to meet you",
+      "This is Ahmed",
+      "How are you today?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A leaving phrase."
+    },
+    {
+     "t": "tf",
+     "q": "Ali is from Abha.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Ahmed is from Abha."
+    }
+   ],
+   "summary": [
+    "A New Student!: Ali welcomes Ahmed to the class",
+    "This is ... introduces a person",
+    "Are you from ...? asks about a place",
+    "Welcome to + place, See you tomorrow"
+   ],
+   "teacher": {
+    "materials": "Student book, expression cards",
+    "flow": "Before reading question (5 min), listen and practice the reading (12 min), expressions box (8 min), complete the dialog in pairs (12 min), after reading yes/no (8 min)",
+    "misconceptions": "Using This is on the phone or for things only; mixing Are you from with Where do you live",
+    "diff": "Support: expression box on the board. Challenge: write a new six-line welcome dialog"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_01_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Writing: Questions and Answers",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, page 8, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Match common questions with their answers",
+    "Begin sentences with a capital letter and end with a period",
+    "End questions with a question mark",
+    "Make questions with the verb be by changing the places of the subject and the verb"
+   ],
+   "hook": {
+    "q": "The answer is: I'm from Dammam. What was the question?",
+    "a": "Where are you from?"
+   },
+   "vocab": [
+    [
+     "capital letter",
+     "the big letter at the start of a sentence: A, B, C"
+    ],
+    [
+     "period",
+     "the dot (.) at the end of a sentence"
+    ],
+    [
+     "question mark",
+     "the sign (?) at the end of a question"
+    ],
+    [
+     "subject",
+     "the person or thing the sentence is about"
+    ],
+    [
+     "verb be",
+     "am, is, are"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Match the question to the answer",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "Where are you from?",
+       "I'm from Dammam."
+      ],
+      [
+       "Hello. My name is Mona.",
+       "Nice to meet you. I'm Farah."
+      ],
+      [
+       "What's your teacher's name?",
+       "Her name is Miss Refaa."
+      ],
+      [
+       "Are you a new student?",
+       "Yes, it's my third day here."
+      ],
+      [
+       "Goodbye.",
+       "See you later."
+      ],
+      [
+       "Welcome to our class.",
+       "Thanks. You're friendly here."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing corner",
+     "b": [
+      "Sentences begin with a capital letter and end with a period: She is a new student.",
+      "There is a question mark at the end of a question: Is she a new student?",
+      "For questions with the verb be, the subject and the verb change places."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Answer to question",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "Where is Farah from?",
+       "Farah is from Dammam."
+      ],
+      [
+       "Are you a new student?",
+       "Yes. I'm a new student."
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Choose the correct sentence.",
+     "o": [
+      "she is a new student",
+      "She is a new student",
+      "She is a new student?",
+      "she is a new student."
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Capital letter and period."
+    },
+    {
+     "t": "mc",
+     "q": "A question ends with ____.",
+     "o": [
+      "a period",
+      "a question mark",
+      "a comma",
+      "a capital letter"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "The ? sign."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "Farah",
+      "is",
+      "Where",
+      "from"
+     ],
+     "a": [
+      "Where",
+      "is",
+      "Farah",
+      "from"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word, then verb."
+    },
+    {
+     "t": "fill",
+     "q": "Farah is from Dammam. The question is: Where ____ Farah from?",
+     "a": "is",
+     "acc": [
+      "Is"
+     ],
+     "lvl": "متوسط",
+     "hint": "Verb before subject in a question."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Answer: My name is Farah. The question is: ____.",
+     "o": [
+      "What is your name?",
+      "Where are you from?",
+      "Are you a student?",
+      "How are you?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A name."
+    },
+    {
+     "t": "mc",
+     "q": "Answer: Miss Amal is my English teacher. The question is: ____.",
+     "o": [
+      "Where are you from?",
+      "What is your teacher's name?",
+      "Are you a new student?",
+      "How are you today?"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "A teacher's name."
+    },
+    {
+     "t": "tf",
+     "q": "In questions with be, the subject and the verb stay in the same places.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They change places."
+    },
+    {
+     "t": "fill",
+     "q": "Every sentence begins with a ____ letter.",
+     "a": "capital",
+     "acc": [
+      "Capital"
+     ],
+     "lvl": "سهل",
+     "hint": "The big letter."
+    },
+    {
+     "t": "mc",
+     "q": "Answer: No. It's my third day at this school. The question is: ____.",
+     "o": [
+      "Is it your first day at this school?",
+      "What is your school's name?",
+      "Where is your school?",
+      "How are you today?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A yes/no question."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A question ends with a question ____.",
+     "a": "mark",
+     "acc": [
+      "Mark"
+     ],
+     "lvl": "سهل",
+     "hint": "The ? sign."
+    },
+    {
+     "t": "mc",
+     "q": "Which question is correct?",
+     "o": [
+      "Where is Farah from?",
+      "Where Farah is from?",
+      "Where from is Farah?",
+      "Is where Farah from?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Verb before subject."
+    },
+    {
+     "t": "tf",
+     "q": "Her name is Farah. ends with a period.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A sentence, not a question."
+    }
+   ],
+   "summary": [
+    "Match questions and answers",
+    "Capital letter at the start, period at the end",
+    "Questions end with a question mark",
+    "be questions: the subject and the verb change places"
+   ],
+   "teacher": {
+    "materials": "Student book, sentence strips",
+    "flow": "Warm-up matching (8 min), writing corner rules (10 min), write questions for answers (12 min), partner conversation writing (15 min)",
+    "misconceptions": "Forgetting the capital letter; keeping statement word order in questions",
+    "diff": "Support: sentence frames. Challenge: write a welcome conversation for a new student"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_01_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Good Morning!",
+   "title": "Project and School Supplies",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, pages 8-9, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make a list of formal and informal greetings in English",
+    "Name school supplies: pen, pencil, books, notebook, eraser, scissors, crayon, paints",
+    "Match school supplies with verbs: read, write, erase, cut, color, paint"
+   ],
+   "hook": {
+    "q": "Is How's it going? a formal or an informal greeting? What about Good morning, Mr. Porter?",
+    "a": "How's it going? is informal. Good morning, Mr. Porter is formal."
+   },
+   "vocab": [
+    [
+     "formal",
+     "polite and official, like Good morning, Mr. Porter"
+    ],
+    [
+     "informal",
+     "friendly and relaxed, like Hi"
+    ],
+    [
+     "eraser",
+     "a thing you use to erase pencil marks"
+    ],
+    [
+     "scissors",
+     "a tool you use to cut paper"
+    ],
+    [
+     "crayon",
+     "a colored stick you color with"
+    ],
+    [
+     "paints",
+     "colors you use with a brush"
+    ],
+    [
+     "notebook",
+     "a book you write in at school"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Project: formal and informal greetings",
+     "b": [
+      "Make a list of formal and informal greetings in English.",
+      "Formal: Good morning, Mr. Porter. Good evening, Ms. Jones.",
+      "Informal: Hi! How's it going? See you later.",
+      "Draw a picture or find a photo for each one."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "School supplies and verbs",
+     "head": [
+      "Supply",
+      "Verb",
+      "Example"
+     ],
+     "rows": [
+      [
+       "books",
+       "read",
+       "We read books."
+      ],
+      [
+       "eraser",
+       "erase",
+       "We erase with an eraser."
+      ],
+      [
+       "pencil",
+       "write",
+       "We write with a pen or pencil."
+      ],
+      [
+       "scissors",
+       "cut",
+       "We cut with scissors."
+      ],
+      [
+       "paints",
+       "paint",
+       "We paint with paints."
+      ],
+      [
+       "crayon",
+       "color",
+       "We color with crayons."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "School supplies",
+     "b": [
+      "eraser, books, pen, scissors",
+      "notebook, pencil, crayon, paints",
+      "We write in our notebooks."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We ____ with scissors.",
+     "o": [
+      "read",
+      "write",
+      "cut",
+      "paint"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": "Paper and scissors."
+    },
+    {
+     "t": "mc",
+     "q": "Which greeting is informal?",
+     "o": [
+      "Hi! How's it going?",
+      "Good morning, Mr. Porter.",
+      "Good evening, Ms. Jones.",
+      "Good afternoon, Mrs. Smith."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Friendly and relaxed."
+    },
+    {
+     "t": "fill",
+     "q": "We ____ books.",
+     "a": "read",
+     "acc": [
+      "Read"
+     ],
+     "lvl": "سهل",
+     "hint": "Books are for reading."
+    },
+    {
+     "t": "tf",
+     "q": "A crayon is used to erase.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A crayon colors."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We ____ in our notebooks.",
+     "o": [
+      "write",
+      "cut",
+      "paint",
+      "color"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Notebooks are for writing."
+    },
+    {
+     "t": "mc",
+     "q": "Which greeting is formal?",
+     "o": [
+      "Hi!",
+      "How's it going?",
+      "Good evening, Ms. Jones.",
+      "See you later"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": "Polite with a title."
+    },
+    {
+     "t": "fill",
+     "q": "We color with ____.",
+     "a": "crayons",
+     "acc": [
+      "a crayon",
+      "crayon"
+     ],
+     "lvl": "متوسط",
+     "hint": "Colored sticks."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "with",
+      "We",
+      "paints",
+      "paint"
+     ],
+     "a": [
+      "We",
+      "paint",
+      "with",
+      "paints"
+     ],
+     "lvl": "متوسط",
+     "hint": "Subject first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "An eraser is for ____.",
+     "o": [
+      "erasing",
+      "cutting",
+      "painting",
+      "reading"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The name says it."
+    },
+    {
+     "t": "fill",
+     "q": "We cut with ____.",
+     "a": "scissors",
+     "acc": [
+      "Scissors"
+     ],
+     "lvl": "سهل",
+     "hint": "A cutting tool."
+    },
+    {
+     "t": "tf",
+     "q": "Good morning, Mr. Porter is an informal greeting.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It is formal."
+    }
+   ],
+   "summary": [
+    "Formal greetings use titles; informal greetings are friendly",
+    "School supplies: books, notebook, pen, pencil, eraser, scissors, crayon, paints",
+    "read books, write with a pen, erase with an eraser, cut with scissors, color with crayons, paint with paints"
+   ],
+   "teacher": {
+    "materials": "Student book, real school supplies or photos",
+    "flow": "Warm-up (5 min), formal vs informal lists (10 min), supplies vocabulary (12 min), match supplies and verbs (10 min), project time (8 min)",
+    "misconceptions": "Mixing color and paint; thinking all greetings are the same level of formality",
+    "diff": "Support: label real objects. Challenge: write sentences with all six verbs"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
