@@ -1,0 +1,1697 @@
+{
+ "8": [
+  {
+   "id": "g8en_01_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "At the International Writers Festival",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, pages 2-3, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Greet people and say goodbye at a festival",
+    "Introduce yourself and others",
+    "Ask for and give personal information: name spelling, where you are from",
+    "Ask for directions: Where's the restaurant? Behind the elevators."
+   ],
+   "hook": {
+    "q": "How do you spell your last name?",
+    "a": "For example: G-H-A-Z-A-L-I."
+   },
+   "vocab": [
+    [
+     "festival",
+     "a special event with many people"
+    ],
+    [
+     "nickname",
+     "a short friendly name: Robert = Bob"
+    ],
+    [
+     "to introduce",
+     "to present one person to another"
+    ],
+    [
+     "to spell",
+     "to say the letters of a word"
+    ],
+    [
+     "farewell",
+     "a goodbye: Take care."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Greetings and introductions",
+     "b": [
+      "It's good to see you, Colin. How are you? Fine, thanks. How about you?",
+      "Lee, I'd like to introduce you to Joe. Nice to meet you, Lee. Nice to meet you, too.",
+      "My name is Robert Atkinson, but everyone calls me Bob.",
+      "Hi, Bob. I'm Francisco Ramirez. But my nickname is Pancho."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Personal information",
+     "b": [
+      "Are you here for the festival? Yes, I am. My name is Jean Fournier.",
+      "How do you spell your last name? F-O-U-R-N-I-E-R.",
+      "I'm Faris. I'm from Saudi Arabia. Where are you from, Ketan?",
+      "Well, I was born in Mumbai, but I was raised in New Delhi and I still live there."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Directions and farewells",
+     "b": [
+      "Excuse me. Where's the restaurant? Behind the elevators, on your right.",
+      "Good night. See you tomorrow.",
+      "Bye. Take care."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "He's from India. Who is he?",
+     "o": [
+      "Ketan",
+      "Bob",
+      "Faris",
+      "Joe"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Born in Mumbai."
+    },
+    {
+     "t": "mc",
+     "q": "His nickname is Pancho. Who is he?",
+     "o": [
+      "Francisco Ramirez",
+      "Robert Atkinson",
+      "Jean Fournier",
+      "Colin"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From Mexico."
+    },
+    {
+     "t": "mc",
+     "q": "Robert Atkinson's nickname is ____.",
+     "o": [
+      "Bob",
+      "Pancho",
+      "Rob",
+      "Lee"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Everyone calls me ..."
+    },
+    {
+     "t": "fill",
+     "q": "Where's the restaurant? Behind the elevators, on your ____.",
+     "a": "right",
+     "acc": [
+      "Right"
+     ],
+     "lvl": "سهل",
+     "hint": "Not left."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who is from Saudi Arabia?",
+     "o": [
+      "Faris",
+      "Ketan",
+      "Pancho",
+      "Bob"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "Ketan was born in Mumbai but was raised in ____.",
+     "o": [
+      "New Delhi",
+      "Mumbai",
+      "Riyadh",
+      "New York"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He still lives there."
+    },
+    {
+     "t": "mc",
+     "q": "Nice to meet you, Lee. The reply is ____.",
+     "o": [
+      "Nice to meet you, too.",
+      "Fine, thanks.",
+      "Take care.",
+      "See you tomorrow."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Same words back."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a farewell?",
+     "o": [
+      "Bye. Take care.",
+      "How are you?",
+      "Nice to meet you.",
+      "Where are you from?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Goodbye."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "are",
+      "Where",
+      "from"
+     ],
+     "a": [
+      "Where",
+      "are",
+      "you",
+      "from"
+     ],
+     "lvl": "سهل",
+     "hint": "Where first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A short friendly name is a ____.",
+     "a": "nickname",
+     "acc": [
+      "Nickname"
+     ],
+     "lvl": "سهل",
+     "hint": "Bob for Robert."
+    },
+    {
+     "t": "mc",
+     "q": "He's checking into the hotel. Who is he?",
+     "o": [
+      "Jean Fournier",
+      "Ketan",
+      "Faris",
+      "Joe"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "How do you spell your last name?"
+    },
+    {
+     "t": "tf",
+     "q": "See you tomorrow is a greeting.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It's a farewell."
+    }
+   ],
+   "summary": [
+    "Greet: It's good to see you. How are you? Fine, thanks.",
+    "Introduce: I'd like to introduce you to Joe. Nice to meet you.",
+    "Personal info: name, spelling, where you are from",
+    "Farewells: Good night. See you tomorrow. Bye. Take care."
+   ],
+   "teacher": {
+    "materials": "Student book, name cards",
+    "flow": "Warm-up (5 min), the festival dialogues (12 min), Quick Check (8 min), pair work introductions (12 min), present a conversation (8 min)",
+    "misconceptions": "Mixing born and raised; spelling names too fast",
+    "diff": "Support: the dialogue frames. Challenge: continue one of the conversations and present it"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_01_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "Grammar: Simple Present of Be + Information Questions",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 4, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the simple present of be: I'm on vacation, Riyadh is in Saudi Arabia",
+    "Ask yes/no questions: Are you here on vacation?",
+    "Give short answers: Yes, I am. No, he isn't.",
+    "Ask information questions with how, what, when, where, who, why"
+   ],
+   "hook": {
+    "q": "Where are you from?",
+    "a": "I'm from Jeddah. / I'm from Riyadh."
+   },
+   "vocab": [
+    [
+     "simple present",
+     "for things true now or always"
+    ],
+    [
+     "information question",
+     "starts with what, where, who..."
+    ],
+    [
+     "nationality",
+     "the country you belong to"
+    ],
+    [
+     "occupation",
+     "your job"
+    ],
+    [
+     "to interview",
+     "to ask someone questions"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Simple present of be",
+     "b": [
+      "Use the simple present of the verb be to talk about situations and events that exist in the present or that are always true.",
+      "I'm on vacation.",
+      "Riyadh is in Saudi Arabia."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Yes-no questions and short answers",
+     "head": [
+      "Question",
+      "Short answer (+)",
+      "Short answer (-)"
+     ],
+     "rows": [
+      [
+       "Are you here on vacation?",
+       "Yes, I am.",
+       "No, I'm not."
+      ],
+      [
+       "Is Ahmed happy in his new job?",
+       "Yes, he is.",
+       "No, he isn't."
+      ],
+      [
+       "Is it very cold in your country?",
+       "Yes, it is.",
+       "No, it isn't."
+      ],
+      [
+       "Are they from Egypt?",
+       "Yes, they are.",
+       "No, they aren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Information questions",
+     "b": [
+      "How are you doing? Fine, thanks.",
+      "What are your names? My name is Saud, and his name is Ali.",
+      "When's the festival? It's in February.",
+      "Where are you from? I'm from Jeddah.",
+      "Who's that tall man? That's my uncle.",
+      "Why are you studying? Because we have a test!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ you here on vacation? No, I'm here for the writers festival.",
+     "o": [
+      "Are",
+      "Is",
+      "Am",
+      "Do"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With you."
+    },
+    {
+     "t": "mc",
+     "q": "What ____ your job? I'm a novelist.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "do"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Job = it."
+    },
+    {
+     "t": "mc",
+     "q": "I ____ a novelist, and my friend ____ a poet.",
+     "o": [
+      "am, is",
+      "is, am",
+      "am, am",
+      "is, is"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I + am, friend + is."
+    },
+    {
+     "t": "mc",
+     "q": "Is the museum open on Fridays? Yes, ____.",
+     "o": [
+      "it is",
+      "he is",
+      "they are",
+      "you are"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Museum = it."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____'s the festival? It's in February.",
+     "o": [
+      "When",
+      "Where",
+      "Who",
+      "Why"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A time."
+    },
+    {
+     "t": "mc",
+     "q": "____'s that tall man? That's my uncle.",
+     "o": [
+      "Who",
+      "What",
+      "Where",
+      "When"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A person."
+    },
+    {
+     "t": "mc",
+     "q": "____ are you studying? Because we have a test.",
+     "o": [
+      "Why",
+      "When",
+      "Where",
+      "Who"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Because."
+    },
+    {
+     "t": "mc",
+     "q": "Are you here for the festival, too? No, ____.",
+     "o": [
+      "I'm not",
+      "I don't",
+      "I am",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "from",
+      "you",
+      "are",
+      "Where"
+     ],
+     "a": [
+      "Where",
+      "are",
+      "you",
+      "from"
+     ],
+     "lvl": "سهل",
+     "hint": "Where first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Are they from Egypt? No, they ____.",
+     "a": "aren't",
+     "acc": [
+      "are not"
+     ],
+     "lvl": "سهل",
+     "hint": "Negative short answer."
+    },
+    {
+     "t": "mc",
+     "q": "Which asks about nationality?",
+     "o": [
+      "Where are you from?",
+      "How are you?",
+      "When is the festival?",
+      "What is your job?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Country."
+    },
+    {
+     "t": "tf",
+     "q": "How're you doing? is formal written English.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It's informal, avoid in writing."
+    }
+   ],
+   "summary": [
+    "be: I'm, he's, it's, we're, they're",
+    "Yes/no questions and short answers: Yes, I am. No, they aren't.",
+    "Information questions: how, what, when, where, who, why",
+    "Interview a classmate: name, age, nationality, occupation"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), be table (10 min), yes/no questions (8 min), information questions (10 min), interview activity (12 min)",
+    "misconceptions": "Short answers with do: Yes, I do; question-word mix-ups",
+    "diff": "Support: complete the conversation in pairs. Challenge: interview a classmate with all eight questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_01_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "Listening: At the Hotel + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, pages 5-6, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to a conversation with a hotel bellhop",
+    "Complete information: nationality, room, days, purpose of visit",
+    "Practice rising and falling intonation",
+    "Answer an immigration officer's questions"
+   ],
+   "hook": {
+    "q": "What's the purpose of your trip?",
+    "a": "I'm here on vacation. / I'm here on business."
+   },
+   "vocab": [
+    [
+     "bellhop",
+     "a hotel worker who carries bags"
+    ],
+    [
+     "purpose",
+     "the reason for something"
+    ],
+    [
+     "immigration officer",
+     "the officer who checks travelers at the border"
+    ],
+    [
+     "rising intonation",
+     "the voice goes up: yes/no questions"
+    ],
+    [
+     "falling intonation",
+     "the voice goes down: wh- questions"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Mr. Wilson",
+     "b": [
+      "Listen to Mr. Wilson's conversation with a hotel bellhop.",
+      "Complete the information about him: nationality, room and floor, number of days at the hotel, purpose of visit."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: rising and falling",
+     "b": [
+      "Rising intonation (yes/no): Are you a student? Are they from Jordan? Is he on vacation?",
+      "Falling intonation (wh-): What's her name? Where is she from? Who are they?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you: at immigration",
+     "b": [
+      "What's the purpose of your trip?",
+      "How long are you staying?",
+      "What's your address in this country?",
+      "Do you have any family here? What's their address?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The purpose of a visit is ____.",
+     "o": [
+      "the reason for the trip",
+      "the hotel name",
+      "the room number",
+      "the price"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Why you came."
+    },
+    {
+     "t": "mc",
+     "q": "Are you a student? The intonation goes ____.",
+     "o": [
+      "up",
+      "down",
+      "flat",
+      "quiet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Yes/no question."
+    },
+    {
+     "t": "mc",
+     "q": "What's her name? The intonation goes ____.",
+     "o": [
+      "down",
+      "up",
+      "flat",
+      "loud"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Wh- question."
+    },
+    {
+     "t": "fill",
+     "q": "How ____ are you staying? Four days.",
+     "a": "long",
+     "acc": [
+      "Long"
+     ],
+     "lvl": "سهل",
+     "hint": "The length."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "An immigration officer works ____.",
+     "o": [
+      "at the border",
+      "in a restaurant",
+      "at a school",
+      "in a hospital"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Checks travelers."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening you complete Mr. Wilson's nationality, room, days and ____.",
+     "o": [
+      "purpose of visit",
+      "favorite food",
+      "age",
+      "job title"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Why he's here."
+    },
+    {
+     "t": "mc",
+     "q": "A bellhop carries ____.",
+     "o": [
+      "bags",
+      "food",
+      "books",
+      "cars"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Hotel worker."
+    },
+    {
+     "t": "mc",
+     "q": "Do you have any family here? What's ____ address?",
+     "o": [
+      "their",
+      "his",
+      "your",
+      "its"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Family = they."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "What's the ____ of your trip? I'm here on vacation.",
+     "a": "purpose",
+     "acc": [
+      "Purpose"
+     ],
+     "lvl": "متوسط",
+     "hint": "Reason."
+    },
+    {
+     "t": "mc",
+     "q": "Which question has rising intonation?",
+     "o": [
+      "Is he on vacation?",
+      "What is his name?",
+      "Where is he from?",
+      "Who are they?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Yes/no."
+    },
+    {
+     "t": "tf",
+     "q": "Wh- questions have rising intonation.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They fall."
+    }
+   ],
+   "summary": [
+    "Listening: nationality, room/floor, days, purpose of visit",
+    "Rising intonation for yes/no, falling for wh- questions",
+    "Immigration questions: purpose, length of stay, address, family",
+    "Role-play a trip and answer the officer"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening (15 min), intonation practice (10 min), immigration role-play (15 min)",
+    "misconceptions": "Rising intonation on wh- questions",
+    "diff": "Support: the question list. Challenge: add two more immigration questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_01_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "Conversation: Checking Into a Hotel",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 6, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the hotel check-in conversation",
+    "Ask and answer about reservations, spelling, length of stay",
+    "Use Here you are and Have a nice stay",
+    "Role-play checking into a hotel"
+   ],
+   "hook": {
+    "q": "How do you ask politely for someone's credit card at a hotel?",
+    "a": "May I have your credit card, please?"
+   },
+   "vocab": [
+    [
+     "reservation",
+     "a booking you made before"
+    ],
+    [
+     "reception desk",
+     "the front desk of a hotel"
+    ],
+    [
+     "key card",
+     "a card that opens your room"
+    ],
+    [
+     "concierge",
+     "the hotel person who helps with tours"
+    ],
+    [
+     "form",
+     "a paper you fill in"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Desk clerk: Can I help you?",
+      "Ibrahim: Yes, please. I have a reservation. My name's Ibrahim Ghazali.",
+      "Desk clerk: Are you here for the conference?",
+      "Ibrahim: No, I'm here on vacation with my family.",
+      "Desk clerk: How do you spell your last name?",
+      "Ibrahim: G-H-A-Z-A-L-I.",
+      "Desk clerk: How long are you staying with us?",
+      "Ibrahim: Four days.",
+      "Desk clerk: Please fill in this form. May I have your credit card, please?",
+      "Ibrahim: Here you are.",
+      "Desk clerk: Thank you. Room seven-oh-five. Here's your key card. Have a nice stay.",
+      "Ibrahim: Thank you. Oh, excuse me. Where can I find out about city tours?",
+      "Desk clerk: With the concierge. He's at the desk to the right."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "Here you are. = an expression used when you give something to someone.",
+      "Have a nice stay. = an expression used to wish someone a good time in a place."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What's Ibrahim's last name?",
+     "o": [
+      "Ghazali",
+      "Ibrahim",
+      "Wilson",
+      "Fournier"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He spells it."
+    },
+    {
+     "t": "mc",
+     "q": "Is Ibrahim at the hotel on business?",
+     "o": [
+      "No, he's on vacation with his family",
+      "Yes, for the conference",
+      "Yes, for work",
+      "No, he's at home"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "How long is he staying?",
+     "o": [
+      "Four days",
+      "Two days",
+      "A week",
+      "One night"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What's his room number?",
+     "o": [
+      "Seven-oh-five",
+      "Five-oh-seven",
+      "Seven-five-oh",
+      "Six-oh-five"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the clerk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Here you are means ____.",
+     "o": [
+      "I'm giving this to you",
+      "Come here",
+      "You are here",
+      "Sit here"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Where can Ibrahim find out about city tours?",
+     "o": [
+      "With the concierge",
+      "At the restaurant",
+      "In his room",
+      "At the airport"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At the desk to the right."
+    },
+    {
+     "t": "mc",
+     "q": "How is he paying for the hotel?",
+     "o": [
+      "By credit card",
+      "With cash",
+      "By phone",
+      "He isn't paying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "May I have your credit card?"
+    },
+    {
+     "t": "fill",
+     "q": "I have a ____. My name's Ibrahim Ghazali.",
+     "a": "reservation",
+     "acc": [
+      "Reservation"
+     ],
+     "lvl": "متوسط",
+     "hint": "A booking."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "long",
+      "How",
+      "you",
+      "staying",
+      "are"
+     ],
+     "a": [
+      "How",
+      "long",
+      "are",
+      "you",
+      "staying"
+     ],
+     "lvl": "سهل",
+     "hint": "How long first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Here's your key ____. Room seven-oh-five.",
+     "a": "card",
+     "acc": [
+      "Card"
+     ],
+     "lvl": "سهل",
+     "hint": "Opens the room."
+    },
+    {
+     "t": "mc",
+     "q": "Have a nice stay means ____.",
+     "o": [
+      "a wish for a good time",
+      "leave now",
+      "pay now",
+      "come back"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "tf",
+     "q": "Ibrahim is at the hotel for the conference.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "He's on vacation."
+    }
+   ],
+   "summary": [
+    "Check-in: reservation, spell the last name, length of stay",
+    "Fill in the form, give the credit card, get the key card",
+    "Here you are = giving something; Have a nice stay = a wish",
+    "City tours: ask the concierge"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), role-play check-in (15 min)",
+    "misconceptions": "Room numbers read as one number (705 read wrong); formal vs informal questions",
+    "diff": "Support: the dialogue from the book. Challenge: change the name, days and room number in your role-play"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_01_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "Reading: The Place to Stay",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 7, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about youth hostels around the world",
+    "Explain why hostels are good for young travelers",
+    "Describe S.A.Y.H.A. and what it offers",
+    "Discuss where you stay when you travel"
+   ],
+   "hook": {
+    "q": "What do you know about youth hostels?",
+    "a": "They are inexpensive places to stay where guests usually share rooms, and they are good for meeting people."
+   },
+   "vocab": [
+    [
+     "youth hostel",
+     "an inexpensive place for young travelers"
+    ],
+    [
+     "backpacker",
+     "a traveler with a backpack"
+    ],
+    [
+     "budget",
+     "the money you have to spend"
+    ],
+    [
+     "accommodation",
+     "a place to stay"
+    ],
+    [
+     "facilities",
+     "things a place offers: kitchen, laundry"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "Many young people traveling around the world are backpackers or students on a low budget. They can't afford to pay for regular hotels. So youth hostels are the perfect solution.",
+      "Today there are more than 4000 hostels in over 80 countries, and the Saudi Arabian Youth Hostels Association (S.A.Y.H.A) offers accommodations in 21 cities across the Kingdom.",
+      "The accommodations in hostels are inexpensive because guests usually share rooms and bathrooms. Most hostels have a laundry room, telephones, Internet connection, and a restaurant. Some hostels also offer cooking facilities.",
+      "Youth hostels are usually in interesting places where young people can learn about the local monuments, history, and culture. Some hostels are even inside old historic buildings, castles, and on boats.",
+      "Hostels are definitely the place for socializing. The guests have the opportunity to meet other young people and share experiences. Many hostels organize tours and fun activities. S.A.Y.H.A. holds sports and painting competitions, and there are also prizes for the best community projects."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Young tourists are usually ____.",
+     "o": [
+      "on a low budget",
+      "rich",
+      "old",
+      "famous"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Backpackers and students."
+    },
+    {
+     "t": "mc",
+     "q": "There are more than ____ hostels in over 80 countries.",
+     "o": [
+      "4000",
+      "400",
+      "40000",
+      "80"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A big number."
+    },
+    {
+     "t": "mc",
+     "q": "S.A.Y.H.A offers accommodations in ____ cities across the Kingdom.",
+     "o": [
+      "21",
+      "12",
+      "80",
+      "10"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "The rooms in youth hostels are usually cheap.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Inexpensive."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Why are hostels inexpensive?",
+     "o": [
+      "Guests usually share rooms and bathrooms",
+      "They are far away",
+      "They have no beds",
+      "They are very old"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Some hostels are inside ____.",
+     "o": [
+      "old historic buildings, castles, and on boats",
+      "schools",
+      "hospitals",
+      "airports"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "You are allowed to cook in all youth hostels.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Some hostels offer cooking facilities, not all."
+    },
+    {
+     "t": "mc",
+     "q": "Hostels are good places for meeting people because they are places for ____.",
+     "o": [
+      "socializing",
+      "sleeping only",
+      "studying only",
+      "shopping"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "S.A.Y.H.A. holds sports and painting ____.",
+     "o": [
+      "competitions",
+      "classes",
+      "films",
+      "tours to Egypt"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "With prizes."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A traveler with a backpack is a ____.",
+     "a": "backpacker",
+     "acc": [
+      "Backpacker"
+     ],
+     "lvl": "سهل",
+     "hint": "Backpack."
+    },
+    {
+     "t": "mc",
+     "q": "Most hostels have a laundry room, telephones, Internet connection, and a ____.",
+     "o": [
+      "restaurant",
+      "swimming pool",
+      "cinema",
+      "bank"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "There are prizes for the best community projects.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Youth hostels: inexpensive, shared rooms, good for socializing",
+    "More than 4000 hostels in over 80 countries",
+    "S.A.Y.H.A: 21 cities in the Kingdom, competitions and prizes",
+    "Some hostels are in castles, historic buildings, and on boats"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), After Reading yes/no (10 min), discussion (10 min), wrap-up (8 min)",
+    "misconceptions": "Thinking all hostels allow cooking; thinking hostels are only in cities",
+    "diff": "Support: read paragraph by paragraph. Challenge: describe where you stay when you travel"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_01_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "Writing: Polite Language + A Registration Form",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 8, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Choose the more polite phrase",
+    "Use would like instead of want in formal situations",
+    "Use Can/Could/May to ask politely",
+    "Create a hotel registration form and practice filling it in"
+   ],
+   "hook": {
+    "q": "Which is more polite: I want to make a reservation or I would like to make a reservation?",
+    "a": "I would like to make a reservation."
+   },
+   "vocab": [
+    [
+     "polite",
+     "kind and respectful in words"
+    ],
+    [
+     "formal",
+     "for official situations, like a hotel"
+    ],
+    [
+     "request",
+     "asking for something"
+    ],
+    [
+     "registration form",
+     "a form you fill in when you arrive"
+    ],
+    [
+     "arrival date",
+     "the day you arrive"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Polite or not?",
+     "head": [
+      "Polite",
+      "Not polite"
+     ],
+     "rows": [
+      [
+       "Can I help you, sir?",
+       "What do you want?"
+      ],
+      [
+       "I would like to make a reservation.",
+       "I want to make a reservation."
+      ],
+      [
+       "Excuse me. Where is the restaurant?",
+       "Tell me where the restaurant is."
+      ],
+      [
+       "May I have your credit card?",
+       "Give me your credit card."
+      ],
+      [
+       "Could you repeat that, please?",
+       "Say that again."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner: polite requests",
+     "b": [
+      "In formal situations, such as at a hotel, use polite language to make requests.",
+      "Would like is a polite form of want: I'd like to make a reservation. Would you like breakfast?",
+      "Use Can / Could / May to politely ask a question: Could you spell your last name? May I see your passport, please?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Create a registration form",
+     "steps": [
+      "Decide what information each question asks for: name, spelling, address and telephone, arrival date, length of stay, number of guests, passport, payment.",
+      "Create a hotel or hostel registration form. Use ideas from the chart.",
+      "Give your hotel a name and design a logo.",
+      "With a partner, practice asking for information to fill in your form."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is more polite?",
+     "o": [
+      "Can I help you, sir?",
+      "What do you want?",
+      "Tell me.",
+      "Say that again."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From exercise A."
+    },
+    {
+     "t": "mc",
+     "q": "Which is more polite?",
+     "o": [
+      "Could you repeat that, please?",
+      "Say that again.",
+      "What?",
+      "Repeat!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Could you."
+    },
+    {
+     "t": "mc",
+     "q": "Would like is a polite form of ____.",
+     "o": [
+      "want",
+      "need",
+      "have",
+      "take"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the Writing Corner."
+    },
+    {
+     "t": "fill",
+     "q": "____ I see your passport, please?",
+     "a": "May",
+     "acc": [
+      "may"
+     ],
+     "lvl": "متوسط",
+     "hint": "The most polite."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What day are you arriving? asks for the ____.",
+     "o": [
+      "arrival date",
+      "name",
+      "payment",
+      "room number"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Day of arrival."
+    },
+    {
+     "t": "mc",
+     "q": "How long are you staying? asks for the ____.",
+     "o": [
+      "length of stay",
+      "arrival date",
+      "address",
+      "nationality"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Number of days."
+    },
+    {
+     "t": "mc",
+     "q": "How are you paying for the room? asks about ____.",
+     "o": [
+      "payment",
+      "the price",
+      "the floor",
+      "breakfast"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Card or cash."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a polite question?",
+     "o": [
+      "May I have your credit card?",
+      "Give me your credit card.",
+      "Your card!",
+      "Card, now."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "May I."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "spell",
+      "Could",
+      "you",
+      "that"
+     ],
+     "a": [
+      "Could",
+      "you",
+      "spell",
+      "that"
+     ],
+     "lvl": "سهل",
+     "hint": "Could first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I'd like to make a ____.",
+     "a": "reservation",
+     "acc": [
+      "Reservation"
+     ],
+     "lvl": "متوسط",
+     "hint": "A booking."
+    },
+    {
+     "t": "mc",
+     "q": "Which is NOT polite?",
+     "o": [
+      "Give me your credit card.",
+      "May I have your credit card?",
+      "Could I see your card?",
+      "Can I help you?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A command."
+    },
+    {
+     "t": "tf",
+     "q": "In formal situations we use polite language.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the Writing Corner."
+    }
+   ],
+   "summary": [
+    "Polite: Can I help you, sir? / Could you repeat that, please?",
+    "Would like is the polite form of want",
+    "Can/Could/May make polite questions",
+    "A registration form: name, address, arrival date, length of stay, payment"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for forms",
+    "flow": "Warm-up (5 min), polite phrases (10 min), Writing Corner (8 min), question chart (8 min), create and use the form (14 min)",
+    "misconceptions": "Using want in formal situations; commands instead of questions",
+    "diff": "Support: the polite/not-polite table. Challenge: add three more questions to your form"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_01_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 1: Are You Here on Vacation?",
+   "title": "Project: Youth Hostels + Prepositions and Directions",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 9, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Review prepositions of place: across from, between, next to, on, near, far from",
+    "Ask for and give directions politely",
+    "Describe places on a map",
+    "Present information about youth hostels in your country"
+   ],
+   "hook": {
+    "q": "Can you tell me where the nearest bank is?",
+    "a": "Turn right onto Park Avenue. / It's on the corner of First and Main."
+   },
+   "vocab": [
+    [
+     "across from",
+     "on the other side of the street"
+    ],
+    [
+     "nearest",
+     "the closest"
+    ],
+    [
+     "block",
+     "the area between two streets"
+    ],
+    [
+     "east / west",
+     "directions on a map"
+    ],
+    [
+     "youth hostel",
+     "an inexpensive place for young travelers"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Prepositions of place",
+     "b": [
+      "The park is across from the school.",
+      "The bank is between the post office and the restaurant.",
+      "The pharmacy is next to the bookstore.",
+      "The bus stop is on the corner.",
+      "The museum is near the hotel.",
+      "The airport is far from town."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Asking for and giving directions",
+     "b": [
+      "Can you tell me where the nearest bank is? Turn right onto Park Avenue.",
+      "Excuse me. Where is the Art Museum? Turn left at the next corner.",
+      "Is this the right way to the subway station? Go straight ahead for two blocks.",
+      "How can I get to the post office? Go east on Second Street."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: youth hostels in your country",
+     "steps": [
+      "Find out about youth hostels in your country.",
+      "Make notes: cities, prices, facilities.",
+      "Present the information to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The bank is ____ the post office and the restaurant.",
+     "o": [
+      "between",
+      "across from",
+      "far from",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In the middle."
+    },
+    {
+     "t": "mc",
+     "q": "Is the airport near the city? No, it isn't. It's to the ____.",
+     "o": [
+      "south",
+      "hotel",
+      "corner",
+      "mall"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A direction."
+    },
+    {
+     "t": "mc",
+     "q": "Excuse me. Where's the bus stop? It's on the corner of ____.",
+     "o": [
+      "First and Main",
+      "Park and Oak",
+      "Second and Third",
+      "Bank Street"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From exercise A."
+    },
+    {
+     "t": "fill",
+     "q": "Is this the right way to the hotel? Yes. Go straight ahead for one more ____.",
+     "a": "block",
+     "acc": [
+      "Block"
+     ],
+     "lvl": "متوسط",
+     "hint": "Between streets."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Is there a restaurant in the mall? Yes, there is. It's ____ the bookstore.",
+     "o": [
+      "across from",
+      "far from",
+      "behind",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "On the other side."
+    },
+    {
+     "t": "mc",
+     "q": "Is the post office next to the park? No. It's ____ the bank and the health club.",
+     "o": [
+      "between",
+      "on",
+      "across",
+      "near"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the middle."
+    },
+    {
+     "t": "mc",
+     "q": "Go ____ on Second Street. (a direction)",
+     "o": [
+      "east",
+      "slowly",
+      "home",
+      "up"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A compass direction."
+    },
+    {
+     "t": "mc",
+     "q": "Which asks politely for a place?",
+     "o": [
+      "Can you tell me where the nearest bank is?",
+      "Bank! Where?",
+      "Take me to the bank.",
+      "Bank, now."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Polite."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "left",
+      "Turn",
+      "corner",
+      "the",
+      "at",
+      "next"
+     ],
+     "a": [
+      "Turn",
+      "left",
+      "at",
+      "the",
+      "next",
+      "corner"
+     ],
+     "lvl": "متوسط",
+     "hint": "Turn first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The museum is ____ the hotel. (close to it)",
+     "a": "near",
+     "acc": [
+      "Near"
+     ],
+     "lvl": "سهل",
+     "hint": "Close."
+    },
+    {
+     "t": "mc",
+     "q": "A hotel concierge gives ____.",
+     "o": [
+      "directions",
+      "food",
+      "rooms",
+      "money"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Helps guests."
+    },
+    {
+     "t": "tf",
+     "q": "Far from means very close.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Not close."
+    }
+   ],
+   "summary": [
+    "Prepositions: across from, between, next to, on, near, far from",
+    "Directions: turn right/left, go straight ahead, go east",
+    "Polite asking: Can you tell me where...? Is this the right way to...?",
+    "Project: present youth hostels in your country"
+   ],
+   "teacher": {
+    "materials": "Student book, the map from page 9",
+    "flow": "Warm-up (5 min), prepositions (10 min), matching (8 min), describe the map (10 min), guest/concierge role-play + project (12 min)",
+    "misconceptions": "Mixing between and next to; left/right from the other person's view",
+    "diff": "Support: the map in pairs. Challenge: give three-step directions across the map"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
