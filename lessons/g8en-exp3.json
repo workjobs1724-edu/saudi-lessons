@@ -1,0 +1,1036 @@
+{
+ "8": [
+  {
+   "id": "g8en_exp3_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 9-12",
+   "title": "Language Review: Three Cities and a Postcard",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 9-12, pages 110-111, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Compare three Saudi cities: Dammam, Najran, Tabuk",
+    "Answer comparison questions with complete sentences",
+    "Complete a postcard with the correct verbs",
+    "Give excuses with have to"
+   ],
+   "hook": {
+    "q": "Which city has the hottest summer weather: Dammam, Najran, or Tabuk?",
+    "a": "Dammam. Summer is 24-43 degrees Celsius."
+   },
+   "vocab": [
+    [
+     "inhabitant",
+     "a person who lives in a place"
+    ],
+    [
+     "coastal port",
+     "a city on the sea with ships"
+    ],
+    [
+     "oasis",
+     "a green place with water in the desert"
+    ],
+    [
+     "recreation",
+     "fun activities"
+    ],
+    [
+     "heritage village",
+     "a place that keeps old buildings and traditions"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Three Saudi cities",
+     "head": [
+      "Fact",
+      "Dammam",
+      "Najran",
+      "Tabuk"
+     ],
+     "rows": [
+      [
+       "Population",
+       "1,253,000",
+       "410,300",
+       "657,000"
+      ],
+      [
+       "Location",
+       "coastal port",
+       "mountain oasis",
+       "hills, desert plains"
+      ],
+      [
+       "Summer",
+       "24-43 C",
+       "27-39 C",
+       "26-40 C"
+      ],
+      [
+       "Winter",
+       "10-21 C",
+       "10-24 C",
+       "4-17 C"
+      ],
+      [
+       "History",
+       "20th century",
+       "4,000 B.C.E.",
+       "1,500 B.C.E."
+      ],
+      [
+       "Main industries",
+       "oil, shipping",
+       "agriculture (fruit)",
+       "agriculture, military"
+      ],
+      [
+       "Universities",
+       "four",
+       "one",
+       "two"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Culture and recreation",
+     "b": [
+      "Dammam: museums, heritage village, public library; large parks, beaches, water sports, sports centers, shopping.",
+      "Najran: palace, museum, archaeological sites, traditional market; parks, sports centers, bowling alley.",
+      "Tabuk: archaeological sites, historic mosque, castle; nature parks, hiking, camping, sand skiing, camel riding."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Adnan's postcard from New York",
+     "b": [
+      "I'm writing this postcard in English because I want to practice the language.",
+      "New York City is a wonderful city, but it's really hot in August. There are thousands of tourists here. You always see lots of people on the streets.",
+      "Yesterday I went to the Statue of Liberty. It's very impressive. Tonight I'm going to see the lights in Times Square. Tomorrow the other students in the group and I are going to visit the Empire State Building.",
+      "Some people planned to climb up the 1,860 steps to the top, but you can't do that anymore. You have to take the elevator.",
+      "I'm having a great time. Wish you were here!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Excuses with have to",
+     "b": [
+      "I couldn't come to the park because I had to babysit my little brother.",
+      "He can't come to the football game because he has to study.",
+      "I was late to class this morning because I had to take my brother to school.",
+      "I didn't do my homework because I had to help my father.",
+      "She's not going shopping because she has to clean her room."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which city is cooler in the winter, Najran or Tabuk?",
+     "o": [
+      "Tabuk (4-17 C)",
+      "Najran",
+      "They are the same",
+      "Dammam"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Compare winter numbers."
+    },
+    {
+     "t": "mc",
+     "q": "Which city has the most ancient history?",
+     "o": [
+      "Najran (4,000 B.C.E.)",
+      "Tabuk",
+      "Dammam",
+      "All the same"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Compare history."
+    },
+    {
+     "t": "mc",
+     "q": "Which city probably has fewer college students?",
+     "o": [
+      "Najran (one university)",
+      "Dammam",
+      "Tabuk",
+      "All equal"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One university."
+    },
+    {
+     "t": "mc",
+     "q": "Dammam's main industries are ____.",
+     "o": [
+      "oil and shipping",
+      "agriculture",
+      "military",
+      "tourism"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chart."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which city has a mountain oasis location?",
+     "o": [
+      "Najran",
+      "Dammam",
+      "Tabuk",
+      "Riyadh"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chart."
+    },
+    {
+     "t": "mc",
+     "q": "Adnan is writing the postcard in English because he wants to ____.",
+     "o": [
+      "practice the language",
+      "send it fast",
+      "save money",
+      "impress his friend"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the postcard."
+    },
+    {
+     "t": "mc",
+     "q": "Yesterday Adnan went to ____.",
+     "o": [
+      "the Statue of Liberty",
+      "Times Square",
+      "the Empire State Building",
+      "a museum"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past."
+    },
+    {
+     "t": "mc",
+     "q": "You can't climb the 1,860 steps anymore. You have to take ____.",
+     "o": [
+      "the elevator",
+      "the stairs",
+      "a bus",
+      "a taxi"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the postcard."
+    },
+    {
+     "t": "fill",
+     "q": "Whose shoes are these? Are they Dad's? Yes, they're ____.",
+     "a": "his",
+     "acc": [
+      "His"
+     ],
+     "lvl": "متوسط",
+     "hint": "Possessive pronoun."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Is that Mariam's perfume? No, that isn't ____. Her perfume is in the drawer.",
+     "a": "hers",
+     "acc": [
+      "Hers"
+     ],
+     "lvl": "متوسط",
+     "hint": "Possessive pronoun."
+    },
+    {
+     "t": "mc",
+     "q": "Is this your house? Yes, it's ____. My wife and I bought it last year.",
+     "o": [
+      "ours",
+      "our",
+      "us",
+      "mine"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two owners."
+    },
+    {
+     "t": "tf",
+     "q": "Tabuk has four universities.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Two."
+    }
+   ],
+   "summary": [
+    "Dammam: coastal port, oil, hottest summer",
+    "Najran: mountain oasis, most ancient, one university",
+    "Tabuk: hills and desert plains, coolest winter",
+    "Postcard verbs: writing, want, are, see, went, have to"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), city chart questions (15 min), postcard verbs (10 min), possessives (8 min), excuses (7 min)",
+    "misconceptions": "Comparing across rows; his vs he's",
+    "diff": "Support: the chart. Challenge: compare two cities you know in four sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp3_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 9-12",
+   "title": "Reading: Paris: The City of Light",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 9-12, pages 112-113, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about four famous sights of Paris",
+    "Know the facts: the Eiffel Tower, the Louvre, the Arc de Triomphe, the Seine",
+    "Say what you're going to do on a trip to Paris",
+    "Compare Paris to other cities you know"
+   ],
+   "hook": {
+    "q": "Why is the Arc de Triomphe a landmark in Paris?",
+    "a": "Because of its size and beauty. Napoleon I ordered it in 1806 to celebrate his conquests."
+   },
+   "vocab": [
+    [
+     "architect",
+     "the person who designs a building"
+    ],
+    [
+     "observation deck",
+     "a high place to look at the view"
+    ],
+    [
+     "illuminated",
+     "lit up with lights"
+    ],
+    [
+     "royal palace",
+     "a king's home"
+    ],
+    [
+     "boulevard",
+     "a wide city street"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The Eiffel Tower",
+     "b": [
+      "The Eiffel Tower is one of the world's most popular and well-known sites. It is named after its architect, Gustave Eiffel, and was built in 1889 for the Universal Exposition.",
+      "The tower is 1,062 feet (324 meters) high and offers fantastic views of the city. Visitors often wait in line to take the elevator to the observation deck. But the wait is worth it.",
+      "At night, the tower becomes a beautifully illuminated sculpture. It is the most-visited building in the world. It welcomes around 7 million visitors per year."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The Louvre",
+     "b": [
+      "The Louvre was originally a royal palace. In 1516, Leonardo da Vinci came to France as a painter for the Royal Court, and brought with him the painting of Mona Lisa. The king acquired it, and it became part of the royal collection.",
+      "Today the painting stands in the Louvre in a climate-controlled enclosure behind bulletproof glass.",
+      "In the 1600s, the Louvre was a palace with art and rich decorations; it only opened as a museum in 1793. A renovation in 1981 added a pyramid as an entrance.",
+      "Today, the Louvre is the world's largest museum and possesses the world's largest and richest collection of art and antiques from around the world."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Arc de Triomphe and the Champs Elysees",
+     "b": [
+      "The Arc de Triomphe is a magnificent site at the end of the Champs Elysees, one of the most famous monuments of Paris.",
+      "Napoleon I ordered the construction of the monument in 1806 to celebrate his conquests. He got the idea from the triumphal arches of the emperors in ancient Rome.",
+      "From the Arc de Triomphe, you can enjoy a walk along the Champs Elysees. There are many shops, restaurants, and cafes along this boulevard. Be sure you stop off at a crepe stand. The chocolate crepes are absolutely wonderful!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Seine River tours",
+     "b": [
+      "Boat tours along the Seine run throughout the day and evening. Many include lunch or dinner.",
+      "The boats depart from the Pont de l'Alma (on the Right Bank) or from the foot of the Eiffel Tower (on the Left Bank).",
+      "You can see many attractions on the trip, such as the Ile de la Cite in the middle of the river as well as some of Paris's famous bridges."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The Eiffel Tower was built in ____ for the Universal Exposition.",
+     "o": [
+      "1889",
+      "1793",
+      "1806",
+      "1516"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The tower is named after its ____, Gustave Eiffel.",
+     "o": [
+      "architect",
+      "king",
+      "painter",
+      "builder"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Designer."
+    },
+    {
+     "t": "mc",
+     "q": "The Eiffel Tower welcomes around ____ visitors per year.",
+     "o": [
+      "7 million",
+      "1 million",
+      "70 million",
+      "700,000"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Most-visited."
+    },
+    {
+     "t": "mc",
+     "q": "Leonardo da Vinci brought the painting of ____ to France.",
+     "o": [
+      "Mona Lisa",
+      "The Last Supper",
+      "Sunflowers",
+      "The Starry Night"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The Louvre opened as a museum in ____.",
+     "o": [
+      "1793",
+      "1889",
+      "1806",
+      "1981"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The pyramid was built as an entrance in the ____ renovation.",
+     "o": [
+      "1981",
+      "1793",
+      "1889",
+      "1600s"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Napoleon I ordered the Arc de Triomphe in 1806 to celebrate his ____.",
+     "o": [
+      "conquests",
+      "birthday",
+      "coronation",
+      "wedding"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Victories."
+    },
+    {
+     "t": "mc",
+     "q": "The Ile de la Cite is ____.",
+     "o": [
+      "an island in the middle of the Seine",
+      "a bridge",
+      "a museum",
+      "a tower"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the river."
+    },
+    {
+     "t": "fill",
+     "q": "The Mona Lisa stands behind ____ glass.",
+     "a": "bulletproof",
+     "acc": [
+      "Bulletproof"
+     ],
+     "lvl": "متوسط",
+     "hint": "Protected."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "At night, the tower becomes a beautifully ____ sculpture.",
+     "a": "illuminated",
+     "acc": [
+      "Illuminated"
+     ],
+     "lvl": "متوسط",
+     "hint": "Lit up."
+    },
+    {
+     "t": "mc",
+     "q": "The Louvre possesses the world's largest and richest collection of ____.",
+     "o": [
+      "art and antiques",
+      "books",
+      "coins",
+      "cars"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "The Arc de Triomphe has Napoleon's tomb.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It celebrates his conquests."
+    }
+   ],
+   "summary": [
+    "Eiffel Tower: 1889, 324 meters, 7 million visitors a year",
+    "Louvre: royal palace, Mona Lisa, opened as a museum 1793, pyramid 1981",
+    "Arc de Triomphe: Napoleon, 1806; walk the Champs Elysees",
+    "Seine boat tours: day and evening, Ile de la Cite, famous bridges"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the four sights (15 min), After Reading yes/no (8 min), discussion (10 min), compare cities (7 min)",
+    "misconceptions": "The Louvre is famous for views; it's the art collection",
+    "diff": "Support: the sight cards. Challenge: plan a day in Paris with three sights"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp3_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 9-12",
+   "title": "Chant: Travel the World Over + Writing",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 9-12, pages 114-115, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read and understand the chant Travel the World Over",
+    "Sort travel words: on foot, on water, on land",
+    "Find things related to the senses in the chant",
+    "Write about a place you want to travel to"
+   ],
+   "hook": {
+    "q": "I'm going to travel the world over, and see things beyond belief. What does beyond belief mean?",
+    "a": "So amazing that you can hardly believe them."
+   },
+   "vocab": [
+    [
+     "stroll",
+     "walk slowly for pleasure"
+    ],
+    [
+     "rickshaw",
+     "a small cart pulled by a person"
+    ],
+    [
+     "canoe",
+     "a narrow boat moved by paddles"
+    ],
+    [
+     "raft",
+     "a flat boat; to raft down a river"
+    ],
+    [
+     "verse",
+     "a part of a song or poem"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Europe",
+     "b": [
+      "I'm going to travel all around Europe. Ski the Alps at great heights.",
+      "I'm going to climb the Eiffel Tower, and, in Madrid, watch the bull fights.",
+      "I'm going to sail to the Greek islands, and taste Italian cuisine.",
+      "Stroll through markets in London, and see the palace of the king."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Asia",
+     "b": [
+      "I'm going to explore all over Asia. Trek all along the Great Wall.",
+      "Ride a rickshaw in Shanghai. Hike the Himalayas in Nepal.",
+      "I'm going to ride elephants in India. Drive a 4x4 in Arabian sand.",
+      "I'm going to smell the cherry blossoms, and take the bullet train in Japan."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The Americas, Africa, Australia",
+     "b": [
+      "I'm going to North and South America: up high to Machu Picchu in Peru, catch a cab in New York City, and cross the Great Lakes by canoe.",
+      "I'm going to snowmobile in Alaska. I'm going to raft down the Amazon, listen to the roar of Venezuelan Falls, and cruise right around Cape Horn.",
+      "I'll go on wildlife safaris in Africa, dive in Australia's Great Barrier Reef.",
+      "I'm going to travel the world over, and see things beyond belief."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Travel words",
+     "head": [
+      "On foot",
+      "On water",
+      "On land"
+     ],
+     "rows": [
+      [
+       "stroll",
+       "raft",
+       "rickshaw"
+      ],
+      [
+       "hike",
+       "cruise",
+       "4x4"
+      ],
+      [
+       "trek",
+       "sail",
+       "train"
+      ],
+      [
+       "climb",
+       "canoe",
+       "cab"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The man is going to travel ____.",
+     "o": [
+      "the world over",
+      "only Europe",
+      "to one country",
+      "to the moon"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "Which is travel on foot?",
+     "o": [
+      "trek",
+      "canoe",
+      "cab",
+      "train"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Walking."
+    },
+    {
+     "t": "mc",
+     "q": "Which is transport on water?",
+     "o": [
+      "canoe",
+      "rickshaw",
+      "4x4",
+      "hike"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A boat."
+    },
+    {
+     "t": "mc",
+     "q": "Which is transport on land?",
+     "o": [
+      "rickshaw",
+      "raft",
+      "sail",
+      "cruise"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not water."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is related to the sense of smell?",
+     "o": [
+      "Smell the cherry blossoms",
+      "See the palace",
+      "Listen to the roar",
+      "Taste Italian cuisine"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Smell."
+    },
+    {
+     "t": "mc",
+     "q": "Which is related to the sense of hearing?",
+     "o": [
+      "Listen to the roar of Venezuelan Falls",
+      "Taste Italian cuisine",
+      "Smell the cherry blossoms",
+      "See the palace"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Listen."
+    },
+    {
+     "t": "mc",
+     "q": "The bullet train is in ____.",
+     "o": [
+      "Japan",
+      "India",
+      "Nepal",
+      "China"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "Machu Picchu is in ____.",
+     "o": [
+      "Peru",
+      "Alaska",
+      "Venezuela",
+      "New York"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "South America."
+    },
+    {
+     "t": "fill",
+     "q": "I'm going to ____ the Eiffel Tower.",
+     "a": "climb",
+     "acc": [
+      "Climb"
+     ],
+     "lvl": "سهل",
+     "hint": "Go up."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "See things beyond ____.",
+     "a": "belief",
+     "acc": [
+      "Belief"
+     ],
+     "lvl": "متوسط",
+     "hint": "Hard to believe."
+    },
+    {
+     "t": "mc",
+     "q": "A rickshaw is ridden in ____.",
+     "o": [
+      "Shanghai",
+      "London",
+      "Paris",
+      "New York"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "tf",
+     "q": "The Great Barrier Reef is in Africa.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Australia."
+    }
+   ],
+   "summary": [
+    "Chant: Europe, Asia, the Americas, Africa, Australia",
+    "Travel words: on foot (trek), on water (canoe), on land (rickshaw)",
+    "Senses: see, taste, smell, listen",
+    "Writing: a place you want to travel and what you'll do"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read and chant (15 min), word sort (8 min), senses (8 min), writing (9 min)",
+    "misconceptions": "Mixing foot/water/land transport",
+    "diff": "Support: the table. Challenge: write another verse about world travel"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp3_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 9-12",
+   "title": "Project: Tourist Sites in Your Country",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 9-12, pages 113-115, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Research tourist sites in your country",
+    "Plan a presentation: name, place, history, what to do",
+    "Use be going to and the passive in the presentation",
+    "Present your research to the class"
+   ],
+   "hook": {
+    "q": "Which Saudi site could you present: Madinah's mosques, Al-Ula, or Jeddah's old town?",
+    "a": "Any of them. Choose one, research it, and tell the class what visitors are going to see."
+   },
+   "vocab": [
+    [
+     "site",
+     "a place people visit"
+    ],
+    [
+     "presentation",
+     "talking to the class about your work"
+    ],
+    [
+     "research",
+     "finding facts"
+    ],
+    [
+     "attract",
+     "pull visitors in"
+    ],
+    [
+     "abroad",
+     "from another country"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Discussion: a trip to Paris",
+     "b": [
+      "You and a friend are going on vacation to Paris. Discuss what you're going to do there.",
+      "We're going to visit the Eiffel Tower. We're going to take a boat tour on the Seine.",
+      "We're going to see the Mona Lisa at the Louvre.",
+      "Tell the class about your plan."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Compare cities",
+     "b": [
+      "Compare Paris to other cities you know.",
+      "Which city is best to visit? Why?",
+      "I think Al-Ula is more interesting than Paris because it is older and less crowded."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: present a tourist site",
+     "steps": [
+      "Choose a tourist site in your country: Al-Ula, Al-Masmak Fort, the Jazan coast.",
+      "Research: where it is, its history, what visitors can do there.",
+      "Write short notes: name, place, history, activities.",
+      "Make a presentation with a map or pictures and present it to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A presentation is ____.",
+     "o": [
+      "talking to the class about your work",
+      "a written test",
+      "a picture only",
+      "a song"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Speaking."
+    },
+    {
+     "t": "mc",
+     "q": "Research means ____.",
+     "o": [
+      "finding facts",
+      "traveling",
+      "drawing",
+      "sleeping"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Facts."
+    },
+    {
+     "t": "mc",
+     "q": "Which question helps your research?",
+     "o": [
+      "What can visitors do there?",
+      "What is my favorite food?",
+      "How old am I?",
+      "What time is it?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "About the site."
+    },
+    {
+     "t": "mc",
+     "q": "Tourists are attracted by ____.",
+     "o": [
+      "interesting sites and good services",
+      "nothing",
+      "homework",
+      "exams"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Pull in."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "In the presentation, say: The site ____ by the Nabataeans. (settle)",
+     "o": [
+      "was settled",
+      "settled",
+      "is settling",
+      "settles"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Passive past."
+    },
+    {
+     "t": "mc",
+     "q": "Say your plan: We're going to visit ____ first.",
+     "o": [
+      "the museum",
+      "yesterday",
+      "last year",
+      "went"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Future."
+    },
+    {
+     "t": "fill",
+     "q": "A site is a place people ____.",
+     "a": "visit",
+     "acc": [
+      "Visit",
+      "see"
+     ],
+     "lvl": "سهل",
+     "hint": "Tourists."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a good order for a presentation?",
+     "o": [
+      "Name, place, history, activities",
+      "Activities, name, place, history",
+      "History, activities, name, place",
+      "Place, activities, history, name"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the project steps."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Compare: Al-Ula is ____ than Paris. (old)",
+     "a": "older",
+     "acc": [
+      "Older"
+     ],
+     "lvl": "سهل",
+     "hint": "Comparative."
+    },
+    {
+     "t": "mc",
+     "q": "Visitors from another country come from ____.",
+     "o": [
+      "abroad",
+      "home",
+      "school",
+      "nearby"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Another country."
+    },
+    {
+     "t": "tf",
+     "q": "You should copy the whole book page for the presentation.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Short notes."
+    }
+   ],
+   "summary": [
+    "Discuss a Paris trip with be going to",
+    "Compare Paris with cities you know",
+    "Project: research a Saudi tourist site",
+    "Present: name, place, history, activities"
+   ],
+   "teacher": {
+    "materials": "Student book, research materials",
+    "flow": "Warm-up (5 min), Paris discussion (10 min), compare cities (10 min), research and notes (12 min), present (8 min)",
+    "misconceptions": "Reading long texts instead of notes",
+    "diff": "Support: the project steps. Challenge: add one passive and one comparative sentence"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
