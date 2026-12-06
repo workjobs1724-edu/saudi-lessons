@@ -1,0 +1,996 @@
+{
+ "8": [
+  {
+   "id": "g8en_exp2_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 5-8",
+   "title": "Language Review: The Past and Advice",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 5-8, pages 72-73, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Answer questions about your past in complete sentences",
+    "Write what is wrong with people and give advice with should/shouldn't",
+    "Say why you feel angry, surprised, relieved, sad, worried or bored",
+    "Complete a field trip report with the past tense"
+   ],
+   "hook": {
+    "q": "How long ago did you have a haircut?",
+    "a": "I had a haircut two weeks ago."
+   },
+   "vocab": [
+    [
+     "field trip",
+     "a school trip outside the classroom"
+    ],
+    [
+     "camp",
+     "a place where people stay in cabins or tents"
+    ],
+    [
+     "cabin",
+     "a small wooden house"
+    ],
+    [
+     "heating",
+     "what keeps a room warm"
+    ],
+    [
+     "hike",
+     "a long walk in nature"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "How good is your memory?",
+     "b": [
+      "Who was your first-grade teacher? My first-grade teacher was Mrs. Amal.",
+      "Who were your best friends in primary school? My best friends were Omar and Ali.",
+      "What was the first book you read? The first book I read was a story about animals.",
+      "When was the last time you ate in a restaurant? What did you eat? Last Friday. I ate fish and rice.",
+      "How long ago did you have a haircut? Two weeks ago.",
+      "What did you have for breakfast yesterday? I had eggs and bread."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What's wrong? What should they do?",
+     "b": [
+      "Yahya has a toothache. He should go to the dentist.",
+      "Mona is tired. She should rest.",
+      "The children eat too much junk food. They shouldn't eat so much junk food.",
+      "Farah has a sore throat. She should drink hot tea.",
+      "Ali and Imad have headaches. They should take some medicine.",
+      "Ahmed has a cold. He shouldn't go swimming."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Why do you feel...?",
+     "b": [
+      "Why are you so angry? Because someone took my phone.",
+      "Why are you surprised? Because I got a gift.",
+      "Why are you relieved? Because the test is over.",
+      "Why are you sad? Because my friend is leaving.",
+      "Why are you worried? Because I have an exam tomorrow.",
+      "Why do you feel bored? Because there is nothing to do."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Mona is tired. She should ____.",
+     "o": [
+      "rest",
+      "run",
+      "go swimming",
+      "eat candy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Tired."
+    },
+    {
+     "t": "mc",
+     "q": "Ahmed has a cold. He ____ go swimming.",
+     "o": [
+      "shouldn't",
+      "should",
+      "must",
+      "can"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A cold."
+    },
+    {
+     "t": "mc",
+     "q": "Farah has a sore throat. She should drink ____.",
+     "o": [
+      "hot tea",
+      "cold soda",
+      "ice water",
+      "nothing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Warm liquids."
+    },
+    {
+     "t": "mc",
+     "q": "The children eat too much junk food. They ____ eat so much junk food.",
+     "o": [
+      "shouldn't",
+      "should",
+      "must",
+      "will"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Bad habit."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The junior class ____ on a field trip to Camp Sunshine. (go)",
+     "o": [
+      "went",
+      "goed",
+      "goes",
+      "gone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "go-went."
+    },
+    {
+     "t": "mc",
+     "q": "First, the bus ____ down. (break)",
+     "o": [
+      "broke",
+      "breaked",
+      "breaks",
+      "broken"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "break-broke."
+    },
+    {
+     "t": "mc",
+     "q": "The cabins ____ any heating. (not have)",
+     "o": [
+      "didn't have",
+      "don't have",
+      "not had",
+      "doesn't have"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Negative past."
+    },
+    {
+     "t": "mc",
+     "q": "Chuck ____ some wild berries and got a stomachache. (eat)",
+     "o": [
+      "ate",
+      "eated",
+      "eats",
+      "eaten"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "eat-ate."
+    },
+    {
+     "t": "fill",
+     "q": "I had a haircut two weeks ____.",
+     "a": "ago",
+     "acc": [
+      "Ago"
+     ],
+     "lvl": "سهل",
+     "hint": "Past time."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I'm a PE teacher, not a doctor. What do you do when everyone is ____ on a trip?",
+     "a": "sick",
+     "acc": [
+      "Sick",
+      "ill"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the report."
+    },
+    {
+     "t": "mc",
+     "q": "They packed their bags and ____ back home. (come)",
+     "o": [
+      "came",
+      "comed",
+      "comes",
+      "coming"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "come-came."
+    },
+    {
+     "t": "tf",
+     "q": "Ali and Imad should go swimming with their headaches.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "They should take medicine."
+    }
+   ],
+   "summary": [
+    "Answer about your past with complete sentences",
+    "What's wrong + should/shouldn't advice",
+    "Why are you angry? Because...",
+    "Field trip report: went, broke, ate, woke up, came"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), memory questions (12 min), what's wrong advice (10 min), why do you feel (8 min), field trip report (10 min)",
+    "misconceptions": "Irregular past forms: goed, breaked, eated",
+    "diff": "Support: the verb list. Challenge: complete the report without looking back"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp2_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 5-8",
+   "title": "Reading: Foods: Truths and Lies",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 5-8, page 74, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about six foods and what people believed about them",
+    "Know how ideas about food change with new discoveries",
+    "Say why olive oil and dark chocolate are good for you",
+    "Discuss healthy and unhealthy foods for young people"
+   ],
+   "hook": {
+    "q": "People said a sandwich isn't a substitute for a good meal. Was that always true?",
+    "a": "No. Some sandwiches can be a good healthy choice, like turkey or smoked salmon on whole wheat bread."
+   },
+   "vocab": [
+    [
+     "substitute",
+     "something used instead of another thing"
+    ],
+    [
+     "cholesterol",
+     "a fat in the blood; too much is bad"
+    ],
+    [
+     "obesity",
+     "being very overweight"
+    ],
+    [
+     "protein",
+     "the part of food that builds the body"
+    ],
+    [
+     "calcium",
+     "the mineral in milk that builds bones"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Truths and lies",
+     "b": [
+      "Every day, new discoveries about food help change ideas that people had about certain items.",
+      "Some food villains of the past are perfectly acceptable in today's diets."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Margarine and eggs",
+     "b": [
+      "Margarine was introduced in the United States in 1950 as a substitute for butter. But it contained trans fats, which were worse than the saturated fat in butter. Nowadays, makers take out trans fats, and some brands protect the heart.",
+      "Eggs can be a problem for people with high cholesterol, especially if fried. For healthy people, eggs are a good source of protein and are good for the heart and brain. But you shouldn't eat a lot of eggs."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Chocolate and sandwiches",
+     "b": [
+      "People long associated chocolate with obesity, high cholesterol, and acne, because it contains sugar and saturated fats. Recent studies show that dark chocolate protects the heart: it reduces the bad cholesterol and helps to lower blood pressure. Some nutritionists recommend one square from a bar a day.",
+      "People said a sandwich isn't a substitute for a good meal. But some sandwiches can be a good healthy choice: turkey or smoked salmon, with cheese, tomato, avocado, and lettuce on whole wheat bread, with a glass of fresh orange juice."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Oils and milk",
+     "b": [
+      "Oils often have saturated fat, and generally they aren't good for you. However, olive oil is an exception. Olive oil increases the good cholesterol and helps to eliminate the bad cholesterol. In ancient times, people used olive oil as medicine.",
+      "Milk and other dairy products such as cheese and yogurt are considered the perfect foods for young and old. They provide the body with necessary calcium.",
+      "Unfortunately, a large portion of the world's population cannot drink milk because they cannot tolerate the lactose in cow's milk. They need to find calcium in other sources."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What are trans fats?",
+     "b": [
+      "Trans fats result when liquid oils are made into solid fats.",
+      "They are like saturated fat and raise the bad cholesterol level.",
+      "They can be found in cookies, snacks, margarine, and other processed foods."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What was the problem with margarine?",
+     "o": [
+      "It contained trans fats, worse than the fat in butter",
+      "It was too expensive",
+      "It had no taste",
+      "It was only for children"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Trans fats."
+    },
+    {
+     "t": "mc",
+     "q": "Why are eggs good for healthy people?",
+     "o": [
+      "They are a good source of protein and good for the heart and brain",
+      "They cure colds",
+      "They have no calories",
+      "They make you tall"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Protein."
+    },
+    {
+     "t": "mc",
+     "q": "How does dark chocolate protect the heart?",
+     "o": [
+      "It reduces the bad cholesterol and helps lower blood pressure",
+      "It has no sugar",
+      "It is full of vitamins",
+      "It stops hunger"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Bad cholesterol."
+    },
+    {
+     "t": "mc",
+     "q": "How much chocolate do some nutritionists recommend a day?",
+     "o": [
+      "One square from a bar",
+      "A whole bar",
+      "None ever",
+      "Ten squares"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One square."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Why is olive oil good for you?",
+     "o": [
+      "It increases the good cholesterol and helps eliminate the bad",
+      "It is cheap",
+      "It has no fat",
+      "It tastes sweet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Good cholesterol."
+    },
+    {
+     "t": "mc",
+     "q": "Why can't many people drink milk?",
+     "o": [
+      "They cannot tolerate the lactose in cow's milk",
+      "It is too cold",
+      "It has sugar",
+      "It is expensive"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Lactose."
+    },
+    {
+     "t": "mc",
+     "q": "Milk provides the body with ____.",
+     "o": [
+      "calcium",
+      "vitamin C",
+      "sugar",
+      "fat only"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For bones."
+    },
+    {
+     "t": "mc",
+     "q": "In ancient times, people used olive oil as ____.",
+     "o": [
+      "medicine",
+      "money",
+      "paint",
+      "fuel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "A substitute is something used ____ of another thing.",
+     "a": "instead",
+     "acc": [
+      "Instead"
+     ],
+     "lvl": "متوسط",
+     "hint": "In place of."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Trans fats raise the ____ cholesterol level.",
+     "a": "bad",
+     "acc": [
+      "Bad"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not good."
+    },
+    {
+     "t": "mc",
+     "q": "A healthy sandwich can have turkey, cheese, tomato, avocado and lettuce on ____ bread.",
+     "o": [
+      "whole wheat",
+      "white",
+      "sweet",
+      "fried"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "People with high cholesterol should be careful with fried eggs.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "New discoveries change old ideas about food",
+    "Margarine: trans fats removed now; eggs: good protein, don't eat a lot",
+    "Dark chocolate protects the heart; olive oil raises good cholesterol",
+    "Milk gives calcium, but many can't tolerate lactose"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), the six foods (12 min), After Reading (8 min), discussion (8 min)",
+    "misconceptions": "All chocolate is bad; all oils are bad; eggs are always bad",
+    "diff": "Support: the six food cards. Challenge: defend a food you think is good or bad"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp2_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 5-8",
+   "title": "Writing: Defend Your Point of View + The Right Answer Chant",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 5-8, pages 75-76, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Write about a food that is good or bad for health and defend it",
+    "Read and understand the chant The (Right) Answer",
+    "Sort positive and negative words: hope, care, blue, pain",
+    "Find ways to help a friend who feels sad"
+   ],
+   "hook": {
+    "q": "What do you do when you feel lonely?",
+    "a": "I talk to a friend. A friendly person you can talk to is what you need."
+   },
+   "vocab": [
+    [
+     "lonely",
+     "sad because you are alone"
+    ],
+    [
+     "blue",
+     "sad"
+    ],
+    [
+     "hope",
+     "the feeling that things will get better"
+    ],
+    [
+     "cheer up",
+     "make someone happier"
+    ],
+    [
+     "ease",
+     "make pain or worry less"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The (Right) Answer",
+     "b": [
+      "What do you do when you feel lonely? What do you do when you feel blue?",
+      "Just come around and listen to me. I've got the right answers for you.",
+      "Chorus: A little bit of hope is what you need, and lots of care, a little bit of fun.",
+      "A friendly person you can talk to, a helping hand when no one's there.",
+      "What should you do in times of trouble? What should you do when you are sad?",
+      "Why don't you bring me all your worries? I'm sure that things can't be so bad.",
+      "What can I do to make you happy? What can I do to ease your pain?",
+      "What can I do to cheer you up, and see you smiling once again?"
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Positive and negative words",
+     "head": [
+      "Positive (+)",
+      "Negative (-)"
+     ],
+     "rows": [
+      [
+       "fun",
+       "lonely"
+      ],
+      [
+       "hope",
+       "blue"
+      ],
+      [
+       "care",
+       "trouble"
+      ],
+      [
+       "friendly",
+       "sad"
+      ],
+      [
+       "happy",
+       "worries"
+      ],
+      [
+       "smiling",
+       "bad"
+      ],
+      [
+       "",
+       "pain"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Positive and negative expressions",
+     "b": [
+      "Positive: to ease your pain, to cheer you up, a helping hand, to make you happy.",
+      "Negative: to feel blue, to feel lonely, times of trouble, worries."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A little bit of ____ is what you need.",
+     "o": [
+      "hope",
+      "sadness",
+      "trouble",
+      "pain"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the chorus."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a negative word?",
+     "o": [
+      "lonely",
+      "fun",
+      "hope",
+      "friendly"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sad feeling."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a positive expression?",
+     "o": [
+      "to cheer you up",
+      "to feel blue",
+      "times of trouble",
+      "worries"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Makes happy."
+    },
+    {
+     "t": "mc",
+     "q": "A helping hand when no one's there means ____.",
+     "o": [
+      "someone helps you when you are alone",
+      "you are lost",
+      "nobody likes you",
+      "you need money"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Why don't you bring me all your worries? I'm sure that things ____.",
+     "o": [
+      "can't be so bad",
+      "are terrible",
+      "never change",
+      "are over"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "mc",
+     "q": "Blue in the chant means ____.",
+     "o": [
+      "sad",
+      "angry",
+      "hungry",
+      "the color only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A feeling."
+    },
+    {
+     "t": "mc",
+     "q": "To ease your pain means to ____.",
+     "o": [
+      "make the pain less",
+      "cause pain",
+      "hide the pain",
+      "share pain"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ease."
+    },
+    {
+     "t": "mc",
+     "q": "Two sentences that show the friend is helping: I've got the right answers for you and ____.",
+     "o": [
+      "Why don't you bring me all your worries?",
+      "Go away.",
+      "I don't care.",
+      "Ask someone else."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Offers help."
+    },
+    {
+     "t": "fill",
+     "q": "What can I do to cheer you ____, and see you smiling once again?",
+     "a": "up",
+     "acc": [
+      "Up"
+     ],
+     "lvl": "متوسط",
+     "hint": "Cheer..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A friendly person you can ____ to.",
+     "a": "talk",
+     "acc": [
+      "Talk"
+     ],
+     "lvl": "سهل",
+     "hint": "Speak with."
+    },
+    {
+     "t": "mc",
+     "q": "Writing task: write about a food and ____.",
+     "o": [
+      "defend your point of view",
+      "copy the book",
+      "list prices",
+      "draw a picture"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Your opinion."
+    },
+    {
+     "t": "tf",
+     "q": "The friend in the chant has no answers.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He has the right answers."
+    }
+   ],
+   "summary": [
+    "Chant: hope, care, fun, a friendly person, a helping hand",
+    "Positive words: hope, care, fun, smiling; negative: lonely, blue, pain",
+    "Bring me all your worries; things can't be so bad",
+    "Writing: defend your point of view about a food"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read and chant (15 min), word sort (8 min), expressions (8 min), writing plan (9 min)",
+    "misconceptions": "blue as only a color",
+    "diff": "Support: the word table. Challenge: think of another title for the chant"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_exp2_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Expansion Units 5-8",
+   "title": "Project: Healthful Diets",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 5-8, pages 75-77, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Discuss foods that are healthful and unhealthful for young people",
+    "Talk about fast food: good things and bad things",
+    "Discuss your problems and who you ask for advice",
+    "Research healthful diets and present to the class"
+   ],
+   "hook": {
+    "q": "Is fast food popular in your country? What are the good and bad things about it?",
+    "a": "Yes, it is popular. It is fast and tasty, but it has a lot of fat and salt."
+   },
+   "vocab": [
+    [
+     "healthful",
+     "good for your health"
+    ],
+    [
+     "diet",
+     "the food you usually eat"
+    ],
+    [
+     "fast food",
+     "quick restaurant food: burgers, fries"
+    ],
+    [
+     "advice",
+     "helpful ideas for a problem"
+    ],
+    [
+     "population",
+     "all the people in a place"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Discussion: food",
+     "b": [
+      "What is your opinion about the foods mentioned in the text?",
+      "What is your favorite food or drink?",
+      "Are young people in your country worried about eating healthy?",
+      "What do young people usually eat?",
+      "Is fast food popular in your country?",
+      "What do you think are the good and bad things about fast food?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Discussion: problems and advice",
+     "b": [
+      "What do you do when you feel sad?",
+      "Who do you normally discuss your problems with?",
+      "Who can you ask for advice?",
+      "What kind of advice do you give your friends?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: healthful diets",
+     "steps": [
+      "Research healthful diets: what foods are healthful and unhealthful for young people?",
+      "Make two lists: healthful foods and unhealthful foods.",
+      "Add a short reason for each food: gives calcium, too much fat.",
+      "Present your lists to the class and compare them."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Healthful means ____.",
+     "o": [
+      "good for your health",
+      "tasty only",
+      "expensive",
+      "fast"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Health."
+    },
+    {
+     "t": "mc",
+     "q": "A diet is ____.",
+     "o": [
+      "the food you usually eat",
+      "a kind of exercise",
+      "a medicine",
+      "a restaurant"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Your food."
+    },
+    {
+     "t": "mc",
+     "q": "Which is usually unhealthful for young people?",
+     "o": [
+      "Fast food with a lot of fat and salt",
+      "Fruit",
+      "Milk",
+      "Fish"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Fat and salt."
+    },
+    {
+     "t": "mc",
+     "q": "Which is healthful?",
+     "o": [
+      "Fresh orange juice",
+      "Candy",
+      "Chips",
+      "Soda"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Fresh."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who can you ask for advice?",
+     "o": [
+      "A parent, teacher or friend you trust",
+      "A stranger",
+      "Nobody ever",
+      "Only the internet"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Someone you trust."
+    },
+    {
+     "t": "mc",
+     "q": "Good advice for a friend who feels sad: ____.",
+     "o": [
+      "Talk about it with someone you trust",
+      "Stay alone forever",
+      "Eat a lot of candy",
+      "Sleep all day"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the chant."
+    },
+    {
+     "t": "fill",
+     "q": "Young people should eat foods with calcium, like ____.",
+     "a": "milk",
+     "acc": [
+      "Milk",
+      "yogurt",
+      "cheese"
+     ],
+     "lvl": "متوسط",
+     "hint": "Dairy."
+    },
+    {
+     "t": "mc",
+     "q": "A healthful sandwich has whole wheat bread and ____.",
+     "o": [
+      "turkey or smoked salmon with vegetables",
+      "only butter",
+      "candy",
+      "fries"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the reading."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Fast food is quick, but it often has a lot of ____ and salt.",
+     "a": "fat",
+     "acc": [
+      "Fat"
+     ],
+     "lvl": "متوسط",
+     "hint": "Unhealthy part."
+    },
+    {
+     "t": "mc",
+     "q": "The project asks you to research ____.",
+     "o": [
+      "healthful diets",
+      "video games",
+      "cars",
+      "music"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Food."
+    },
+    {
+     "t": "tf",
+     "q": "Young people don't need to worry about eating healthy.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "They should care."
+    }
+   ],
+   "summary": [
+    "Healthful vs unhealthful foods for young people",
+    "Fast food: fast and tasty, but fatty and salty",
+    "Discuss problems with people you trust",
+    "Project: research healthful diets and present"
+   ],
+   "teacher": {
+    "materials": "Student book, research materials",
+    "flow": "Warm-up (5 min), food discussion (15 min), problems and advice discussion (10 min), project research and lists (15 min)",
+    "misconceptions": "Fast food is fine every day",
+    "diff": "Support: the two lists. Challenge: add reasons for each food"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
