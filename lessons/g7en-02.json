@@ -1,0 +1,1730 @@
+{
+ "7": [
+  {
+   "id": "g7en_02_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Days, Months, Numbers and Age",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, pages 10-11, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name the days of the week and the months of the year",
+    "Use numbers from 1 to 1,000 and ordinal numbers 1st to 1,000th",
+    "Ask and answer What day is today? and What month is it?",
+    "Ask and answer about age: How old are you? I'm seven."
+   ],
+   "hook": {
+    "q": "Today is the fifth day of the week in the book's calendar, which starts on Sunday. What day is it?",
+    "a": "Thursday. In the book's calendar the days go Sunday, Monday, Tuesday, Wednesday, Thursday."
+   },
+   "vocab": [
+    [
+     "day of the week",
+     "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"
+    ],
+    [
+     "month",
+     "one of the twelve parts of the year, like January"
+    ],
+    [
+     "ordinal number",
+     "a number that shows order: first, second, third"
+    ],
+    [
+     "age",
+     "how old a person or thing is"
+    ],
+    [
+     "date",
+     "the day and month: June tenth"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Days and months",
+     "b": [
+      "Days of the week: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+      "What day is today? Today is Saturday.",
+      "Months of the year: January, February, March, April, May, June, July, August, September, October, November, December.",
+      "What month is it? It's April."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Numbers and ordinals",
+     "head": [
+      "Number",
+      "Ordinal",
+      "Number",
+      "Ordinal"
+     ],
+     "rows": [
+      [
+       "1 one",
+       "1st first",
+       "6 six",
+       "6th sixth"
+      ],
+      [
+       "2 two",
+       "2nd second",
+       "10 ten",
+       "10th tenth"
+      ],
+      [
+       "3 three",
+       "3rd third",
+       "21 twenty-one",
+       "21st twenty-first"
+      ],
+      [
+       "4 four",
+       "4th fourth",
+       "100 one hundred",
+       "100th one hundredth"
+      ],
+      [
+       "5 five",
+       "5th fifth",
+       "1,000 one thousand",
+       "1,000th one thousandth"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Asking about age",
+     "b": [
+      "How old is he? He's six months old.",
+      "What is his name? His name is Jamal.",
+      "What are your names? Our names are Ali and Adel.",
+      "How old are you? We're seven."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What day is today? ____",
+     "o": [
+      "Today is Saturday.",
+      "It's April.",
+      "I'm seven.",
+      "It's June tenth."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A day answers a day question."
+    },
+    {
+     "t": "mc",
+     "q": "What month is it? ____",
+     "o": [
+      "Today is Saturday.",
+      "It's April.",
+      "He's six months old.",
+      "On Monday."
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A month answers a month question."
+    },
+    {
+     "t": "fill",
+     "q": "2nd = ____",
+     "a": "second",
+     "acc": [
+      "Second"
+     ],
+     "lvl": "سهل",
+     "hint": "The ordinal of two."
+    },
+    {
+     "t": "mc",
+     "q": "How old is the baby? ____",
+     "o": [
+      "He's six months old.",
+      "His name is Jamal.",
+      "It's April.",
+      "Today is Saturday."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "An age answer."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is an ordinal number?",
+     "o": [
+      "fifth",
+      "five",
+      "fifteen",
+      "fifty"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It shows order."
+    },
+    {
+     "t": "fill",
+     "q": "21st = twenty-____",
+     "a": "first",
+     "acc": [
+      "First"
+     ],
+     "lvl": "متوسط",
+     "hint": "21 = twenty-one."
+    },
+    {
+     "t": "tf",
+     "q": "The boys in the conversation are ten years old.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They are seven."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "old",
+      "How",
+      "you",
+      "are"
+     ],
+     "a": [
+      "How",
+      "old",
+      "are",
+      "you"
+     ],
+     "lvl": "سهل",
+     "hint": "Question words first."
+    },
+    {
+     "t": "mc",
+     "q": "Which month comes after June?",
+     "o": [
+      "July",
+      "May",
+      "August",
+      "January"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Say the months in order."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Today is ____. (the day after Friday)",
+     "a": "Saturday",
+     "acc": [
+      "saturday"
+     ],
+     "lvl": "سهل",
+     "hint": "Say the days in order."
+    },
+    {
+     "t": "mc",
+     "q": "1,000th = ____",
+     "o": [
+      "one thousandth",
+      "one hundredth",
+      "one thousand",
+      "first"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The ordinal of 1,000."
+    },
+    {
+     "t": "tf",
+     "q": "December is the twelfth month of the year.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Count the months."
+    }
+   ],
+   "summary": [
+    "Days: Sunday to Saturday; months: January to December",
+    "Ordinals show order: 1st first, 2nd second, 3rd third",
+    "What day is today? Today is Saturday. What month is it? It's April.",
+    "How old are you? I'm seven."
+   ],
+   "teacher": {
+    "materials": "Student book, a wall calendar",
+    "flow": "Warm-up days chant (5 min), days and months (10 min), numbers and ordinals (12 min), age conversations (10 min), exit ticket (8 min)",
+    "misconceptions": "Mixing cardinal and ordinal numbers; answering What day is today? with a month",
+    "diff": "Support: ordinal cards 1st-10th. Challenge: say the date of three family birthdays"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_02_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Grammar: What, When, How old + In and On",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, pages 12-13, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use What to ask about specific days, dates and times",
+    "Use When to ask about days, weeks, months and seasons",
+    "Use How old to ask the age of a person or an object",
+    "Use in with months, seasons and years, and on with dates and days"
+   ],
+   "hook": {
+    "q": "Your vacation is in May. Which question word asks about it: What day or When?",
+    "a": "When. Use When for months and seasons: When is your vacation?"
+   },
+   "vocab": [
+    [
+     "question word",
+     "a word like what, when, how old that starts a question"
+    ],
+    [
+     "specific",
+     "exact: one day or one date"
+    ],
+    [
+     "general",
+     "not exact: a month or a season"
+    ],
+    [
+     "season",
+     "winter, spring, summer or fall"
+    ],
+    [
+     "public holiday",
+     "a holiday for everyone in a country"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Question words",
+     "head": [
+      "Question word",
+      "Use",
+      "Example"
+     ],
+     "rows": [
+      [
+       "What",
+       "specific days, dates, times",
+       "What is the date tomorrow? It's January 20th."
+      ],
+      [
+       "When",
+       "general or specific: days, weeks, months, seasons",
+       "When is your vacation? Our vacation is in May."
+      ],
+      [
+       "How old",
+       "age of a person or object",
+       "How old is the building? It is 150 years old."
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Prepositions in and on",
+     "head": [
+      "Preposition",
+      "Use with",
+      "Example"
+     ],
+     "rows": [
+      [
+       "in",
+       "months, seasons, years",
+       "Our vacation is in May. / in the winter."
+      ],
+      [
+       "on",
+       "dates and days of the week",
+       "Our final test is on September 21st. / on Thursday."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What or when?",
+     "b": [
+      "What day is your final test? Our final test is on September 21st.",
+      "When is your final test? Our final test is in September.",
+      "When do they have English classes? Their English classes are on Monday and Wednesday.",
+      "When is our vacation? Our vacation is in the winter.",
+      "The month comes first in dates: 1/22 = January twenty-second."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ is your vacation? Our vacation is in May.",
+     "o": [
+      "When",
+      "What day",
+      "How old",
+      "Where"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A month: when."
+    },
+    {
+     "t": "mc",
+     "q": "Our final test is ____ September 21st.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "of"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "A date: on."
+    },
+    {
+     "t": "fill",
+     "q": "How ____ is the building? It is 150 years old.",
+     "a": "old",
+     "acc": [
+      "Old"
+     ],
+     "lvl": "سهل",
+     "hint": "Age."
+    },
+    {
+     "t": "mc",
+     "q": "January is the ____ month of the year.",
+     "o": [
+      "first",
+      "second",
+      "twelfth",
+      "third"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Count the months."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Their English classes are ____ Monday and Wednesday.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "for"
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Days: on."
+    },
+    {
+     "t": "mc",
+     "q": "____ day do you play football? On Mondays.",
+     "o": [
+      "What",
+      "When",
+      "How",
+      "Where"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A day: what day."
+    },
+    {
+     "t": "fill",
+     "q": "4/13 = April ____",
+     "a": "thirteenth",
+     "acc": [
+      "13th",
+      "thirteen"
+     ],
+     "lvl": "متوسط",
+     "hint": "Month first, then the ordinal."
+    },
+    {
+     "t": "tf",
+     "q": "We say in the winter for seasons.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "in + season."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "is",
+      "When",
+      "vacation",
+      "your"
+     ],
+     "a": [
+      "When",
+      "is",
+      "your",
+      "vacation"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Our vacation is ____ the winter.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "of"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Season: in."
+    },
+    {
+     "t": "fill",
+     "q": "____ old are you? I'm fifteen.",
+     "a": "How",
+     "acc": [
+      "how"
+     ],
+     "lvl": "سهل",
+     "hint": "Age question."
+    },
+    {
+     "t": "mc",
+     "q": "What is the date tomorrow? ____",
+     "o": [
+      "It's January 20th.",
+      "In January.",
+      "On Mondays.",
+      "I'm fifteen."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A date answer."
+    }
+   ],
+   "summary": [
+    "What for specific days and dates; when for months and seasons",
+    "How old for the age of a person or an object",
+    "in + month/season/year; on + date/day",
+    "Dates: the month comes first: 1/22 = January twenty-second"
+   ],
+   "teacher": {
+    "materials": "Student book, date cards",
+    "flow": "Warm-up (5 min), question words table (12 min), in and on (10 min), exercises A-B (10 min), pair work on holidays (8 min)",
+    "misconceptions": "Using in with days; writing the day before the month",
+    "diff": "Support: in/on sorting cards. Challenge: ask and answer about three Saudi public holidays"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_02_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Listening and About You: Information Form",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, page 13, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to conversations and complete a chart with days and dates",
+    "Practice word stress on months, days and people words",
+    "Complete an information form about yourself",
+    "Answer questions about your best friend and your pet"
+   ],
+   "hook": {
+    "q": "What five things does an information form ask for in this unit?",
+    "a": "First name, middle name(s), last name, age and birth date."
+   },
+   "vocab": [
+    [
+     "information form",
+     "a paper with spaces for your personal facts"
+    ],
+    [
+     "middle name",
+     "the name between your first and last name"
+    ],
+    [
+     "birth date",
+     "the day, month and year you were born"
+    ],
+    [
+     "stress",
+     "the strong part of a word: MAY, MOM"
+    ],
+    [
+     "pet",
+     "an animal you keep at home"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Listening chart",
+     "head": [
+      "Conversation",
+      "Day",
+      "Date"
+     ],
+     "rows": [
+      [
+       "Conversation 1",
+       "...",
+       "..."
+      ],
+      [
+       "Conversation 2",
+       "...",
+       "..."
+      ],
+      [
+       "Conversation 3",
+       "...",
+       "..."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: word stress",
+     "b": [
+      "Listen to the stress on the words. Then practice.",
+      "Months: May, August, September, October, June, April, December.",
+      "Days and time: Sunday, tomorrow.",
+      "People: Mom, Dad, teacher."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Complete the information form",
+     "steps": [
+      "Write your first name.",
+      "Write your middle name(s).",
+      "Write your last name.",
+      "Write your age.",
+      "Write your birth date: month, day, year."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word has the stress on the first part, like MAY?",
+     "o": [
+      "August",
+      "tomorrow",
+      "September",
+      "December"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "AU-gust."
+    },
+    {
+     "t": "fill",
+     "q": "Birth ____: June 17th, 2002.",
+     "a": "date",
+     "acc": [
+      "Date"
+     ],
+     "lvl": "سهل",
+     "hint": "The day you were born."
+    },
+    {
+     "t": "tf",
+     "q": "Your middle name is your family name.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "The last name is the family name."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "How old is your best friend? is a question about ____.",
+     "o": [
+      "age",
+      "a date",
+      "a day",
+      "a month"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "How old = age."
+    },
+    {
+     "t": "fill",
+     "q": "____ name: the name between first and last.",
+     "a": "Middle",
+     "acc": [
+      "middle"
+     ],
+     "lvl": "سهل",
+     "hint": "In the middle."
+    },
+    {
+     "t": "mc",
+     "q": "Which belongs on an information form?",
+     "o": [
+      "Birth date",
+      "Favorite color",
+      "Best food",
+      "Lucky number"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Personal facts."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "name",
+      "your",
+      "is",
+      "What",
+      "best",
+      "friend's"
+     ],
+     "a": [
+      "What",
+      "is",
+      "your",
+      "best",
+      "friend's",
+      "name"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "How old is your ____? (an animal at home)",
+     "a": "pet",
+     "acc": [
+      "Pet"
+     ],
+     "lvl": "سهل",
+     "hint": "An animal at home."
+    },
+    {
+     "t": "mc",
+     "q": "tomorrow has the stress on the ____ part.",
+     "o": [
+      "second: to-MOR-row",
+      "first: TO-morrow",
+      "last: tomor-ROW",
+      "there is no stress"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Listen: to-MOR-row."
+    },
+    {
+     "t": "tf",
+     "q": "An information form asks for your age.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Age is on the form."
+    }
+   ],
+   "summary": [
+    "Listen and complete a day/date chart",
+    "Word stress: MAY, MOM, to-MOR-row",
+    "Information form: first name, middle name(s), last name, age, birth date",
+    "Talk about your best friend and your pet"
+   ],
+   "teacher": {
+    "materials": "Student book, audio, blank information forms",
+    "flow": "Warm-up (5 min), listening chart (12 min), stress practice (8 min), information form (12 min), pair questions (8 min)",
+    "misconceptions": "Putting stress on the wrong part of tomorrow and September; mixing birth date and age",
+    "diff": "Support: a completed example form. Challenge: complete a form for a family member"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_02_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Conversation: What Day Is Today?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, page 14, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation about a busy day",
+    "Ask and answer: What day is today? What day of the month?",
+    "Use Guess what? to introduce a surprise",
+    "Say You're welcome as a polite reply to Thank you"
+   ],
+   "hook": {
+    "q": "John says: Guess what? I have a surprise for you! What kind of news comes after Guess what?",
+    "a": "Surprising news. We say Guess what? before we tell someone something that will surprise them."
+   },
+   "vocab": [
+    [
+     "meeting",
+     "a time when people come together to talk about work"
+    ],
+    [
+     "remind",
+     "to help someone remember"
+    ],
+    [
+     "surprise",
+     "something you did not expect"
+    ],
+    [
+     "Guess what?",
+     "said before surprising news"
+    ],
+    [
+     "You're welcome",
+     "a polite reply to Thank you"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "John: Dad! What day is today? Dad: Today is Saturday!",
+      "Dad: Oh, I have a meeting today. Thank you for reminding me!",
+      "Dad: What day of the month? John: Saturday, June tenth! Remember?",
+      "Dad: The tenth! Oh! The basketball game is today!",
+      "John: You're welcome. We can watch the game after the meeting."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real talk",
+     "b": [
+      "Guess what? = when we tell someone something that will surprise them.",
+      "You're welcome. = a polite reply to Thank you.",
+      "Guess what? I have a surprise for you! Tickets to the game!"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn: role-play",
+     "steps": [
+      "Work with a partner. One is the parent, one is the son or daughter.",
+      "Ask: What day is today? Answer with the day.",
+      "Ask: What day of the month? Answer with the date.",
+      "Add a surprise with Guess what?",
+      "Choose an ending you like and act it out."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What day is it in the conversation?",
+     "o": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Friday"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Today is Saturday."
+    },
+    {
+     "t": "mc",
+     "q": "What is the date?",
+     "o": [
+      "June tenth",
+      "June third",
+      "May tenth",
+      "June twenty-first"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Saturday, June tenth."
+    },
+    {
+     "t": "tf",
+     "q": "The basketball game is tomorrow.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "The game is today."
+    },
+    {
+     "t": "fill",
+     "q": "Thank you for ____ me!",
+     "a": "reminding",
+     "acc": [
+      "Reminding"
+     ],
+     "lvl": "متوسط",
+     "hint": "Helping me remember."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____ = a polite reply to Thank you.",
+     "o": [
+      "You're welcome",
+      "Guess what",
+      "Not bad",
+      "Take care"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "After thank you."
+    },
+    {
+     "t": "mc",
+     "q": "We say Guess what? before ____.",
+     "o": [
+      "surprising news",
+      "saying goodbye",
+      "spelling a name",
+      "a meeting"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A surprise."
+    },
+    {
+     "t": "fill",
+     "q": "What ____ of the month? The tenth!",
+     "a": "day",
+     "acc": [
+      "Day"
+     ],
+     "lvl": "متوسط",
+     "hint": "Asking for the date."
+    },
+    {
+     "t": "order",
+     "q": "Put the conversation in order.",
+     "items": [
+      "Dad: Today is Saturday!",
+      "John: What day is today?",
+      "John: You're welcome.",
+      "Dad: Thank you for reminding me!"
+     ],
+     "a": [
+      "John: What day is today?",
+      "Dad: Today is Saturday!",
+      "Dad: Thank you for reminding me!",
+      "John: You're welcome."
+     ],
+     "lvl": "متوسط",
+     "hint": "Question, answer, thanks, reply."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I have a ____ for you! (unexpected tickets)",
+     "a": "surprise",
+     "acc": [
+      "Surprise"
+     ],
+     "lvl": "سهل",
+     "hint": "Something unexpected."
+    },
+    {
+     "t": "mc",
+     "q": "Dad has ____ today.",
+     "o": [
+      "a meeting and a basketball game",
+      "two meetings",
+      "a test",
+      "a trip"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Work, then the game."
+    },
+    {
+     "t": "tf",
+     "q": "You're welcome is a reply to Guess what?",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It answers Thank you."
+    }
+   ],
+   "summary": [
+    "What day is today? Today is Saturday.",
+    "What day of the month? June tenth.",
+    "Guess what? introduces a surprise",
+    "You're welcome replies to Thank you"
+   ],
+   "teacher": {
+    "materials": "Student book, role cards",
+    "flow": "Warm-up (5 min), listen and read (10 min), real talk phrases (8 min), role-play with endings (15 min), exit ticket (7 min)",
+    "misconceptions": "Using You're welcome to answer a question; saying Guess what? for ordinary news",
+    "diff": "Support: the Real Talk box on the board. Challenge: invent a new surprise ending"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_02_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Reading: How Old Are They?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, page 15, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about animal ages and life spans",
+    "Compare animal years and human years",
+    "Read a chart of animal life spans",
+    "Answer questions about the reading"
+   ],
+   "hook": {
+    "q": "A turtle lives 123 years and a mouse lives 4 years. Which animal has the longer life span?",
+    "a": "The turtle. Life span means how long an animal lives."
+   },
+   "vocab": [
+    [
+     "life span",
+     "how long an animal usually lives"
+    ],
+    [
+     "dolphin",
+     "a smart sea animal"
+    ],
+    [
+     "teen",
+     "a person aged 13-19"
+    ],
+    [
+     "adolescent",
+     "a young person, not a child and not an adult"
+    ],
+    [
+     "human years",
+     "an animal's age compared to a person's age"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "How old are they?",
+     "b": [
+      "Flipper is a dolphin, and he is 5 years old. That is young for a dolphin. He is a baby in human years, but a teen in dolphin years.",
+      "Cleo the cat is one year old. In human years, she's a 15-year-old adolescent.",
+      "Marla the turtle is 95. She is old, even for a turtle.",
+      "Ollie the elephant is four years old, and he's only a baby. Samson, his father, is 30. That's still young for an elephant."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Animal life spans",
+     "head": [
+      "Animal",
+      "Life span",
+      "Animal",
+      "Life span"
+     ],
+     "rows": [
+      [
+       "turtle",
+       "123 years",
+       "horse",
+       "33 years"
+      ],
+      [
+       "parrot",
+       "80 years",
+       "rabbit",
+       "9 years"
+      ],
+      [
+       "elephant",
+       "70 years",
+       "mouse",
+       "4 years"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Cat years and human years",
+     "head": [
+      "Cat age",
+      "Human years"
+     ],
+     "rows": [
+      [
+       "1 year",
+       "15 years"
+      ],
+      [
+       "5 years",
+       "36 years"
+      ],
+      [
+       "15 years",
+       "74 years"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How old is Flipper?",
+     "o": [
+      "5 years old",
+      "15 years old",
+      "95 years old",
+      "4 years old"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The dolphin."
+    },
+    {
+     "t": "tf",
+     "q": "Marla is young for a turtle.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "She is old, even for a turtle."
+    },
+    {
+     "t": "mc",
+     "q": "Cleo the cat is one year old. In human years she is ____.",
+     "o": [
+      "15",
+      "36",
+      "74",
+      "5"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "mc",
+     "q": "Which animal lives the longest?",
+     "o": [
+      "turtle",
+      "parrot",
+      "elephant",
+      "horse"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "123 years."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which animal has the shortest life span?",
+     "o": [
+      "mouse",
+      "rabbit",
+      "horse",
+      "parrot"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "4 years."
+    },
+    {
+     "t": "fill",
+     "q": "A parrot lives ____ years.",
+     "a": "80",
+     "acc": [
+      "eighty"
+     ],
+     "lvl": "متوسط",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "tf",
+     "q": "Samson the elephant is 30, and that is still young for an elephant.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Elephants live about 70 years."
+    },
+    {
+     "t": "mc",
+     "q": "Flipper is a teen in ____ years.",
+     "o": [
+      "dolphin",
+      "human",
+      "cat",
+      "elephant"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A baby in human years."
+    },
+    {
+     "t": "order",
+     "q": "Order the animals by life span, shortest first.",
+     "items": [
+      "parrot",
+      "mouse",
+      "elephant",
+      "rabbit"
+     ],
+     "a": [
+      "mouse",
+      "rabbit",
+      "elephant",
+      "parrot"
+     ],
+     "lvl": "متوسط",
+     "hint": "4, 9, 70, 80."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "An elephant lives about ____ years.",
+     "a": "70",
+     "acc": [
+      "seventy"
+     ],
+     "lvl": "سهل",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "mc",
+     "q": "Life span means ____.",
+     "o": [
+      "how long an animal lives",
+      "how fast an animal runs",
+      "how big an animal is",
+      "where an animal lives"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Years of life."
+    },
+    {
+     "t": "tf",
+     "q": "A 5-year-old cat is 74 in human years.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "36 human years."
+    }
+   ],
+   "summary": [
+    "Animal ages can be compared to human years",
+    "Life spans: turtle 123, parrot 80, elephant 70, horse 33, rabbit 9, mouse 4",
+    "A 1-year-old cat is 15 in human years",
+    "Old and young depend on the animal"
+   ],
+   "teacher": {
+    "materials": "Student book, animal chart on the board",
+    "flow": "Before reading prediction (5 min), read How Old Are They? (12 min), charts (10 min), after reading questions (10 min), exit ticket (8 min)",
+    "misconceptions": "Thinking one year is the same for all animals; reading the wrong row of the chart",
+    "diff": "Support: read the charts together. Challenge: research the life span of another animal"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_02_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Writing: Question Words and Capital Letters",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, page 16, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Write the question words When, Where, What and How",
+    "Match questions about personal information with their answers",
+    "Use capital letters for names, countries, cities, months and days",
+    "Write questions for an information form and interview classmates"
+   ],
+   "hook": {
+    "q": "The answer is Watkins. Which question word starts the question: ____ is your last name?",
+    "a": "What. What is your last name? Watkins."
+   },
+   "vocab": [
+    [
+     "capital letter",
+     "the big letter: A, B, C"
+    ],
+    [
+     "country",
+     "a land like Saudi Arabia"
+    ],
+    [
+     "city",
+     "a big town like Riyadh"
+    ],
+    [
+     "interview",
+     "to ask someone questions and write the answers"
+    ],
+    [
+     "spelling",
+     "saying the letters of a word: W-A-T-K-I-N-S"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Question and answer",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "What is your first name?",
+       "Robert."
+      ],
+      [
+       "How do you spell that?",
+       "W-A-T-K-I-N-S."
+      ],
+      [
+       "How old are you?",
+       "I'm 13."
+      ],
+      [
+       "Where are you from?",
+       "Chicago."
+      ],
+      [
+       "When is your birth date?",
+       "June 17th, 2002."
+      ],
+      [
+       "What is your last name?",
+       "Watkins."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing corner: capital letters",
+     "b": [
+      "Names begin with a capital letter: His name is Saeed Al-Hassan.",
+      "The names of countries and cities begin with a capital letter: I'm from Riyadh, Saudi Arabia.",
+      "Months and days of the week begin with a capital letter: Today is Wednesday, October 16th."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Interview a classmate",
+     "steps": [
+      "Make an information form: first name, last name, city, age, birth date.",
+      "Write the question for each line: What is your first name? ...",
+      "Ask a classmate the questions.",
+      "Write the answers. Remember to ask for spelling.",
+      "Change roles and answer your partner's questions."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ are you from? Chicago.",
+     "o": [
+      "Where",
+      "When",
+      "What",
+      "How"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A place."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "I'm from riyadh, Saudi Arabia.",
+      "I'm from Riyadh, Saudi Arabia.",
+      "i'm from Riyadh, Saudi Arabia.",
+      "I'm from Riyadh, saudi arabia."
+     ],
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Cities and countries take capitals."
+    },
+    {
+     "t": "fill",
+     "q": "____ do you spell that? W-A-T-K-I-N-S.",
+     "a": "How",
+     "acc": [
+      "how"
+     ],
+     "lvl": "سهل",
+     "hint": "Spelling."
+    },
+    {
+     "t": "tf",
+     "q": "Months begin with a small letter in English.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "They take capitals: October."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "____ is your birth date? June 17th, 2002.",
+     "o": [
+      "When",
+      "Where",
+      "How",
+      "Who"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A date."
+    },
+    {
+     "t": "mc",
+     "q": "Which day is written correctly?",
+     "o": [
+      "wednesday",
+      "Wednesday",
+      "WEDNESDAY",
+      "wEDNESDAY"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "One capital at the start."
+    },
+    {
+     "t": "fill",
+     "q": "____ old are you? I'm 13.",
+     "a": "How",
+     "acc": [
+      "how"
+     ],
+     "lvl": "سهل",
+     "hint": "Age."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "your",
+      "is",
+      "What",
+      "name",
+      "last"
+     ],
+     "a": [
+      "What",
+      "is",
+      "your",
+      "last",
+      "name"
+     ],
+     "lvl": "متوسط",
+     "hint": "Question word first."
+    },
+    {
+     "t": "tf",
+     "q": "We write Today is wednesday, October 16th with a capital W.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Days take capitals: Wednesday."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "____ is your first name? Robert.",
+     "a": "What",
+     "acc": [
+      "what"
+     ],
+     "lvl": "سهل",
+     "hint": "A name."
+    },
+    {
+     "t": "mc",
+     "q": "Which needs a capital letter?",
+     "o": [
+      "saeed",
+      "boy",
+      "school",
+      "book"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A name."
+    },
+    {
+     "t": "mc",
+     "q": "How do you spell that? asks for ____.",
+     "o": [
+      "the letters of a word",
+      "your age",
+      "your city",
+      "a date"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "W-A-T-K-I-N-S."
+    }
+   ],
+   "summary": [
+    "Question words: When, Where, What, How",
+    "Capitals for names, countries, cities, months and days",
+    "Information form questions: first name, last name, city, age, birth date",
+    "Interview classmates and remember to ask for spelling"
+   ],
+   "teacher": {
+    "materials": "Student book, blank information forms",
+    "flow": "Warm-up matching (8 min), capital letter rules (10 min), write the form questions (10 min), interviews (12 min), exit ticket (5 min)",
+    "misconceptions": "Small letters for days and months; choosing Where for a date question",
+    "diff": "Support: question word cards. Challenge: interview two classmates and write both forms"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_02_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "What Day Is Today?",
+   "title": "Project: Life Spans + Classroom English",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 2 What Day Is Today?, pages 16-17, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Research the life span of an animal, insect or plant",
+    "Say how old an animal is in human years",
+    "Understand classroom instructions: Good morning. Let's start. Please sit down.",
+    "Follow instructions only when you hear please"
+   ],
+   "hook": {
+    "q": "Your teacher says: Open your books. Then says: Please close your books. Which one do you follow in the game?",
+    "a": "Only Please close your books. In the game you follow an instruction only when you hear please."
+   },
+   "vocab": [
+    [
+     "research",
+     "to find information in books or on the internet"
+    ],
+    [
+     "insect",
+     "a small animal with six legs, like an ant"
+    ],
+    [
+     "instruction",
+     "words that tell you what to do"
+    ],
+    [
+     "take out",
+     "to remove something from a bag: Take out your pencils."
+    ],
+    [
+     "put away",
+     "to return something to its place: Put your bags away."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "worked",
+     "h": "Project: life spans",
+     "steps": [
+      "Choose an animal, an insect or a plant.",
+      "Do research and find out its life span.",
+      "Find or work out how old it is in human years.",
+      "Present your findings to the class."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Classroom English",
+     "b": [
+      "Good morning. Let's start.",
+      "Please sit down. Put your bags away.",
+      "Work with a partner.",
+      "Take out your pencils. Open your books.",
+      "Look at page twelve. Close your books.",
+      "Listen and repeat."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "The please game",
+     "steps": [
+      "Work with a partner. One reads instructions, one follows them.",
+      "Follow the instruction only when you hear please.",
+      "If there is no please, do not move.",
+      "Change roles and play again."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Take out your pencils means ____.",
+     "o": [
+      "remove the pencils from your bag",
+      "put the pencils in your bag",
+      "break the pencils",
+      "draw with the pencils"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Out of the bag."
+    },
+    {
+     "t": "mc",
+     "q": "In the please game, you follow an instruction when ____.",
+     "o": [
+      "you hear please",
+      "it is short",
+      "you like it",
+      "it is about books"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Only with please."
+    },
+    {
+     "t": "tf",
+     "q": "Put your bags away means leave your bags on the floor.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Away = in their place."
+    },
+    {
+     "t": "fill",
+     "q": "____ and repeat. (listen first)",
+     "a": "Listen",
+     "acc": [
+      "listen"
+     ],
+     "lvl": "سهل",
+     "hint": "First you listen."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is a classroom instruction?",
+     "o": [
+      "Open your books.",
+      "The book is open.",
+      "I like books.",
+      "Books are fun."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It tells you what to do."
+    },
+    {
+     "t": "order",
+     "q": "Put the teacher's instructions in order.",
+     "items": [
+      "Please sit down.",
+      "Good morning. Let's start.",
+      "Open your books.",
+      "Look at page eighteen."
+     ],
+     "a": [
+      "Good morning. Let's start.",
+      "Please sit down.",
+      "Open your books.",
+      "Look at page eighteen."
+     ],
+     "lvl": "متوسط",
+     "hint": "Greeting first."
+    },
+    {
+     "t": "fill",
+     "q": "Work with a ____. (two students together)",
+     "a": "partner",
+     "acc": [
+      "Partner"
+     ],
+     "lvl": "سهل",
+     "hint": "Two students."
+    },
+    {
+     "t": "tf",
+     "q": "A life span project can be about a plant.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Animals, insects or plants."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Look at page twelve tells you to ____.",
+     "o": [
+      "find a page in the book",
+      "close the book",
+      "read page twenty",
+      "draw a page"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Find the page."
+    },
+    {
+     "t": "fill",
+     "q": "Put your bags ____.",
+     "a": "away",
+     "acc": [
+      "Away"
+     ],
+     "lvl": "سهل",
+     "hint": "In their place."
+    },
+    {
+     "t": "tf",
+     "q": "Close your books means open your books.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Close is the opposite."
+    }
+   ],
+   "summary": [
+    "Research a life span and say it in human years",
+    "Classroom instructions tell you what to do",
+    "Take out = remove from a bag; put away = return to its place",
+    "In the game, follow an instruction only with please"
+   ],
+   "teacher": {
+    "materials": "Student book, instruction cards",
+    "flow": "Warm-up (5 min), project briefing (10 min), classroom English practice (12 min), the please game (12 min), exit ticket (6 min)",
+    "misconceptions": "Following instructions without please in the game; mixing take out and put away",
+    "diff": "Support: act out each instruction first. Challenge: give three new instructions for the class"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
