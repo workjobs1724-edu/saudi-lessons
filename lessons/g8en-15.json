@@ -1,0 +1,1721 @@
+{
+ "8": [
+  {
+   "id": "g8en_15_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Breaking News: Three Unusual Stories",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, pages 132-133, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read three unusual news stories",
+    "Learn news words: fired, shrieked, risk, wound, device",
+    "Match titles to stories: Bad Example, Tight Squeeze, Shocking Match",
+    "Ask and answer about the stories in the past progressive"
+   ],
+   "hook": {
+    "q": "What did Percy the parrot do wrong?",
+    "a": "He suddenly shrieked out improper language in front of a crowd."
+   },
+   "vocab": [
+    [
+     "attraction",
+     "something that pulls visitors"
+    ],
+    [
+     "shriek",
+     "shout loudly"
+    ],
+    [
+     "overpower",
+     "win control by strength"
+    ],
+    [
+     "anaconda",
+     "a very large snake"
+    ],
+    [
+     "broadcast",
+     "a TV or radio show"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Bad Example: Percy the parrot",
+     "b": [
+      "A parrot named Percy was fired from the Bakersville Zoo. He was one of a dozen talking parrots, which are the zoo's main attraction.",
+      "The parrots were performing in front of a crowd when Percy suddenly shrieked out improper language. The visitors and zookeepers were shocked.",
+      "The zoo decided not to risk a repeat performance in front of children and kicked Percy out of the zoo. One zookeeper said, We'll find a safe new home for Percy."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Tight Squeeze: the anaconda",
+     "b": [
+      "A 76-year-old grandfather saved his 8-year-old grandson from a 13-foot-long (4-meter-long) anaconda.",
+      "The boy was playing with friends near a small river in Cosmorama, Brazil, when the snake attacked him.",
+      "When the grandfather heard the boy's screams, he ran to the riverside and was able to get the animal off the boy. The fight between the snake and the man continued.",
+      "Finally, someone managed to give the grandfather a big knife, and the grandfather killed the snake. It normally takes five men to overpower a snake that size."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Shocking Match: lightning",
+     "b": [
+      "The last thing 17-year-old Ricardo Gordon remembers was that a storm was coming, and he was rushing to get inside. Next thing he knew, he was lying in a hospital bed.",
+      "Ricardo was listening to the live broadcast of the football game when lightning hit him.",
+      "As a result, his hair and ears were burned, and he had dark spots all over his body. The wounds on his body followed the wire of his smartphone, from his ears down to his hip.",
+      "The electric current traveled from his smartphone to his headphones. Ricardo is lucky to be alive!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Be fired means ____.",
+     "o": [
+      "lose one's job",
+      "get a job",
+      "be burned",
+      "be promoted"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the zoo story."
+    },
+    {
+     "t": "mc",
+     "q": "Shriek means ____.",
+     "o": [
+      "shout loudly",
+      "whisper",
+      "sing",
+      "cry quietly"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Percy."
+    },
+    {
+     "t": "mc",
+     "q": "What was the grandson doing when the snake appeared?",
+     "o": [
+      "Playing with friends near a river",
+      "Swimming alone",
+      "Fishing",
+      "Sleeping"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the story."
+    },
+    {
+     "t": "mc",
+     "q": "What was Ricardo doing when he was struck by lightning?",
+     "o": [
+      "Listening to the football game on his smartphone",
+      "Playing football",
+      "Running home",
+      "Watching TV"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the story."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Risk means ____.",
+     "o": [
+      "take a chance",
+      "be safe",
+      "win",
+      "lose"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not risk a repeat."
+    },
+    {
+     "t": "mc",
+     "q": "Get control means ____.",
+     "o": [
+      "dominate",
+      "run away",
+      "hide",
+      "shout"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Overpower."
+    },
+    {
+     "t": "mc",
+     "q": "A wound is ____.",
+     "o": [
+      "an injury",
+      "a device",
+      "a wire",
+      "a storm"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Injury."
+    },
+    {
+     "t": "mc",
+     "q": "A device is ____.",
+     "o": [
+      "a piece of equipment",
+      "a wound",
+      "a storm",
+      "a snake"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The smartphone."
+    },
+    {
+     "t": "fill",
+     "q": "The wounds followed the wire of his smartphone, from his ears down to his ____.",
+     "a": "hip",
+     "acc": [
+      "Hip"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the story."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "It normally takes ____ men to overpower a snake that size.",
+     "a": "five",
+     "acc": [
+      "Five",
+      "5"
+     ],
+     "lvl": "متوسط",
+     "hint": "The hero was strong."
+    },
+    {
+     "t": "mc",
+     "q": "What was Ricardo doing when the lightning hit him? He ____ listening to the game.",
+     "o": [
+      "was",
+      "is",
+      "were",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past progressive."
+    },
+    {
+     "t": "tf",
+     "q": "Ricardo died from the lightning.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He is lucky to be alive."
+    }
+   ],
+   "summary": [
+    "Percy the parrot fired for improper language",
+    "Grandfather, 76, saved his grandson from an anaconda",
+    "Ricardo struck by lightning while listening to the game",
+    "News words: fired, shriek, risk, get control, wound, device"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read the three stories (15 min), vocabulary match (8 min), Quick Check (8 min), pair work (9 min)",
+    "misconceptions": "was/were with the wrong subject",
+    "diff": "Support: the story cards. Challenge: retell one story in four sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_15_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Grammar: Past Progressive + When",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, pages 134-135, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Form the past progressive: was/were + verb-ing",
+    "Use when: a long action interrupted by a short one",
+    "Answer: What were you doing when I called you?",
+    "Write sentences about interrupted actions"
+   ],
+   "hook": {
+    "q": "What were you doing when I called you?",
+    "a": "I was taking a shower."
+   },
+   "vocab": [
+    [
+     "interrupt",
+     "stop something in the middle"
+    ],
+    [
+     "continuous",
+     "going on without stopping"
+    ],
+    [
+     "noise",
+     "a sound"
+    ],
+    [
+     "elevator",
+     "a moving room between floors"
+    ],
+    [
+     "thief",
+     "a person who steals"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Past progressive",
+     "head": [
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "I/He/She/It was sleeping. We/You/They were sleeping."
+      ],
+      [
+       "Negative",
+       "I/He/She/It wasn't sleeping. We/You/They weren't sleeping."
+      ],
+      [
+       "Yes-No question",
+       "Was I/he/she/it sleeping? Were we/you/they sleeping?"
+      ],
+      [
+       "Short answers",
+       "Yes, I was. / No, I wasn't. Yes, they were. / No, they weren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Past progressive + when",
+     "b": [
+      "Use when to indicate that a longer, continuous action is interrupted by a shorter one.",
+      "Action 1: I was taking a shower. Action 2: The telephone rang.",
+      "I was taking a shower when the telephone rang.",
+      "What were you doing when I called you? I was taking a shower."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Examples from the exercise",
+     "b": [
+      "Jack was sleeping when he heard the noise.",
+      "Asma was cooking dinner when the electricity went out.",
+      "The thief was stealing the car when the police arrested him.",
+      "The students were waiting for the bus when the rain started."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Asma ____ dinner when the electricity went out. (cook)",
+     "o": [
+      "was cooking",
+      "cooked",
+      "were cooking",
+      "is cooking"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "She = was + -ing."
+    },
+    {
+     "t": "mc",
+     "q": "The people ____ home when the fire started. (go)",
+     "o": [
+      "were going",
+      "was going",
+      "gone",
+      "goes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "People = were."
+    },
+    {
+     "t": "mc",
+     "q": "Majid ____ at the trees when he saw the parrot. (look)",
+     "o": [
+      "was looking",
+      "were looking",
+      "looked",
+      "looks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He = was."
+    },
+    {
+     "t": "mc",
+     "q": "The thief ____ the car when the police arrested him. (steal)",
+     "o": [
+      "was stealing",
+      "were stealing",
+      "stealed",
+      "steals"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One thief."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The students ____ for the bus when the rain started. (wait)",
+     "o": [
+      "were waiting",
+      "was waiting",
+      "waited",
+      "waits"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They = were."
+    },
+    {
+     "t": "mc",
+     "q": "What were you doing when I called? I ____ a shower. (take)",
+     "o": [
+      "was taking",
+      "were taking",
+      "taked",
+      "took"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I was."
+    },
+    {
+     "t": "mc",
+     "q": "The long action uses the ____.",
+     "o": [
+      "past progressive",
+      "simple past",
+      "present",
+      "future"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Continuous."
+    },
+    {
+     "t": "mc",
+     "q": "The short interrupting action uses the ____.",
+     "o": [
+      "simple past",
+      "past progressive",
+      "present",
+      "will"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rang, started."
+    },
+    {
+     "t": "fill",
+     "q": "Mr. Smith was mowing the ____ when the guests arrived.",
+     "a": "lawn",
+     "acc": [
+      "Lawn"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I was taking a shower when the telephone ____.",
+     "a": "rang",
+     "acc": [
+      "Rang"
+     ],
+     "lvl": "متوسط",
+     "hint": "ring-rang."
+    },
+    {
+     "t": "mc",
+     "q": "Were they sleeping? No, they ____.",
+     "o": [
+      "weren't",
+      "wasn't",
+      "didn't",
+      "aren't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "tf",
+     "q": "The workers was leaving is correct.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "were."
+    }
+   ],
+   "summary": [
+    "Past progressive: was/were + -ing",
+    "Long action + when + short action",
+    "I was taking a shower when the phone rang",
+    "Questions: What were you doing when...?"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), past progressive forms (10 min), when sentences (10 min), make sentences (10 min), the Smiths exercise (10 min)",
+    "misconceptions": "was + -ing for the short action too",
+    "diff": "Support: the examples. Challenge: write five when sentences about yesterday"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_15_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Listening: Conversations + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, pages 135-136, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and match conversations to pictures",
+    "Practice word stress: first, second, third syllable",
+    "Talk about elevators, blackouts and unusual incidents",
+    "Describe a situation where you couldn't communicate"
+   ],
+   "hook": {
+    "q": "Were you ever in a blackout? What were you doing?",
+    "a": "Yes. I was doing my homework when the lights went out. We used candles."
+   },
+   "vocab": [
+    [
+     "blackout",
+     "a time with no electricity"
+    ],
+    [
+     "syllable",
+     "a beat in a word"
+    ],
+    [
+     "stress",
+     "the strong part of a word"
+    ],
+    [
+     "incident",
+     "an event, often unusual"
+    ],
+    [
+     "communicate",
+     "talk or send messages"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening",
+     "b": [
+      "Listen and match each conversation to a picture.",
+      "Write the number of the conversation next to the correct picture.",
+      "Listen for the key words: what were they doing, what happened."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: word stress",
+     "b": [
+      "1st syllable: lightning, language.",
+      "2nd syllable: performance, electric, attraction.",
+      "3rd syllable: electricity."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Are you scared of elevators or small spaces? Why?",
+      "Were you ever in a blackout? What were you doing when it happened? What did you do?",
+      "Did you ever hear about an unusual incident? Describe it.",
+      "Were you ever in a situation where you couldn't communicate with anyone? Explain."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A blackout is ____.",
+     "o": [
+      "a time with no electricity",
+      "a dark room",
+      "a storm",
+      "night"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "No power."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has stress on the 1st syllable?",
+     "o": [
+      "lightning",
+      "performance",
+      "electric",
+      "attraction"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "LIGHT-ning."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has stress on the 2nd syllable?",
+     "o": [
+      "performance",
+      "lightning",
+      "electricity",
+      "language"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "per-FOR-mance."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has stress on the 3rd syllable?",
+     "o": [
+      "electricity",
+      "electric",
+      "language",
+      "lightning"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "e-lec-TRI-city."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "An incident is ____.",
+     "o": [
+      "an event, often unusual",
+      "a building",
+      "a machine",
+      "a person"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "An event."
+    },
+    {
+     "t": "mc",
+     "q": "Communicate means ____.",
+     "o": [
+      "talk or send messages",
+      "sleep",
+      "travel",
+      "eat"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Talk."
+    },
+    {
+     "t": "mc",
+     "q": "What were you doing when the blackout happened? I ____ TV.",
+     "o": [
+      "was watching",
+      "watched",
+      "am watching",
+      "watch"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past progressive."
+    },
+    {
+     "t": "fill",
+     "q": "Small spaces make some people ____.",
+     "a": "scared",
+     "acc": [
+      "Scared",
+      "afraid",
+      "nervous"
+     ],
+     "lvl": "سهل",
+     "hint": "Fear."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Attraction has the stress on the ____ syllable.",
+     "a": "second",
+     "acc": [
+      "Second",
+      "2nd"
+     ],
+     "lvl": "متوسط",
+     "hint": "a-TTRAC-tion."
+    },
+    {
+     "t": "mc",
+     "q": "An unusual incident is ____.",
+     "o": [
+      "something strange that happened",
+      "a normal day",
+      "a lesson",
+      "a meal"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Unusual."
+    },
+    {
+     "t": "tf",
+     "q": "Language is stressed on the last syllable.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "First."
+    }
+   ],
+   "summary": [
+    "Listening: match conversations to pictures",
+    "Stress: LIGHTning, perFORmance, elecTRIcity",
+    "Talk about blackouts and unusual incidents",
+    "Describe a time you couldn't communicate"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and matching (15 min), word stress (8 min), About You discussion (17 min)",
+    "misconceptions": "Stress on the wrong syllable",
+    "diff": "Support: the stress list. Challenge: describe an unusual incident in the past progressive"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_15_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Conversation: Trapped in the Elevator",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, page 136, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the interview with Robert the delivery boy",
+    "Tell a story in the past progressive",
+    "Use Real Talk: kept my cool",
+    "Talk about an important event and what you were doing"
+   ],
+   "hook": {
+    "q": "How did Robert keep his cool in the elevator?",
+    "a": "He didn't get stressed. He ate the pizza, drank the soda, and went to sleep."
+   },
+   "vocab": [
+    [
+     "deliver",
+     "take something to a person"
+    ],
+    [
+     "high-rise",
+     "a very tall building"
+    ],
+    [
+     "alarm button",
+     "a button that makes a loud warning sound"
+    ],
+    [
+     "stuck",
+     "unable to move"
+    ],
+    [
+     "resident",
+     "a person who lives in a place"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Reporter: So, Robert, could you tell us what happened?",
+      "Robert: Well, I was delivering a pizza and a bottle of soda to a high-rise apartment building last Friday night when the elevator broke down.",
+      "Robert: I shouted and pushed the alarm button, but no one heard me.",
+      "Reporter: Why didn't you just use your cell phone to call someone? Robert: I wasn't carrying my cell phone. I just forgot it.",
+      "Robert: I was stuck in there for 10 hours. Not really scared. I kept my cool. I ate the pizza and drank the soda. Then I went to sleep.",
+      "Robert: Well, finally, some residents called the building manager because the elevator wasn't working. When they got the elevator started, I was sleeping on the floor of the elevator with the empty pizza box."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "kept my cool = didn't get stressed."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Choose an important event that happened in your town or country.",
+      "Say what you were doing at the time.",
+      "I was watching TV when I heard the news."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What was Robert doing in the building?",
+     "o": [
+      "Delivering a pizza and a soda",
+      "Visiting a friend",
+      "Fixing the elevator",
+      "Working"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "How did he get stuck?",
+     "o": [
+      "The elevator broke down",
+      "He lost the key",
+      "The door was locked",
+      "The stairs were closed"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Broke down."
+    },
+    {
+     "t": "mc",
+     "q": "Why didn't he use his cell phone?",
+     "o": [
+      "He wasn't carrying it; he forgot it",
+      "It was broken",
+      "No signal",
+      "The battery died"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Forgot it."
+    },
+    {
+     "t": "mc",
+     "q": "How long was he in the elevator?",
+     "o": [
+      "10 hours",
+      "1 hour",
+      "10 minutes",
+      "2 days"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "How did he get out?",
+     "o": [
+      "Residents called the building manager, who got the elevator started",
+      "He climbed out",
+      "The police came",
+      "He fixed it"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The manager."
+    },
+    {
+     "t": "mc",
+     "q": "Kept my cool means ____.",
+     "o": [
+      "didn't get stressed",
+      "felt cold",
+      "shouted",
+      "cried"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "When they got the elevator started, Robert was ____.",
+     "o": [
+      "sleeping on the floor with the empty pizza box",
+      "shouting",
+      "eating",
+      "crying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What kind of person is Robert?",
+     "o": [
+      "Calm",
+      "Nervous",
+      "Angry",
+      "Careless always"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He kept his cool."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "was",
+      "I",
+      "delivering",
+      "pizza",
+      "a"
+     ],
+     "a": [
+      "I",
+      "was",
+      "delivering",
+      "a",
+      "pizza"
+     ],
+     "lvl": "سهل",
+     "hint": "I first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I shouted and pushed the alarm button, but no one ____ me.",
+     "a": "heard",
+     "acc": [
+      "Heard"
+     ],
+     "lvl": "متوسط",
+     "hint": "hear-heard."
+    },
+    {
+     "t": "mc",
+     "q": "A high-rise is ____.",
+     "o": [
+      "a very tall building",
+      "a small house",
+      "a shop",
+      "a school"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Tall."
+    },
+    {
+     "t": "tf",
+     "q": "Robert panicked in the elevator.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He kept his cool."
+    }
+   ],
+   "summary": [
+    "Robert was delivering a pizza when the elevator broke down",
+    "No phone; stuck 10 hours; kept his cool",
+    "He ate the pizza and slept; the manager fixed the elevator",
+    "Tell what you were doing during an important event"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), your turn (15 min)",
+    "misconceptions": "broke down = cried (here: stopped working)",
+    "diff": "Support: the conversation. Challenge: retell Robert's story in five sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_15_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Reading: Age Means Nothing",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, page 137, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read the story of six-year-old Marta and the carjacker",
+    "Follow the events in order",
+    "Complete sentences with the story's events",
+    "Discuss: is it a good idea to try to stop a thief?"
+   ],
+   "hook": {
+    "q": "Why does the headline say Age Means Nothing?",
+    "a": "Because a six-year-old girl was brave enough to stop the car thief and save herself and her brother."
+   },
+   "vocab": [
+    [
+     "stranger",
+     "a person you don't know"
+    ],
+    [
+     "carjacker",
+     "a person who steals a car with people in it"
+    ],
+    [
+     "fist",
+     "a closed hand"
+    ],
+    [
+     "grip",
+     "a tight hold"
+    ],
+    [
+     "brave",
+     "not afraid"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The carjacking",
+     "b": [
+      "Six-year-old Marta Garcia was sitting with her little three-year-old brother in the backseat of the family car as her dad prepared to take the wheel.",
+      "Suddenly a stranger appeared and pushed Marta's father out of the way. He wanted to steal the car.",
+      "The father fought back, but the thief overpowered him and got in the car. Marta's father was holding on to the car door and screaming when the man started to drive down the road.",
+      "He said later, My children were in there. I wasn't going to let go. Finally he lost his grip on the car and fell onto the road."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Marta fights back",
+     "b": [
+      "But Marta wasn't going to let the thief get away with that. She started hitting the carjacker with her fists and pulling his hair.",
+      "Finally he got tired of it, stopped the car, and ordered the two children out.",
+      "Marta took her brother from his car seat and helped him get out of the car.",
+      "Some minutes later, when Marta's father looked up, he couldn't believe his eyes. His two kids were coming toward him. Marta was holding her brother's hand."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What Marta said",
+     "b": [
+      "Marta said, I wasn't scared. I wanted us to be safe. I was hitting the bad man. I just wanted Daddy.",
+      "The local police officer said, Marta is a brave little girl."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Marta was sitting in the backseat when ____.",
+     "o": [
+      "a stranger appeared and pushed her father out of the way",
+      "the car broke down",
+      "it started to rain",
+      "her mother called"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Marta's father fought with the thief, but ____.",
+     "o": [
+      "the thief overpowered him and got in the car",
+      "he won",
+      "the police came",
+      "the thief ran away"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Marta hit the thief and pulled his hair until ____.",
+     "o": [
+      "he got tired of it, stopped the car and ordered the children out",
+      "he drove faster",
+      "he cried",
+      "the police arrived"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Marta's dad was sitting on the side of the road when ____.",
+     "o": [
+      "his two kids came toward him",
+      "the car came back",
+      "an ambulance came",
+      "it got dark"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A stranger is ____.",
+     "o": [
+      "a person you don't know",
+      "a friend",
+      "a relative",
+      "a policeman"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Unknown."
+    },
+    {
+     "t": "mc",
+     "q": "Lost his grip means he ____.",
+     "o": [
+      "couldn't hold on anymore",
+      "held tighter",
+      "fell asleep",
+      "let the car go on purpose"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Grip."
+    },
+    {
+     "t": "mc",
+     "q": "Marta was holding her brother's ____.",
+     "o": [
+      "hand",
+      "bag",
+      "toy",
+      "coat"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The police officer called Marta ____.",
+     "o": [
+      "a brave little girl",
+      "foolish",
+      "unlucky",
+      "fast"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Brave."
+    },
+    {
+     "t": "fill",
+     "q": "My children were in there. I wasn't going to let ____.",
+     "a": "go",
+     "acc": [
+      "Go"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "She started hitting the carjacker with her fists and pulling his ____.",
+     "a": "hair",
+     "acc": [
+      "Hair"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Brave means ____.",
+     "o": [
+      "not afraid",
+      "very scared",
+      "angry",
+      "fast"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not afraid."
+    },
+    {
+     "t": "tf",
+     "q": "Marta was ten years old.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Six."
+    }
+   ],
+   "summary": [
+    "A carjacker pushed Marta's father and stole the car with the kids inside",
+    "The father held the door until he lost his grip",
+    "Marta hit the thief until he stopped and let the children out",
+    "Age means nothing: a brave six-year-old"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the story (12 min), event order (8 min), After Reading (10 min), discussion (10 min)",
+    "misconceptions": "Marta was scared; she says she wasn't",
+    "diff": "Support: the story cards. Challenge: retell the story with two past progressive sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_15_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Writing: Summarize a News Story",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, page 138, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Follow the steps for writing a summary",
+    "Use an event chain diagram for notes",
+    "Delete unnecessary information and add no opinions",
+    "Summarize a news story with your own headline"
+   ],
+   "hook": {
+    "q": "What are the five steps for writing a summary?",
+    "a": "Skim for the main idea, find the important information, delete the unnecessary, add no opinions, use your own words."
+   },
+   "vocab": [
+    [
+     "summary",
+     "a short version of a text"
+    ],
+    [
+     "skim",
+     "read quickly for the main idea"
+    ],
+    [
+     "event chain",
+     "events in order, one by one"
+    ],
+    [
+     "headline",
+     "the title of a news story"
+    ],
+    [
+     "unnecessary",
+     "not needed"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner: the summary steps",
+     "b": [
+      "1. Skim the text for the main idea.",
+      "2. Find the important information.",
+      "3. Delete any unnecessary information.",
+      "4. Do not add any opinions of your own.",
+      "5. Use your own words to write the summary."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Event chain: the elevator story",
+     "b": [
+      "Robert was delivering a pizza last Friday night.",
+      "The elevator in the building broke down.",
+      "He was trapped in the elevator for 10 hours.",
+      "He stayed calm, ate the pizza, and fell asleep.",
+      "The manager came to fix the elevator."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model summary",
+     "b": [
+      "Delivery Boy Trapped in Elevator.",
+      "Last Friday night, Robert was delivering a pizza to an apartment building. The elevator broke down and he was trapped inside. Robert didn't panic. He ate the pizza and fell asleep. Ten hours later, the building manager came to fix the elevator and he found Robert asleep inside."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your summary",
+     "steps": [
+      "Choose a news story from the unit: Percy, the anaconda, or the lightning.",
+      "Write notes in an event chain diagram.",
+      "Write the summary in your own words from your notes.",
+      "Write your own headline for the story."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The first step in writing a summary is ____.",
+     "o": [
+      "skim the text for the main idea",
+      "write the headline",
+      "add your opinion",
+      "copy the text"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Step 1."
+    },
+    {
+     "t": "mc",
+     "q": "A summary should not include ____.",
+     "o": [
+      "your own opinions",
+      "the main idea",
+      "important information",
+      "your own words"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No opinions."
+    },
+    {
+     "t": "mc",
+     "q": "In the model summary, Robert didn't ____.",
+     "o": [
+      "panic",
+      "eat",
+      "sleep",
+      "deliver"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He stayed calm."
+    },
+    {
+     "t": "mc",
+     "q": "The building manager found Robert ____.",
+     "o": [
+      "asleep inside the elevator",
+      "crying",
+      "shouting",
+      "hurt"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the summary."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Skim means ____.",
+     "o": [
+      "read quickly for the main idea",
+      "read every word slowly",
+      "translate",
+      "memorize"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Quick read."
+    },
+    {
+     "t": "mc",
+     "q": "A headline is ____.",
+     "o": [
+      "the title of a news story",
+      "the last sentence",
+      "a picture",
+      "a name"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Title."
+    },
+    {
+     "t": "mc",
+     "q": "An event chain shows events ____.",
+     "o": [
+      "in order",
+      "in any order",
+      "only the end",
+      "only the start"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One by one."
+    },
+    {
+     "t": "fill",
+     "q": "Delete any ____ information.",
+     "a": "unnecessary",
+     "acc": [
+      "Unnecessary"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not needed."
+    },
+    {
+     "t": "order",
+     "q": "Put the summary steps in order.",
+     "items": [
+      "Skim for the main idea",
+      "Find important information",
+      "Delete unnecessary information",
+      "Use your own words"
+     ],
+     "a": [
+      "Skim for the main idea",
+      "Find important information",
+      "Delete unnecessary information",
+      "Use your own words"
+     ],
+     "lvl": "متوسط",
+     "hint": "Skim first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The elevator in the building broke ____.",
+     "a": "down",
+     "acc": [
+      "Down"
+     ],
+     "lvl": "متوسط",
+     "hint": "Stopped working."
+    },
+    {
+     "t": "mc",
+     "q": "Use your ____ words to write the summary.",
+     "o": [
+      "own",
+      "friend's",
+      "book's",
+      "teacher's"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not copied."
+    },
+    {
+     "t": "tf",
+     "q": "A good summary adds your opinion.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "No opinions."
+    }
+   ],
+   "summary": [
+    "Summary steps: skim, find, delete, no opinions, own words",
+    "Event chain for notes",
+    "Model: Delivery Boy Trapped in Elevator",
+    "Summarize a story and write your own headline"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), event chain (8 min), model summary (8 min), write your summary (14 min)",
+    "misconceptions": "Copying sentences; adding opinions",
+    "diff": "Support: the model. Challenge: summarize the Marta story in three sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_15_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 15: Today's News",
+   "title": "Project: Unusual News + Adverbs of Degree, Could/Was Able To",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Today's News, page 139, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use adverbs of degree: absolutely, almost, completely, extremely, hardly, quite",
+    "Place adverbs of degree before the main verb or adjective",
+    "Use could/was able to for general past ability",
+    "Use was able to, not could, for one specific past action"
+   ],
+   "hook": {
+    "q": "He was able to rescue his grandson. Why not 'He could rescue his grandson' here?",
+    "a": "For one specific past action, we use was/were able to, not could."
+   },
+   "vocab": [
+    [
+     "degree",
+     "how much, the intensity"
+    ],
+    [
+     "score",
+     "your result on a test"
+    ],
+    [
+     "helpless",
+     "unable to do anything"
+    ],
+    [
+     "thrilled",
+     "very happy and excited"
+    ],
+    [
+     "stand",
+     "accept, bear: couldn't stand it"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Adverbs of degree",
+     "b": [
+      "Adverbs of degree tell about the intensity of a verb, adjective, or adverb.",
+      "absolutely, almost, completely, extremely, hardly, just, quite, really, very.",
+      "They go before the main verb and before the adjective or adverb.",
+      "I absolutely agree with you. He was just running. You almost missed your flight.",
+      "He can hardly stand up. The students did quite well. He is completely exhausted."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Could and was able to",
+     "b": [
+      "We use could and was able to to talk about general ability in the past.",
+      "I could run fast when I was young. I was able to run fast when I was young.",
+      "They couldn't see in the dark. They weren't able to see in the dark.",
+      "We use was/were able to, but not could, to talk about one specific past action.",
+      "He was able to rescue his grandson."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Test scores",
+     "head": [
+      "Sentence",
+      "Score"
+     ],
+     "rows": [
+      [
+       "Jason completely failed the test.",
+       "30%"
+      ],
+      [
+       "Mark almost passed the test.",
+       "58%"
+      ],
+      [
+       "Ali's test was absolutely perfect.",
+       "100%"
+      ],
+      [
+       "Bill did extremely well on the test.",
+       "95%"
+      ],
+      [
+       "Fahd's test result was quite good.",
+       "75%"
+      ],
+      [
+       "Tom was just able to pass.",
+       "60%"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Jason completely failed the test. His score was ____.",
+     "o": [
+      "30%",
+      "100%",
+      "58%",
+      "75%"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Failed."
+    },
+    {
+     "t": "mc",
+     "q": "Mark almost passed the test. His score was ____.",
+     "o": [
+      "58%",
+      "60%",
+      "30%",
+      "100%"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Just below 60."
+    },
+    {
+     "t": "mc",
+     "q": "Ali's test was absolutely perfect. His score was ____.",
+     "o": [
+      "100%",
+      "95%",
+      "75%",
+      "60%"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Perfect."
+    },
+    {
+     "t": "mc",
+     "q": "Tom was just able to pass. His score was ____.",
+     "o": [
+      "60%",
+      "58%",
+      "95%",
+      "30%"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "60% = pass."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Adverbs of degree go ____.",
+     "o": [
+      "before the main verb and before the adjective",
+      "at the end always",
+      "after the noun",
+      "before the subject"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Position."
+    },
+    {
+     "t": "mc",
+     "q": "The man was very strong and ____ overpower Mr. Garcia.",
+     "o": [
+      "was able to",
+      "could to",
+      "able to",
+      "is able to"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One specific action."
+    },
+    {
+     "t": "mc",
+     "q": "Marta ____ help her brother out of the car. (one specific action)",
+     "o": [
+      "was able to",
+      "could to",
+      "is able",
+      "able"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Specific action."
+    },
+    {
+     "t": "mc",
+     "q": "I could run fast when I was young. Could here shows ____.",
+     "o": [
+      "general past ability",
+      "one specific action",
+      "future",
+      "permission"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "General."
+    },
+    {
+     "t": "fill",
+     "q": "He can ____ stand up. He's too tired. (almost not)",
+     "a": "hardly",
+     "acc": [
+      "Hardly"
+     ],
+     "lvl": "متوسط",
+     "hint": "Barely."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Mr. Garcia was absolutely ____ to see his children again. (very happy)",
+     "a": "thrilled",
+     "acc": [
+      "Thrilled"
+     ],
+     "lvl": "متوسط",
+     "hint": "Very happy."
+    },
+    {
+     "t": "mc",
+     "q": "Finally, the thief couldn't stand it any longer. Stand here means ____.",
+     "o": [
+      "accept or bear",
+      "get up",
+      "watch",
+      "stop"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Tolerate."
+    },
+    {
+     "t": "tf",
+     "q": "We use could for one specific past action.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Use was able to."
+    }
+   ],
+   "summary": [
+    "Adverbs of degree: absolutely, almost, completely, extremely, hardly, quite",
+    "They go before the main verb or adjective",
+    "General past ability: could or was able to",
+    "One specific past action: was/were able to, not could"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), adverbs of degree (10 min), could/was able to (10 min), test scores exercise (8 min), circle the words exercise (12 min)",
+    "misconceptions": "could for a single specific action; adverb position",
+    "diff": "Support: the cards. Challenge: write three sentences about abilities with was able to"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
