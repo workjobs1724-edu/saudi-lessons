@@ -1,0 +1,1666 @@
+{
+  "9": [
+    {
+      "id": "g9en_10_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Listen and Discuss: Common Family Complaints",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 110-111, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about family problems and household chores",
+        "Use the present perfect with yet and already",
+        "List common complaints in families",
+        "Make requests about annoying behavior"
+      ],
+      "hook": {
+        "q": "Which of the problems in the pictures happen in your family?",
+        "a": "For example: my brother borrows my things without asking."
+      },
+      "vocab": [
+        [
+          "chore",
+          "a regular job at home, like the dishes"
+        ],
+        [
+          "complaint",
+          "saying something annoys you"
+        ],
+        [
+          "to borrow",
+          "to take and use something of someone's"
+        ],
+        [
+          "to share",
+          "to use something together"
+        ],
+        [
+          "dishwashing liquid",
+          "soap for washing dishes"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "In the pictures",
+          "b": [
+            "Have you cleaned up your room yet? - Yes, I've already done it.",
+            "Have you finished using my scissors? - I gave them back to you.",
+            "Why haven't you done the dishes yet? - Because I was doing homework. And there's no dishwashing liquid.",
+            "Have you fed the goldfish yet? - Yes, I've just given them some food.",
+            "Please stop playing that game. I can't stand listening to it anymore.",
+            "Please put away my hair dryer after you use it. - OK. And can I borrow your shampoo?",
+            "Who used my toothpaste?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Common complaints in families",
+          "b": [
+            "Leaving dirty clothes and shoes all around the house.",
+            "Using someone else's hairbrush.",
+            "Splashing toothpaste all over the bathroom mirror.",
+            "Borrowing things and not asking first; not cleaning your room.",
+            "Spending a lot of time in the bathroom; playing the TV or video games very loudly."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pair Work",
+          "b": [
+            "Have you taken the garbage out yet? - Yes, I've already done it. / No, I haven't done it yet.",
+            "Please stop using my hair dryer. - Don't you remember? You lent it to me.",
+            "I can't stand people eating while they're using the computer."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Why hasn't the boy done the dishes yet?",
+          "o": [
+            "He was doing homework",
+            "He was sleeping",
+            "He was out",
+            "He did them"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "And no dishwashing liquid."
+        },
+        {
+          "t": "fill",
+          "q": "Who used my ____?",
+          "a": "toothpaste",
+          "acc": [
+            "Toothpaste"
+          ],
+          "lvl": "سهل",
+          "hint": "The unit title."
+        },
+        {
+          "t": "mc",
+          "q": "What can't the father stand?",
+          "o": [
+            "Listening to the game",
+            "Doing dishes",
+            "Feeding fish",
+            "Homework"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Please stop playing that game."
+        },
+        {
+          "t": "mc",
+          "q": "What should the sister do after using the hair dryer?",
+          "o": [
+            "Put it away",
+            "Throw it away",
+            "Sell it",
+            "Hide it"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the pictures."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A common family complaint:",
+          "o": [
+            "Borrowing things and not asking first",
+            "Doing homework",
+            "Feeding pets",
+            "Cooking dinner"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "tf",
+          "q": "The girl has just given the goldfish some food.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Yes, I've just given them some food."
+        },
+        {
+          "t": "fill",
+          "q": "Have you taken the garbage out ____?",
+          "a": "yet",
+          "acc": [
+            "Yet"
+          ],
+          "lvl": "سهل",
+          "hint": "Present perfect question."
+        },
+        {
+          "t": "mc",
+          "q": "The boy wants to borrow his sister's:",
+          "o": [
+            "shampoo",
+            "scissors",
+            "hair dryer",
+            "toothbrush"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Can I borrow your shampoo?"
+        },
+        {
+          "t": "tf",
+          "q": "Splashing toothpaste on the mirror is a common complaint.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the list."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Please stop playing that game. I can't ____ listening to it anymore.",
+          "a": "stand",
+          "acc": [
+            "Stand"
+          ],
+          "lvl": "متوسط",
+          "hint": "can't stand + gerund."
+        },
+        {
+          "t": "mc",
+          "q": "'Sharing is Caring' means:",
+          "o": [
+            "sharing things with family is good",
+            "never share",
+            "buy your own",
+            "hide your things"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The unit theme."
+        },
+        {
+          "t": "tf",
+          "q": "The pictures show a family with no problems.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "They show complaints."
+        }
+      ],
+      "summary": "Sharing is Caring: a family's picture story - cleaning rooms, returning scissors, unwashed dishes, feeding the goldfish, a loud game, a borrowed hair dryer, and the question Who used my toothpaste? Common complaints in families: dirty clothes everywhere, using someone's hairbrush, toothpaste on the mirror, borrowing without asking, not cleaning your room, long bathroom visits, and loud TV or video games.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 110-111",
+          "Picture",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: family complaints",
+          "Read the picture speech bubbles",
+          "Common complaints list",
+          "Quick Check and Pair Work",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking 'yet' is used in positive answers",
+          "Forgetting that chores means housework"
+        ],
+        "diff": "Stronger students list two more complaints not in the book"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_10_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Grammar: Present Perfect, Gerunds, and Two-Word Verbs",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 112-113, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use present perfect with already, yet, just",
+        "Use the gerund after verbs like enjoy and can't stand",
+        "Use two-word verbs with objects and pronouns",
+        "Rewrite sentences in two ways"
+      ],
+      "hook": {
+        "q": "Have you done your homework yet?",
+        "a": "Yes, I've already done it. / No, I haven't done it yet."
+      },
+      "vocab": [
+        [
+          "already",
+          "before now, earlier than expected"
+        ],
+        [
+          "yet",
+          "until now (in questions and negatives)"
+        ],
+        [
+          "just",
+          "a very short time ago"
+        ],
+        [
+          "gerund",
+          "the -ing form of a verb"
+        ],
+        [
+          "phrasal verb",
+          "verb + particle: turn down, put away"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Present perfect: already, yet, just",
+          "head": [
+            "Type",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Question",
+              "Have you done the dishes yet?"
+            ],
+            [
+              "Affirmative",
+              "Yes, I've already done them. / Yes, I've just washed them."
+            ],
+            [
+              "Negative",
+              "No, I haven't done them yet."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Verb + gerund",
+          "b": [
+            "Use the gerund (-ing) after: avoid, can't stand, enjoy, finish, give up, hate, imagine, keep, mind, miss, stop, suggest.",
+            "He can't stand waiting in line.",
+            "I don't enjoy sitting in the sun.",
+            "They stop playing tennis in the winter.",
+            "We miss being with our friends."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Two-word verbs",
+          "b": [
+            "They have a verb + particle: Turn down the TV. Put away your clothes.",
+            "The object can come between: Turn the TV down. Put your clothes away.",
+            "Object pronouns ALWAYS come between: Turn it down. Put them away."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Have you done the dishes ____?",
+          "o": [
+            "yet",
+            "already",
+            "just",
+            "ever since"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Questions take yet."
+        },
+        {
+          "t": "fill",
+          "q": "Yes, I've ____ done them.",
+          "a": "already",
+          "acc": [
+            "Already"
+          ],
+          "lvl": "سهل",
+          "hint": "Earlier than expected."
+        },
+        {
+          "t": "mc",
+          "q": "He can't stand ____ in line.",
+          "o": [
+            "waiting",
+            "wait",
+            "to wait",
+            "waited"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "can't stand + gerund."
+        },
+        {
+          "t": "mc",
+          "q": "Turn it down. The pronoun goes:",
+          "o": [
+            "between verb and particle",
+            "at the end",
+            "at the start",
+            "nowhere"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Never 'turn down it'."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which verb takes a gerund?",
+          "o": [
+            "enjoy",
+            "want",
+            "must",
+            "will"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "enjoy + -ing."
+        },
+        {
+          "t": "tf",
+          "q": "We miss being with our friends uses a gerund.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "miss + being."
+        },
+        {
+          "t": "fill",
+          "q": "Put your clothes ____.",
+          "a": "away",
+          "acc": [
+            "Away"
+          ],
+          "lvl": "سهل",
+          "hint": "A two-word verb."
+        },
+        {
+          "t": "mc",
+          "q": "I don't enjoy sitting in the sun. 'Sitting' is a:",
+          "o": [
+            "gerund",
+            "noun only",
+            "adjective",
+            "particle"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The -ing form."
+        },
+        {
+          "t": "tf",
+          "q": "You can say 'Put away them'.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Say: Put them away."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I've ____ washed them - a minute ago!",
+          "a": "just",
+          "acc": [
+            "Just"
+          ],
+          "lvl": "متوسط",
+          "hint": "A very short time ago."
+        },
+        {
+          "t": "mc",
+          "q": "They stop ____ tennis in the winter.",
+          "o": [
+            "playing",
+            "play",
+            "to play",
+            "played"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "stop + gerund."
+        },
+        {
+          "t": "tf",
+          "q": "Already often appears in affirmative sentences.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "I've already done it."
+        }
+      ],
+      "summary": "Present perfect with already, yet, just: Have you done the dishes yet? - Yes, I've already done them / No, I haven't done them yet / Yes, I've just washed them. Verb + gerund: after avoid, can't stand, enjoy, finish, give up, hate, imagine, keep, mind, miss, stop, suggest (He can't stand waiting in line; they stop playing tennis in winter). Two-word verbs: Turn down the TV / Turn the TV down, but with a pronoun only Turn it down - pronouns always come between.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 112-113",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: Have you... yet? questions",
+          "Present the three structures",
+          "Exercises A-B: pictures and likes",
+          "Exercises C-D: two-word verbs and gerunds",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Putting pronouns after the particle",
+          "Using infinitive after enjoy"
+        ],
+        "diff": "Stronger students write four true sentences with miss, keep, give up, suggest"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_10_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Listening: What Ken and Jake Miss + Annoying Habits",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 114, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Mark the things that annoy you",
+        "Listen for what college students miss from home",
+        "Practice vowel sounds before r",
+        "Talk about sharing space and things"
+      ],
+      "hook": {
+        "q": "What do people do around the house that you don't like?",
+        "a": "For example: I can't stand people leaving dirty dishes in the kitchen."
+      },
+      "vocab": [
+        [
+          "to annoy",
+          "to make someone a little angry"
+        ],
+        [
+          "to show up",
+          "to arrive"
+        ],
+        [
+          "homemade",
+          "made at home, not bought"
+        ],
+        [
+          "privacy",
+          "being alone without others watching"
+        ],
+        [
+          "laundry",
+          "clothes to wash"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "I can't stand it when people...",
+          "b": [
+            "show up late",
+            "don't put things away",
+            "don't give back what they borrowed",
+            "don't clean up after meals",
+            "don't take out the garbage",
+            "use up all the milk, sugar, etc."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Listening: Ken and Jake at college",
+          "b": [
+            "Ken and Jake are away at college. What do they miss from home?",
+            "family, homemade food, friends",
+            "basketball, video games, laundry, privacy"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: vowels before r",
+          "b": [
+            "share, hairbrush",
+            "chore",
+            "here, ear",
+            "word, heard"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Ken and Jake are away at:",
+          "o": [
+            "college",
+            "work",
+            "a hotel",
+            "a camp"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "They miss home."
+        },
+        {
+          "t": "fill",
+          "q": "I can't stand it when people show up ____.",
+          "a": "late",
+          "acc": [
+            "Late"
+          ],
+          "lvl": "سهل",
+          "hint": "An annoying habit."
+        },
+        {
+          "t": "mc",
+          "q": "Which do the students miss from home?",
+          "o": [
+            "homemade food",
+            "exams",
+            "traffic",
+            "noise"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the listening."
+        },
+        {
+          "t": "mc",
+          "q": "Annoying: people who don't give back:",
+          "o": [
+            "what they borrowed",
+            "money they earned",
+            "gifts",
+            "homework"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Homemade' means:",
+          "o": [
+            "made at home",
+            "expensive",
+            "bought",
+            "foreign"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like mother's cooking."
+        },
+        {
+          "t": "tf",
+          "q": "Using up all the milk is on the annoying list.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From Language in Context."
+        },
+        {
+          "t": "fill",
+          "q": "Some students miss their ____ at college - being alone.",
+          "a": "privacy",
+          "acc": [
+            "Privacy"
+          ],
+          "lvl": "متوسط",
+          "hint": "From the listening list."
+        },
+        {
+          "t": "mc",
+          "q": "An About You question:",
+          "o": [
+            "Do you share a room?",
+            "What is your height?",
+            "Where is France?",
+            "How old is your school?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "tf",
+          "q": "'Chore' and 'more' have the same vowel sound.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Pronunciation."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "People who use up all the milk, ____, etc.",
+          "a": "sugar",
+          "acc": [
+            "Sugar"
+          ],
+          "lvl": "متوسط",
+          "hint": "The last list item."
+        },
+        {
+          "t": "mc",
+          "q": "People sharing space should:",
+          "o": [
+            "put things away",
+            "borrow silently",
+            "be loud",
+            "be late"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Avoid problems."
+        },
+        {
+          "t": "tf",
+          "q": "The listening is about what students dislike at college.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "What they MISS from home."
+        }
+      ],
+      "summary": "Mark what annoys you: people who show up late, don't put things away, don't give back what they borrowed, don't clean up after meals, don't take out the garbage, or use up all the milk and sugar. Listening: Ken and Jake are away at college - mark what they miss from home: family, homemade food, friends, basketball, video games, laundry, privacy. Pronunciation: vowel sounds before r (share, chore, here, word). About You: chores, sharing rooms, and what things you shouldn't share.",
+      "teacher": {
+        "materials": [
+          "Student Book page 114",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Mark the annoying habits and compare",
+          "Listening: Ken and Jake",
+          "Pronunciation practice",
+          "About You: sharing at home",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking the students miss exams",
+          "Confusing the four r-vowel sounds"
+        ],
+        "diff": "Stronger students write three rules for people sharing a room"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_10_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Conversation: The Nephew Who Stayed Too Long",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 115, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation about a difficult guest",
+        "Use Real Talk: At long last, That's a bit too much",
+        "Answer questions about the conversation",
+        "Role-play complaints and replies"
+      ],
+      "hook": {
+        "q": "What should you do when a guest makes a mess in your house?",
+        "a": "For example: politely explain the house rules."
+      },
+      "vocab": [
+        [
+          "nephew",
+          "your sibling's son"
+        ],
+        [
+          "at long last",
+          "finally!"
+        ],
+        [
+          "research project",
+          "study work at a university"
+        ],
+        [
+          "to make a mess",
+          "to leave things dirty and untidy"
+        ],
+        [
+          "furniture",
+          "chairs, tables, and sofas"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Amal: So, has your nephew left yet? Sarah: Yes, Kareem has already gone. At long last!",
+            "He stayed almost three months, doing a research project at the university. When he arrived, Sarah said, 'Make yourself at home.' And he did just that.",
+            "The trouble is that he took over the house: he used their things and never put them back, never cleaned up after himself, and ate so much.",
+            "One day Sarah walked into the living room, and there was Kareem eating and making a mess, with his feet on the furniture.",
+            "Amal: That's a bit too much, isn't it? Sarah: That's what I thought."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "At long last! = Finally!",
+            "That's a bit too much. = This has gone too far."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: what Sarah said to Kareem",
+          "steps": [
+            "1 Kareem, please eat in the kitchen. Not in here.",
+            "2 Kareem, I don't know how you behave at home, but in our house we have some rules.",
+            "3 Kareem, don't you think it's time you started cleaning up after yourself?",
+            "4 Your idea: write your own ending."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How long did Kareem stay?",
+          "o": [
+            "Almost three months",
+            "One week",
+            "A year",
+            "Two days"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "For a research project."
+        },
+        {
+          "t": "fill",
+          "q": "Yes, Kareem has already gone. At long ____!",
+          "a": "last",
+          "acc": [
+            "Last"
+          ],
+          "lvl": "متوسط",
+          "hint": "Finally!"
+        },
+        {
+          "t": "mc",
+          "q": "Was Kareem welcome at first?",
+          "o": [
+            "Yes, Sarah was happy to help",
+            "No, never",
+            "He was refused",
+            "Unknown"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Make yourself at home."
+        },
+        {
+          "t": "mc",
+          "q": "What did Kareem do with his feet?",
+          "o": [
+            "Put them on the furniture",
+            "Washed them",
+            "Hid them",
+            "Hurt them"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In the living room."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'That's a bit too much' means:",
+          "o": [
+            "This has gone too far",
+            "That's a lot of food",
+            "That's cheap",
+            "That's kind"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Kareem always cleaned up after himself.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He never did."
+        },
+        {
+          "t": "fill",
+          "q": "Kareem was doing a research project at the ____.",
+          "a": "university",
+          "acc": [
+            "University"
+          ],
+          "lvl": "متوسط",
+          "hint": "Why he stayed."
+        },
+        {
+          "t": "mc",
+          "q": "A complaint Sarah had:",
+          "o": [
+            "He used their things and never put them back",
+            "He cooked too well",
+            "He slept early",
+            "He read books"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the conversation."
+        },
+        {
+          "t": "tf",
+          "q": "Sarah told Kareem 'Make yourself at home' when he arrived.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "And he did just that."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Don't you think it's time you started cleaning up after ____?",
+          "a": "yourself",
+          "acc": [
+            "Yourself"
+          ],
+          "lvl": "متوسط",
+          "hint": "Ending option 3."
+        },
+        {
+          "t": "mc",
+          "q": "In Your Turn, you role-play:",
+          "o": [
+            "the conversation with a reply for Kareem",
+            "a cooking show",
+            "a news report",
+            "a lesson"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "And interview Kareem."
+        },
+        {
+          "t": "tf",
+          "q": "Amal thought Kareem's behavior was fine.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "That's a bit too much."
+        }
+      ],
+      "summary": "Sarah's nephew Kareem stayed almost three months for a university research project. She welcomed him - Make yourself at home - but he took over the house: he used their things and never put them back, never cleaned up after himself, ate enormously, and sat with his feet on the furniture. Amal agrees: That's a bit too much. Real Talk: At long last! = Finally! Choose Sarah's ending: house rules, eat in the kitchen, or start cleaning up after yourself.",
+      "teacher": {
+        "materials": [
+          "Student Book page 115",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: guests in your home",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn role-play and interview"
+        ],
+        "misconceptions": [
+          "Thinking Sarah was rude from the start",
+          "Missing that Kareem was welcome at first"
+        ],
+        "diff": "Stronger students write Kareem's apology reply"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_10_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Reading: The Complaints Forum",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 116-117, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read an Internet forum of complaints",
+        "Match two-word verbs to meanings",
+        "Write expressions meaning 'to irritate'",
+        "Discuss bad manners and common complaints"
+      ],
+      "hook": {
+        "q": "What three things that people do irritate you the most?",
+        "a": "For example: people who interrupt, arrive late, and borrow without asking."
+      },
+      "vocab": [
+        [
+          "to irritate",
+          "to annoy"
+        ],
+        [
+          "telemarketer",
+          "a salesperson who calls you"
+        ],
+        [
+          "to interrupt",
+          "to stop someone who is speaking"
+        ],
+        [
+          "line of sight",
+          "the view between you and the screen"
+        ],
+        [
+          "assurance",
+          "a promise, like 'your call will be answered'"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "From the complaints forum",
+          "b": [
+            "Standing in line at checkout counters; people talking on cell phones in restaurants and while driving.",
+            "People who use words like cool and like all the time.",
+            "Rushing to the phone and finding out it's a telemarketer.",
+            "People who are always late, and people who are late and don't apologize.",
+            "Salespeople who try to talk you into buying something you don't want; people who don't say please and thank you.",
+            "People who don't hold the door for the person behind them; people who chew with their mouths open.",
+            "People who don't give up their bus seats to seniors; people who stand in your line of sight during the last 30 seconds of a game.",
+            "People who 'borrow' stuff without asking and don't give it back; people who constantly interrupt you; people who leave a pile of dirty dishes."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Two-word verbs",
+          "b": [
+            "let out = express yourself freely",
+            "find out = learn; call up = phone",
+            "give back = return; clean up = make things neat",
+            "give up = let someone have (a seat)"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Expressions meaning 'to irritate'",
+          "b": [
+            "What can't you stand?",
+            "What drives you crazy?",
+            "What really gets under your skin?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'Let out' means:",
+          "o": [
+            "express yourself freely",
+            "go outside",
+            "open a door",
+            "shout loudly"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Two-word verbs."
+        },
+        {
+          "t": "fill",
+          "q": "What really gets under your ____?",
+          "a": "skin",
+          "acc": [
+            "Skin"
+          ],
+          "lvl": "متوسط",
+          "hint": "An expression meaning irritate."
+        },
+        {
+          "t": "mc",
+          "q": "A complaint from the forum:",
+          "o": [
+            "people who chew with their mouths open",
+            "people who cook",
+            "people who read",
+            "people who walk"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "mc",
+          "q": "'Call up' means:",
+          "o": [
+            "phone",
+            "shout",
+            "stand up",
+            "wake up"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Two-word verbs."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Press 1 for A, 2 for B' complaints are about:",
+          "o": [
+            "company phone menus and being put on hold",
+            "elevators",
+            "TV channels",
+            "bus stops"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It drives me insane."
+        },
+        {
+          "t": "tf",
+          "q": "People on the forum dislike cell phone talk in restaurants.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "It's annoying."
+        },
+        {
+          "t": "fill",
+          "q": "Find out means to ____.",
+          "a": "learn",
+          "acc": [
+            "Learn"
+          ],
+          "lvl": "متوسط",
+          "hint": "Two-word verbs."
+        },
+        {
+          "t": "mc",
+          "q": "People should give up their seats to:",
+          "o": [
+            "seniors and people with disabilities",
+            "friends",
+            "children only",
+            "nobody"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Good manners."
+        },
+        {
+          "t": "tf",
+          "q": "Changing the TV channel without asking is fine, says the forum.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It's a complaint."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "People who are late and don't ____.",
+          "a": "apologize",
+          "acc": [
+            "Apologize"
+          ],
+          "lvl": "متوسط",
+          "hint": "Double rudeness."
+        },
+        {
+          "t": "mc",
+          "q": "In general, the forum disapproves of:",
+          "o": [
+            "people who don't wait their turn",
+            "people who do dishes right after a meal",
+            "polite people",
+            "quiet people"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "True or false."
+        },
+        {
+          "t": "tf",
+          "q": "The project interviews college students about what they miss.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From Project."
+        }
+      ],
+      "summary": "The Complaints forum: people write about standing in checkout lines, cell phones in restaurants, overused words like cool and like, telemarketers, lateness without apologies, pushy salespeople, missing pleases and thank-yous, unheld doors, open-mouth chewing, phone menus (Press 1 for A...), unoffered seats, blocked views, borrowing without asking, interruptions, and dirty dishes. Two-word verbs: let out, find out, clean up, give back, call up, give up. Three ways to say 'irritate': can't stand, drives you crazy, gets under your skin.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 116-117",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: your three irritations",
+          "Read the forum entries",
+          "After Reading: two-word verbs and expressions",
+          "Discussion: bad manners in class",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking give back means give a gift",
+          "Reading telemarketer as a friend call"
+        ],
+        "diff": "Stronger students add their own forum entry in three sentences"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_10_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Writing: Complaining Politely with Relative Clauses",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 118, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use who, that, which, whose, where in complaints",
+        "Chart impolite behavior and its effects",
+        "Write forum entries about impolite behavior",
+        "Choose the right relative word"
+      ],
+      "hook": {
+        "q": "What impolite behavior do you see in public places?",
+        "a": "For example: people who throw litter in the street."
+      },
+      "vocab": [
+        [
+          "inconsiderate",
+          "not thinking of others"
+        ],
+        [
+          "litter",
+          "trash in the street"
+        ],
+        [
+          "ring tone",
+          "the sound a phone makes"
+        ],
+        [
+          "to pop up",
+          "to appear suddenly on a screen"
+        ],
+        [
+          "pedestrian",
+          "a person walking"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Writing Corner: relative clauses",
+          "b": [
+            "Use who or that for people: I can't stand people who cut in front of the line.",
+            "Use which or that for things: salespeople try to sell you things which you don't need.",
+            "Use whose to show possession: I dislike people whose behavior is rude.",
+            "Use where for places: people park cars on sidewalks where pedestrians walk."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Exercise A: the answers",
+          "steps": [
+            "It's inconsiderate when passengers put their shopping bags where other people want to sit.",
+            "I can't stand people who throw litter in the street.",
+            "I don't care for people whose ring tone is too loud.",
+            "It irritates me when people don't put things back where they found them.",
+            "It gets on my nerves when people say things that aren't true.",
+            "I hate those advertisements that continuously pop up on my computer screen.",
+            "It bothers me when I have coffee with a friend who is constantly texting.",
+            "Car alarms that go off in the middle of the night are really annoying."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Exercise C: your forum entries",
+          "b": [
+            "Complete the chart: Impolite behavior - Effects.",
+            "Write five entries for an Internet forum about impolite behavior and how it affects others.",
+            "Use your notes and ideas from this unit."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "I can't stand people ____ throw litter in the street.",
+          "o": [
+            "who",
+            "whose",
+            "where",
+            "which"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "People: who or that."
+        },
+        {
+          "t": "fill",
+          "q": "I don't care for people ____ ring tone is too loud.",
+          "a": "whose",
+          "acc": [
+            "Whose"
+          ],
+          "lvl": "متوسط",
+          "hint": "Possession."
+        },
+        {
+          "t": "mc",
+          "q": "People park on sidewalks ____ pedestrians walk.",
+          "o": [
+            "where",
+            "who",
+            "whose",
+            "which"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Places: where."
+        },
+        {
+          "t": "mc",
+          "q": "Advertisements ____ pop up on my screen are annoying.",
+          "o": [
+            "that",
+            "whose",
+            "where",
+            "who"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Things: which or that."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Inconsiderate' means:",
+          "o": [
+            "not thinking of others",
+            "very kind",
+            "careful",
+            "polite"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From sentence 1."
+        },
+        {
+          "t": "tf",
+          "q": "Use whose to show possession.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Writing Corner."
+        },
+        {
+          "t": "fill",
+          "q": "Car alarms that go ____ in the night are annoying.",
+          "a": "off",
+          "acc": [
+            "Off"
+          ],
+          "lvl": "متوسط",
+          "hint": "A two-word verb."
+        },
+        {
+          "t": "mc",
+          "q": "A friend ____ is constantly texting bothers me.",
+          "o": [
+            "who",
+            "which",
+            "where",
+            "whose"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A person."
+        },
+        {
+          "t": "tf",
+          "q": "Where is used for things.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Places."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "It gets on my ____ when people say things that aren't true.",
+          "a": "nerves",
+          "acc": [
+            "Nerves"
+          ],
+          "lvl": "متوسط",
+          "hint": "An expression."
+        },
+        {
+          "t": "mc",
+          "q": "The chart asks for impolite behavior and its:",
+          "o": [
+            "effects",
+            "colors",
+            "prices",
+            "dates"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Two columns."
+        },
+        {
+          "t": "tf",
+          "q": "You write five forum entries in exercise C.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the instructions."
+        }
+      ],
+      "summary": "Writing Corner: relative clauses make clear which person or thing we mean - who/that for people (people who cut in line), which/that for things (things that you don't need), whose for possession (people whose behavior is rude), where for places (sidewalks where pedestrians walk). Practice with eight complaint sentences (litter, loud ring tones, pop-up ads, night car alarms), chart impolite behavior with its effects, then write five Internet forum entries about impolite behavior and how it affects others.",
+      "teacher": {
+        "materials": [
+          "Student Book page 118",
+          "Chart paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: impolite behavior you see",
+          "Present the relative clause rules",
+          "Exercise A: complete the sentences",
+          "Exercise B: behavior and effects chart",
+          "Exercise C: write five forum entries"
+        ],
+        "misconceptions": [
+          "Using where for people",
+          "Forgetting whose shows possession"
+        ],
+        "diff": "Stronger students add an effect sentence to each forum entry"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_10_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 10: Who Used My Toothpaste?",
+      "title": "Project: Missing Home + Can't/Must and So...That",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 117-119, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Interview college students about missing home",
+        "Speculate with can't and must",
+        "Use so...that and such...that for cause and effect",
+        "Complete a conversation about a renovated apartment"
+      ],
+      "hook": {
+        "q": "What would you miss most if you left home for college?",
+        "a": "For example: my family and homemade food."
+      },
+      "vocab": [
+        [
+          "to speculate",
+          "to guess from evidence"
+        ],
+        [
+          "impossible",
+          "cannot happen"
+        ],
+        [
+          "run down",
+          "in bad condition"
+        ],
+        [
+          "to renovate",
+          "to repair and improve"
+        ],
+        [
+          "exhausted",
+          "very tired"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: missing home",
+          "steps": [
+            "Interview one or two young people who left home to attend college.",
+            "Find out what they miss most about home.",
+            "Present your findings to the class."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Can't and must: speculating",
+          "b": [
+            "Use must to say we are sure: It must be the neighbor. She's watering her plants.",
+            "Use can't to say something is impossible: It can't be rain. There isn't a cloud in the sky.",
+            "Badria couldn't sleep last night. She must be tired.",
+            "Ahmed's just joking. He can't be serious."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "So...that / such...that",
+          "head": [
+            "Pattern",
+            "Example"
+          ],
+          "rows": [
+            [
+              "so + adjective + that",
+              "He is so fast that he won the race."
+            ],
+            [
+              "so + adverb + that",
+              "He ran so fast that he won the race."
+            ],
+            [
+              "so many/much + noun + that",
+              "I have so much homework that I can't go out."
+            ],
+            [
+              "such + adjective + noun + that",
+              "It was such a difficult test that none of the students did well."
+            ]
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "The renovated apartment (exercise B)",
+          "steps": [
+            "This can't be your apartment! It was so run down that I wondered why you wanted to buy it.",
+            "It was so cheap that I could afford it. And it has such a beautiful view of the harbor.",
+            "It was such a mess that I couldn't stand it. The paint was so old that it was coming off the walls.",
+            "There were so many things to fix that I took time off work to renovate. You must be joking - you did such a good job that it looks professional.",
+            "I worked so hard that I'm exhausted. I need another week off to rest."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "She couldn't sleep. She ____ be tired.",
+          "o": [
+            "must",
+            "can't",
+            "won't",
+            "may not"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Sure: must."
+        },
+        {
+          "t": "fill",
+          "q": "He's just joking. He ____ be serious.",
+          "a": "can't",
+          "acc": [
+            "cannot",
+            "Can't"
+          ],
+          "lvl": "متوسط",
+          "hint": "Impossible."
+        },
+        {
+          "t": "mc",
+          "q": "He is ____ fast that he won the race.",
+          "o": [
+            "so",
+            "such",
+            "too",
+            "very"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "so + adjective."
+        },
+        {
+          "t": "mc",
+          "q": "It was ____ a difficult test that nobody did well.",
+          "o": [
+            "such",
+            "so",
+            "too",
+            "enough"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "such + adjective + noun."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "I have so ____ homework that I can't go out.",
+          "o": [
+            "much",
+            "many",
+            "a lot",
+            "big"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Homework is uncountable."
+        },
+        {
+          "t": "tf",
+          "q": "Must shows you are sure about something.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Speculation."
+        },
+        {
+          "t": "fill",
+          "q": "The apartment was so run ____ that I wondered why you bought it.",
+          "a": "down",
+          "acc": [
+            "Down"
+          ],
+          "lvl": "متوسط",
+          "hint": "In bad condition."
+        },
+        {
+          "t": "mc",
+          "q": "In the conversation, the friend did the renovation:",
+          "o": [
+            "himself",
+            "with a company",
+            "with workers",
+            "never"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "You did this yourself?"
+        },
+        {
+          "t": "tf",
+          "q": "So and such make an adjective stronger and show cause and effect.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the rule."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "There were so ____ things to fix that I took time off work.",
+          "a": "many",
+          "acc": [
+            "Many"
+          ],
+          "lvl": "متوسط",
+          "hint": "Countable things."
+        },
+        {
+          "t": "mc",
+          "q": "He has so many books that he can hardly ____ them.",
+          "o": [
+            "carry",
+            "read",
+            "buy",
+            "sell"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the example."
+        },
+        {
+          "t": "tf",
+          "q": "The project interviews students who left home for college.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "About missing home."
+        }
+      ],
+      "summary": "Project: interview young people who left home for college about what they miss most, and present your findings. Form, Meaning and Function: speculate with must (sure: She must be tired) and can't (impossible: He can't be serious). Cause and effect with so...that (He is so fast that he won the race; so much homework that I can't go out) and such...that (such a difficult test that nobody did well) - practiced in a conversation about a friend who renovated a run-down apartment himself.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 117-119",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the interview project",
+          "Present can't/must and so/such",
+          "Exercise A: speculate",
+          "Exercise B: the apartment conversation",
+          "Project work time"
+        ],
+        "misconceptions": [
+          "Saying 'such fast' instead of 'so fast'",
+          "Using can't when sure"
+        ],
+        "diff": "Stronger students write three so...that sentences about their own week"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
