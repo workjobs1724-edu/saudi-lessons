@@ -1,0 +1,1642 @@
+{
+ "7": [
+  {
+   "id": "g7en_15_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Riyadh and Jeddah: Then and Now + Majed Ahmed Abdullah",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 134-135, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Compare old and modern Riyadh and Jeddah",
+    "Read about the footballer Majed Ahmed Abdullah",
+    "Ask and answer with was/were about the past"
+   ],
+   "hook": {
+    "q": "What was the population of old Riyadh?",
+    "a": "About 14,000 people. Today it is home to more than 7 million."
+   },
+   "vocab": [
+    [
+     "oasis",
+     "a green place with water in the desert"
+    ],
+    [
+     "mud-brick",
+     "bricks made from mud"
+    ],
+    [
+     "ruins",
+     "the broken remains of old buildings"
+    ],
+    [
+     "restore",
+     "to repair something old so it looks good again"
+    ],
+    [
+     "striker",
+     "a football player who scores goals"
+    ],
+    [
+     "tournament",
+     "a series of games to find a winner"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Riyadh: then and now",
+     "b": [
+      "The old, oasis town of Riyadh was an area of about one square kilometer with a population of about 14,000. There were many mud-brick houses, mosques, and other buildings inside the walls of the city.",
+      "Today, most of the buildings and walls of the old city are in ruins. But the Al-Masmak fort and some parts of the walls were restored and are in better condition.",
+      "Nowadays, Riyadh is home to a population of more than 7 million people and covers an area of more than 1,500 square kilometers. Modern skyscrapers like the Kingdom Center, the Al-Faisaliya Center, and the Riyadh TV Tower are now attractions of the new city."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Jeddah: then and now",
+     "b": [
+      "Balad, the old part of Jeddah, was a group of three- to five-story buildings with beautiful wooden balconies.",
+      "The roads were narrow to protect pedestrians from the sun during the hot months and offered shelter from strong winds. All the woodwork was beautifully carved and decorated.",
+      "There were plazas and souqs, where vendors from different places showed their products.",
+      "Present day Jeddah is an attractive, modern port city with tall buildings, beautiful homes, and a wide range of stores and hotels."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Majed Ahmed Abdullah",
+     "b": [
+      "Majed Ahmed Abdullah is one of the best football strikers in the history of Saudi Arabia. He is also the all-time goal leader of the Saudi national team.",
+      "He was born in Jeddah, but moved to Riyadh with his family when he was very young. Majed's father was a football manager.",
+      "Majed and his friends used to play for a club called Al-Nasser while he was still in high school. They were too young to join a football tournament, but their team was finally accepted after a 3-1 win against an important Riyadh team.",
+      "Majed holds two national records: 5 goals in an international game in 1979, and 4 goals during the 1984 Summer Olympics."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Old Riyadh was an area of about ____ square kilometer(s).",
+     "o": [
+      "one",
+      "seven",
+      "1,500",
+      "14,000"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Small town!"
+    },
+    {
+     "t": "mc",
+     "q": "The walls of old Riyadh had houses made of ____.",
+     "o": [
+      "mud-brick",
+      "concrete",
+      "glass",
+      "steel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the earth."
+    },
+    {
+     "t": "mc",
+     "q": "Balad's roads were narrow to protect pedestrians from the ____.",
+     "o": [
+      "sun",
+      "rain",
+      "snow",
+      "cars"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hot months!"
+    },
+    {
+     "t": "fill",
+     "q": "The Al-Masmak ____ and some parts of the walls were restored.",
+     "a": "fort",
+     "acc": [
+      "Fort"
+     ],
+     "lvl": "متوسط",
+     "hint": "A strong old building."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Majed was born in ____ but moved to Riyadh.",
+     "o": [
+      "Jeddah",
+      "Dammam",
+      "Abha",
+      "Taif"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A port city."
+    },
+    {
+     "t": "tf",
+     "q": "Majed scored 4 goals during the 1984 Summer Olympics.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "A national record."
+    },
+    {
+     "t": "fill",
+     "q": "Majed played for a club called ____ while in high school.",
+     "a": "Al-Nasser",
+     "acc": [
+      "al-nasser",
+      "Al Nasser"
+     ],
+     "lvl": "متوسط",
+     "hint": "With his friends."
+    },
+    {
+     "t": "mc",
+     "q": "Present day Jeddah is an attractive, modern ____ city.",
+     "o": [
+      "port",
+      "desert",
+      "mountain",
+      "oasis"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "On the sea."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "was",
+      "It",
+      "about 14,000 people"
+     ],
+     "a": [
+      "It",
+      "was",
+      "about",
+      "14,000",
+      "people"
+     ],
+     "lvl": "سهل",
+     "hint": "It was ..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Was Majed in Jeddah when he was a teenager?",
+     "o": [
+      "No, he wasn't. He was in Riyadh.",
+      "Yes, he was.",
+      "No, he was in Jeddah.",
+      "Yes, in high school."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He moved young."
+    },
+    {
+     "t": "fill",
+     "q": "The Kingdom Center, the Al-Faisaliya Center, and the Riyadh TV ____ are attractions of the new city.",
+     "a": "Tower",
+     "acc": [
+      "tower"
+     ],
+     "lvl": "متوسط",
+     "hint": "Very tall!"
+    },
+    {
+     "t": "mc",
+     "q": "Vendors showed their products in the plazas and ____.",
+     "o": [
+      "souqs",
+      "malls",
+      "hotels",
+      "schools"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Old markets."
+    }
+   ],
+   "summary": [
+    "Old Riyadh: 1 km2, 14,000 people, mud-brick houses inside walls; now 7 million+ people, 1,500+ km2, modern skyscrapers",
+    "Al-Masmak fort and parts of the walls were restored",
+    "Balad (old Jeddah): 3-5 story buildings, wooden balconies, narrow roads, plazas and souqs; now a modern port city",
+    "Majed Ahmed Abdullah: all-time goal leader, born in Jeddah, Al-Nasser club, records in 1979 and 1984"
+   ],
+   "teacher": {
+    "materials": "Student book, city photos",
+    "flow": "Warm-up (5 min), read Riyadh (10 min), read Jeddah (8 min), read Majed (8 min), Quick Check and pair work (14 min)",
+    "misconceptions": "Mixing the old and new facts of each city; thinking Balad is in Riyadh",
+    "diff": "Support: then/now chart. Challenge: compare your neighborhood then and now in five sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_15_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Grammar: Simple Past of be + To be born",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 136, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use was/were and wasn't/weren't in the simple past",
+    "Make questions and short answers with was/were",
+    "Use to be born to talk about where life started"
+   ],
+   "hook": {
+    "q": "Complete: Where ____ you born? I ____ born in Oman.",
+    "a": "were / was. I/he/she/it was; we/you/they were."
+   },
+   "vocab": [
+    [
+     "past",
+     "time before now"
+    ],
+    [
+     "grade",
+     "a mark for school work"
+    ],
+    [
+     "waiter",
+     "a person who serves food in a restaurant"
+    ],
+    [
+     "comfortable",
+     "nice to sit or lie on"
+    ],
+    [
+     "weather",
+     "sun, rain, hot, cold"
+    ],
+    [
+     "late",
+     "after the right time"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Simple past: be",
+     "head": [
+      "Form",
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "I/He/She/It was famous.",
+       "We/You/They were famous."
+      ],
+      [
+       "Negative",
+       "I/He/She/It wasn't famous.",
+       "We/You/They weren't famous."
+      ],
+      [
+       "Questions",
+       "Was I/he/she/it famous?",
+       "Were we/you/they famous?"
+      ],
+      [
+       "Short answers",
+       "Yes, he was. / No, he wasn't.",
+       "Yes, they were. / No, they weren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "To be born",
+     "b": [
+      "Q: Where were you born? A: I was born in Oman.",
+      "Q: Where was he/she born? A: He/She was born in Kuwait.",
+      "wasn't = was + not; weren't = were + not"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Complete the conversations",
+     "steps": [
+      "Was your father born in the States? No, he wasn't. He was born in Europe. Where in Europe was he born? He was born in Poland.",
+      "What was your father's first job? He and his brother were waiters. How old were they? They were very old - 17 and 15!",
+      "How was the graduation party? It was great. Who was there? All our friends were there.",
+      "Was the hotel comfortable? Yes, it was OK. What was the weather like? It was terrible."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ your father born in the States?",
+     "o": [
+      "Was",
+      "Were",
+      "Did",
+      "Is"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "father = he."
+    },
+    {
+     "t": "mc",
+     "q": "He and his brother ____ waiters.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Two people."
+    },
+    {
+     "t": "mc",
+     "q": "How ____ the graduation party? It ____ great.",
+     "o": [
+      "was / was",
+      "were / were",
+      "was / were",
+      "were / was"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The party = it."
+    },
+    {
+     "t": "fill",
+     "q": "Where were you born? I was ____ in Oman.",
+     "a": "born",
+     "acc": [
+      "Born"
+     ],
+     "lvl": "سهل",
+     "hint": "to be born."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Were his grades good? No, they ____.",
+     "o": [
+      "weren't",
+      "wasn't",
+      "didn't",
+      "aren't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "grades = they."
+    },
+    {
+     "t": "tf",
+     "q": "wasn't = was + not.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Short form."
+    },
+    {
+     "t": "fill",
+     "q": "What ____ the weather like? It was terrible.",
+     "a": "was",
+     "acc": [
+      "were"
+     ],
+     "lvl": "متوسط",
+     "hint": "weather = it."
+    },
+    {
+     "t": "mc",
+     "q": "Were you late for school? Yes, I ____.",
+     "o": [
+      "was",
+      "were",
+      "did",
+      "am"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I was."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "born",
+      "was",
+      "He",
+      "in Poland"
+     ],
+     "a": [
+      "He",
+      "was",
+      "born",
+      "in",
+      "Poland"
+     ],
+     "lvl": "سهل",
+     "hint": "He was born ..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Who ____ at the party? All our friends ____ there.",
+     "o": [
+      "was / were",
+      "were / was",
+      "was / was",
+      "were / were"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "who = was; friends = were."
+    },
+    {
+     "t": "fill",
+     "q": "The bus ____ late, so I was late for school.",
+     "a": "was",
+     "acc": [
+      "were"
+     ],
+     "lvl": "سهل",
+     "hint": "bus = it."
+    },
+    {
+     "t": "mc",
+     "q": "What was Oscar like? He ____ very smart.",
+     "o": [
+      "was",
+      "were",
+      "did",
+      "had"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Oscar = he."
+    }
+   ],
+   "summary": [
+    "was for I/he/she/it; were for we/you/they",
+    "Negatives: wasn't / weren't; questions: Was he ...? Were they ...?",
+    "Short answers: Yes, he was. / No, they weren't.",
+    "To be born: Where were you born? I was born in Oman."
+   ],
+   "teacher": {
+    "materials": "Student book, be table",
+    "flow": "Warm-up (5 min), was/were table (12 min), to be born (6 min), conversations exercise (14 min), exit ticket (8 min)",
+    "misconceptions": "Using were with he/she; using did with be in questions",
+    "diff": "Support: pronoun cards. Challenge: interview a partner about where their family was born"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_15_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Listening and Pronunciation: Majed's Life + was/were",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 137, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Talk about vacations with How was ...?",
+    "Listen and complete information about Majed's life",
+    "Pronounce was and were in connected speech"
+   ],
+   "hook": {
+    "q": "How was your vacation? Give a positive and a negative answer.",
+    "a": "It was great. / It was boring. Positive: great, OK, interesting, awesome, beautiful. Negative: bad, terrible, boring, uncomfortable, crowded."
+   },
+   "vocab": [
+    [
+     "vacation",
+     "a holiday trip"
+    ],
+    [
+     "nickname",
+     "a short, friendly name"
+    ],
+    [
+     "experience",
+     "things you did before"
+    ],
+    [
+     "record",
+     "the best result ever"
+    ],
+    [
+     "boring",
+     "not interesting"
+    ],
+    [
+     "crowded",
+     "full of people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ask and answer about vacations",
+     "b": [
+      "How was your vacation? It was great. That's good!",
+      "How was your vacation? It was boring. That's too bad!",
+      "Positive adjectives: great, OK, interesting, awesome, beautiful.",
+      "Negative adjectives: bad, terrible, boring, uncomfortable, crowded.",
+      "Places in the book: Pyramids in Teotihuacan (Mexico), Sugar Loaf in Rio de Janeiro (Brazil), Coliseum in Rome (Italy), Great Wall (China)."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Listening: the life of Majed Ahmed Abdullah",
+     "steps": [
+      "Listen to the description of the life of Majed Ahmed Abdullah.",
+      "Complete the information: 1. Nickname 2. Schools 3. Football experience before Al-Nasser 4. National records 5. National Team",
+      "Compare your answers with a partner."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: was and were",
+     "b": [
+      "Listen to the pronunciation of was and were. Then practice.",
+      "You were late for class. Where were you?",
+      "Sorry I was late. I was in the library.",
+      "was and were are usually weak and quick in sentences."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How was your vacation? - It was great. - ____",
+     "o": [
+      "That's good!",
+      "That's too bad!",
+      "No way!",
+      "You're kidding!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Good news!"
+    },
+    {
+     "t": "mc",
+     "q": "Which is a negative adjective?",
+     "o": [
+      "crowded",
+      "beautiful",
+      "awesome",
+      "interesting"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Too many people."
+    },
+    {
+     "t": "mc",
+     "q": "In the listening, you complete Majed's nickname, schools, football experience, national records, and ____.",
+     "o": [
+      "National Team",
+      "favorite food",
+      "address",
+      "shoe size"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Five items."
+    },
+    {
+     "t": "fill",
+     "q": "Sorry I ____ late. I was in the library.",
+     "a": "was",
+     "acc": [
+      "were"
+     ],
+     "lvl": "سهل",
+     "hint": "I was."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The Great Wall is in ____.",
+     "o": [
+      "China",
+      "Italy",
+      "Mexico",
+      "Brazil"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Very long!"
+    },
+    {
+     "t": "tf",
+     "q": "In natural speech, was and were are usually stressed and loud.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Weak and quick."
+    },
+    {
+     "t": "fill",
+     "q": "You ____ late for class. Where were you?",
+     "a": "were",
+     "acc": [
+      "was"
+     ],
+     "lvl": "متوسط",
+     "hint": "you = were."
+    },
+    {
+     "t": "mc",
+     "q": "The Coliseum is in ____.",
+     "o": [
+      "Rome",
+      "Rio",
+      "Madrid",
+      "Cairo"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Italy."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "How was everything at the restaurant?",
+     "o": [
+      "Ask about the past with was/were.",
+      "Ask about the future.",
+      "Order food.",
+      "Pay the bill."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "How was ...?"
+    },
+    {
+     "t": "fill",
+     "q": "That's too ____! (bad news answer)",
+     "a": "bad",
+     "acc": [
+      "Bad"
+     ],
+     "lvl": "سهل",
+     "hint": "Sympathy."
+    },
+    {
+     "t": "mc",
+     "q": "Sugar Loaf is in ____.",
+     "o": [
+      "Rio de Janeiro",
+      "Rome",
+      "Teotihuacan",
+      "Beijing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Brazil."
+    }
+   ],
+   "summary": [
+    "How was your vacation? It was great / boring. That's good! / That's too bad!",
+    "Adjectives: great, OK, interesting, awesome, beautiful vs bad, terrible, boring, uncomfortable, crowded",
+    "Listening: Majed's nickname, schools, experience, records, National Team",
+    "was/were are weak in speech: Sorry I was late."
+   ],
+   "teacher": {
+    "materials": "Student book, listening audio",
+    "flow": "Warm-up (5 min), vacation ask and answer (12 min), listening Majed (12 min), pronunciation (8 min), exit ticket (8 min)",
+    "misconceptions": "Stressing was/were; answering How was? with yes/no",
+    "diff": "Support: adjective sort. Challenge: describe a real trip with five past sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_15_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Conversation: Old Classmates",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 138, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation between old classmates",
+    "Use Real Talk: How are things? and You're kidding!",
+    "Role-play meeting an old school friend"
+   ],
+   "hook": {
+    "q": "Derek Adams was really smart at school. What is he now?",
+    "a": "He's a successful businessman, and he's Neil's boss."
+   },
+   "vocab": [
+    [
+     "classmate",
+     "a person in your class at school"
+    ],
+    [
+     "remember",
+     "to keep something in your mind"
+    ],
+    [
+     "competition",
+     "a contest to find the best"
+    ],
+    [
+     "management consultant",
+     "a person who advises companies"
+    ],
+    [
+     "boss",
+     "the person you work for"
+    ],
+    [
+     "successful",
+     "doing very well in work or life"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Neil meets Leo. Neil was in Leo's class in ninth grade.",
+      "Leo doesn't see old classmates very often. Neil sees them from time to time.",
+      "Keith Anderson was always the winner of school competitions. He is a management consultant now.",
+      "Derek Adams was really smart. Now he's a successful businessman, and ... Neil's boss!",
+      "Leo says: You're kidding!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk and About the Conversation",
+     "b": [
+      "How are things? = How are you?",
+      "You're kidding! = You're joking!",
+      "Were Leo and Neil in the same class? Yes - ninth grade.",
+      "What was Keith Anderson like? He was always the winner of school competitions."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your Turn: role-play",
+     "steps": [
+      "Imagine you meet an old school friend.",
+      "Discuss classmates, teachers, and events.",
+      "About You: Were your grades good in elementary school? What was your favorite subject? Who was your favorite teacher? Who was your best friend? Where is he/she now?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Neil was in Leo's class in ____ grade.",
+     "o": [
+      "ninth",
+      "sixth",
+      "third",
+      "twelfth"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Leo sees his old classmates ____.",
+     "o": [
+      "not very often",
+      "every day",
+      "never at all",
+      "every Friday"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rarely."
+    },
+    {
+     "t": "mc",
+     "q": "Keith Anderson was always the winner of school ____.",
+     "o": [
+      "competitions",
+      "tests only",
+      "races only",
+      "games"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He won!"
+    },
+    {
+     "t": "fill",
+     "q": "You're kidding! = You're ____!",
+     "a": "joking",
+     "acc": [
+      "Joking"
+     ],
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Derek Adams is now a successful ____.",
+     "o": [
+      "businessman",
+      "teacher",
+      "footballer",
+      "doctor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "And Neil's boss!"
+    },
+    {
+     "t": "tf",
+     "q": "How are things? means How are you?",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "fill",
+     "q": "Do you ever see any of our old ____?",
+     "a": "classmates",
+     "acc": [
+      "Classmates"
+     ],
+     "lvl": "سهل",
+     "hint": "From school."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "was",
+      "He",
+      "really smart"
+     ],
+     "a": [
+      "He",
+      "was",
+      "really",
+      "smart"
+     ],
+     "lvl": "سهل",
+     "hint": "He was ..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Neil is surprised that Derek is his ____.",
+     "o": [
+      "boss",
+      "teacher",
+      "cousin",
+      "neighbor"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He works for him!"
+    },
+    {
+     "t": "fill",
+     "q": "About You asks: What was your favorite after-school ____?",
+     "a": "activity",
+     "acc": [
+      "Activity"
+     ],
+     "lvl": "متوسط",
+     "hint": "Like a club."
+    },
+    {
+     "t": "mc",
+     "q": "In the role-play, you discuss classmates, teachers, and ____.",
+     "o": [
+      "events",
+      "prices",
+      "food only",
+      "the weather"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Things that happened."
+    }
+   ],
+   "summary": [
+    "Neil and Leo were classmates in ninth grade",
+    "Keith Anderson: winner of school competitions, now a management consultant; Derek Adams: really smart, now a successful businessman and Neil's boss",
+    "Real Talk: How are things? = How are you?; You're kidding! = You're joking!",
+    "Role-play: meet an old friend, discuss classmates, teachers, events"
+   ],
+   "teacher": {
+    "materials": "Student book, conversation audio",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (6 min), About the Conversation (8 min), role-play (16 min)",
+    "misconceptions": "Using present tense for school memories; taking You're kidding! as an insult",
+    "diff": "Support: role-play frame. Challenge: write a dialogue of eight lines about old classmates"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_15_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Reading: A Real Giant - Yao Ming",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 139, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a biography of the basketball player Yao Ming",
+    "Follow the events of his life in time order",
+    "Answer questions about a biography"
+   ],
+   "hook": {
+    "q": "Yao Ming has two nicknames. What are they?",
+    "a": "In China, Little Giant. In the West, the Great Wall."
+   },
+   "vocab": [
+    [
+     "giant",
+     "a very, very tall person"
+    ],
+    [
+     "nickname",
+     "a short, friendly name"
+    ],
+    [
+     "encouraging",
+     "giving support and hope"
+    ],
+    [
+     "progress",
+     "getting better step by step"
+    ],
+    [
+     "academy",
+     "a special school for training"
+    ],
+    [
+     "flag carrier",
+     "the person who carries the country's flag"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "A Real Giant",
+     "b": [
+      "In China, his nickname is Little Giant. In the West, they call him the Great Wall. Yao Ming is 7 feet 6 inches (2.29 meters) tall. He was born on September 12, 1980, in Shanghai, China.",
+      "His parents were both tall. Their beds were extra long, and their clothes and shoes were in special large sizes. His dad was a successful basketball player.",
+      "Yao wasn't interested in basketball as a child. He was tall but very thin, and he wasn't very strong. Yao's parents were very encouraging, and by the age of 12, he was serious about basketball.",
+      "His progress at Shanghai's sports academy was excellent. Soon he was on his local youth team. Yao's big chance to play for the Chinese national team was in 1999 in the Asian Cup.",
+      "By 2002, he was a member of the Houston Rockets, one of the top professional teams in the U.S. At the opening ceremony of the Olympic Games in Beijing in 2008, he was the flag carrier for the entire Chinese team.",
+      "Yao Ming is a celebrity, and his smiling face appears in commercials around the world. He has fans everywhere!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Yao Ming is ____ meters tall.",
+     "o": [
+      "2.29",
+      "1.80",
+      "2.00",
+      "3.10"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "7 feet 6 inches."
+    },
+    {
+     "t": "mc",
+     "q": "Yao was born on September 12, 1980, in ____.",
+     "o": [
+      "Shanghai",
+      "Beijing",
+      "Houston",
+      "Tokyo"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A Chinese city."
+    },
+    {
+     "t": "mc",
+     "q": "As a child, Yao was tall but very thin, and he wasn't very ____.",
+     "o": [
+      "strong",
+      "fast",
+      "happy",
+      "short"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not interested in basketball."
+    },
+    {
+     "t": "fill",
+     "q": "By the age of ____, he was serious about basketball.",
+     "a": "12",
+     "acc": [
+      "twelve"
+     ],
+     "lvl": "متوسط",
+     "hint": "His parents encouraged him."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Yao's big chance to play for the national team was in 1999 in the ____.",
+     "o": [
+      "Asian Cup",
+      "World Cup",
+      "Olympics",
+      "NBA"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In Asia."
+    },
+    {
+     "t": "mc",
+     "q": "By 2002, he was a member of the Houston ____, in the U.S.",
+     "o": [
+      "Rockets",
+      "Bulls",
+      "Lakers",
+      "Stars"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A top professional team."
+    },
+    {
+     "t": "tf",
+     "q": "At the 2008 Beijing opening ceremony, Yao was the flag carrier for the Chinese team.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "A big honor."
+    },
+    {
+     "t": "fill",
+     "q": "Yao Ming is a celebrity, and his face appears in ____ around the world.",
+     "a": "commercials",
+     "acc": [
+      "Commercials"
+     ],
+     "lvl": "متوسط",
+     "hint": "On TV ads."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Were Yao's parents short?",
+     "o": [
+      "No, they were both tall.",
+      "Yes, very short.",
+      "Only his dad.",
+      "Only his mom."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Extra long beds!"
+    },
+    {
+     "t": "fill",
+     "q": "His progress at Shanghai's sports ____ was excellent.",
+     "a": "academy",
+     "acc": [
+      "Academy"
+     ],
+     "lvl": "متوسط",
+     "hint": "A training school."
+    },
+    {
+     "t": "mc",
+     "q": "Does Yao have fans only in his home country?",
+     "o": [
+      "No, he has fans everywhere.",
+      "Yes, only in China.",
+      "Only in the U.S.",
+      "He has no fans."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Around the world!"
+    }
+   ],
+   "summary": [
+    "Yao Ming: Little Giant in China, the Great Wall in the West; 2.29 meters tall",
+    "Born September 12, 1980 in Shanghai; tall parents; dad a basketball player",
+    "Not interested as a child; serious by 12; sports academy; 1999 Asian Cup; 2002 Houston Rockets; 2008 Beijing flag carrier",
+    "A celebrity with fans everywhere"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before Reading (5 min), read the text (15 min), After Reading questions (12 min), timeline activity (8 min), exit ticket (5 min)",
+    "misconceptions": "Mixing the years of his career steps; thinking he was always strong",
+    "diff": "Support: timeline cards. Challenge: write six sentences about Yao's life in order"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_15_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Writing: Pronouns Link Sentences + Khaled Al-Eid",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 140, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use pronouns and possessive adjectives to link sentences",
+    "Avoid repeating the same words in writing",
+    "Write about a celebrity in your country"
+   ],
+   "hook": {
+    "q": "Yao Ming was born in China. ____ is very tall. Which word links the sentences?",
+    "a": "He. The pronoun he replaces Yao Ming and links the ideas."
+   },
+   "vocab": [
+    [
+     "pronoun",
+     "a word like he, they, it that replaces a noun"
+    ],
+    [
+     "possessive adjective",
+     "his, her, their: shows who something belongs to"
+    ],
+    [
+     "refer to",
+     "to point back to a word"
+    ],
+    [
+     "equestrian",
+     "about horse riding"
+    ],
+    [
+     "show jumping",
+     "a horse sport with jumps"
+    ],
+    [
+     "bronze medal",
+     "the prize for third place"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Subject and object pronouns and possessive adjectives help to link sentences in writing.",
+      "Pronouns link similar ideas: Yao Ming was born in China. He is very tall, and his parents were both tall.",
+      "Pronouns help avoid repeating the same words: Basketball is popular because it is fun. It is a team sport, and it is easy to learn.",
+      "him (line 2) = Yao Ming; their (line 5) = his parents; His (line 11) = Yao's; he (line 15) = Yao; his (line 21) = Yao's; He (line 22) = Yao."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Khaled Al-Eid",
+     "b": [
+      "Khaled Al-Eid is a famous Saudi horseman. He is a member of the Saudi Equestrian Team and travels around the world to compete in show-jumping events.",
+      "Khaled was born on January 2, 1969. His family has a long tradition of horse riding, and they own stables with Arabian horses near Riyadh.",
+      "He was ten years old when he first learned to ride with his father. He was successful in some racing competitions, but he was more interested in show jumping. Khaled and his brother, Fahad, were members of the Kingdom's first international jumping team.",
+      "In 2000, Khaled was a competitor in the Olympic Games in Sydney, Australia. His horse, Khashm Al-Aan, was in good form. Their performance was outstanding, and they were the bronze medal winners. Khaled was the first ever Saudi horseman to win an Olympic medal.",
+      "Many years later, members of the Saudi Equestrian Team were the bronze medalists in show jumping at the 2012 Olympic Games in London."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Pronouns help to ____ sentences in writing.",
+     "o": [
+      "link",
+      "shorten words",
+      "translate",
+      "count"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Connect ideas."
+    },
+    {
+     "t": "mc",
+     "q": "In their beds were extra long, their refers to ____.",
+     "o": [
+      "his parents",
+      "Yao alone",
+      "the team",
+      "the readers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Line 5."
+    },
+    {
+     "t": "mc",
+     "q": "Khaled Al-Eid is a famous Saudi ____.",
+     "o": [
+      "horseman",
+      "footballer",
+      "swimmer",
+      "runner"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Equestrian Team."
+    },
+    {
+     "t": "fill",
+     "q": "Khaled was born on January 2, ____. (year)",
+     "a": "1969",
+     "acc": [],
+     "lvl": "متوسط",
+     "hint": "In the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Khaled first learned to ride with his father when he was ____ years old.",
+     "o": [
+      "ten",
+      "five",
+      "sixteen",
+      "twenty"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Young rider."
+    },
+    {
+     "t": "mc",
+     "q": "In 2000, Khaled competed in the Olympic Games in ____.",
+     "o": [
+      "Sydney",
+      "London",
+      "Beijing",
+      "Riyadh"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Australia."
+    },
+    {
+     "t": "tf",
+     "q": "Khaled was the first ever Saudi horseman to win an Olympic medal.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Bronze in 2000."
+    },
+    {
+     "t": "fill",
+     "q": "Khaled's horse was named ____ Al-Aan.",
+     "a": "Khashm",
+     "acc": [
+      "khashm"
+     ],
+     "lvl": "متوسط",
+     "hint": "In good form."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Khaled was more interested in ____ than racing.",
+     "o": [
+      "show jumping",
+      "football",
+      "swimming",
+      "running"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "With jumps!"
+    },
+    {
+     "t": "fill",
+     "q": "At the 2012 London Olympics, the Saudi team won the ____ medal in show jumping.",
+     "a": "bronze",
+     "acc": [
+      "Bronze"
+     ],
+     "lvl": "متوسط",
+     "hint": "Third place prize."
+    },
+    {
+     "t": "mc",
+     "q": "Khaled's brother was named ____.",
+     "o": [
+      "Fahad",
+      "Majed",
+      "Yao",
+      "Neil"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Same team."
+    }
+   ],
+   "summary": [
+    "Pronouns and possessive adjectives link sentences and avoid repetition",
+    "he/his/they/their refer back to people in the text",
+    "Khaled Al-Eid: Saudi horseman, born 1969, learned to ride at ten, show jumping with brother Fahad, bronze medal at Sydney 2000 on Khashm Al-Aan - the first Saudi horseman to win an Olympic medal",
+    "Write about a celebrity in your country"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), pronoun hunt in the Yao text (8 min), read Khaled Al-Eid (10 min), write about a celebrity (12 min)",
+    "misconceptions": "Losing track of who a pronoun refers to; repeating the name in every sentence",
+    "diff": "Support: pronoun arrows. Challenge: write eight sentences using at least six pronouns"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_15_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Then and Now",
+   "title": "Project: Famous Person Research + There Was / There Were",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 140-141, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use there was / there were for things in the past",
+    "Make questions: Was there ...? Were there ...?",
+    "Research a famous person with a partner"
+   ],
+   "hook": {
+    "q": "Describe Lee's old apartment: one room, an old sofa with holes. Start with There ...",
+    "a": "There was only one room. There was an old sofa. There were holes in the sofa."
+   },
+   "vocab": [
+    [
+     "balcony",
+     "a small platform outside an upstairs room"
+    ],
+    [
+     "ceiling",
+     "the top inside part of a room"
+    ],
+    [
+     "shelf",
+     "a flat board for books and things"
+    ],
+    [
+     "architect",
+     "a person who designs buildings"
+    ],
+    [
+     "comfortable",
+     "nice to sit or lie on"
+    ],
+    [
+     "holes",
+     "empty openings in something"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "There was / There were",
+     "head": [
+      "Form",
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "There was an old castle.",
+       "There were many traditional houses."
+      ],
+      [
+       "Negative",
+       "There wasn't a shopping mall.",
+       "There weren't any modern skyscrapers."
+      ],
+      [
+       "Questions",
+       "Was there a restaurant? Yes, there was. / No, there wasn't.",
+       "Were there any stores? Yes, there were. / No, there weren't."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Lee's apartment: then and now",
+     "steps": [
+      "Ten years ago, Lee was a poor student. Now he is a successful architect.",
+      "Old apartment: There was only one room. There weren't any other rooms. There was an old sofa. There were holes in the sofa. There wasn't a comfortable bed.",
+      "New apartment: There is a balcony. There are windows. There are some books on a shelf. There is a light on the ceiling. There is a television.",
+      "Ask and answer: Was there a sofa? Yes, there was. Were there any windows? No, there weren't."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "There ____ an old castle. (singular, +)",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "are"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "One castle."
+    },
+    {
+     "t": "mc",
+     "q": "There ____ many traditional houses. (plural, +)",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "is"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Many!"
+    },
+    {
+     "t": "mc",
+     "q": "____ there any stores? No, there weren't.",
+     "o": [
+      "Were",
+      "Was",
+      "Are",
+      "Did"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "stores = plural."
+    },
+    {
+     "t": "fill",
+     "q": "There wasn't a comfortable ____ in Lee's old apartment.",
+     "a": "bed",
+     "acc": [
+      "Bed"
+     ],
+     "lvl": "متوسط",
+     "hint": "Poor student."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Ten years ago, Lee was a poor student. Now he is a successful ____.",
+     "o": [
+      "architect",
+      "waiter",
+      "teacher",
+      "driver"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Designs buildings."
+    },
+    {
+     "t": "tf",
+     "q": "There were holes in Lee's old sofa.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Old sofa!"
+    },
+    {
+     "t": "fill",
+     "q": "Was there a sofa? Yes, there ____.",
+     "a": "was",
+     "acc": [
+      "were"
+     ],
+     "lvl": "سهل",
+     "hint": "Singular."
+    },
+    {
+     "t": "mc",
+     "q": "In the old apartment, there weren't any other ____.",
+     "o": [
+      "rooms",
+      "books",
+      "lights",
+      "shelves"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Only one room."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "was",
+      "There",
+      "only one room"
+     ],
+     "a": [
+      "There",
+      "was",
+      "only",
+      "one",
+      "room"
+     ],
+     "lvl": "سهل",
+     "hint": "There was ..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "In the new apartment, there are some books on a ____.",
+     "o": [
+      "shelf",
+      "floor",
+      "roof",
+      "wall"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "For books."
+    },
+    {
+     "t": "fill",
+     "q": "Were there any windows? No, there ____.",
+     "a": "weren't",
+     "acc": [
+      "were not"
+     ],
+     "lvl": "متوسط",
+     "hint": "Plural negative."
+    },
+    {
+     "t": "mc",
+     "q": "The project: work in pairs and choose a ____ person.",
+     "o": [
+      "famous",
+      "tall",
+      "young",
+      "fast"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Find information."
+    }
+   ],
+   "summary": [
+    "There was + singular; there were + plural, for the past",
+    "Negatives: there wasn't / there weren't any",
+    "Questions: Was there ...? Were there any ...?",
+    "Lee's old apartment: one room, old sofa with holes, no comfortable bed; project: research a famous person"
+   ],
+   "teacher": {
+    "materials": "Student book, apartment pictures",
+    "flow": "Warm-up (5 min), there was/were table (10 min), describe Lee's apartment (12 min), pair questions (10 min), project start (8 min)",
+    "misconceptions": "Using there was with plural nouns; forgetting any in negatives and questions",
+    "diff": "Support: picture prompts. Challenge: describe your classroom five years ago with six sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
