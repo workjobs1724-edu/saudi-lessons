@@ -1,0 +1,1706 @@
+{
+ "8": [
+  {
+   "id": "g8en_06_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "The Museum Guide",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, pages 48-49, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a city museum guide with exhibits and prices",
+    "Choose exhibits that interest you and say why",
+    "Find where to see dinosaurs, calligraphy and technology",
+    "Ask and answer: What did you do on the weekend? What was it like?"
+   ],
+   "hook": {
+    "q": "Where can you come face-to-face with a giant Tyrannosaurus Rex?",
+    "a": "At the Jurassic Experience in the Museum of Natural History."
+   },
+   "vocab": [
+    [
+     "exhibit",
+     "a show of things in a museum"
+    ],
+    [
+     "admission",
+     "the price to enter"
+    ],
+    [
+     "discount",
+     "a lower price"
+    ],
+    [
+     "planetarium",
+     "a place that shows the stars and space"
+    ],
+    [
+     "temporary",
+     "for a limited time, not permanent"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The exhibits",
+     "b": [
+      "The World of Miro: temporary exhibit of works by the Spanish artist, Museum of Contemporary Art.",
+      "The Jurassic Experience: journey through time and come face-to-face with a giant Tyrannosaurus Rex, Museum of Natural History. May 3 - July 29, closed Saturdays. Tickets: $5, students free.",
+      "Art of the Pen: Arabic Calligraphy: admire the beautiful art of Arabic calligraphy and Holy Qur'anic verse, Islamic Heritage Museum. June 1 - August 15, closed Sundays. Special discount for school groups.",
+      "The Sky's Not the Limit: discover technology, past, present and future. Go on a safari through space, Museum of Science and Technology. Planetarium shows at 6 and 7 p.m."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "At the Science and Technology Museum",
+     "b": [
+      "Navigation: learn how navigators traveled the oceans.",
+      "Transportation: visit the vintage car and plane collection.",
+      "Aeronautics: see an original space shuttle.",
+      "Electricity: discover how electric currents work.",
+      "Robotics: shake hands with a moving robot.",
+      "Planetarium: explore space with astronauts."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ask and answer",
+     "b": [
+      "What did you do on the weekend? I went to the Science Museum.",
+      "What was it like? It was amazing!",
+      "What kind of museum do you prefer? I like history museums best.",
+      "What did you do last Saturday? I went to the Sports Museum. How was it? It was interesting. I really liked the football exhibit."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where can you see dinosaurs?",
+     "o": [
+      "The Museum of Natural History",
+      "The Museum of Contemporary Art",
+      "The Islamic Heritage Museum",
+      "The Sports Museum"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The Jurassic Experience."
+    },
+    {
+     "t": "mc",
+     "q": "Where can you learn about calligraphy?",
+     "o": [
+      "The Islamic Heritage Museum",
+      "The Science Museum",
+      "The Natural History Museum",
+      "The Art Museum"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Art of the Pen."
+    },
+    {
+     "t": "mc",
+     "q": "The Jurassic Experience is closed on ____.",
+     "o": [
+      "Saturdays",
+      "Sundays",
+      "Mondays",
+      "Fridays"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the guide."
+    },
+    {
+     "t": "mc",
+     "q": "Tickets for the Jurassic Experience are $5. Students are ____.",
+     "o": [
+      "free",
+      "$5",
+      "$8",
+      "$11"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Students free."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which exhibit has a special discount for school groups?",
+     "o": [
+      "Art of the Pen",
+      "The World of Miro",
+      "The Jurassic Experience",
+      "The Sky's Not the Limit"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Calligraphy."
+    },
+    {
+     "t": "mc",
+     "q": "Where can you shake hands with a moving robot?",
+     "o": [
+      "Robotics",
+      "Navigation",
+      "Transportation",
+      "Electricity"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Robots."
+    },
+    {
+     "t": "mc",
+     "q": "Planetarium shows are at ____.",
+     "o": [
+      "6 p.m. and 7 p.m.",
+      "10 a.m.",
+      "9 a.m.",
+      "5 p.m."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the guide."
+    },
+    {
+     "t": "fill",
+     "q": "The World of Miro is a ____ exhibit. (for a limited time)",
+     "a": "temporary",
+     "acc": [
+      "Temporary"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not permanent."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "was",
+      "it",
+      "What",
+      "like"
+     ],
+     "a": [
+      "What",
+      "was",
+      "it",
+      "like"
+     ],
+     "lvl": "سهل",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The price to enter a museum is the ____.",
+     "a": "admission",
+     "acc": [
+      "Admission"
+     ],
+     "lvl": "متوسط",
+     "hint": "The entry price."
+    },
+    {
+     "t": "mc",
+     "q": "The Sky's Not the Limit is about ____.",
+     "o": [
+      "technology",
+      "dinosaurs",
+      "calligraphy",
+      "art"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Past, present, future."
+    },
+    {
+     "t": "tf",
+     "q": "The Jurassic Experience is open every day.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Closed Saturdays."
+    }
+   ],
+   "summary": [
+    "Museum guide: Miro art, Jurassic dinosaurs, Arabic calligraphy, technology",
+    "Hours, prices, discounts, closed days",
+    "Science Museum: navigation, transportation, aeronautics, electricity, robotics, planetarium",
+    "What did you do on the weekend? What was it like? It was amazing!"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read the guide (10 min), exhibits and discounts (8 min), Quick Check (8 min), pair work about the weekend (14 min)",
+    "misconceptions": "Reading times and dates carelessly; like = enjoy vs description",
+    "diff": "Support: the guide in front of them. Challenge: compare two exhibits and choose one"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_06_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "Grammar: Simple Past: be and Regular/Irregular Verbs",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, pages 50-51, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use the simple past of be: was, were",
+    "Ask and answer: How was the museum tour? It was good.",
+    "Use regular past verbs ending in -ed",
+    "Use irregular past forms: go-went, eat-ate, see-saw"
+   ],
+   "hook": {
+    "q": "What is the past of go?",
+    "a": "went. It's irregular, not goed."
+   },
+   "vocab": [
+    [
+     "simple past",
+     "for finished actions: yesterday, last night"
+    ],
+    [
+     "regular verb",
+     "takes -ed: liked, watched"
+    ],
+    [
+     "irregular verb",
+     "special past form: went, ate"
+    ],
+    [
+     "stadium",
+     "a place for sports games"
+    ],
+    [
+     "episode",
+     "one part of a TV series"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Simple past of be",
+     "head": [
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "I/He/She was at home.",
+       "We/You/They were at home."
+      ],
+      [
+       "How was the museum tour? It was good.",
+       "What were the exhibits like? They were very good."
+      ],
+      [
+       "Was the game exciting? Yes, it was. / No, it wasn't.",
+       "Were the players good? Yes, they were. / No, they weren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Regular and irregular verbs",
+     "b": [
+      "Regular past tense verbs end in -ed in the affirmative. Most English verbs are regular: stayed, watched, liked.",
+      "What did you do last weekend? I stayed home. I didn't stay home.",
+      "Did you like the museum? Yes, I did. / No, I didn't.",
+      "Irregular forms: buy-bought, come-came, do-did, drink-drank, drive-drove, eat-ate, feel-felt, fly-flew, get-got, give-gave, go-went, have-had, know-knew, leave-left, make-made, meet-met, ride-rode, see-saw, sleep-slept, spend-spent, swim-swam, take-took, win-won, write-wrote."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where ____ the football game? It ____ at King Fahd Stadium.",
+     "o": [
+      "was, was",
+      "were, were",
+      "was, were",
+      "is, was"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One game."
+    },
+    {
+     "t": "mc",
+     "q": "They really ____ much better. (be)",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They + were."
+    },
+    {
+     "t": "mc",
+     "q": "What ____ the food like? It was Indian.",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "did"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Food = it."
+    },
+    {
+     "t": "mc",
+     "q": "How ____ the exhibit? It was very interesting. But the lines ____ very long.",
+     "o": [
+      "was, were",
+      "were, was",
+      "was, was",
+      "is, were"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Exhibit = it, lines = they."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What did you do yesterday? I ____ the football game. (watch)",
+     "o": [
+      "watched",
+      "watch",
+      "watching",
+      "watches"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Regular -ed."
+    },
+    {
+     "t": "mc",
+     "q": "The team ____ a fantastic game. (play)",
+     "o": [
+      "played",
+      "play",
+      "playing",
+      "plays"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "-ed."
+    },
+    {
+     "t": "mc",
+     "q": "Did they win the game? Yes, they ____ by one goal.",
+     "o": [
+      "won",
+      "win",
+      "winning",
+      "wins"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "win-won."
+    },
+    {
+     "t": "mc",
+     "q": "He wanted to travel to the future, but something happened, and he ____ back to the age of the dinosaurs.",
+     "o": [
+      "went",
+      "goed",
+      "goes",
+      "gone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "go-went."
+    },
+    {
+     "t": "fill",
+     "q": "He ____ how to hunt, to fish, or to make a fire. (not know)",
+     "a": "didn't know",
+     "acc": [
+      "did not know",
+      "didn`t know"
+     ],
+     "lvl": "متوسط",
+     "hint": "Negative with did."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "He ____ a Swiss Army knife, a box of matches, and his brains. (have)",
+     "a": "had",
+     "acc": [
+      "Had"
+     ],
+     "lvl": "متوسط",
+     "hint": "have-had."
+    },
+    {
+     "t": "mc",
+     "q": "Did you like the museum? No, I ____.",
+     "o": [
+      "didn't",
+      "wasn't",
+      "don't",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "tf",
+     "q": "Buyed is the past of buy.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Bought."
+    }
+   ],
+   "summary": [
+    "be in the past: was/were; questions and short answers",
+    "Regular verbs: -ed; negatives and questions with did",
+    "Irregular: go-went, eat-ate, see-saw, win-won, have-had",
+    "Back to the Past: Professor Sparks and the time machine"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), was/were (10 min), regular verbs (8 min), irregular list (10 min), conversation exercises (12 min)",
+    "misconceptions": "did + past form: did went; was with they",
+    "diff": "Support: the irregular list. Challenge: complete the Back to the Past paragraph"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_06_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "Listening: Radio Reviews + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, pages 51-52, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to radio reviews: good or bad?",
+    "Practice the past tense endings /t/, /d/, /ɪd/",
+    "Talk about museums, games, films and restaurants you went to",
+    "Ask: What was it like?"
+   ],
+   "hook": {
+    "q": "Did you ever go to an interesting museum? What was it like?",
+    "a": "Yes, I went to the Science Museum. It was amazing."
+   },
+   "vocab": [
+    [
+     "review",
+     "an opinion about a film, game or restaurant"
+    ],
+    [
+     "reporter",
+     "a person who writes or reads the news"
+    ],
+    [
+     "announcer",
+     "a person who speaks on radio or TV"
+    ],
+    [
+     "binoculars",
+     "glasses for seeing far away"
+    ],
+    [
+     "event",
+     "something that happens: a game, a show"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: radio reviews",
+     "b": [
+      "Listen to the radio reviews. Are they good (+) or bad (-)?",
+      "Did the reporter like the football game?",
+      "Did the reporter like the restaurant?",
+      "Did the reporter like the modern art exhibit?",
+      "Did the reporter like the new shopping mall?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: past endings",
+     "b": [
+      "/t/: liked, missed, watched.",
+      "/d/: played, happened, jogged.",
+      "/ɪd/: visited, needed, invited."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Did you ever go to an interesting museum? What was it like?",
+      "Did you ever go to a sports game? What was it like?",
+      "Did you ever see an interesting film on TV? What was it about?",
+      "Did you ever eat at a nice restaurant? What was it like?",
+      "What events are going on in your town this weekend?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word has the /t/ ending?",
+     "o": [
+      "watched",
+      "played",
+      "visited",
+      "happened"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like liked."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the /ɪd/ ending?",
+     "o": [
+      "needed",
+      "played",
+      "liked",
+      "missed"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "An extra syllable."
+    },
+    {
+     "t": "mc",
+     "q": "A review gives ____.",
+     "o": [
+      "an opinion",
+      "a price",
+      "a ticket",
+      "a menu"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Good or bad."
+    },
+    {
+     "t": "fill",
+     "q": "Did you ever eat at a nice restaurant? What was it ____?",
+     "a": "like",
+     "acc": [
+      "Like"
+     ],
+     "lvl": "سهل",
+     "hint": "The description question."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word has the /d/ ending?",
+     "o": [
+      "played",
+      "watched",
+      "visited",
+      "liked"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like happened."
+    },
+    {
+     "t": "mc",
+     "q": "The reporter talks about the football game, the restaurant, the art exhibit and ____.",
+     "o": [
+      "the new shopping mall",
+      "the school",
+      "the hospital",
+      "the airport"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the listening."
+    },
+    {
+     "t": "mc",
+     "q": "How was the game? It was ____.",
+     "o": [
+      "exciting",
+      "yesterday",
+      "at the stadium",
+      "with friends"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A description."
+    },
+    {
+     "t": "tf",
+     "q": "Visited ends with the /d/ sound.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "/ɪd/."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "What was the film ____? It was about dinosaurs.",
+     "a": "about",
+     "acc": [
+      "About"
+     ],
+     "lvl": "سهل",
+     "hint": "The topic."
+    },
+    {
+     "t": "mc",
+     "q": "An event is ____.",
+     "o": [
+      "something that happens, like a game",
+      "a kind of food",
+      "a place",
+      "a person"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Happening."
+    },
+    {
+     "t": "tf",
+     "q": "We use What was it like? to ask for a description.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the unit."
+    }
+   ],
+   "summary": [
+    "Listening: good or bad reviews of four things",
+    "Past endings: /t/ watched, /d/ played, /ɪd/ visited",
+    "Talk about your weekend: museums, games, films, restaurants",
+    "What was it like? It was amazing."
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and marking (15 min), pronunciation (10 min), About You discussion (15 min)",
+    "misconceptions": "/ɪd/ for all -ed verbs",
+    "diff": "Support: the endings table. Challenge: find someone who did each weekend activity"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_06_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "Conversation: The New Italian Pizzeria",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, page 52, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about a new restaurant",
+    "Describe a place in the past: The walls were red",
+    "Use Real Talk: That's too bad, out of this world",
+    "Find out what classmates did on the weekend"
+   ],
+   "hook": {
+    "q": "Majid says the Red Hot Volcano special was out of this world. What does he mean?",
+    "a": "It was very good."
+   },
+   "vocab": [
+    [
+     "voice mail",
+     "recorded messages on a phone"
+    ],
+    [
+     "invitation",
+     "a card or message asking you to come"
+    ],
+    [
+     "opening",
+     "the first day of a new place"
+    ],
+    [
+     "lava",
+     "hot liquid rock from a volcano"
+    ],
+    [
+     "service",
+     "the work of the waiters"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Majid: Where were you last night? I called you several times and left messages on your voice mail.",
+      "Walid: I was at home studying, and my cell phone was turned off.",
+      "Majid: That's too bad. I had invitations for the opening of Vesuvius, the new Italian pizzeria.",
+      "Walid: You did? Oh, I heard about it. What was it like?",
+      "Majid: Fantastic! The place is really awesome. It was like the inside of a volcano. The walls and the floor were red, and the lights made them look like they were red hot lava. The service was great. There were over 25 pizzas on the menu, and the Red Hot Volcano special was out of this world!",
+      "Walid: I'm so sorry I missed it. Maybe we can go next weekend.",
+      "Majid: Yeah, you can invite me anytime!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "That's too bad. = an expression to show you're sorry about what the speaker said.",
+      "You did? = a short question, used here to express surprise.",
+      "out of this world = an expression used to say that something is very good."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where was Walid last night?",
+     "o": [
+      "At home studying",
+      "At the pizzeria",
+      "At the mall",
+      "At a game"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Why didn't he get Majid's messages?",
+     "o": [
+      "His cell phone was turned off",
+      "He lost his phone",
+      "He was asleep",
+      "The phone was broken"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Turned off."
+    },
+    {
+     "t": "mc",
+     "q": "Why did Majid call him?",
+     "o": [
+      "He had invitations for the opening of a new pizzeria",
+      "He needed help with homework",
+      "He wanted a pizza recipe",
+      "He was lost"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Vesuvius."
+    },
+    {
+     "t": "mc",
+     "q": "What was the restaurant like?",
+     "o": [
+      "Like the inside of a volcano",
+      "Like a garden",
+      "Like a museum",
+      "Like a ship"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Vesuvius."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The walls and the floor were ____.",
+     "o": [
+      "red",
+      "blue",
+      "green",
+      "white"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Like lava."
+    },
+    {
+     "t": "mc",
+     "q": "What was the service like?",
+     "o": [
+      "Great",
+      "Slow",
+      "Terrible",
+      "Bad"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "There were over ____ pizzas on the menu.",
+     "o": [
+      "25",
+      "15",
+      "10",
+      "50"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "That's too bad shows ____.",
+     "o": [
+      "you're sorry about what the speaker said",
+      "you're happy",
+      "you're hungry",
+      "you're angry"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "were",
+      "Where",
+      "night",
+      "you",
+      "last"
+     ],
+     "a": [
+      "Where",
+      "were",
+      "you",
+      "last",
+      "night"
+     ],
+     "lvl": "سهل",
+     "hint": "Where first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Out of this world means very ____.",
+     "a": "good",
+     "acc": [
+      "Good",
+      "nice"
+     ],
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Does Majid want to go back?",
+     "o": [
+      "Yes, anytime",
+      "No, never",
+      "Maybe next year",
+      "He didn't like it"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You can invite me anytime."
+    },
+    {
+     "t": "tf",
+     "q": "Walid's phone was on.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It was turned off."
+    }
+   ],
+   "summary": [
+    "Walid missed the opening of Vesuvius pizzeria",
+    "The restaurant looked like the inside of a volcano",
+    "That's too bad = I'm sorry; out of this world = very good",
+    "Find someone who: stayed home, studied, cooked, played a sport"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), find-someone-who activity (14 min)",
+    "misconceptions": "You did? as a real question, not surprise",
+    "diff": "Support: the conversation frames. Challenge: describe a restaurant you went to in the past"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_06_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "Reading: Art of the Pen: Arabic Calligraphy",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, page 53, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about the art of Arabic calligraphy",
+    "Say how and why Arabic calligraphy started",
+    "Describe the six main styles of Arabic calligraphy",
+    "Know where you can see Thuluth script"
+   ],
+   "hook": {
+    "q": "What does the word calligraphy mean?",
+    "a": "Beautiful writing."
+   },
+   "vocab": [
+    [
+     "calligraphy",
+     "beautiful writing"
+    ],
+    [
+     "script",
+     "a system of writing"
+    ],
+    [
+     "verse",
+     "a line of holy text"
+    ],
+    [
+     "cursive",
+     "writing with connected letters"
+    ],
+    [
+     "decorative",
+     "pretty, for show"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Calligraphy and the Holy Qur'an",
+     "b": [
+      "The word calligraphy means beautiful writing. Arabic calligraphy has beautiful lines and shapes.",
+      "The true beauty of calligraphy is that it is used to write the holy words of the Qur'an. That is how and why the art of Arabic calligraphy started.",
+      "The first Arabic system of writing (script) was very simple. Then, with the spread of Islam, there was a need for a more expressive form of writing to communicate Allah's words in the Holy Qur'an. It was important to have a clear script that all the people of Islam could easily read and understand."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The six main styles",
+     "b": [
+      "Kufic: one of the oldest styles. It has straight, geometric letters that make it easy to cut into wood or stone. This is the script calligraphers used to write the first copies of the Holy Qur'an.",
+      "Thuluth: a long and elegant cursive script, often used to write the headings of surahs. It is also the script of the Saudi Arabian flag.",
+      "Naskh and Ruq'ah: popular scripts common in printing and handwriting. They are smaller and easier to read and write.",
+      "Farsi or Ta'liq, which means hanging: an old script sometimes used in literature.",
+      "Diwani: a very decorative style, often seen on greeting cards."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Calligraphy means ____.",
+     "o": [
+      "beautiful writing",
+      "fast writing",
+      "old books",
+      "printing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The true beauty of calligraphy is that it writes ____.",
+     "o": [
+      "the holy words of the Qur'an",
+      "letters to friends",
+      "shopping lists",
+      "signs"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "How the art started."
+    },
+    {
+     "t": "mc",
+     "q": "One of the oldest styles is ____.",
+     "o": [
+      "Kufic",
+      "Diwani",
+      "Naskh",
+      "Farsi"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Geometric letters."
+    },
+    {
+     "t": "mc",
+     "q": "Kufic letters are straight and ____.",
+     "o": [
+      "geometric",
+      "connected",
+      "small",
+      "hanging"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Easy to cut into wood or stone."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Thuluth is often used to write the headings of ____.",
+     "o": [
+      "surahs",
+      "books",
+      "letters",
+      "cards"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Qur'anic chapters."
+    },
+    {
+     "t": "mc",
+     "q": "The script of the Saudi Arabian flag is ____.",
+     "o": [
+      "Thuluth",
+      "Kufic",
+      "Naskh",
+      "Diwani"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Which scripts are common in printing and handwriting?",
+     "o": [
+      "Naskh and Ruq'ah",
+      "Kufic and Farsi",
+      "Thuluth and Diwani",
+      "Farsi and Kufic"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Smaller and easier."
+    },
+    {
+     "t": "mc",
+     "q": "Farsi or Ta'liq means ____.",
+     "o": [
+      "hanging",
+      "beautiful",
+      "fast",
+      "old"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "A very decorative style seen on greeting cards is ____.",
+     "a": "Diwani",
+     "acc": [
+      "diwani"
+     ],
+     "lvl": "متوسط",
+     "hint": "Pretty."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Writing with connected letters is called ____.",
+     "a": "cursive",
+     "acc": [
+      "Cursive"
+     ],
+     "lvl": "متوسط",
+     "hint": "Connected."
+    },
+    {
+     "t": "mc",
+     "q": "How many main styles of Arabic calligraphy are there?",
+     "o": [
+      "Six",
+      "Four",
+      "Two",
+      "Ten"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Kufic is a cursive script.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Straight and geometric."
+    }
+   ],
+   "summary": [
+    "Calligraphy = beautiful writing; it writes the holy words of the Qur'an",
+    "A clear script was needed so all Muslims could read it",
+    "Six styles: Kufic, Thuluth, Naskh, Ruq'ah, Farsi/Ta'liq, Diwani",
+    "Thuluth: surah headings and the Saudi flag"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), the six styles (10 min), After Reading (10 min), discussion (8 min)",
+    "misconceptions": "Mixing Kufic (geometric) with cursive styles",
+    "diff": "Support: the styles list. Challenge: describe a historic example of calligraphy you know"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_06_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "Writing: A Narrative Story + Sensory Details",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, page 54, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Remember sensory details: sights, sounds, smells, touch, feelings",
+    "Use time words: when, as, while, before, after",
+    "Use exclamation points and quotation marks",
+    "Write about an event you attended"
+   ],
+   "hook": {
+    "q": "A narrative story describes events in what order?",
+    "a": "In the order that they happened."
+   },
+   "vocab": [
+    [
+     "narrative",
+     "a story of events"
+    ],
+    [
+     "sensory detail",
+     "what you see, hear, smell, touch, feel"
+    ],
+    [
+     "jockey",
+     "a person who rides race horses"
+    ],
+    [
+     "stable",
+     "a building for horses"
+    ],
+    [
+     "announcer",
+     "the person who describes the race"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "A narrative story usually describes the events in the order that they happened. It describes what the writer feels and senses, so the reader can imagine being there.",
+      "Use time words to show sequence: when, as, while, before, and after. If a time word begins the sentence, there is a comma after the time clause.",
+      "An exclamation point (!) shows strong feelings, like the writer is shouting.",
+      "Use quotation marks around the exact words that a person says."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model: Faisal at the horse race",
+     "b": [
+      "Last month, I went to a horse race for the first time. Before the race, my father and I walked by the stables to see the horses.",
+      "While the jockeys paraded past us, one of the horses jumped up on its back legs. The horse, named Prince, was very nervous, but the jockey looked confident. I said to my father, That's the winner!",
+      "Then we pushed through the noisy crowd to find a place near the track. The horses were ready to start, and suddenly the crowd was silent. They're off, shouted the announcer.",
+      "The horses thundered past us, and it felt like the ground shook. Prince was in front by a neck! I started to jump because I was so excited.",
+      "As they crossed the finish line, the crowd cheered. Prince was the winner by two lengths!"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your story",
+     "steps": [
+      "Think about a museum, performance, or sports event that you attended.",
+      "Write notes in the chart: sights, sounds, smells/tastes, touch/feelings.",
+      "Write about the event. Describe what you sensed and how you felt.",
+      "Use time words, exclamation points and quotation marks."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "While the jockeys paraded past us, one horse jumped up. The horse was named ____.",
+     "o": [
+      "Prince",
+      "Thunder",
+      "King",
+      "Star"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The horses thundered past us. Thundered means moved with ____.",
+     "o": [
+      "a loud heavy sound",
+      "no sound",
+      "slow steps",
+      "music"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like thunder."
+    },
+    {
+     "t": "mc",
+     "q": "Suddenly the crowd was ____.",
+     "o": [
+      "silent",
+      "loud",
+      "angry",
+      "gone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Before the start."
+    },
+    {
+     "t": "mc",
+     "q": "Prince was the winner by two ____.",
+     "o": [
+      "lengths",
+      "minutes",
+      "meters",
+      "necks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "An exclamation point (!) shows ____.",
+     "o": [
+      "strong feelings",
+      "a question",
+      "the end",
+      "a list"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Like shouting."
+    },
+    {
+     "t": "mc",
+     "q": "We put quotation marks around ____.",
+     "o": [
+      "the exact words a person says",
+      "names of places",
+      "all verbs",
+      "long words"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Exact words."
+    },
+    {
+     "t": "fill",
+     "q": "While the jockeys paraded past us, one horse jumped. The time word is ____.",
+     "a": "While",
+     "acc": [
+      "while"
+     ],
+     "lvl": "متوسط",
+     "hint": "Two things together."
+    },
+    {
+     "t": "mc",
+     "q": "Sensory details are about what you ____.",
+     "o": [
+      "see, hear, smell, touch and feel",
+      "think only",
+      "read",
+      "count"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The senses."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "race",
+      "Before",
+      "the",
+      "walked",
+      "we"
+     ],
+     "a": [
+      "Before",
+      "the",
+      "race",
+      "we",
+      "walked"
+     ],
+     "lvl": "متوسط",
+     "hint": "Before first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "As they crossed the finish line, the crowd ____.",
+     "a": "cheered",
+     "acc": [
+      "Cheered"
+     ],
+     "lvl": "متوسط",
+     "hint": "Shouted happily."
+    },
+    {
+     "t": "mc",
+     "q": "I said to my father, That's the winner! The quotation marks show ____.",
+     "o": [
+      "his exact words",
+      "a title",
+      "a place",
+      "a mistake"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "What he said."
+    },
+    {
+     "t": "tf",
+     "q": "A narrative describes events in any order you like.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "In the order they happened."
+    }
+   ],
+   "summary": [
+    "Narrative: events in order + what you sensed and felt",
+    "Time words: when, as, while, before, after",
+    "! for strong feelings; quotation marks for exact words",
+    "Faisal's horse race: Prince wins by two lengths"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), model text and vocabulary (12 min), chart notes (6 min), write the story (12 min)",
+    "misconceptions": "Missing the comma after a starting time clause",
+    "diff": "Support: the sensory chart. Challenge: use three time words and one quotation"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_06_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: What Was It Like?",
+   "title": "Project: Event Brochure + Intensifiers",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, page 55, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use intensifiers: very, quite, really, pretty, extremely",
+    "Know strong adjectives: enormous, tiny, delicious, awful, fantastic",
+    "Use absolutely, totally with strong adjectives, not very",
+    "Make a brochure about an event in your town"
+   ],
+   "hook": {
+    "q": "Which is correct: The cake is very delicious or The cake is absolutely delicious?",
+    "a": "The cake is absolutely delicious. We don't use very with strong adjectives."
+   },
+   "vocab": [
+    [
+     "intensifier",
+     "makes an adjective stronger: very, really"
+    ],
+    [
+     "strong adjective",
+     "already means very: enormous = very big"
+    ],
+    [
+     "reasonable",
+     "fair, not expensive"
+    ],
+    [
+     "selection",
+     "a group of things to choose from"
+    ],
+    [
+     "brochure",
+     "a small book of information"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Intensifiers",
+     "b": [
+      "We use adverbs like very, quite, really, pretty, and extremely to make adjectives stronger. They are normally placed before the adjective.",
+      "It's a very interesting exhibit. It's a really interesting exhibit. It's quite an interesting exhibit.",
+      "Everyone was pretty excited. Everyone was extremely excited. Everyone was quite excited.",
+      "Note: When there is a singular noun, quite goes before the article: quite an interesting exhibit."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Strong adjectives",
+     "head": [
+      "Strong adjective",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "enormous, huge",
+       "very big"
+      ],
+      [
+       "tiny",
+       "very small"
+      ],
+      [
+       "brilliant",
+       "very clever"
+      ],
+      [
+       "certain",
+       "very sure"
+      ],
+      [
+       "excellent, wonderful, great",
+       "very good"
+      ],
+      [
+       "fantastic, amazing, awesome",
+       "very good"
+      ],
+      [
+       "awful, terrible",
+       "very bad"
+      ],
+      [
+       "delicious",
+       "very tasty"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "With strong adjectives",
+     "b": [
+      "We do not use very with strong adjectives.",
+      "We can use adverbs like absolutely, completely, totally, really, pretty, and quite.",
+      "The cake is absolutely delicious.",
+      "Are you totally/quite certain?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: an event brochure",
+     "steps": [
+      "Check on the events in your town.",
+      "Choose one event.",
+      "Make a brochure about it: name, place, time, prices, pictures.",
+      "Present your brochure to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The new pizzeria is ____ popular. (extremely / completely)",
+     "o": [
+      "extremely",
+      "completely",
+      "absolutely",
+      "totally"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Popular is not a strong adjective."
+    },
+    {
+     "t": "mc",
+     "q": "The decoration is pretty ____. (awesome)",
+     "o": [
+      "awesome",
+      "good",
+      "nice",
+      "big"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Strong adjective."
+    },
+    {
+     "t": "mc",
+     "q": "The Red Hot special is absolutely ____.",
+     "o": [
+      "delicious",
+      "tasty",
+      "good",
+      "salty"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Strong adjective with absolutely."
+    },
+    {
+     "t": "mc",
+     "q": "Which means very big?",
+     "o": [
+      "enormous",
+      "tiny",
+      "awful",
+      "certain"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Strong adjective."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which means very bad?",
+     "o": [
+      "awful",
+      "delicious",
+      "brilliant",
+      "huge"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Strong adjective."
+    },
+    {
+     "t": "mc",
+     "q": "Which means very tasty?",
+     "o": [
+      "delicious",
+      "awful",
+      "tiny",
+      "certain"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Strong adjective."
+    },
+    {
+     "t": "mc",
+     "q": "The exhibit was very good. Rewrite with a strong adjective: The exhibit was ____.",
+     "o": [
+      "fantastic",
+      "very fantastic",
+      "absolutely good",
+      "quite good enough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No very."
+    },
+    {
+     "t": "mc",
+     "q": "Are you ____ certain? (totally / very)",
+     "o": [
+      "totally",
+      "very",
+      "much",
+      "many"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Certain is strong."
+    },
+    {
+     "t": "fill",
+     "q": "That's a brilliant idea. Brilliant means very ____.",
+     "a": "clever",
+     "acc": [
+      "Clever",
+      "smart"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the table."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "It's quite ____ interesting exhibit. (article)",
+     "a": "an",
+     "acc": [
+      "An"
+     ],
+     "lvl": "متوسط",
+     "hint": "Quite before the article."
+    },
+    {
+     "t": "mc",
+     "q": "The food was very bad. Rewrite: The food was ____.",
+     "o": [
+      "awful",
+      "very awful",
+      "absolutely bad",
+      "quite bad enough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Strong adjective, no very."
+    },
+    {
+     "t": "tf",
+     "q": "We can say very enormous.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "No very with strong adjectives."
+    }
+   ],
+   "summary": [
+    "Intensifiers: very, quite, really, pretty, extremely",
+    "Strong adjectives already mean very: enormous, tiny, delicious",
+    "With strong adjectives: absolutely, totally, quite, NOT very",
+    "Project: a brochure about an event in your town"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for brochures",
+    "flow": "Warm-up (5 min), intensifiers (10 min), strong adjectives (10 min), exercise A (8 min), brochure project (12 min)",
+    "misconceptions": "very delicious; quite after the article",
+    "diff": "Support: the strong adjective table. Challenge: rewrite five sentences with strong adjectives"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
