@@ -1,0 +1,1781 @@
+{
+ "8": [
+  {
+   "id": "g8en_13_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Weather Around the World",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, pages 116-117, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Describe the weather in four cities: Jeddah, Montreal, Kyoto, Chicago",
+    "Read people's plans for each season",
+    "Understand a weather forecast with will and won't",
+    "Use weather symbols: rainy, snowy, cloudy, sunny, windy"
+   ],
+   "hook": {
+    "q": "What will you do in the summer?",
+    "a": "I'll probably visit my family in Abha and enjoy the mountains."
+   },
+   "vocab": [
+    [
+     "humidity",
+     "the amount of water in the air"
+    ],
+    [
+     "unpredictable",
+     "changing, hard to know before"
+    ],
+    [
+     "below zero",
+     "colder than 0 degrees"
+    ],
+    [
+     "hurricane",
+     "a huge violent storm"
+    ],
+    [
+     "forecast",
+     "a prediction of the weather"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Four cities",
+     "b": [
+      "Jeddah, KSA: Summer is usually sunny, really hot, and very dry. Temperatures are often over 104 degrees Fahrenheit (40 degrees Celsius), and 54 percent humidity.",
+      "Montreal, Canada: The weather in the fall can be unpredictable, from cool to cold. It's often windy and cloudy, and temperatures vary from 40 to 58 degrees Fahrenheit (5 to 15 degrees Celsius).",
+      "Kyoto, Japan: Spring is usually cool, but some days can be quite warm. The average temperature is around 52 degrees Fahrenheit (11.2 degrees Celsius).",
+      "Chicago, U.S.A.: It gets very cold in winter, and it often snows. Chicago gets approximately 40 inches of snow (100 centimeters) per year. Temperatures often fall below zero Celsius, and even below zero Fahrenheit."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "People's plans",
+     "b": [
+      "Adnan: I won't stay in Jeddah in July and August. It's extremely hot. I'll probably visit my cousins in Abha and enjoy the mountains.",
+      "Wayne: I think I'll go camping in the fall. It's when trees begin to lose their leaves and offer a magnificent display of colors.",
+      "Tomi: I'll go and see the cherry blossoms. Spring in Kyoto is absolutely breathtaking. It's my favorite season.",
+      "Henry: I'll probably go ice-skating or skiing this winter. Maybe I'll visit my family in Florida and get away from the cold."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The weather forecast",
+     "b": [
+      "It's hurricane season. Hurricane George will pass over the Gulf of Mexico, but will not cause any damage. It won't hit Mexico, but will stay over the gulf.",
+      "It'll rain in Central America tomorrow. It may also rain in the Yucatan Peninsula in Mexico.",
+      "Florida will be cloudy. The temperature will be around 86 degrees Fahrenheit, that's 30 degrees Celsius, in Miami."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Weather symbols",
+     "b": [
+      "rainy, snowy, cloudy, sunny, partly cloudy/partly sunny, windy.",
+      "A barometer measures changes in atmospheric pressure and helps to predict whether it will be wet or dry."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which city has hot summers?",
+     "o": [
+      "Jeddah",
+      "Chicago",
+      "Montreal",
+      "Kyoto"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "40 degrees Celsius."
+    },
+    {
+     "t": "mc",
+     "q": "What's the temperature in Chicago in the winter?",
+     "o": [
+      "Often below zero Celsius",
+      "Around 30 degrees",
+      "Warm and sunny",
+      "52 degrees"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very cold."
+    },
+    {
+     "t": "mc",
+     "q": "What will Tomi see in the spring in Kyoto?",
+     "o": [
+      "The cherry blossoms",
+      "Snow",
+      "Hurricanes",
+      "Colorful leaves"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the plans."
+    },
+    {
+     "t": "mc",
+     "q": "What is attractive about Canada in the fall?",
+     "o": [
+      "Trees offer a magnificent display of colors",
+      "Cherry blossoms",
+      "Beaches",
+      "Skiing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the plans."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What will tomorrow's weather be like in Miami?",
+     "o": [
+      "Cloudy, around 86 degrees Fahrenheit",
+      "Snowy",
+      "Sunny and cold",
+      "Windy and freezing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the forecast."
+    },
+    {
+     "t": "mc",
+     "q": "Hurricane George will ____ Mexico.",
+     "o": [
+      "not hit",
+      "destroy",
+      "cross",
+      "hit hard"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It will stay over the gulf."
+    },
+    {
+     "t": "mc",
+     "q": "Humidity is ____.",
+     "o": [
+      "the amount of water in the air",
+      "the temperature",
+      "the wind",
+      "snow"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Water in air."
+    },
+    {
+     "t": "mc",
+     "q": "Unpredictable weather ____.",
+     "o": [
+      "changes and is hard to know before",
+      "is always the same",
+      "is always sunny",
+      "never changes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From cool to cold."
+    },
+    {
+     "t": "fill",
+     "q": "Temperatures often fall below ____ Celsius in Chicago.",
+     "a": "zero",
+     "acc": [
+      "Zero",
+      "0"
+     ],
+     "lvl": "متوسط",
+     "hint": "Very cold."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A barometer measures changes in atmospheric ____.",
+     "a": "pressure",
+     "acc": [
+      "Pressure"
+     ],
+     "lvl": "متوسط",
+     "hint": "Wet or dry."
+    },
+    {
+     "t": "mc",
+     "q": "Partly cloudy means ____.",
+     "o": [
+      "some clouds, some sun",
+      "all clouds",
+      "no clouds",
+      "rain"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Partly."
+    },
+    {
+     "t": "tf",
+     "q": "Jeddah summers are humid and cool.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Hot and dry."
+    }
+   ],
+   "summary": [
+    "Jeddah: hot dry summers; Chicago: snowy, below zero",
+    "Montreal: unpredictable fall; Kyoto: cool spring, cherry blossoms",
+    "Plans: visit Abha, go camping, see blossoms, go skiing",
+    "Forecast: will, won't, may; weather symbols"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), the four cities (12 min), people's plans (8 min), the forecast (8 min), Quick Check and pair work (12 min)",
+    "misconceptions": "Fahrenheit vs Celsius values",
+    "diff": "Support: the city cards. Challenge: describe your city's weather in every season"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_13_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Grammar: Future with Will",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, pages 118-119, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use will and won't for the future",
+    "Ask and answer: Will you travel next summer? Yes, I will.",
+    "Use will with probably and maybe for uncertainty",
+    "Read tomorrow's weather temperatures for cities"
+   ],
+   "hook": {
+    "q": "What will the weather be like in Muscat tomorrow?",
+    "a": "It'll be warm and cloudy. The temperature will be 25 degrees Celsius."
+   },
+   "vocab": [
+    [
+     "doubt",
+     "not being sure"
+    ],
+    [
+     "uncertainty",
+     "not knowing what will happen"
+    ],
+    [
+     "degree",
+     "a unit of temperature"
+    ],
+    [
+     "high/low",
+     "the most and least in a day"
+    ],
+    [
+     "probably",
+     "very likely"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Future with will",
+     "head": [
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "I'll / You'll / He'll / She'll / It'll / We'll / They'll travel."
+      ],
+      [
+       "Negative",
+       "I / You / He / She / It / We / They won't travel."
+      ],
+      [
+       "Yes-No question",
+       "Will you travel next summer?"
+      ],
+      [
+       "Short answers",
+       "Yes, I will. / No, I won't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Information questions + uncertainty",
+     "b": [
+      "What will you do in the summer? I'll probably travel.",
+      "Where will you go? I'll go to Jordan.",
+      "How will you go? Maybe I'll drive.",
+      "Note: We often use will with probably or maybe to express doubt or uncertainty."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Tomorrow's weather (High/Low)",
+     "head": [
+      "City",
+      "Fahrenheit",
+      "Celsius"
+     ],
+     "rows": [
+      [
+       "Riyadh, KSA",
+       "81/62",
+       "27/17"
+      ],
+      [
+       "Abu Dhabi, UAE",
+       "86/70",
+       "30/21"
+      ],
+      [
+       "Muscat, Oman",
+       "77/64",
+       "25/18"
+      ],
+      [
+       "Tabuk, KSA",
+       "39/28",
+       "4/-2"
+      ],
+      [
+       "Cairo, Egypt",
+       "59/46",
+       "15/8"
+      ],
+      [
+       "Beirut, Lebanon",
+       "62/52",
+       "17/11"
+      ],
+      [
+       "Abha, KSA",
+       "54/41",
+       "12/5"
+      ],
+      [
+       "Amman, Jordan",
+       "46/41",
+       "8/5"
+      ],
+      [
+       "Islamabad, Pakistan",
+       "50/30",
+       "10/-1"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Will you travel next summer? Yes, I ____.",
+     "o": [
+      "will",
+      "do",
+      "am",
+      "won't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "mc",
+     "q": "No, I ____. (negative short answer)",
+     "o": [
+      "won't",
+      "will",
+      "don't",
+      "am not"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "will not."
+    },
+    {
+     "t": "mc",
+     "q": "Which city will be the warmest tomorrow?",
+     "o": [
+      "Abu Dhabi (30 C)",
+      "Tabuk",
+      "Abha",
+      "Islamabad"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Compare the highs."
+    },
+    {
+     "t": "mc",
+     "q": "Which city will be the coldest tomorrow?",
+     "o": [
+      "Tabuk (4/-2 C)",
+      "Riyadh",
+      "Muscat",
+      "Cairo"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Below zero low."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I'll ____ travel in the summer. (very likely)",
+     "o": [
+      "probably",
+      "maybe never",
+      "won't",
+      "not"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Probably."
+    },
+    {
+     "t": "mc",
+     "q": "Maybe I'll drive. Maybe shows ____.",
+     "o": [
+      "uncertainty",
+      "certainty",
+      "refusal",
+      "past"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not sure."
+    },
+    {
+     "t": "mc",
+     "q": "What will you probably do in the summer? I'll probably go ____ in Najran.",
+     "o": [
+      "horseback riding",
+      "ice-skating",
+      "skiing",
+      "sledding"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "mc",
+     "q": "It'll be warm and cloudy. It'll = ____.",
+     "o": [
+      "It will",
+      "It is",
+      "It would",
+      "It has"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Contraction."
+    },
+    {
+     "t": "fill",
+     "q": "Won't = will ____.",
+     "a": "not",
+     "acc": [
+      "Not"
+     ],
+     "lvl": "سهل",
+     "hint": "Negative."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "What will you do ____ the summer?",
+     "a": "in",
+     "acc": [
+      "In"
+     ],
+     "lvl": "سهل",
+     "hint": "Season."
+    },
+    {
+     "t": "mc",
+     "q": "Abha's low tomorrow will be ____.",
+     "o": [
+      "5 C",
+      "17 C",
+      "25 C",
+      "30 C"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the table."
+    },
+    {
+     "t": "tf",
+     "q": "We use will only for certain facts.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Also with probably/maybe."
+    }
+   ],
+   "summary": [
+    "Will/won't for the future; short answers with will",
+    "Probably and maybe show uncertainty",
+    "Read high/low temperatures in F and C",
+    "Talk about plans for the seasons"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), will forms (10 min), uncertainty (8 min), weather table questions (10 min), plans pair work (12 min)",
+    "misconceptions": "will + -ing; short answers with do",
+    "diff": "Support: the table. Challenge: write plans for four different times"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_13_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Listening: The Weather Report + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, pages 119-120, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to a weather report and answer yes/no",
+    "Practice the /l/ sound: I'll, she'll, we'll",
+    "Talk about your favorite season",
+    "Say what you will do next year and after school"
+   ],
+   "hook": {
+    "q": "What's your favorite season of the year? Why?",
+    "a": "Winter, because the weather is nice and I can play outside with my friends."
+   },
+   "vocab": [
+    [
+     "report",
+     "news about something"
+    ],
+    [
+     "boots",
+     "heavy shoes for rain or snow"
+    ],
+    [
+     "jacket",
+     "a short coat"
+    ],
+    [
+     "college",
+     "a school after high school"
+    ],
+    [
+     "subject",
+     "a course you study"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: the weather report",
+     "b": [
+      "Listen to the weather report. Answer yes or no.",
+      "The weather was fine on Thursday afternoon.",
+      "Temperatures will be in the sixties on Friday afternoon.",
+      "Saturday will be beautiful and sunny all day.",
+      "It usually rains in the spring. It will probably snow on Saturday.",
+      "You won't need boots and jackets in the mountains."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: the /l/ sound",
+     "b": [
+      "I'll meet you at seven.",
+      "She'll go shopping next week.",
+      "You'll get cold. We'll have fun on the trip.",
+      "He'll travel in the summer. They'll probably stay home."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What's your favorite season of the year? Why?",
+      "What will you do next year?",
+      "What subjects will you study next year?",
+      "What will you probably do after high school or college?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The /l/ sound is in ____.",
+     "o": [
+      "I'll",
+      "rain",
+      "snow",
+      "wind"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Will contractions."
+    },
+    {
+     "t": "mc",
+     "q": "She'll go shopping next week. She'll = ____.",
+     "o": [
+      "She will",
+      "She is",
+      "She would",
+      "She has"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Contraction."
+    },
+    {
+     "t": "mc",
+     "q": "Temperatures in the sixties are in degrees ____.",
+     "o": [
+      "Fahrenheit",
+      "Celsius",
+      "Kelvin",
+      "meters"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "60s F is mild."
+    },
+    {
+     "t": "mc",
+     "q": "Boots and jackets are for ____.",
+     "o": [
+      "cold and snow",
+      "the beach",
+      "summer",
+      "hot days"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Winter."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What subjects will you study next year? I will study ____.",
+     "o": [
+      "English, math and science",
+      "football",
+      "cooking only",
+      "nothing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "School courses."
+    },
+    {
+     "t": "mc",
+     "q": "What will you probably do after high school? I'll probably ____.",
+     "o": [
+      "go to college",
+      "travel forever",
+      "sleep",
+      "nothing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Your plan."
+    },
+    {
+     "t": "mc",
+     "q": "A weather report tells you ____.",
+     "o": [
+      "what the weather will be like",
+      "the news of the world",
+      "sports scores",
+      "movies"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Forecast."
+    },
+    {
+     "t": "fill",
+     "q": "It usually ____ in the spring.",
+     "a": "rains",
+     "acc": [
+      "Rains"
+     ],
+     "lvl": "سهل",
+     "hint": "From the listening."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "My favorite season is ____ because the weather is beautiful.",
+     "a": "winter",
+     "acc": [
+      "Winter",
+      "spring",
+      "fall",
+      "autumn",
+      "summer"
+     ],
+     "lvl": "سهل",
+     "hint": "Your answer."
+    },
+    {
+     "t": "mc",
+     "q": "College comes after ____.",
+     "o": [
+      "high school",
+      "primary school",
+      "kindergarten",
+      "work"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "After school."
+    },
+    {
+     "t": "tf",
+     "q": "They'll means they will.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Contraction."
+    }
+   ],
+   "summary": [
+    "Listening: weather report, yes or no",
+    "Pronunciation: /l/ in I'll, she'll, we'll, they'll",
+    "Favorite season and why",
+    "Plans for next year and after school"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening yes/no (15 min), pronunciation (8 min), About You discussion (17 min)",
+    "misconceptions": "Dropping the /l/ in contractions",
+    "diff": "Support: the question list. Challenge: a five-sentence plan for next year"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_13_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Conversation: Moving to Abha",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, page 120, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about moving to a new city",
+    "Ask about future plans: what work, when, how long",
+    "Use Real Talk: I hear, It depends",
+    "Discuss what you will miss and do in a new home"
+   ],
+   "hook": {
+    "q": "How long will Adel stay in Abha?",
+    "a": "It depends. He isn't certain yet."
+   },
+   "vocab": [
+    [
+     "move",
+     "go to live in a new place"
+    ],
+    [
+     "trainee",
+     "a person learning a job"
+    ],
+    [
+     "salary",
+     "the money you get for work"
+    ],
+    [
+     "career",
+     "your working life"
+    ],
+    [
+     "certain",
+     "sure"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Tariq: So, I hear you're going to move to Abha.",
+      "Adel: Yeah. I got a great job there.",
+      "Tariq: What work will you do?",
+      "Adel: I'm going to be a trainee in an international hotel.",
+      "Tariq: When do you plan to move?",
+      "Adel: I'll probably go next month. I want to spend the rest of the summer with my family before I move away.",
+      "Tariq: How long will you stay? Adel: It depends. Tariq: Depends on what?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "I hear = a way to introduce news.",
+      "It depends. = a way to say you are not certain."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending",
+     "b": [
+      "What is Adel's answer? Choose or make your own.",
+      "1. It depends on the salary there. Will I make enough money?",
+      "2. It depends on the weather. Will I like the cold winters?",
+      "3. It depends on the training. Will I learn enough to help my career?",
+      "4. Your idea."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Imagine you are moving to a different country or city.",
+      "Discuss what you will miss from your current home.",
+      "Discuss the things you will do and won't do in your new home."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "When will Adel go to Abha?",
+     "o": [
+      "Probably next month",
+      "Tomorrow",
+      "Next year",
+      "He won't go"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What is he going to do there?",
+     "o": [
+      "Be a trainee in an international hotel",
+      "Teach at a school",
+      "Work in a bank",
+      "Study at college"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Why isn't he going immediately?",
+     "o": [
+      "He wants to spend the rest of the summer with his family",
+      "He is sick",
+      "He has no money",
+      "He changed his mind"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Family first."
+    },
+    {
+     "t": "mc",
+     "q": "How long will he stay?",
+     "o": [
+      "It depends",
+      "One year",
+      "Forever",
+      "Two weeks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not certain."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I hear is a way to ____.",
+     "o": [
+      "introduce news",
+      "say goodbye",
+      "refuse",
+      "complain"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "It depends means ____.",
+     "o": [
+      "you are not certain",
+      "yes",
+      "no",
+      "never"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "A trainee is ____.",
+     "o": [
+      "a person learning a job",
+      "a manager",
+      "a teacher",
+      "a tourist"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Learning."
+    },
+    {
+     "t": "mc",
+     "q": "A salary is ____.",
+     "o": [
+      "the money you get for work",
+      "a gift",
+      "a hotel",
+      "a job title"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Pay."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "will",
+      "What",
+      "you",
+      "work",
+      "do"
+     ],
+     "a": [
+      "What",
+      "work",
+      "will",
+      "you",
+      "do"
+     ],
+     "lvl": "متوسط",
+     "hint": "What first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I want to spend the rest of the summer with my family before I move ____.",
+     "a": "away",
+     "acc": [
+      "Away"
+     ],
+     "lvl": "متوسط",
+     "hint": "Leave."
+    },
+    {
+     "t": "mc",
+     "q": "What will you miss from your home? I'll miss ____.",
+     "o": [
+      "my family and friends",
+      "the weather only",
+      "nothing ever",
+      "the exams"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Your answer."
+    },
+    {
+     "t": "tf",
+     "q": "Adel got a job in Jeddah.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Abha."
+    }
+   ],
+   "summary": [
+    "Adel is moving to Abha for a hotel trainee job",
+    "He'll go next month after time with his family",
+    "Real Talk: I hear; It depends",
+    "Discuss moving: what you'll miss, do and won't do"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (8 min), your ending and discussion (17 min)",
+    "misconceptions": "It depends as yes or no",
+    "diff": "Support: the conversation. Challenge: write a fourth ending about family"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_13_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Reading: Can Weather Affect People's Moods?",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, page 121, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about weather and moods",
+    "Know what Seasonal Affective Disorder (SAD) is",
+    "Compare three people's answers from different countries",
+    "Complete a chart of weather effects"
+   ],
+   "hook": {
+    "q": "Does the weather change the way you feel? How?",
+    "a": "Yes. When it's sunny I feel energetic, and when it's rainy I feel tired."
+   },
+   "vocab": [
+    [
+     "mood",
+     "how you feel inside"
+    ],
+    [
+     "impact",
+     "a strong effect"
+    ],
+    [
+     "depression",
+     "a deep, long sadness"
+    ],
+    [
+     "couch potato",
+     "a lazy person who sits and watches TV"
+    ],
+    [
+     "energetic",
+     "full of energy"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Weather and mood",
+     "b": [
+      "People often ask about the weather because they want to wear appropriate clothing. But the weather can mean more to people than just changes in clothing.",
+      "According to new research, warm, sunny weather can have a positive impact on mental health and mood.",
+      "On the other hand, cold, dark winter weather can have a negative effect, even causing Seasonal Affective Disorder (SAD), a depression that comes back every winter."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ibrahim, Jeddah",
+     "b": [
+      "I can't really tell if the weather affects people's moods. In my country, it's always hot.",
+      "In the winter, the temperature is about 84 degrees Fahrenheit (29 degrees Celsius). We usually have bright, sunny skies, and the people here are normally very happy even during thunderstorms.",
+      "Maybe one day I'll get to see the snow and see if the cold weather will change my mood."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Felipe, Brazil",
+     "b": [
+      "I live on an island that has about two hundred beaches. So the weather affects the way I feel and our way of life very much. I'm in a lively mood the whole year round.",
+      "People think that my country is tropical, but in the south we sometimes get some really cold, windy days, and I feel down.",
+      "However, they don't last very long. When that happens, I just try to tell myself not to worry because tomorrow or the day after will be beautiful and sunny again."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Keith, England",
+     "b": [
+      "The weather definitely affects the way I feel. When it's rainy and dreary out, I feel tired and depressed, and I don't want to do anything outdoors.",
+      "So I try not to look out of the window, and I spend my time like a typical couch potato, watching TV and eating, or playing video games.",
+      "My body and my brain seem to function better when it's sunny. I'm more energetic, and I feel like exercising more frequently.",
+      "The trouble is that it rains on about one day out of three in England."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Warm, sunny weather has a ____ impact on mental health.",
+     "o": [
+      "positive",
+      "negative",
+      "zero",
+      "bad"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Good."
+    },
+    {
+     "t": "mc",
+     "q": "SAD is a depression that comes back every ____.",
+     "o": [
+      "winter",
+      "summer",
+      "spring",
+      "month"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Seasonal."
+    },
+    {
+     "t": "mc",
+     "q": "In Jeddah, people are normally very happy even during ____.",
+     "o": [
+      "thunderstorms",
+      "snow",
+      "hurricanes",
+      "floods"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From Ibrahim."
+    },
+    {
+     "t": "mc",
+     "q": "Felipe lives on an island with about ____ beaches.",
+     "o": [
+      "two hundred",
+      "twenty",
+      "two",
+      "two thousand"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "When Felipe gets cold, windy days, he feels ____.",
+     "o": [
+      "down",
+      "energetic",
+      "great",
+      "excited"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sad."
+    },
+    {
+     "t": "mc",
+     "q": "Keith feels tired and depressed when it's ____.",
+     "o": [
+      "rainy and dreary",
+      "sunny",
+      "warm",
+      "clear"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From Keith."
+    },
+    {
+     "t": "mc",
+     "q": "A couch potato ____.",
+     "o": [
+      "sits and watches TV a lot",
+      "runs every day",
+      "eats vegetables",
+      "works hard"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Lazy."
+    },
+    {
+     "t": "mc",
+     "q": "Keith's body and brain function better when it's ____.",
+     "o": [
+      "sunny",
+      "rainy",
+      "cloudy",
+      "dark"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "It rains on about one day out of ____ in England.",
+     "a": "three",
+     "acc": [
+      "Three",
+      "3"
+     ],
+     "lvl": "متوسط",
+     "hint": "From Keith."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I feel like exercising more ____ when it's sunny.",
+     "a": "frequently",
+     "acc": [
+      "Frequently",
+      "often"
+     ],
+     "lvl": "متوسط",
+     "hint": "More often."
+    },
+    {
+     "t": "mc",
+     "q": "A mood is ____.",
+     "o": [
+      "how you feel inside",
+      "the weather",
+      "a kind of food",
+      "a season"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Feelings."
+    },
+    {
+     "t": "tf",
+     "q": "Felipe's cold days last very long.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "They don't last long."
+    }
+   ],
+   "summary": [
+    "Sunny weather: positive impact; dark winters: negative, SAD",
+    "Ibrahim (Jeddah): always hot, people happy",
+    "Felipe (Brazil): lively all year; cold days make him feel down",
+    "Keith (England): rain makes him tired; sun makes him energetic"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), the three people (10 min), After Reading chart (10 min), discussion (8 min)",
+    "misconceptions": "Weather affects everyone the same way",
+    "diff": "Support: the three cards. Challenge: write how four kinds of weather affect you"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_13_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Writing: Weather, Moods, If and When",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, page 122, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Sort adjectives: moods (sleepy, cheerful) vs weather (dreary, mild)",
+    "Use if/when for repeated situations",
+    "Use when for certain future and if for possible future",
+    "Write about how the weather affects you"
+   ],
+   "hook": {
+    "q": "If I get home early, I will call you. Why if and not when?",
+    "a": "Because getting home early is possible, but not certain."
+   },
+   "vocab": [
+    [
+     "synonym",
+     "a word with the same meaning"
+    ],
+    [
+     "miserable",
+     "very sad"
+    ],
+    [
+     "indifferent",
+     "not interested"
+    ],
+    [
+     "harsh",
+     "very difficult, extreme"
+    ],
+    [
+     "mild",
+     "not too hot, not too cold"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Synonyms: moods or weather?",
+     "head": [
+      "Moods",
+      "Weather"
+     ],
+     "rows": [
+      [
+       "sleepy/tired",
+       "dreary/gloomy"
+      ],
+      [
+       "miserable/depressed",
+       "pleasant/mild"
+      ],
+      [
+       "bored/indifferent",
+       "extreme/harsh"
+      ],
+      [
+       "energetic/lively",
+       "cold/freezing"
+      ],
+      [
+       "happy/cheerful",
+       "hot/boiling"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner: if and when",
+     "b": [
+      "Use if or when to refer to repeated situations. If/When it rains, I usually stay indoors. I feel miserable when/if it rains all day.",
+      "Use when to refer to future situations that are certain. I will call you when I get home.",
+      "Use if to refer to future situations that are possible, but not certain. If I get home early, I will call you."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Please, turn up the heat. It's ____ in here.",
+     "o": [
+      "cold/freezing",
+      "sleepy",
+      "cheerful",
+      "bored"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Weather."
+    },
+    {
+     "t": "mc",
+     "q": "Fahad went to bed late last night, so he feels ____.",
+     "o": [
+      "sleepy/tired",
+      "mild",
+      "dreary",
+      "harsh"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Mood."
+    },
+    {
+     "t": "mc",
+     "q": "Because Noura was not interested in the conversation, she felt ____.",
+     "o": [
+      "bored/indifferent",
+      "boiling",
+      "pleasant",
+      "freezing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not interested."
+    },
+    {
+     "t": "mc",
+     "q": "Ahmed was so ____ when his team lost the championship.",
+     "o": [
+      "miserable/depressed",
+      "mild",
+      "lively",
+      "cheerful"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very sad."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Camels can survive in the ____ conditions of the desert.",
+     "o": [
+      "extreme/harsh",
+      "mild",
+      "pleasant",
+      "gloomy"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very hard."
+    },
+    {
+     "t": "mc",
+     "q": "A healthy diet and an active lifestyle will make you feel more ____.",
+     "o": [
+      "energetic/lively",
+      "sleepy",
+      "bored",
+      "miserable"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Energy."
+    },
+    {
+     "t": "mc",
+     "q": "The weather in spring is usually ____, not too cold or too hot.",
+     "o": [
+      "pleasant/mild",
+      "harsh",
+      "freezing",
+      "boiling"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In between."
+    },
+    {
+     "t": "mc",
+     "q": "This morning was wet and ____, but the sun has finally come out.",
+     "o": [
+      "dreary/gloomy",
+      "cheerful",
+      "energetic",
+      "lively"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Dark weather."
+    },
+    {
+     "t": "fill",
+     "q": "It's hot/boiling in here. Can we turn on the air ____?",
+     "a": "conditioner",
+     "acc": [
+      "Conditioner",
+      "conditioning"
+     ],
+     "lvl": "متوسط",
+     "hint": "Cooling machine."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I will call you ____ I get home. (certain future)",
+     "a": "when",
+     "acc": [
+      "When"
+     ],
+     "lvl": "متوسط",
+     "hint": "Certain."
+    },
+    {
+     "t": "mc",
+     "q": "If it rains all day, I feel ____.",
+     "o": [
+      "miserable",
+      "boiling",
+      "mild",
+      "pleasant"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the examples."
+    },
+    {
+     "t": "tf",
+     "q": "Use if for future situations that are certain.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Use when for certain."
+    }
+   ],
+   "summary": [
+    "Mood adjectives: sleepy, cheerful, energetic; weather: dreary, mild, harsh",
+    "if/when for repeated situations",
+    "when for certain future; if for possible future",
+    "Write about how the weather affects you"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), synonym sort (12 min), if and when (10 min), chart notes (6 min), write about weather and you (12 min)",
+    "misconceptions": "Mood words for weather; if for certain future",
+    "diff": "Support: the table. Challenge: write four sentences, two with if and two with when"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_13_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 13: What's the Weather Like?",
+   "title": "Project: Weather Research + Conditionals",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What's the Weather Like?, page 123, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use conditional sentences with if for present facts",
+    "Use if + present, will in the result clause for future facts",
+    "Use may/might in the result for possibility",
+    "Research the weather in a place you would like to visit"
+   ],
+   "hook": {
+    "q": "If you heat water to 100 degrees Celsius, what happens?",
+    "a": "It boils. If you heat water to 100 degrees Celsius, it boils."
+   },
+   "vocab": [
+    [
+     "conditional",
+     "a sentence with if: cause and result"
+    ],
+    [
+     "clause",
+     "a part of a sentence with a verb"
+    ],
+    [
+     "boil",
+     "bubble at 100 degrees"
+    ],
+    [
+     "melt",
+     "turn from ice to water"
+    ],
+    [
+     "fail",
+     "not pass"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Present facts",
+     "b": [
+      "Use the simple present tense in both clauses.",
+      "If it is sunny outside, I always wear sunglasses.",
+      "Water becomes ice if you put it in the freezer."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Future facts",
+     "b": [
+      "Use the simple present in the if-clause and the future with will in the result clause.",
+      "If their team wins, the fans will be happy. The fans won't be happy if their team loses.",
+      "They won't play tennis if it rains. If it doesn't rain, they'll play tennis.",
+      "Will they play tennis if it rains?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "May / might in conditionals",
+     "b": [
+      "Use may/might in the result clause to suggest something is possible, but not certain.",
+      "If Noura doesn't study, she might fail the test.",
+      "We might go skiing if there is enough snow."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: weather research",
+     "steps": [
+      "Choose a place you would like to visit.",
+      "Research its weather: temperatures, rain, seasons.",
+      "Write notes: what the weather is like and what you will do there.",
+      "Present your findings to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "If you heat water to 100 degrees Celsius, it ____. (boil)",
+     "o": [
+      "boils",
+      "will boil",
+      "boiled",
+      "boiling"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present fact."
+    },
+    {
+     "t": "mc",
+     "q": "Imad will stay late tonight if he ____ his work on time. (not finish)",
+     "o": [
+      "doesn't finish",
+      "won't finish",
+      "not finish",
+      "didn't finish"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present in if-clause."
+    },
+    {
+     "t": "mc",
+     "q": "The cell phone won't work if it ____ a battery. (not have)",
+     "o": [
+      "doesn't have",
+      "won't have",
+      "not has",
+      "hadn't"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present in if-clause."
+    },
+    {
+     "t": "mc",
+     "q": "If the temperature warms up, the snow ____. (melt)",
+     "o": [
+      "will melt",
+      "melts",
+      "melted",
+      "melting"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Future result."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "If he doesn't hurry, he ____ the bus. (miss)",
+     "o": [
+      "will miss",
+      "misses",
+      "missed",
+      "missing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Future result."
+    },
+    {
+     "t": "mc",
+     "q": "If I don't know a word, I ____ in my dictionary. (look)",
+     "o": [
+      "look",
+      "will look",
+      "would look",
+      "looked"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present fact."
+    },
+    {
+     "t": "mc",
+     "q": "It gets dark if the sun ____ down. (go)",
+     "o": [
+      "goes",
+      "will go",
+      "went",
+      "going"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Present fact."
+    },
+    {
+     "t": "mc",
+     "q": "If Noura doesn't study, she ____ fail the test. (possible)",
+     "o": [
+      "might",
+      "will",
+      "always",
+      "never"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Possible, not certain."
+    },
+    {
+     "t": "fill",
+     "q": "We might go skiing if there is enough ____.",
+     "a": "snow",
+     "acc": [
+      "Snow"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the example."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "If their team wins, the fans will be ____.",
+     "a": "happy",
+     "acc": [
+      "Happy"
+     ],
+     "lvl": "سهل",
+     "hint": "From the example."
+    },
+    {
+     "t": "mc",
+     "q": "If it's hot and humid, I feel ____.",
+     "o": [
+      "tired",
+      "freezing",
+      "mild",
+      "great"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Your answer."
+    },
+    {
+     "t": "tf",
+     "q": "Use will in the if-clause for future facts.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Present in the if-clause."
+    }
+   ],
+   "summary": [
+    "Present facts: if + present, present",
+    "Future facts: if + present, will in the result",
+    "May/might for possible results",
+    "Project: research the weather in a place and present"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), present facts (10 min), future facts (10 min), may/might (6 min), complete sentences and project (14 min)",
+    "misconceptions": "will in both clauses; if + will",
+    "diff": "Support: the cards. Challenge: write four conditionals about the weather"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
