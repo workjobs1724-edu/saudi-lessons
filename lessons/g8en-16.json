@@ -1,0 +1,1674 @@
+{
+ "8": [
+  {
+   "id": "g8en_16_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Have You Had an Exciting Life?",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, pages 140-141, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Ask about experiences: Have you ever been hang gliding?",
+    "Answer: Yes, I have. / No, never.",
+    "Talk about exciting experiences: a desert safari, eating durian, riding a camel",
+    "Ask when something happened: When did you do it? Two years ago."
+   ],
+   "hook": {
+    "q": "Have you ever ridden a camel?",
+    "a": "Yes, I have. I rode one when I was in Egypt."
+   },
+   "vocab": [
+    [
+     "experience",
+     "something that happened to you"
+    ],
+    [
+     "hang gliding",
+     "flying with a light frame and wings"
+    ],
+    [
+     "weird",
+     "very strange"
+    ],
+    [
+     "zorse",
+     "an animal that is half zebra, half horse"
+    ],
+    [
+     "cliff hanging",
+     "hanging from a high rock face"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The reporter's questions",
+     "b": [
+      "Have you ever been hang gliding? Yes, I have. I went last year. It was awesome.",
+      "Have you ever flown in a small plane? No, never. This is my first time.",
+      "Have you ever eaten something weird? Yes, we have. My family and I ate durian fruit in Malaysia.",
+      "Have you ever ridden a camel? Yes, when I was in Egypt.",
+      "Have you ever seen an unusual animal? Yes. I've seen a zorse. A zorse is half zebra, half horse."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "More questions",
+     "b": [
+      "Faisal, have you ever gone on a desert safari? Yes, I have. When did you do it? Two years ago near Riyadh. It was fun and exciting.",
+      "Have you ever tried cliff hanging? No, I haven't. No ropes, no harness. I'm not crazy."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Has Faisal ever gone on a desert safari? Yes, he has. When did he do it? He did it two years ago.",
+      "Have you ever eaten durian fruit? No, I haven't. Have you? Yes, I have. I ate durian fruit when I was in Malaysia."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "John has flown in a small plane.",
+     "o": [
+      "No, never. This is his first time.",
+      "Yes, many times.",
+      "Yes, last year.",
+      "He is a pilot."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Omar has been ____.",
+     "o": [
+      "hang gliding",
+      "cliff hanging",
+      "shark diving",
+      "skiing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It was awesome."
+    },
+    {
+     "t": "mc",
+     "q": "Adnan rode a camel in ____.",
+     "o": [
+      "Egypt",
+      "Malaysia",
+      "Riyadh",
+      "Morocco"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Qassim and his family ate durian fruit in ____.",
+     "o": [
+      "Malaysia",
+      "Egypt",
+      "Indonesia",
+      "Thailand"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A zorse is ____.",
+     "o": [
+      "half zebra, half horse",
+      "a wild horse",
+      "a big zebra",
+      "a camel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Faisal went on a desert safari ____ near Riyadh.",
+     "o": [
+      "two years ago",
+      "last week",
+      "yesterday",
+      "next year"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "When?"
+    },
+    {
+     "t": "mc",
+     "q": "Don hasn't tried cliff hanging because ____.",
+     "o": [
+      "no ropes, no harness - he's not crazy",
+      "he is busy",
+      "it is expensive",
+      "he is sick"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a sport?",
+     "o": [
+      "hang gliding",
+      "durian",
+      "zorse",
+      "camel"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sports, foods, animals."
+    },
+    {
+     "t": "fill",
+     "q": "Have you ever eaten something ____?",
+     "a": "weird",
+     "acc": [
+      "Weird",
+      "strange",
+      "unusual"
+     ],
+     "lvl": "متوسط",
+     "hint": "Strange."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A zorse is half zebra, half ____.",
+     "a": "horse",
+     "acc": [
+      "Horse"
+     ],
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an animal?",
+     "o": [
+      "zorse",
+      "durian",
+      "safari",
+      "hang gliding"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Categories."
+    },
+    {
+     "t": "tf",
+     "q": "Durian is an animal.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A fruit."
+    }
+   ],
+   "summary": [
+    "Have you ever + past participle: been, flown, eaten, ridden, seen",
+    "Yes, I have. / No, never.",
+    "When did you do it? Two years ago (simple past for the time)",
+    "Experiences: hang gliding, durian, camels, a zorse, desert safari"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read the interviews (12 min), yes/no check (8 min), Quick Check (8 min), pair work (12 min)",
+    "misconceptions": "Have you ever + simple past form",
+    "diff": "Support: the interviews. Challenge: ask a partner five Have you ever questions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Grammar: Present Perfect vs Simple Past",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, pages 142-143, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Form the present perfect: have/has + past participle",
+    "Use the present perfect for indefinite past time: ever, never",
+    "Know irregular participles: be-been, go-gone, eat-eaten, see-seen",
+    "Choose between present perfect and simple past"
+   ],
+   "hook": {
+    "q": "I've been to Bahrain. I was in Bahrain last year. What's the difference?",
+    "a": "The present perfect gives no specific time; the simple past says exactly when: last year."
+   },
+   "vocab": [
+    [
+     "indefinite",
+     "not exact, not specific"
+    ],
+    [
+     "past participle",
+     "the third verb form: gone, eaten"
+    ],
+    [
+     "ever",
+     "at any time"
+    ],
+    [
+     "snorkeling",
+     "swimming with a mask and tube"
+    ],
+    [
+     "helicopter",
+     "an aircraft with rotating blades"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Present perfect forms",
+     "b": [
+      "Use the present perfect to talk about an indefinite time in the past, when the specific time is not important: in a person's life up to now.",
+      "I've / You've / He's / She's / We've / They've been to Bahrain.",
+      "I/You/We/They haven't been. He/She hasn't been.",
+      "Have I/you/we/they ever been to Bahrain? Has he/she ever been?",
+      "Yes, I have. / No, I haven't. Yes, he has. / No, he hasn't.",
+      "Note: Ever means at any time. It is often used in questions with the present perfect."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Past participles",
+     "b": [
+      "The present perfect is made up of the verb have and the past participle.",
+      "Regular verbs: add -ed: visited, played.",
+      "Irregular: be-been, do-done, eat-eaten, fly-flown, go-gone, hear-heard, meet-met, ride-ridden, see-seen, swim-swum, take-taken, write-written."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Present perfect vs simple past",
+     "b": [
+      "Use the simple past to indicate a specific time in the past.",
+      "I've been to Bahrain. (no time given)",
+      "I was in Bahrain last year. (a specific time)"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Have you ever ____ a snake? (see)",
+     "o": [
+      "seen",
+      "saw",
+      "see",
+      "seeing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Participle."
+    },
+    {
+     "t": "mc",
+     "q": "No, I haven't. Have you? Yes, I ____ one in the desert. (see, last year)",
+     "o": [
+      "saw",
+      "seen",
+      "have seen",
+      "see"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Specific time = simple past."
+    },
+    {
+     "t": "mc",
+     "q": "I ate ants in Mexico years ago. What did they taste like? They ____ spicy.",
+     "o": [
+      "were",
+      "are",
+      "have been",
+      "been"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Years ago = simple past."
+    },
+    {
+     "t": "mc",
+     "q": "Has Nasser ever gone snorkeling? Yes, he ____.",
+     "o": [
+      "has",
+      "have",
+      "did",
+      "gone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He = has."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I've never ____ in a helicopter. (fly)",
+     "o": [
+      "flown",
+      "flew",
+      "fly",
+      "flying"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "fly-flown."
+    },
+    {
+     "t": "mc",
+     "q": "I have. I flew in one over the ____.",
+     "o": [
+      "Red Sea",
+      "desert",
+      "mountains",
+      "city"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "mc",
+     "q": "Which is the past participle of go?",
+     "o": [
+      "gone",
+      "went",
+      "goed",
+      "going"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "go-gone."
+    },
+    {
+     "t": "mc",
+     "q": "Which is the past participle of swim?",
+     "o": [
+      "swum",
+      "swam",
+      "swimmed",
+      "swimming"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "swim-swum."
+    },
+    {
+     "t": "fill",
+     "q": "Have you ever ____ to Bahrain? (be)",
+     "a": "been",
+     "acc": [
+      "Been"
+     ],
+     "lvl": "متوسط",
+     "hint": "be-been."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Ever means at any ____.",
+     "a": "time",
+     "acc": [
+      "Time"
+     ],
+     "lvl": "سهل",
+     "hint": "From the note."
+    },
+    {
+     "t": "mc",
+     "q": "Which sentence has a specific past time?",
+     "o": [
+      "I was in Bahrain last year.",
+      "I've been to Bahrain.",
+      "Have you ever been?",
+      "I've never been."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Last year."
+    },
+    {
+     "t": "tf",
+     "q": "The past participle of eat is ate.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "eaten."
+    }
+   ],
+   "summary": [
+    "Present perfect: have/has + past participle",
+    "Indefinite time: ever, never; life up to now",
+    "Irregular participles: gone, eaten, flown, seen, swum",
+    "Specific time = simple past: I was there last year"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), present perfect forms (10 min), participles (8 min), perfect vs simple past (10 min), conversation exercises (12 min)",
+    "misconceptions": "have + simple past; ever with the simple past",
+    "diff": "Support: the participle list. Challenge: interview a partner and report their experiences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Listening: Matt's Travels + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, pages 143-144, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to Matt talk about his travel experiences",
+    "Practice the /v/ sound in have and 've",
+    "Talk about your most dangerous and most relaxing experiences",
+    "Find classmates who have done different things"
+   ],
+   "hook": {
+    "q": "What was the most exciting experience you've ever had?",
+    "a": "The most exciting experience I've ever had was camping in the desert with my family."
+   },
+   "vocab": [
+    [
+     "historic",
+     "old and important"
+    ],
+    [
+     "volcano",
+     "a mountain that can erupt"
+    ],
+    [
+     "grasshopper",
+     "a jumping insect"
+    ],
+    [
+     "canal",
+     "a man-made waterway"
+    ],
+    [
+     "relaxing",
+     "making you calm"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Matt's travel experiences",
+     "b": [
+      "Listen to Matt talking about his travel experiences. Mark the things he's done.",
+      "visited historic places, climbed a volcano, eaten grasshopper,",
+      "gone to Colombia, been to Nicaragua, visited the Panama Canal area."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: the /v/ sound",
+     "b": [
+      "I've never flown in a plane. You've flown a plane!",
+      "They've seen a shark. What have you done?",
+      "Have you climbed a mountain? You haven't been to a museum?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What was the most dangerous or most exciting experience you've ever had?",
+      "What was the most relaxing, peaceful experience you've ever had?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Find someone who...",
+     "b": [
+      "has gone snorkeling",
+      "has flown in an airplane",
+      "has eaten an unusual food item",
+      "has traveled to an exciting place",
+      "has met a famous person"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The /v/ sound is in ____.",
+     "o": [
+      "have",
+      "hat",
+      "hot",
+      "happy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "have, I've."
+    },
+    {
+     "t": "mc",
+     "q": "A volcano is ____.",
+     "o": [
+      "a mountain that can erupt",
+      "a river",
+      "a forest",
+      "a lake"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Erupt."
+    },
+    {
+     "t": "mc",
+     "q": "A grasshopper is ____.",
+     "o": [
+      "a jumping insect",
+      "a bird",
+      "a fish",
+      "a plant"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Insect."
+    },
+    {
+     "t": "mc",
+     "q": "The Panama Canal is a man-made ____.",
+     "o": [
+      "waterway",
+      "mountain",
+      "road",
+      "bridge"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "For ships."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I've never flown in a plane. I've = ____.",
+     "o": [
+      "I have",
+      "I am",
+      "I will",
+      "I had"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Contraction."
+    },
+    {
+     "t": "mc",
+     "q": "Historic places are ____.",
+     "o": [
+      "old and important",
+      "new",
+      "modern",
+      "cheap"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Old."
+    },
+    {
+     "t": "mc",
+     "q": "A relaxing experience makes you feel ____.",
+     "o": [
+      "calm",
+      "scared",
+      "tired",
+      "angry"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Peaceful."
+    },
+    {
+     "t": "fill",
+     "q": "They've seen a ____. (a big fish)",
+     "a": "shark",
+     "acc": [
+      "Shark"
+     ],
+     "lvl": "سهل",
+     "hint": "From the example."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "What have you ____? (do)",
+     "a": "done",
+     "acc": [
+      "Done"
+     ],
+     "lvl": "متوسط",
+     "hint": "do-done."
+    },
+    {
+     "t": "mc",
+     "q": "Find someone who has eaten an unusual ____.",
+     "o": [
+      "food item",
+      "car",
+      "book",
+      "shoe"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Food."
+    },
+    {
+     "t": "tf",
+     "q": "Haven't = has not.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "have not."
+    }
+   ],
+   "summary": [
+    "Listening: Matt's travel experiences",
+    "Pronunciation: /v/ in have, I've, they've",
+    "Talk about your most exciting and most relaxing experiences",
+    "Find someone who has done each activity"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and marking (15 min), pronunciation (8 min), find-someone-who (17 min)",
+    "misconceptions": "Dropping the /v/ in 've",
+    "diff": "Support: the activity list. Challenge: report three classmates' experiences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Conversation: Shark Diving",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, page 144, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about shark diving",
+    "Describe an experience in the present perfect and simple past",
+    "Use Real Talk: definitely, out of your mind, scared to death",
+    "Find classmates who have done exciting things"
+   ],
+   "hook": {
+    "q": "How do they attract the sharks?",
+    "a": "The people on the boat throw out big pieces of fish tied to a rope."
+   },
+   "vocab": [
+    [
+     "awesome",
+     "amazing, very impressive"
+    ],
+    [
+     "cage",
+     "a metal box that keeps you safe"
+    ],
+    [
+     "attract",
+     "pull toward you"
+    ],
+    [
+     "knock",
+     "hit"
+    ],
+    [
+     "frequently",
+     "often"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Michael: What's the most awesome experience you've ever had?",
+      "Andrew: Definitely when I went shark diving. Have you ever heard of it?",
+      "Andrew: Well, I went shark diving in Gansbaai, South Africa. It's one of the best places in the world to see the great white sharks up close.",
+      "Michael: You're out of your mind! You'll never catch me diving in the middle of sharks.",
+      "Andrew: It's not like that. You go out on a boat to a place called Shark Alley, and you go down inside a cage. The people on the boat throw out big pieces of fish tied to a rope in order to attract the sharks. The sharks come up real close, and frequently they knock the cage with their heads.",
+      "Michael: Weren't you afraid? Andrew: To be honest, I was scared to death."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "Definitely = expressing a high degree of certainty.",
+      "You're out of your mind! = You're crazy!",
+      "To be honest = to tell the truth.",
+      "scared to death = very frightened."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where did Andrew go on his vacation?",
+     "o": [
+      "Gansbaai, South Africa",
+      "Egypt",
+      "Brazil",
+      "Australia"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What kind of experience was it?",
+     "o": [
+      "Shark diving",
+      "Cliff hanging",
+      "Sky diving",
+      "Surfing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Where do you go down to see the sharks?",
+     "o": [
+      "Inside a cage",
+      "In a submarine",
+      "Free swimming",
+      "In a glass boat"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Safe."
+    },
+    {
+     "t": "mc",
+     "q": "The sharks frequently ____ the cage with their heads.",
+     "o": [
+      "knock",
+      "bite",
+      "eat",
+      "break"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hit."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "You're out of your mind! means ____.",
+     "o": [
+      "You're crazy!",
+      "You're smart!",
+      "You're right!",
+      "You're funny!"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Scared to death means ____.",
+     "o": [
+      "very frightened",
+      "dead",
+      "brave",
+      "calm"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "To be honest means ____.",
+     "o": [
+      "to tell the truth",
+      "to lie",
+      "to joke",
+      "to ask"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "What does Michael think about shark diving?",
+     "o": [
+      "It's crazy; he'll never do it",
+      "He wants to try it",
+      "It's boring",
+      "It's cheap"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You'll never catch me."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "ever",
+      "Have",
+      "heard",
+      "you",
+      "it",
+      "of"
+     ],
+     "a": [
+      "Have",
+      "you",
+      "ever",
+      "heard",
+      "of",
+      "it"
+     ],
+     "lvl": "متوسط",
+     "hint": "Have first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Gansbaai is the Afrikaans word that means ____ bay.",
+     "a": "goose",
+     "acc": [
+      "Goose"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Definitely shows ____.",
+     "o": [
+      "a high degree of certainty",
+      "doubt",
+      "fear",
+      "anger"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "tf",
+     "q": "Andrew wasn't afraid at all.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Scared to death."
+    }
+   ],
+   "summary": [
+    "Andrew went shark diving in Gansbaai, South Africa",
+    "You go down in a cage; fish on a rope attracts the sharks",
+    "Real Talk: out of your mind, scared to death",
+    "Find classmates who have done exciting things"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), find-someone activity (14 min)",
+    "misconceptions": "scared to death = actually dead",
+    "diff": "Support: the conversation. Challenge: describe your most awesome experience"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Reading: Ships of the Desert",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, page 145, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about camels and riding them",
+    "Know why camels are called ships of the desert",
+    "Say how riding a camel is different from riding a horse",
+    "Learn tips for riding a camel for the first time"
+   ],
+   "hook": {
+    "q": "Why are camels called ships of the desert?",
+    "a": "Because they have been a favorite means of transport for millennia due to their ability to withstand the hot, dry climate of the desert."
+   },
+   "vocab": [
+    [
+     "means of transport",
+     "a way to travel"
+    ],
+    [
+     "withstand",
+     "bear, stand against"
+    ],
+    [
+     "hump",
+     "the round part on a camel's back"
+    ],
+    [
+     "reins",
+     "the straps to guide an animal"
+    ],
+    [
+     "saddle",
+     "the seat on an animal"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Ships of the desert",
+     "b": [
+      "It's one of the most uncomfortable experiences I've ever had. But it was incredibly fun! I'll never forget it! That's what many people say after they have ridden a camel for the first time.",
+      "Camels, also known as ships of the desert, have been a favorite means of transport for millennia due to their ability to withstand the hot, dry climate of the desert."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Different from a horse",
+     "b": [
+      "Riding a camel is not the same as riding a horse.",
+      "First, the rider must sit and balance himself about two meters above the ground on the camel's hump.",
+      "Second, a camel walks differently than a horse. It moves the two right legs together, and then the two left legs. This can make the rider swing from side to side."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Tips: before and getting on",
+     "b": [
+      "Wear sunscreen, long sleeves, and a hat for protection from the hot sun.",
+      "Wear long pants and socks to protect your legs from getting itchy.",
+      "Always go riding with an experienced cameleer who knows the animal. Camels are emotional and will respond better if a familiar person is nearby.",
+      "Get on when the camel is in a sitting position. Put one foot on a small stool and then throw your other leg over the camel's hump in one motion."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Tips: riding and getting off",
+     "b": [
+      "When the camel stands up, hold on tight and grip your knees around the camel's sides. As the camel leans forward, lean back in the opposite direction to keep from falling.",
+      "Sit and hold the reins confidently. Camels are intelligent and can sense if you are nervous.",
+      "Relax in the saddle and bend your knees at a 90-degree angle. This will help you balance as the camel swings you from side to side.",
+      "After the ride, wait for the camel to sit down. Hold on. Lean back and then forward, just as you did when the camel stood up."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Camels have been a favorite means of transport for ____.",
+     "o": [
+      "millennia",
+      "ten years",
+      "a century",
+      "one year"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Thousands of years."
+    },
+    {
+     "t": "mc",
+     "q": "The rider sits about ____ meters above the ground.",
+     "o": [
+      "two",
+      "one",
+      "five",
+      "ten"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "On the hump."
+    },
+    {
+     "t": "mc",
+     "q": "A camel moves its legs ____.",
+     "o": [
+      "two right together, then two left",
+      "all four together",
+      "one by one",
+      "front first"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Different from a horse."
+    },
+    {
+     "t": "mc",
+     "q": "This walking style makes the rider ____.",
+     "o": [
+      "swing from side to side",
+      "fall off",
+      "sleep",
+      "go faster"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Swing."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Camels are emotional and respond better if ____ is nearby.",
+     "o": [
+      "a familiar person",
+      "food",
+      "water",
+      "another camel only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The cameleer."
+    },
+    {
+     "t": "mc",
+     "q": "Get on when the camel is ____.",
+     "o": [
+      "in a sitting position",
+      "standing",
+      "running",
+      "eating"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sitting."
+    },
+    {
+     "t": "mc",
+     "q": "Camels are intelligent and can sense if you are ____.",
+     "o": [
+      "nervous",
+      "happy",
+      "tall",
+      "strong"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hold the reins confidently."
+    },
+    {
+     "t": "mc",
+     "q": "Bend your knees at a ____ angle in the saddle.",
+     "o": [
+      "90-degree",
+      "45-degree",
+      "180-degree",
+      "full"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "For balance."
+    },
+    {
+     "t": "fill",
+     "q": "As the camel leans forward, lean back in the ____ direction.",
+     "a": "opposite",
+     "acc": [
+      "Opposite"
+     ],
+     "lvl": "متوسط",
+     "hint": "To keep from falling."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Wear sunscreen, long sleeves, and a hat for protection from the hot ____.",
+     "a": "sun",
+     "acc": [
+      "Sun"
+     ],
+     "lvl": "سهل",
+     "hint": "Protection."
+    },
+    {
+     "t": "mc",
+     "q": "A cameleer is ____.",
+     "o": [
+      "a person who knows and leads camels",
+      "a camel's baby",
+      "a saddle",
+      "a desert"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The guide."
+    },
+    {
+     "t": "tf",
+     "q": "Riding a camel is the same as riding a horse.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It's different."
+    }
+   ],
+   "summary": [
+    "Camels: ships of the desert; they withstand the hot, dry climate",
+    "Different from horses: sit two meters up; legs move right, then left",
+    "Tips: sun protection, a cameleer, sit to get on, hold on tight",
+    "Camels are emotional and intelligent; they sense nerves"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), the tips (10 min), After Reading (10 min), discussion (8 min)",
+    "misconceptions": "Camels walk like horses",
+    "diff": "Support: the tip cards. Challenge: say which tip is most important and why"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Writing: An Exciting Life + Linking Words",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, page 146, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use linking words: addition, contrast, examples, time",
+    "Read about Uncle Hameed's exciting life",
+    "Write about someone who has had an exciting life",
+    "Explain why their life is exciting"
+   ],
+   "hook": {
+    "q": "Which linking words show contrast?",
+    "a": "But, however, on the other hand."
+   },
+   "vocab": [
+    [
+     "linking word",
+     "a word that connects ideas"
+    ],
+    [
+     "addition",
+     "adding: and, also, too"
+    ],
+    [
+     "contrast",
+     "opposite: but, however"
+    ],
+    [
+     "emphasis",
+     "giving force: of course, in fact"
+    ],
+    [
+     "promote",
+     "help something grow"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner: linking words",
+     "b": [
+      "Linking words and phrases help connect ideas and make a paragraph easier to read.",
+      "To show addition: and, or, nor, also, too.",
+      "To show contrast: but, however, on the other hand.",
+      "To give examples or emphasis: for example, like, such as; of course, in fact.",
+      "To show time: when, before, after, since, first, second, next, then."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Uncle Hameed",
+     "b": [
+      "Do you know anyone who has gone scuba diving in the coral reefs of the Red Sea, mountain biking in Al Baha, or paragliding in Asir? These are just a few of the exciting things my uncle has done.",
+      "Hameed is a travel writer who publishes articles to promote youth tourism in the Kingdom. He believes that the best way to write about things is to experience them.",
+      "He has ridden camels and raced Arabian horses. He has also climbed to the summit of Shada Mountain. He has been sand skiing in the Rub' Al Khali Desert and has driven a 4x4 in the dunes of Al Qassim."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Safety and what's next",
+     "b": [
+      "Of course, he is careful. Safety comes first, he always says. Before he does any extreme or dangerous activity, he first learns about it. Then he trains with expert instructors. In fact, he spent a week practicing in a pool before he went scuba diving in the sea.",
+      "So what's next for Uncle Hameed? He hasn't flown in a hot air balloon, nor has he tried kite surfing.",
+      "However, he has promised to take me mountain biking around Al Souda Mountain when I'm 16. I can't wait!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which shows addition?",
+     "o": [
+      "also",
+      "but",
+      "however",
+      "before"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Adding."
+    },
+    {
+     "t": "mc",
+     "q": "Which shows contrast?",
+     "o": [
+      "however",
+      "and",
+      "also",
+      "for example"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Opposite."
+    },
+    {
+     "t": "mc",
+     "q": "Which gives an example?",
+     "o": [
+      "such as",
+      "but",
+      "when",
+      "nor"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Examples."
+    },
+    {
+     "t": "mc",
+     "q": "Which shows time?",
+     "o": [
+      "then",
+      "also",
+      "however",
+      "in fact"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Time."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Hameed is a travel writer who promotes ____.",
+     "o": [
+      "youth tourism in the Kingdom",
+      "food",
+      "cars",
+      "sports clothes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "He climbed to the summit of ____ Mountain.",
+     "o": [
+      "Shada",
+      "Al Souda",
+      "Everest",
+      "Tuwaiq"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Before scuba diving in the sea, he spent a week practicing ____.",
+     "o": [
+      "in a pool",
+      "in the desert",
+      "in a river",
+      "at home"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Safety first."
+    },
+    {
+     "t": "mc",
+     "q": "He has promised to take the writer mountain biking around ____ when he's 16.",
+     "o": [
+      "Al Souda Mountain",
+      "Shada Mountain",
+      "the Red Sea",
+      "Al Baha"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "He hasn't flown in a hot air balloon, ____ has he tried kite surfing.",
+     "a": "nor",
+     "acc": [
+      "Nor"
+     ],
+     "lvl": "متوسط",
+     "hint": "Negative addition."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "____ fact, he spent a week practicing in a pool.",
+     "a": "In",
+     "acc": [
+      "in"
+     ],
+     "lvl": "متوسط",
+     "hint": "Emphasis."
+    },
+    {
+     "t": "mc",
+     "q": "Safety comes first is about being ____.",
+     "o": [
+      "careful",
+      "fast",
+      "first in a race",
+      "brave"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Careful."
+    },
+    {
+     "t": "tf",
+     "q": "Nor shows contrast.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Addition (negative)."
+    }
+   ],
+   "summary": [
+    "Linking words: addition (also), contrast (however), examples (such as), time (then)",
+    "Uncle Hameed: travel writer, scuba diving, sand skiing, paragliding",
+    "Safety comes first: learn, then train with experts",
+    "Write about someone with an exciting life"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), Writing Corner (10 min), read about Hameed (10 min), chart notes (8 min), write about a person (12 min)",
+    "misconceptions": "however for addition; nor with affirmative",
+    "diff": "Support: the linking cards. Challenge: use five different linking words"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_16_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 16: Have You Ever...?",
+   "title": "Project: Extreme Sports + Review of the Tenses",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, page 147, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Review the simple present for habits and routines",
+    "Review the present progressive for actions now",
+    "Review the present perfect and the simple past",
+    "Research an extreme sport and present it"
+   ],
+   "hook": {
+    "q": "The students haven't written a test yet. Which tense and why?",
+    "a": "Present perfect, because yet talks about time up to now."
+   },
+   "vocab": [
+    [
+     "permanent",
+     "lasting, not changing"
+    ],
+    [
+     "temporary",
+     "for a short time"
+    ],
+    [
+     "routine",
+     "things you do regularly"
+    ],
+    [
+     "competition",
+     "a contest"
+    ],
+    [
+     "champion",
+     "a winner"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Simple present",
+     "b": [
+      "Use the simple present to talk about permanent actions like habits or routines.",
+      "Frequency expressions: always, usually, often, rarely, never, every day, once a month, on weekends.",
+      "The students usually write a test every month."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Present progressive",
+     "b": [
+      "Use the present progressive to talk about temporary actions that are happening now.",
+      "Time expressions: right now, now, at the moment.",
+      "The students are writing a test at the moment."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Present perfect and simple past",
+     "b": [
+      "Use the present perfect for actions at an indefinite time in the past or from the past up to now: ever, never, so far, yet.",
+      "The students haven't written a test yet.",
+      "Use the simple past for actions completed in the past: yesterday, last week, two days ago, a year ago, in the 19th century, in 2010.",
+      "The students wrote a test last week."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: an extreme sport",
+     "steps": [
+      "Choose an extreme sport or activity: paragliding, kite surfing, sand skiing.",
+      "Research: what it is, where people do it, what equipment you need.",
+      "Write notes with the present perfect: People have done this sport for...",
+      "Present the information to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Hameed ____ his horse, Smokey, almost every day.",
+     "o": [
+      "rides",
+      "is riding",
+      "has ridden"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A routine."
+    },
+    {
+     "t": "mc",
+     "q": "He ____ his horse Smokey because of its gray color.",
+     "o": [
+      "named",
+      "is naming",
+      "names"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A past action."
+    },
+    {
+     "t": "mc",
+     "q": "He ____ Smokey to become a champion jumper. (now)",
+     "o": [
+      "is training",
+      "trains",
+      "trained"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Happening now."
+    },
+    {
+     "t": "mc",
+     "q": "Hameed and Smokey ____ in two competitions so far.",
+     "o": [
+      "have been",
+      "are",
+      "were"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "So far = present perfect."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "They ____ the competitions, but they did quite well.",
+     "o": [
+      "didn't win",
+      "don't win",
+      "haven't won"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Past."
+    },
+    {
+     "t": "mc",
+     "q": "We haven't been to Oman yet, but we ____ to UAE last year. (go)",
+     "o": [
+      "went",
+      "go",
+      "have gone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Last year = simple past."
+    },
+    {
+     "t": "mc",
+     "q": "Ali usually walks to work, but yesterday he ____ a taxi. (take)",
+     "o": [
+      "took",
+      "takes",
+      "has taken"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Yesterday."
+    },
+    {
+     "t": "mc",
+     "q": "She has lost her keys, so now she ____ the house to find them. (search)",
+     "o": [
+      "is searching",
+      "searches",
+      "searched"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Now."
+    },
+    {
+     "t": "fill",
+     "q": "They didn't use cars in the 19th century. Today, people ____ their cars everywhere. (drive)",
+     "a": "drive",
+     "acc": [
+      "Drive"
+     ],
+     "lvl": "متوسط",
+     "hint": "Habit."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Oh, no! It is raining, and I ____ my umbrella in the car. (leave)",
+     "a": "left",
+     "acc": [
+      "Left",
+      "have left"
+     ],
+     "lvl": "متوسط",
+     "hint": "Past."
+    },
+    {
+     "t": "mc",
+     "q": "Which expression goes with the present perfect?",
+     "o": [
+      "so far",
+      "yesterday",
+      "last week",
+      "in 2010"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Up to now."
+    },
+    {
+     "t": "tf",
+     "q": "At the moment goes with the simple present.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Present progressive."
+    }
+   ],
+   "summary": [
+    "Simple present: habits, always, every day",
+    "Present progressive: now, at the moment",
+    "Present perfect: ever, never, so far, yet",
+    "Simple past: yesterday, last week, in 2010"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), the four tenses (12 min), choose the verb exercise (10 min), put the verbs exercise (10 min), project (8 min)",
+    "misconceptions": "Mixing time expressions with tenses",
+    "diff": "Support: the tense cards. Challenge: write one sentence for each tense about yourself"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
