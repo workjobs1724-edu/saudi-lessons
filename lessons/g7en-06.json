@@ -1,0 +1,1632 @@
+{
+ "7": [
+  {
+   "id": "g7en_06_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Rooms and Furniture: Jim's House and Tom's Apartment",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, pages 48-49, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name rooms in a house: living room, bedroom, kitchen, bathroom, laundry room, garage",
+    "Name furniture and things: sofa, armchair, closet, rug, curtains, stove, dishwasher, washer",
+    "Describe Jim's house and Tom's apartment",
+    "Ask and answer: Is there a TV in the bedroom? Are there curtains in the kitchen?"
+   ],
+   "hook": {
+    "q": "Look at the rooms in this house. What is the same in your home? What is different?",
+    "a": "Open answers, for example: We have a sofa and a rug too, but we don't have a balcony."
+   },
+   "vocab": [
+    [
+     "balcony",
+     "a platform outside an upstairs window"
+    ],
+    [
+     "view",
+     "what you can see from a window"
+    ],
+    [
+     "yard",
+     "the garden around a house"
+    ],
+    [
+     "upstairs",
+     "on the floor above"
+    ],
+    [
+     "downstairs",
+     "on the floor below"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Rooms in a house",
+     "b": [
+      "Living room: shelf, TV, DVD player, sofa, armchair, lamp, sound system.",
+      "Bedroom: closet, curtains, rug, desk, bed.",
+      "Kitchen: table, vase, microwave, sink, dishwasher, stove, refrigerator, cabinet.",
+      "Bathroom: shower, toilet, bathtub, mirror.",
+      "Laundry room: washer, dryer. Garden/yard: trees, flowers. Garage: car, motorcycle."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Jim's house",
+     "b": [
+      "Jim's house is nice and big. It has three bedrooms and two bathrooms upstairs.",
+      "Downstairs there's a living room, a dining room, and a kitchen.",
+      "There's a pretty garden in front of the house. Behind the house, there are trees."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Tom's apartment",
+     "b": [
+      "Tom's apartment is small, but it's very nice and comfortable.",
+      "It has one bedroom and one bathroom. There's a comfortable living room, and there's a modern kitchen.",
+      "There isn't a yard. But the apartment has a balcony with a beautiful view."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Is there a TV in the bedroom? No, there isn't.",
+      "Are there curtains in the kitchen? Yes, there are.",
+      "Is there a garden in front of Jim's house? Yes, there is.",
+      "What's in your bedroom? There's a bed, a desk, and a closet."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "There's a rug in the ____.",
+     "o": [
+      "bedroom",
+      "garage",
+      "garden",
+      "bathroom"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Soft floor cover."
+    },
+    {
+     "t": "tf",
+     "q": "Tom's apartment has a yard.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "There isn't a yard."
+    },
+    {
+     "t": "mc",
+     "q": "How many bedrooms are in Jim's house?",
+     "o": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Upstairs."
+    },
+    {
+     "t": "mc",
+     "q": "The washer and dryer are in the ____.",
+     "o": [
+      "laundry room",
+      "kitchen",
+      "bathroom",
+      "bedroom"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Where clothes are washed."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Are there curtains in the kitchen? Yes, there ____.",
+     "o": [
+      "are",
+      "is",
+      "isn't",
+      "aren't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Plural."
+    },
+    {
+     "t": "mc",
+     "q": "Tom's apartment has a balcony with a beautiful ____.",
+     "o": [
+      "view",
+      "yard",
+      "garage",
+      "garden"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "What you see."
+    },
+    {
+     "t": "fill",
+     "q": "There are pretty flowers in the ____.",
+     "a": "garden",
+     "acc": [
+      "Garden",
+      "yard"
+     ],
+     "lvl": "سهل",
+     "hint": "Outside."
+    },
+    {
+     "t": "mc",
+     "q": "Which is in the bathroom?",
+     "o": [
+      "bathtub",
+      "stove",
+      "bed",
+      "washer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You wash in it."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "there",
+      "Is",
+      "a",
+      "TV"
+     ],
+     "a": [
+      "Is",
+      "there",
+      "a",
+      "TV"
+     ],
+     "lvl": "سهل",
+     "hint": "The question form."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A platform outside an upstairs window is a ____.",
+     "a": "balcony",
+     "acc": [
+      "Balcony"
+     ],
+     "lvl": "متوسط",
+     "hint": "Tom's apartment has one."
+    },
+    {
+     "t": "mc",
+     "q": "Behind Jim's house there are ____.",
+     "o": [
+      "trees",
+      "cars",
+      "flowers",
+      "rooms"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Behind the house."
+    },
+    {
+     "t": "tf",
+     "q": "Jim's house has two bathrooms upstairs.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Rooms and furniture: living room, bedroom, kitchen, bathroom, laundry room",
+    "Jim's house: three bedrooms upstairs, garden in front, trees behind",
+    "Tom's apartment: small, one bedroom, balcony with a view",
+    "Ask: Is there a TV...? Are there curtains...?"
+   ],
+   "teacher": {
+    "materials": "Student book, picture of a house",
+    "flow": "Warm-up (5 min), rooms and furniture vocabulary (12 min), Jim's and Tom's homes (10 min), Quick Check (8 min), pair work (10 min)",
+    "misconceptions": "Mixing there is with there are",
+    "diff": "Support: label the rooms first. Challenge: compare your home to Jim's house"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_06_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Grammar: There is / There are + Prepositions",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, pages 50-51, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use there is and there are for things in a place",
+    "Make negatives: there isn't, there aren't",
+    "Ask questions: Is there...? Are there...?",
+    "Use prepositions: in, in front of, behind, on, under"
+   ],
+   "hook": {
+    "q": "Complete: ____ four people at the table. (There is / There are)",
+    "a": "There are. Four people is plural."
+   },
+   "vocab": [
+    [
+     "singular",
+     "one: a table"
+    ],
+    [
+     "plural",
+     "more than one: four people"
+    ],
+    [
+     "preposition",
+     "a word of place: in, on, under"
+    ],
+    [
+     "in front of",
+     "before something, facing it"
+    ],
+    [
+     "behind",
+     "at the back of something"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "There is / There are",
+     "head": [
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "There is (There's) a table in the kitchen.",
+       "There are four people at the table."
+      ],
+      [
+       "There isn't a bathroom downstairs.",
+       "There aren't trees in front of the house."
+      ],
+      [
+       "Is there a table in the kitchen? Yes, there is. / No, there isn't.",
+       "Are there flowers on the table? Yes, there are. / No, there aren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Prepositions",
+     "b": [
+      "The mouse is in the box.",
+      "The mouse is in front of the cat. The cat is behind the mouse.",
+      "The cat is on the balcony.",
+      "The mouse is under the balcony."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: rising intonation",
+     "b": [
+      "Is there a garage? Are there flowers?",
+      "Is there a microwave? Are there curtains?",
+      "Is there a cat on the sofa? Are there pictures on the wall?",
+      "Your voice goes up at the end of yes/no questions."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "This room is great. ____ a nice bed.",
+     "o": [
+      "There is",
+      "There are",
+      "Is there",
+      "Are there"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "One bed."
+    },
+    {
+     "t": "mc",
+     "q": "Is there a sofa? No, ____.",
+     "o": [
+      "there isn't",
+      "there aren't",
+      "there is",
+      "isn't"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Singular, negative."
+    },
+    {
+     "t": "mc",
+     "q": "____ chairs and a table.",
+     "o": [
+      "There are",
+      "There is",
+      "Is there",
+      "There"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Chairs is plural."
+    },
+    {
+     "t": "fill",
+     "q": "The mouse is ____ the box. (inside)",
+     "a": "in",
+     "acc": [
+      "In"
+     ],
+     "lvl": "سهل",
+     "hint": "Inside."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The cat is ____ the mouse. (at the back)",
+     "o": [
+      "behind",
+      "in front of",
+      "under",
+      "in"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Behind."
+    },
+    {
+     "t": "mc",
+     "q": "Is there a TV? No, there isn't. This is a room for a ____.",
+     "o": [
+      "student",
+      "teacher",
+      "family",
+      "baby"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "fill",
+     "q": "The cat is ____ the balcony. (on top of it)",
+     "a": "on",
+     "acc": [
+      "On"
+     ],
+     "lvl": "سهل",
+     "hint": "On top."
+    },
+    {
+     "t": "mc",
+     "q": "Is there a bathroom? Yes, there is. It's ____.",
+     "o": [
+      "upstairs",
+      "downstairs",
+      "behind",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "there",
+      "Are",
+      "flowers",
+      "any"
+     ],
+     "a": [
+      "Are",
+      "there",
+      "any",
+      "flowers"
+     ],
+     "lvl": "سهل",
+     "hint": "Are first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The mouse is ____ the balcony. (below it)",
+     "o": [
+      "under",
+      "on",
+      "in",
+      "behind"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Below."
+    },
+    {
+     "t": "mc",
+     "q": "Adel's apartment has two bathrooms. Ali's apartment has ____ bathroom.",
+     "o": [
+      "one",
+      "two",
+      "three",
+      "no"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From exercise C."
+    },
+    {
+     "t": "tf",
+     "q": "Yes/no questions have rising intonation.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Your voice goes up."
+    }
+   ],
+   "summary": [
+    "There is + singular, there are + plural",
+    "Negatives: there isn't / there aren't",
+    "Questions: Is there...? Yes, there is. Are there...? No, there aren't.",
+    "Prepositions: in, in front of, behind, on, under"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), there is/are chart (12 min), prepositions with the mouse picture (10 min), conversation completion (10 min), pronunciation (8 min)",
+    "misconceptions": "There is with plural nouns; aren't with singular",
+    "diff": "Support: complete the conversation in pairs. Challenge: compare Ali's and Adel's apartments"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_06_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Listening: The Missing Objects + About You",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, pages 51-52, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and draw or write the names of missing objects in a room",
+    "Practice rising intonation in yes/no questions",
+    "Say what's in your bedroom",
+    "Say what's under your bed"
+   ],
+   "hook": {
+    "q": "What's under your bed?",
+    "a": "There's a box under my bed. / There are shoes under my bed."
+   },
+   "vocab": [
+    [
+     "missing",
+     "not there"
+    ],
+    [
+     "object",
+     "a thing"
+    ],
+    [
+     "draw",
+     "to make a picture"
+    ],
+    [
+     "under",
+     "below something"
+    ],
+    [
+     "furniture",
+     "tables, chairs, beds"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: the missing objects",
+     "b": [
+      "Look at the picture of the room.",
+      "Listen to the recording.",
+      "Draw or write the names of the missing objects in the room."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation",
+     "b": [
+      "Listen to the rising intonation. Then practice.",
+      "Is there a garage? Are there flowers?",
+      "Is there a microwave? Are there curtains?",
+      "Is there a cat on the sofa? Are there pictures on the wall?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What's in your bedroom? There's a bed, a desk, and a closet.",
+      "What's under your bed? There are shoes under my bed."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "In the listening you ____ the missing objects in the room.",
+     "o": [
+      "draw or write",
+      "sing",
+      "read",
+      "count"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "With a pencil."
+    },
+    {
+     "t": "mc",
+     "q": "Is there a cat on the sofa? The intonation at the end goes ____.",
+     "o": [
+      "up",
+      "down",
+      "flat",
+      "quiet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rising."
+    },
+    {
+     "t": "fill",
+     "q": "What's in your bedroom? There's a bed, a desk, and a ____.",
+     "a": "closet",
+     "acc": [
+      "Closet"
+     ],
+     "lvl": "سهل",
+     "hint": "For clothes."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a yes/no question?",
+     "o": [
+      "Is there a garage?",
+      "What's in your bedroom?",
+      "Where is the cat?",
+      "What's under your bed?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Answer yes or no."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "fill",
+     "q": "There are shoes ____ my bed. (below it)",
+     "a": "under",
+     "acc": [
+      "Under"
+     ],
+     "lvl": "سهل",
+     "hint": "Below."
+    },
+    {
+     "t": "mc",
+     "q": "Are there pictures on the wall? Yes, ____.",
+     "o": [
+      "there are",
+      "there is",
+      "it is",
+      "they are"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Short answer."
+    },
+    {
+     "t": "mc",
+     "q": "What's in your bedroom? There's a bed and a ____.",
+     "o": [
+      "desk",
+      "stove",
+      "toilet",
+      "washer"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Bedroom furniture."
+    },
+    {
+     "t": "tf",
+     "q": "Under means above.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Below."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which question uses rising intonation?",
+     "o": [
+      "Are there flowers?",
+      "What are flowers?",
+      "Where are the flowers?",
+      "Who has flowers?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Yes/no question."
+    },
+    {
+     "t": "fill",
+     "q": "Is there a cat ____ the sofa?",
+     "a": "on",
+     "acc": [
+      "On"
+     ],
+     "lvl": "سهل",
+     "hint": "On top."
+    },
+    {
+     "t": "mc",
+     "q": "A desk, a bed and a closet are ____.",
+     "o": [
+      "furniture",
+      "food",
+      "animals",
+      "clothes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Things in a room."
+    }
+   ],
+   "summary": [
+    "Listening: draw or write the missing objects",
+    "Rising intonation for yes/no questions",
+    "Talk about your bedroom: There's a bed, a desk, and a closet",
+    "Under = below; on = on top of"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening activity (15 min), pronunciation practice (8 min), About You discussion (12 min), wrap-up (5 min)",
+    "misconceptions": "Falling intonation in yes/no questions",
+    "diff": "Support: pre-teach the object names. Challenge: describe your room with five sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_06_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Conversation: What's Your Home Like?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, page 52, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation What's your home like?",
+    "Describe a home: only two bedrooms, one for my parents",
+    "Say your favorite room and why",
+    "Finish the conversation with your own ending"
+   ],
+   "hook": {
+    "q": "What's your favorite room? Why?",
+    "a": "My favorite room is the living room because it has a huge TV. / My favorite room is the bedroom because it has my computer."
+   },
+   "vocab": [
+    [
+     "share",
+     "to use together with someone"
+    ],
+    [
+     "favorite",
+     "the one you like most"
+    ],
+    [
+     "huge",
+     "very big"
+    ],
+    [
+     "high-definition TV",
+     "a TV with a very clear picture"
+    ],
+    [
+     "sound system",
+     "equipment for music"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "John: What's your home like?",
+      "Tom: It isn't big. There are only two bedrooms: one for my parents, and one for my brother and me.",
+      "John: And what's your favorite room?",
+      "Tom: The bedroom. It has my computer. How about you?",
+      "John: My favorite room is the living room.",
+      "Tom: Why?",
+      "John: Because it has a huge high-definition TV. / Because there's a nice view. / Because there's a great sound system."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn",
+     "steps": [
+      "Tell a partner about your home: It's big. It has three bedrooms. There is a garden.",
+      "Discuss your favorite room: My favorite room is the living room.",
+      "Say why: There is a big TV. It has a nice view."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "How many bedrooms are there in Tom's house?",
+     "o": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Only two."
+    },
+    {
+     "t": "mc",
+     "q": "Who shares the bedroom with Tom?",
+     "o": [
+      "His brother",
+      "His parents",
+      "His sister",
+      "Nobody"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One for my brother and me."
+    },
+    {
+     "t": "mc",
+     "q": "What's Tom's favorite room?",
+     "o": [
+      "The bedroom",
+      "The living room",
+      "The kitchen",
+      "The garden"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It has his computer."
+    },
+    {
+     "t": "fill",
+     "q": "John's favorite room is the ____ room.",
+     "a": "living",
+     "acc": [
+      "Living"
+     ],
+     "lvl": "سهل",
+     "hint": "With the TV."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Why is the bedroom Tom's favorite?",
+     "o": [
+      "It has his computer",
+      "It has a TV",
+      "It is big",
+      "It has a view"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "A huge TV is ____.",
+     "o": [
+      "very big",
+      "very small",
+      "old",
+      "broken"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Huge."
+    },
+    {
+     "t": "mc",
+     "q": "Which ending talks about music?",
+     "o": [
+      "Because there's a great sound system.",
+      "Because it has a huge TV.",
+      "Because there's a nice view.",
+      "Because it is small."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sound."
+    },
+    {
+     "t": "mc",
+     "q": "What's your home like? It isn't big. There are only two ____.",
+     "o": [
+      "bedrooms",
+      "cars",
+      "gardens",
+      "TVs"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Rooms."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "favorite",
+      "your",
+      "What's",
+      "room"
+     ],
+     "a": [
+      "What's",
+      "your",
+      "favorite",
+      "room"
+     ],
+     "lvl": "سهل",
+     "hint": "What's first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "My favorite room is the living room because it has a huge ____.",
+     "a": "TV",
+     "acc": [
+      "television",
+      "high-definition TV"
+     ],
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Tom's parents have ____ bedroom.",
+     "o": [
+      "one",
+      "two",
+      "three",
+      "no"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One for my parents."
+    },
+    {
+     "t": "tf",
+     "q": "Share means to use something alone.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Together."
+    }
+   ],
+   "summary": [
+    "Tom: two bedrooms, shares with his brother, favorite is the bedroom",
+    "John: favorite is the living room",
+    "Endings: a huge TV, a nice view, a great sound system",
+    "Tell a partner about your home and favorite room"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), About the Conversation (10 min), choose an ending (5 min), describe your home (15 min)",
+    "misconceptions": "Answering What's your home like? with a yes/no",
+    "diff": "Support: use the sentence frames. Challenge: give three reasons for your favorite room"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_06_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Reading: Unusual Houses",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, page 53, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about cave houses in Granada, Spain",
+    "Read about houseboats in Amsterdam, the Netherlands",
+    "Answer questions about the two unusual houses",
+    "Discuss unusual houses in your town or country"
+   ],
+   "hook": {
+    "q": "What's unusual about these two houses?",
+    "a": "One is inside a cave and one is on the water."
+   },
+   "vocab": [
+    [
+     "unusual",
+     "not normal, strange"
+    ],
+    [
+     "cave",
+     "a big hole in rock"
+    ],
+    [
+     "houseboat",
+     "a boat people live on"
+    ],
+    [
+     "canal",
+     "a water road in a city"
+    ],
+    [
+     "crowded",
+     "with too many people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Houseboats",
+     "b": [
+      "There are over 10,000 houseboats in the Netherlands. Many are on Amsterdam's canals.",
+      "These are old barges that are now homes. Lots of artists and young people like to live on the houseboats.",
+      "Amsterdam is very crowded, and there are not enough houses for everyone, especially in the city center.",
+      "So houseboats offer people the chance to live right in the city. Houseboats in Amsterdam have one thing in common: they all look different."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Cave houses",
+     "b": [
+      "There are many cave homes in southern Spain. The homes are made by people and are not natural formations.",
+      "These houses date back to the eighth century.",
+      "The area near Granada is very hot in summer and cold in winter. But the temperature in the cave homes is about 19 to 20 degrees Celsius all year round.",
+      "The houses have electricity and running water, and they are dry and comfortable. Some cave houses are very large and have ten rooms or more. The houses are usually very quiet, too."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Are the cave houses cold or hot inside?",
+     "o": [
+      "About 19 to 20 degrees all year",
+      "Very hot",
+      "Very cold",
+      "Freezing"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The same all year."
+    },
+    {
+     "t": "mc",
+     "q": "How many houseboats are there in the Netherlands?",
+     "o": [
+      "Over 10,000",
+      "100",
+      "1,000",
+      "500"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A big number."
+    },
+    {
+     "t": "tf",
+     "q": "Cave houses have electricity and running water.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Modern facilities."
+    },
+    {
+     "t": "mc",
+     "q": "Who likes to live on houseboats?",
+     "o": [
+      "Artists and young people",
+      "Old people only",
+      "Farmers",
+      "Fishermen"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Cave houses date back to the ____ century.",
+     "o": [
+      "eighth",
+      "tenth",
+      "fifth",
+      "twentieth"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very old."
+    },
+    {
+     "t": "mc",
+     "q": "Some cave houses have ____ rooms or more.",
+     "o": [
+      "ten",
+      "two",
+      "three",
+      "five"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very large."
+    },
+    {
+     "t": "mc",
+     "q": "Houseboats in Amsterdam have one thing in common: they all look ____.",
+     "o": [
+      "different",
+      "the same",
+      "new",
+      "small"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "The cave homes are natural formations.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Made by people."
+    },
+    {
+     "t": "mc",
+     "q": "Why are there houseboats in Amsterdam?",
+     "o": [
+      "There are not enough houses for everyone",
+      "People like fishing",
+      "Boats are cheap",
+      "It rains a lot"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Very crowded."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A water road in a city is a ____.",
+     "a": "canal",
+     "acc": [
+      "Canal"
+     ],
+     "lvl": "متوسط",
+     "hint": "Amsterdam has many."
+    },
+    {
+     "t": "mc",
+     "q": "The cave houses are in ____.",
+     "o": [
+      "southern Spain",
+      "Amsterdam",
+      "France",
+      "Italy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Near Granada."
+    },
+    {
+     "t": "tf",
+     "q": "Houseboats all look the same.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "They all look different."
+    }
+   ],
+   "summary": [
+    "Houseboats: over 10,000 in the Netherlands, on Amsterdam's canals",
+    "Cave houses: southern Spain, made by people, from the eighth century",
+    "Cave homes are 19-20 degrees all year, with electricity and running water",
+    "Amsterdam is crowded, so houseboats let people live in the city"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read both texts (12 min), After Reading questions (12 min), vocabulary check (8 min), discussion (8 min)",
+    "misconceptions": "Thinking cave houses are cold and wet; thinking houseboats move like cars",
+    "diff": "Support: read one text at a time. Challenge: describe an unusual house in your country"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_06_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Writing: Describe Your Home + Writing Corner",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, page 54, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Complete a chart with notes about your home",
+    "Use and to connect similar ideas and commas for a list",
+    "Use but to connect opposite ideas",
+    "Write a description of your home"
+   ],
+   "hook": {
+    "q": "Use and or but: My room is small ____ comfortable.",
+    "a": "but. Small and comfortable are opposite ideas."
+   },
+   "vocab": [
+    [
+     "to describe",
+     "to say what something is like"
+    ],
+    [
+     "adjective",
+     "a describing word: big, modern, comfortable"
+    ],
+    [
+     "comma",
+     "the mark , in a list"
+    ],
+    [
+     "opposite",
+     "the reverse: big and small"
+    ],
+    [
+     "notes",
+     "short ideas you write down"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Use and to connect words and ideas that are similar. Use commas for a list: The kitchen is big and modern. There's a closet, a bed, and a desk in my room.",
+      "Use but to connect opposite ideas. Put a comma before but when there is a subject: My room is small but comfortable. My room isn't very big, but it's comfortable.",
+      "The place (where) goes at the end or the beginning of a sentence. When it is at the beginning, put a comma after the phrase: In the garden, there are pretty flowers."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Model text",
+     "b": [
+      "Our home is a modern apartment in the city. It's on the seventh floor.",
+      "The apartment isn't big, but it's very comfortable. It has two bedrooms, a bathroom, a kitchen, and a living room.",
+      "There isn't a dining room, but the kitchen has a table and chairs.",
+      "My favorite room is the living room. It has large windows and a balcony. There are some pretty flowers on the balcony.",
+      "The best thing is that there's a great view of the city!"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Describe your home",
+     "steps": [
+      "Complete the chart: notes about each room.",
+      "Circle the adjectives in the model text.",
+      "Write about your home using your notes.",
+      "Use and for similar ideas and but for opposites."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The kitchen is big ____ modern.",
+     "o": [
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Similar ideas."
+    },
+    {
+     "t": "mc",
+     "q": "My room is small ____ comfortable.",
+     "o": [
+      "but",
+      "and",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Opposite ideas."
+    },
+    {
+     "t": "mc",
+     "q": "There's a closet, a bed, ____ a desk in my room.",
+     "o": [
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A list."
+    },
+    {
+     "t": "fill",
+     "q": "In the garden____ there are pretty flowers. (punctuation)",
+     "a": ",",
+     "acc": [
+      "a comma"
+     ],
+     "lvl": "متوسط",
+     "hint": "A mark."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is an adjective in: The apartment isn't big, but it's very comfortable.",
+     "o": [
+      "comfortable",
+      "apartment",
+      "isn't",
+      "the"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Describes the apartment."
+    },
+    {
+     "t": "mc",
+     "q": "The model home is on the ____ floor.",
+     "o": [
+      "seventh",
+      "first",
+      "third",
+      "tenth"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "In the model home, the kitchen has a table and chairs because there isn't a ____.",
+     "o": [
+      "dining room",
+      "living room",
+      "bedroom",
+      "balcony"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Where you eat."
+    },
+    {
+     "t": "mc",
+     "q": "The best thing in the model home is ____.",
+     "o": [
+      "the great view of the city",
+      "the big kitchen",
+      "the small bedroom",
+      "the garage"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "My favorite room has large windows and a ____.",
+     "a": "balcony",
+     "acc": [
+      "Balcony"
+     ],
+     "lvl": "متوسط",
+     "hint": "Outside the window."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Use but when the ideas are ____.",
+     "o": [
+      "opposite",
+      "similar",
+      "the same",
+      "a list"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Small but comfortable."
+    },
+    {
+     "t": "fill",
+     "q": "The kitchen is big and ____. (a positive adjective)",
+     "a": "modern",
+     "acc": [
+      "Modern",
+      "nice",
+      "clean"
+     ],
+     "lvl": "سهل",
+     "hint": "From the Writing Corner."
+    },
+    {
+     "t": "tf",
+     "q": "In a list we use commas: a closet, a bed, and a desk.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the Writing Corner."
+    }
+   ],
+   "summary": [
+    "and connects similar ideas; but connects opposite ideas",
+    "Commas in a list: a closet, a bed, and a desk",
+    "Place at the beginning: In the garden, there are pretty flowers.",
+    "Write a description of your home from your chart"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), complete the chart (8 min), Writing Corner rules (12 min), circle adjectives (8 min), write your description (12 min)",
+    "misconceptions": "Using and for opposite ideas; forgetting the comma before but",
+    "diff": "Support: sentence starters. Challenge: add a place phrase at the beginning of a sentence"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_06_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 6: Is There a View?",
+   "title": "Project: Dream House + Conjunctions and, but, or",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, pages 54-55, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make a poster about your dream house",
+    "Use and to connect similar ideas",
+    "Use but to connect contrasting ideas",
+    "Use or when there is a choice"
+   ],
+   "hook": {
+    "q": "You can sit on the sofa ____ the armchair. Which conjunction shows a choice?",
+    "a": "or. It gives two choices."
+   },
+   "vocab": [
+    [
+     "conjunction",
+     "a word that connects: and, but, or"
+    ],
+    [
+     "choice",
+     "two options: this or that"
+    ],
+    [
+     "contrast",
+     "a difference: big but comfortable"
+    ],
+    [
+     "dream house",
+     "the perfect house you imagine"
+    ],
+    [
+     "poster",
+     "a big picture with words"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Conjunctions",
+     "b": [
+      "Conjunctions connect words and ideas in a sentence.",
+      "Use and to connect words and ideas that are similar: There is a sofa, an armchair, and a table in the living room. We read and write in class.",
+      "Use but to connect contrasting ideas: I can speak English, but I can't speak French. There are flowers in the garden, but there aren't any trees.",
+      "Use or when there is a choice: You can sit on the sofa or the armchair. You can write the word or draw a picture."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: your dream house",
+     "steps": [
+      "Find pictures on the Internet or in magazines.",
+      "Make a poster of your dream house.",
+      "Write sentences with and, but, and or.",
+      "Tell the class about your dream house."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "There is a sofa, an armchair, ____ a table in the living room.",
+     "o": [
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A list."
+    },
+    {
+     "t": "mc",
+     "q": "I can speak English, ____ I can't speak French.",
+     "o": [
+      "but",
+      "and",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Contrast."
+    },
+    {
+     "t": "mc",
+     "q": "You can sit on the sofa ____ the armchair.",
+     "o": [
+      "or",
+      "and",
+      "but",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A choice."
+    },
+    {
+     "t": "mc",
+     "q": "There are flowers in the garden, ____ there aren't any trees.",
+     "o": [
+      "but",
+      "and",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Contrast."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We read ____ write in class.",
+     "o": [
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Similar ideas."
+    },
+    {
+     "t": "mc",
+     "q": "Is there a microwave above the stove, ____ is it on the counter?",
+     "o": [
+      "or",
+      "and",
+      "but",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A choice question."
+    },
+    {
+     "t": "fill",
+     "q": "There is a microwave, ____ it isn't above the stove.",
+     "a": "but",
+     "acc": [
+      "But"
+     ],
+     "lvl": "متوسط",
+     "hint": "Contrast."
+    },
+    {
+     "t": "mc",
+     "q": "You can write the word ____ draw a picture.",
+     "o": [
+      "or",
+      "and",
+      "but",
+      "so"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A choice."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I can speak English, ____ I can't speak French.",
+     "a": "but",
+     "acc": [
+      "But"
+     ],
+     "lvl": "سهل",
+     "hint": "Contrast."
+    },
+    {
+     "t": "mc",
+     "q": "A conjunction connects ____.",
+     "o": [
+      "words and ideas",
+      "only verbs",
+      "only nouns",
+      "questions"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the grammar box."
+    },
+    {
+     "t": "tf",
+     "q": "Use or for a list of three things.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Or is for a choice."
+    }
+   ],
+   "summary": [
+    "and = similar ideas; but = contrast; or = a choice",
+    "There is a sofa, an armchair, and a table",
+    "I can speak English, but I can't speak French",
+    "Project: a poster of your dream house"
+   ],
+   "teacher": {
+    "materials": "Student book, poster paper, magazines",
+    "flow": "Warm-up (5 min), conjunction rules (12 min), exercises A and B (12 min), partner kitchen game (6 min), dream house poster (10 min)",
+    "misconceptions": "Using but for similar ideas; and in choice questions",
+    "diff": "Support: complete the sentences together. Challenge: describe your poster with all three conjunctions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
