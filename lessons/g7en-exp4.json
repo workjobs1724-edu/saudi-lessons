@@ -1,0 +1,923 @@
+{
+ "7": [
+  {
+   "id": "g7en_exp4_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 13-16",
+   "title": "Language Review: Units 13-16",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 13-16, pages 150-151, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Review was/were in conversations",
+    "Review the simple past and future plans with schedules",
+    "Answer memory questions about yesterday and today"
+   ],
+   "hook": {
+    "q": "Where were you yesterday? I ____ at school. No, you ____. You ____ at the mall.",
+    "a": "was / weren't / were. I was; you were; negative weren't."
+   },
+   "vocab": [
+    [
+     "trip",
+     "a journey to a place"
+    ],
+    [
+     "service",
+     "the work of waiters in a restaurant"
+    ],
+    [
+     "fabulous",
+     "wonderful, very good"
+    ],
+    [
+     "sights",
+     "famous places to visit"
+    ],
+    [
+     "museum",
+     "a place to see art and history"
+    ],
+    [
+     "memory",
+     "the ability to remember things"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "worked",
+     "h": "Complete with was, were, wasn't, weren't",
+     "steps": [
+      "Where were you yesterday? I was at school. No, you weren't. You were at the mall.",
+      "Badr was the best student in the class. No, he wasn't. Adel was.",
+      "How long was the trip to the zoo? It was two hours. What were the parrots like? They were fabulous!",
+      "How was everything at the restaurant? Well, the food was delicious, but the service was very slow."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Complete the conversation: a trip to London",
+     "b": [
+      "Greg: How was your trip to London? Who did you go with? Imad: It was wonderful. My parents and my brother.",
+      "Greg: What did you do there? Imad: We visited all the sights, and we went to the British Museum.",
+      "Greg: What was it like? Imad: It was awesome.",
+      "Greg: So, you had lots of fun? Imad: Oh, yeah. We had a great time.",
+      "Greg: Show me your photos sometime. Imad: I didn't take any. I lost my smartphone and forgot my camera."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Schedules and memory",
+     "steps": [
+      "Write your schedule for last week: What did you do on Saturday? I hung out with my friends. How about you?",
+      "Write your schedule for next week: What are you going to do on Monday? I'm going to study English and history.",
+      "How much can you remember? What did you wear yesterday? What time did you go to bed last night? What did you eat for lunch yesterday? Who was the first person you talked to on the phone today? What was the last thing you bought at the mall? What was the last film you saw on TV?",
+      "Tell another classmate about your partner's answers."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where ____ you yesterday?",
+     "o": [
+      "were",
+      "was",
+      "did",
+      "are"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "you = were."
+    },
+    {
+     "t": "mc",
+     "q": "The food was delicious, but the service ____ very slow.",
+     "o": [
+      "was",
+      "were",
+      "did",
+      "are"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "service = it."
+    },
+    {
+     "t": "mc",
+     "q": "What did you do there? We visited all the ____ and went to the British Museum.",
+     "o": [
+      "sights",
+      "shops only",
+      "tests",
+      "games"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Famous places."
+    },
+    {
+     "t": "fill",
+     "q": "What were the parrots like? They were ____!",
+     "a": "fabulous",
+     "acc": [
+      "Fabulous"
+     ],
+     "lvl": "متوسط",
+     "hint": "Wonderful."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Imad didn't take any photos because he lost his smartphone and forgot his ____.",
+     "o": [
+      "camera",
+      "ticket",
+      "bag",
+      "money"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No photos!"
+    },
+    {
+     "t": "tf",
+     "q": "For next week's schedule, use going to.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Future plans."
+    },
+    {
+     "t": "fill",
+     "q": "What did you ____ yesterday? (clothes)",
+     "a": "wear",
+     "acc": [
+      "wore"
+     ],
+     "lvl": "متوسط",
+     "hint": "After did: base verb."
+    },
+    {
+     "t": "mc",
+     "q": "Who was the first person you talked to on the phone today?",
+     "o": [
+      "A memory question about today.",
+      "A question about next week.",
+      "A grammar rule.",
+      "A chant."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Remember!"
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "How long was the trip to the zoo? It was ____ hours.",
+     "o": [
+      "two",
+      "twenty",
+      "twelve",
+      "four"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In the conversation."
+    },
+    {
+     "t": "fill",
+     "q": "So, you had lots of ____?",
+     "a": "fun",
+     "acc": [
+      "Fun"
+     ],
+     "lvl": "سهل",
+     "hint": "A good time."
+    },
+    {
+     "t": "mc",
+     "q": "What are you going to do on Monday?",
+     "o": [
+      "I'm going to study English and history.",
+      "I study English yesterday.",
+      "I studied tomorrow.",
+      "I going study."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Future plan."
+    }
+   ],
+   "summary": [
+    "was/were review: Where were you yesterday? I was at school. No, you weren't.",
+    "London trip: visited the sights, the British Museum; lost smartphone, forgot camera, no photos",
+    "Schedules: What did you do on Saturday? vs What are you going to do on Monday?",
+    "Memory: what you wore, ate, watched, bought, and who you talked to"
+   ],
+   "teacher": {
+    "materials": "Student book, schedule chart",
+    "flow": "Warm-up (5 min), was/were conversations (12 min), London conversation (10 min), schedules (10 min), memory questions (8 min)",
+    "misconceptions": "Using was with you; using the past for next week's schedule",
+    "diff": "Support: sentence frames. Challenge: report your partner's answers in eight sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp4_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 13-16",
+   "title": "Reading: My Favorite Hangout Place",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 13-16, pages 152-153, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about the West Edmonton Mall in Canada",
+    "Retell what happened when Walter and his friends tried to eat",
+    "Compare your favorite place with Walter's"
+   ],
+   "hook": {
+    "q": "What is Walter's favorite place inside the mall?",
+    "a": "The video arcade."
+   },
+   "vocab": [
+    [
+     "hangout place",
+     "a place you like to spend time at"
+    ],
+    [
+     "amusement park",
+     "a place with rides and games"
+    ],
+    [
+     "ride",
+     "a machine you ride for fun"
+    ],
+    [
+     "ice rink",
+     "a place to ice-skate"
+    ],
+    [
+     "aquarium",
+     "a place with fish in big tanks"
+    ],
+    [
+     "food court",
+     "an area with many small restaurants"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "My Favorite Hangout Place",
+     "b": [
+      "Walter Tan is from Alberta, Canada. His favorite hangout place is the West Edmonton Mall. The mall is one of the largest in the world, and it's a tourist attraction.",
+      "There are 800 stores, a hotel, and 110 restaurants. It has an amusement park with 47 different rides, a swimming pool with a sand beach, an ice rink, an aquarium, and a miniature golf course. But his favorite place is the video arcade.",
+      "Real Talk: hangout place = a place you like to spend time at."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Last weekend",
+     "b": [
+      "Walter was there with friends last weekend. They walked around to see if there were any new games before they started playing. They spent the whole afternoon there before they decided it was time to get something to eat.",
+      "Walter wanted to try vegetarian food, but his friends wanted to go to a new Italian restaurant. Many Italian dishes don't have meat, so he agreed.",
+      "They walked in, but there were no tables. It was really crowded. So they decided to go to the Chinese restaurant near the arcade, but it was closed. They all looked at Walter as if it was his fault.",
+      "Anyway, they went to the food court. His friends got sandwiches or noodles and Walter got salad, so everyone was happy."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The West Edmonton Mall is in Alberta, ____.",
+     "o": [
+      "Canada",
+      "the U.S.",
+      "Brazil",
+      "England"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Walter's country."
+    },
+    {
+     "t": "mc",
+     "q": "The mall has ____ stores and 110 restaurants.",
+     "o": [
+      "800",
+      "80",
+      "8,000",
+      "110"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "One of the largest!"
+    },
+    {
+     "t": "mc",
+     "q": "The amusement park has ____ different rides.",
+     "o": [
+      "47",
+      "74",
+      "40",
+      "100"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the text."
+    },
+    {
+     "t": "fill",
+     "q": "Walter's favorite place in the mall is the video ____.",
+     "a": "arcade",
+     "acc": [
+      "Arcade"
+     ],
+     "lvl": "متوسط",
+     "hint": "Games!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Walter wanted to try ____ food.",
+     "o": [
+      "vegetarian",
+      "spicy",
+      "fast",
+      "sweet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No meat."
+    },
+    {
+     "t": "tf",
+     "q": "The Italian restaurant had many free tables.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It was really crowded."
+    },
+    {
+     "t": "fill",
+     "q": "The Chinese restaurant near the arcade was ____.",
+     "a": "closed",
+     "acc": [
+      "Closed"
+     ],
+     "lvl": "متوسط",
+     "hint": "Bad luck!"
+    },
+    {
+     "t": "mc",
+     "q": "In the end, everyone ate at the ____.",
+     "o": [
+      "food court",
+      "Italian restaurant",
+      "Chinese restaurant",
+      "hotel"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sandwiches, noodles, salad."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Walter's friends looked at him as if it was his ____.",
+     "o": [
+      "fault",
+      "idea",
+      "food",
+      "game"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Two restaurants failed!"
+    },
+    {
+     "t": "fill",
+     "q": "The mall has a swimming pool with a sand ____.",
+     "a": "beach",
+     "acc": [
+      "Beach"
+     ],
+     "lvl": "سهل",
+     "hint": "Inside the mall!"
+    },
+    {
+     "t": "mc",
+     "q": "Walter got a ____ at the food court.",
+     "o": [
+      "salad",
+      "sandwich",
+      "noodles",
+      "pizza"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Vegetarian choice."
+    }
+   ],
+   "summary": [
+    "West Edmonton Mall, Alberta, Canada: one of the largest in the world; 800 stores, a hotel, 110 restaurants",
+    "Amusement park with 47 rides, pool with sand beach, ice rink, aquarium, miniature golf; favorite: the video arcade",
+    "Last weekend: Italian restaurant crowded, Chinese restaurant closed, finally the food court",
+    "Real Talk: hangout place = a place you like to spend time at"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before Reading (5 min), read the mall description (10 min), read last weekend (10 min), After Reading questions (12 min), compare places (8 min)",
+    "misconceptions": "Mixing the numbers (800 stores, 110 restaurants, 47 rides); missing the sequence of the restaurant problem",
+    "diff": "Support: sequence cards. Challenge: retell the restaurant story in six sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp4_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 13-16",
+   "title": "Writing: A Funny or Unexpected Story",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 13-16, pages 153, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Plan a story about a funny or unexpected event",
+    "Use the simple past to tell a story",
+    "Read your story to the class"
+   ],
+   "hook": {
+    "q": "Walter's story was about two restaurants that didn't work. What funny or unexpected thing happened to you?",
+    "a": "Think of your own event: something funny or unexpected with your friends."
+   },
+   "vocab": [
+    [
+     "unexpected",
+     "not planned; surprising"
+    ],
+    [
+     "story",
+     "telling events in order"
+    ],
+    [
+     "event",
+     "something that happened"
+    ],
+    [
+     "plan",
+     "to think before you write"
+    ],
+    [
+     "ending",
+     "the last part of a story"
+    ],
+    [
+     "audience",
+     "the people who listen"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Find your story",
+     "b": [
+      "Think about a time when something funny or unexpected happened to you and your friends.",
+      "Where were you? Who was with you? What happened first? What happened next? How did it end?",
+      "Walter's model: the Italian restaurant was crowded, the Chinese restaurant was closed, and finally everyone was happy at the food court."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Plan and write",
+     "steps": [
+      "Write notes: place, people, the problem, what happened, the ending.",
+      "Write your story in the simple past.",
+      "Use sequence words: first, next, then, after that, finally.",
+      "Read your story to the class."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Check your story",
+     "b": [
+      "Did you use the simple past for the events?",
+      "Did you use sequence words?",
+      "Does the story have a clear ending?",
+      "Is it funny or unexpected?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The writing task is a story about something funny or ____.",
+     "o": [
+      "unexpected",
+      "boring",
+      "usual",
+      "slow"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Surprising!"
+    },
+    {
+     "t": "mc",
+     "q": "A story uses the simple ____ for the events.",
+     "o": [
+      "past",
+      "present",
+      "future",
+      "progressive only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "It happened!"
+    },
+    {
+     "t": "mc",
+     "q": "Which helps the order of a story?",
+     "o": [
+      "first, next, then, after that, finally",
+      "and, and, and",
+      "very, very, very",
+      "if, if, if"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sequence words."
+    },
+    {
+     "t": "fill",
+     "q": "Think about a time when something funny happened to you and your ____.",
+     "a": "friends",
+     "acc": [
+      "Friends"
+     ],
+     "lvl": "سهل",
+     "hint": "Together!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Before writing, you write ____ about the place, people, problem, and ending.",
+     "o": [
+      "notes",
+      "poems",
+      "songs",
+      "tests"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Plan first."
+    },
+    {
+     "t": "tf",
+     "q": "In Walter's story, everyone was happy at the end.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "The food court!"
+    },
+    {
+     "t": "fill",
+     "q": "Read your story to the ____.",
+     "a": "class",
+     "acc": [
+      "Class"
+     ],
+     "lvl": "سهل",
+     "hint": "Your audience."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a good story question to plan?",
+     "o": [
+      "What happened next?",
+      "What is 2+2?",
+      "What color is the pen?",
+      "What time is class?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Events in order."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The last part of a story is the ____.",
+     "o": [
+      "ending",
+      "title",
+      "list",
+      "question"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The finish."
+    },
+    {
+     "t": "fill",
+     "q": "Use sequence words like first and ____.",
+     "a": "finally",
+     "acc": [
+      "Finally"
+     ],
+     "lvl": "متوسط",
+     "hint": "The last one."
+    },
+    {
+     "t": "mc",
+     "q": "A good story for this task is ____.",
+     "o": [
+      "funny or unexpected",
+      "only sad",
+      "only about food",
+      "very long and boring"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Make the class smile!"
+    }
+   ],
+   "summary": [
+    "Task: a story about a funny or unexpected event with friends",
+    "Plan: place, people, problem, events, ending",
+    "Write in the simple past with sequence words",
+    "Read your story to the class"
+   ],
+   "teacher": {
+    "materials": "Student book, note paper",
+    "flow": "Warm-up (5 min), find your story (8 min), plan notes (10 min), write the story (15 min), read to the class (7 min)",
+    "misconceptions": "Writing in the present tense; listing events without sequence words",
+    "diff": "Support: story frame. Challenge: add two feelings sentences to the story"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp4_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 13-16",
+   "title": "Chant: My Dream Vacation + Vocabulary",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 13-16, pages 154-155, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Chant My Dream Vacation and number the verses in order",
+    "Match words from the chant with their meanings",
+    "Discuss dream vacations"
+   ],
+   "hook": {
+    "q": "Match: dream / worries / come back / breeze / free / tie.",
+    "a": "dream = a good plan for one's future; worries = problems; come back = return; breeze = light wind; free = with no problems or things to do; tie = clothing you wear around your neck."
+   },
+   "vocab": [
+    [
+     "dream",
+     "a good plan for one's future"
+    ],
+    [
+     "worries",
+     "problems"
+    ],
+    [
+     "come back",
+     "to return"
+    ],
+    [
+     "breeze",
+     "a light wind"
+    ],
+    [
+     "free",
+     "with no problems or things to do"
+    ],
+    [
+     "tie",
+     "clothing you wear around your neck"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Chant Along: My Dream Vacation",
+     "b": [
+      "My bag is packed. I've got my ticket. I'm not coming back for a long, long time.",
+      "Chorus: I am flying to a place across the sea. I am going to a land of fantasy.",
+      "I'm lying in the sun. Feelin' the ocean breeze, going for a swim in the deep blue sea.",
+      "T-shirt and sandals, I feel so free. No phone, no tie, that's the way I'll be.",
+      "Forget all my worries. Leave my cares behind. Have lots of fun, that's the first thing on my mind.",
+      "Waiting in line to get my bag. Hat and glasses. No cars, no noise. This is really me. I'm finally here. Feelin' so fine."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Vocabulary match",
+     "head": [
+      "Word",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "dream",
+       "good plan for one's future"
+      ],
+      [
+       "worries",
+       "problems"
+      ],
+      [
+       "come back",
+       "return"
+      ],
+      [
+       "breeze",
+       "light wind"
+      ],
+      [
+       "free",
+       "with no problems or things to do"
+      ],
+      [
+       "tie",
+       "clothing you wear around your neck"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Comprehension and discussion",
+     "steps": [
+      "Yes or no: The man is dreaming about his vacation. He's going by plane. He doesn't have a ticket. His clothes are in his suitcase. He's coming home soon. Fun is the last thing on his mind. He usually wears a tie to work. He's going to a beach.",
+      "What are some of the things the person is happy to get away from?",
+      "Do you feel the same when you go on vacation? Why? Why not?",
+      "Where do you want to go for your dream vacation? Describe the place."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "dream means ____.",
+     "o": [
+      "a good plan for one's future",
+      "a light wind",
+      "a problem",
+      "a shirt"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "My Dream Vacation."
+    },
+    {
+     "t": "mc",
+     "q": "breeze means ____.",
+     "o": [
+      "light wind",
+      "strong rain",
+      "hot sun",
+      "cold snow"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Feelin' the ocean breeze."
+    },
+    {
+     "t": "mc",
+     "q": "In the chant, he's going to a place across the ____.",
+     "o": [
+      "sea",
+      "desert",
+      "mountains",
+      "city"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I am flying ..."
+    },
+    {
+     "t": "fill",
+     "q": "worries means ____.",
+     "a": "problems",
+     "acc": [
+      "Problems"
+     ],
+     "lvl": "سهل",
+     "hint": "Forget them!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Yes or no: He doesn't have a ticket.",
+     "o": [
+      "No - I've got my ticket.",
+      "Yes, no ticket.",
+      "Yes, he lost it.",
+      "Yes, he forgot it."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "My bag is packed. I've got my ticket."
+    },
+    {
+     "t": "tf",
+     "q": "In the chant, fun is the last thing on his mind.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The FIRST thing!"
+    },
+    {
+     "t": "fill",
+     "q": "come back means ____.",
+     "a": "return",
+     "acc": [
+      "Return"
+     ],
+     "lvl": "سهل",
+     "hint": "Come home."
+    },
+    {
+     "t": "mc",
+     "q": "No phone, no tie. He's happy to get away from ____.",
+     "o": [
+      "work things",
+      "the beach",
+      "the sun",
+      "swimming"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Office things!"
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "free means ____.",
+     "o": [
+      "with no problems or things to do",
+      "very busy",
+      "very tired",
+      "very cold"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "I feel so free."
+    },
+    {
+     "t": "fill",
+     "q": "A tie is clothing you wear around your ____.",
+     "a": "neck",
+     "acc": [
+      "Neck"
+     ],
+     "lvl": "سهل",
+     "hint": "With a shirt."
+    },
+    {
+     "t": "mc",
+     "q": "In the chant, he is going for a swim in the deep blue ____.",
+     "o": [
+      "sea",
+      "pool",
+      "lake",
+      "river"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Ocean!"
+    }
+   ],
+   "summary": [
+    "Chant: My Dream Vacation - bag packed, ticket, flying across the sea to a land of fantasy",
+    "Lying in the sun, ocean breeze, swimming in the deep blue sea; T-shirt and sandals, no phone, no tie",
+    "Vocabulary: dream, worries, come back, breeze, free, tie",
+    "Discussion: things to get away from; your dream vacation place"
+   ],
+   "teacher": {
+    "materials": "Student book, chant audio",
+    "flow": "Warm-up (5 min), order the verses (8 min), chant along (8 min), vocabulary match (10 min), comprehension and discussion (14 min)",
+    "misconceptions": "Reading the chant without rhythm; thinking he has no ticket",
+    "diff": "Support: verse cards. Challenge: describe your dream vacation in six sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
