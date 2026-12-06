@@ -1,0 +1,1674 @@
+{
+  "9": [
+    {
+      "id": "g9en_08_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Listen and Discuss: Cars and Traffic Signs",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 84-85, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about what people look for in a car",
+        "Recognize international traffic signs",
+        "Match car words: steering wheel, windshield, dashboard",
+        "Give advice about driving"
+      ],
+      "hook": {
+        "q": "Are you interested in cars? What do people look for in a car?",
+        "a": "For example: safety, price, and a global positioning system."
+      },
+      "vocab": [
+        [
+          "steering wheel",
+          "the wheel the driver turns"
+        ],
+        [
+          "windshield",
+          "the front window of a car"
+        ],
+        [
+          "dashboard",
+          "the panel in front of the driver"
+        ],
+        [
+          "rearview mirror",
+          "the mirror for seeing behind"
+        ],
+        [
+          "transmission",
+          "the gears of a car: automatic or manual"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "International traffic signs",
+          "b": [
+            "Pedestrian Crossing, Speed Limit, No Entry",
+            "Stop, Danger, No Passing",
+            "No Parking, Parking Area"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Driving rules",
+          "b": [
+            "You must always wear your seat belt.",
+            "You should drive carefully, and you should not speed.",
+            "You must obey the road signs."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Car words to match",
+          "b": [
+            "steering wheel, windshield, dashboard",
+            "seat belt, rearview mirror, road sign"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Comprehension: about the car",
+          "b": [
+            "Does the car have a global positioning system?",
+            "What kind of transmission does it have?",
+            "Is it a four-door car?",
+            "What does the instructor want people to do?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "A red circle with a white bar means:",
+          "o": [
+            "No Entry",
+            "Stop",
+            "Parking Area",
+            "Danger"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "You cannot go in."
+        },
+        {
+          "t": "fill",
+          "q": "You must always wear your seat ____.",
+          "a": "belt",
+          "acc": [
+            "Belt"
+          ],
+          "lvl": "سهل",
+          "hint": "The first safety rule."
+        },
+        {
+          "t": "mc",
+          "q": "The rearview mirror helps the driver see:",
+          "o": [
+            "behind the car",
+            "the engine",
+            "the tires",
+            "the map"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Rear = back."
+        },
+        {
+          "t": "mc",
+          "q": "'Dashboard' matches:",
+          "o": [
+            "board",
+            "belt",
+            "wheel",
+            "sign"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "dash + board."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What does the No Passing sign mean?",
+          "o": [
+            "You must not pass other cars",
+            "You must stop",
+            "You can park",
+            "You must speed"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "What does that sign mean?"
+        },
+        {
+          "t": "tf",
+          "q": "You should drive carefully and not speed.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The driving rules."
+        },
+        {
+          "t": "fill",
+          "q": "The driver turns the steering ____.",
+          "a": "wheel",
+          "acc": [
+            "Wheel"
+          ],
+          "lvl": "سهل",
+          "hint": "steering + wheel."
+        },
+        {
+          "t": "mc",
+          "q": "What is the first thing a driver should do?",
+          "o": [
+            "Put on the seat belt",
+            "Turn on the radio",
+            "Open the windows",
+            "Call a friend"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Drivers should put on their seat belts."
+        },
+        {
+          "t": "tf",
+          "q": "A GPS tells the driver the way.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Global positioning system."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The front window of a car is the ____.",
+          "a": "windshield",
+          "acc": [
+            "Windshield"
+          ],
+          "lvl": "متوسط",
+          "hint": "wind + shield."
+        },
+        {
+          "t": "mc",
+          "q": "Drivers shouldn't drive too ____.",
+          "o": [
+            "quickly",
+            "slowly",
+            "carefully",
+            "well"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Advice about driving."
+        },
+        {
+          "t": "tf",
+          "q": "You must obey the road signs.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "A rule, not advice."
+        }
+      ],
+      "summary": "At the driving school: match car words (steering wheel, windshield, dashboard, seat belt, rearview mirror, road sign), recognize international traffic signs (Pedestrian Crossing, Speed Limit, No Entry, Stop, Danger, No Passing, No Parking, Parking Area), and answer questions about a car's GPS, transmission, and doors. The rules: you must always wear your seat belt, you should drive carefully and not speed, and you must obey the road signs.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 84-85",
+          "Sign cards",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: what people look for in a car",
+          "Match the car words",
+          "Read the traffic signs",
+          "Quick Check and Pair Work advice",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Confusing No Entry with No Parking",
+          "Mixing windshield and rearview mirror"
+        ],
+        "diff": "Stronger students describe three more signs they know from their town"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_08_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Grammar: Must and Should + Adverbs of Manner",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 86-87, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use must/mustn't for laws and rules",
+        "Use should/shouldn't for advice",
+        "Form adverbs of manner with -ly",
+        "Know adverbs with the same form as adjectives and good/well"
+      ],
+      "hook": {
+        "q": "What's the difference between must and should?",
+        "a": "Must is for laws and rules; should is for advice - must is stronger."
+      },
+      "vocab": [
+        [
+          "modal auxiliary",
+          "a helping verb: must, should"
+        ],
+        [
+          "law",
+          "an official rule"
+        ],
+        [
+          "advice",
+          "a suggestion about what to do"
+        ],
+        [
+          "adverb of manner",
+          "a word saying how: slowly, carefully"
+        ],
+        [
+          "license",
+          "an official paper that lets you drive"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Must vs. should",
+          "head": [
+            "Modal",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "must",
+              "laws and rules",
+              "You must stop at the traffic lights."
+            ],
+            [
+              "must not",
+              "forbidden",
+              "You must not park on the sidewalk."
+            ],
+            [
+              "should",
+              "advice",
+              "You should drive under the speed limit."
+            ],
+            [
+              "shouldn't",
+              "advice against",
+              "You shouldn't eat when you're driving."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Adverbs of manner",
+          "b": [
+            "Adverbs of manner are normally formed by adding -ly to an adjective; they say how something is done: He drove slowly. She walked quickly.",
+            "Adjectives ending in l double the l: careful - carefully.",
+            "Sometimes adjective and adverb have the same form: He's a fast driver. He drives fast. He works hard.",
+            "The adverb form of good is well: He's a good player. He plays well."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Exercise B: two worried parents",
+          "steps": [
+            "My son Brian drives recklessly. He doesn't stop at stop signs, and he's usually over the speed limit.",
+            "My son Alexander drives well, but he sometimes drives too fast.",
+            "Brian got a ticket because he was driving too fast; he went to a special class for people who drive dangerously, but he still doesn't drive carefully."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "You ____ stop at the traffic lights. (a law)",
+          "o": [
+            "must",
+            "should",
+            "could",
+            "might"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Laws take must."
+        },
+        {
+          "t": "fill",
+          "q": "He drives ____.(careful)",
+          "a": "carefully",
+          "acc": [
+            "Carefully"
+          ],
+          "lvl": "سهل",
+          "hint": "Double the l."
+        },
+        {
+          "t": "mc",
+          "q": "The adverb of 'good' is:",
+          "o": [
+            "well",
+            "goodly",
+            "good",
+            "best"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He plays well."
+        },
+        {
+          "t": "mc",
+          "q": "You ____ eat when you're driving. (advice against)",
+          "o": [
+            "shouldn't",
+            "must",
+            "can",
+            "will"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Advice."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which adverb has the same form as its adjective?",
+          "o": [
+            "fast",
+            "slow",
+            "careful",
+            "quick"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He drives fast."
+        },
+        {
+          "t": "tf",
+          "q": "Must is stronger than should.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "A more official tone."
+        },
+        {
+          "t": "fill",
+          "q": "Badr drives ____.(aggressive)",
+          "a": "aggressively",
+          "acc": [
+            "Aggressively"
+          ],
+          "lvl": "متوسط",
+          "hint": "Add -ly."
+        },
+        {
+          "t": "mc",
+          "q": "Khalid is a hard worker. He works ____.",
+          "o": [
+            "hard",
+            "hardly",
+            "hardly ever",
+            "hardly work"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Same form."
+        },
+        {
+          "t": "tf",
+          "q": "You must not park on the sidewalk.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "It is forbidden."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Saeed plays really ____.(good)",
+          "a": "well",
+          "acc": [
+            "Well"
+          ],
+          "lvl": "متوسط",
+          "hint": "good → well."
+        },
+        {
+          "t": "mc",
+          "q": "A sign says 80 and you are doing 90. You must:",
+          "o": [
+            "slow down",
+            "speed up",
+            "park",
+            "turn around"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        },
+        {
+          "t": "tf",
+          "q": "Adverbs of manner say when something is done.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They say how."
+        }
+      ],
+      "summary": "Use must/mustn't for laws and rules (You must stop at the traffic lights; you must not park on the sidewalk) and should/shouldn't for advice (You should drive under the speed limit; you shouldn't eat while driving) - must is stronger. Adverbs of manner add -ly (slowly, quickly), double the l after adjectives ending in l (carefully), sometimes keep the adjective form (fast, hard), and good becomes well (He plays well).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 86-87",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the driving rules with must/should",
+          "Present adverbs of manner",
+          "Exercises A-B: rewrite and the two parents",
+          "Exercises C-D: advice and signs",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Writing 'hardly' for 'hard'",
+          "Using must for friendly advice"
+        ],
+        "diff": "Stronger students write four school rules: two with must, two with should"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_08_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Listening: Brandon's Driving Lesson + Aggressive Drivers",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 88, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Identify aggressive driver behavior",
+        "Decide what to do when meeting an aggressive driver",
+        "Mark a learner's right and wrong actions from a lesson",
+        "Pronounce the weak sound in should and must"
+      ],
+      "hook": {
+        "q": "What does an aggressive driver do?",
+        "a": "For example: drives recklessly, goes through red lights, and tailgates."
+      },
+      "vocab": [
+        [
+          "aggressive",
+          "angry and dangerous in behavior"
+        ],
+        [
+          "courteous",
+          "polite to others"
+        ],
+        [
+          "to tailgate",
+          "to drive closely behind the car in front"
+        ],
+        [
+          "to ignore",
+          "to pay no attention"
+        ],
+        [
+          "authorities",
+          "the police or officials"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Aggressive drivers: what they do",
+          "b": [
+            "Drive dangerously and recklessly.",
+            "Go through stop signs and red lights.",
+            "Tailgate - drive closely behind the car in front.",
+            "Blow their horns and flash their lights."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "What to do when you meet one",
+          "b": [
+            "Get out of the way.",
+            "Ignore them and their gestures.",
+            "Avoid eye contact.",
+            "Report them to the authorities."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Listening: Brandon's driving lesson",
+          "steps": [
+            "Mark the things he does right and wrong.",
+            "1 start the car",
+            "2 hold the steering wheel",
+            "3 obey the speed limit",
+            "4 park"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: the weak sound",
+          "b": [
+            "Notice the vowel sound in should and must when pronounced quickly.",
+            "You should obey the driving laws. You shouldn't pass on the right.",
+            "You must be 18 to get a license. You mustn't go over the speed limit."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Tailgating means:",
+          "o": [
+            "driving closely behind the car in front",
+            "driving slowly",
+            "parking badly",
+            "using GPS"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A dangerous habit."
+        },
+        {
+          "t": "fill",
+          "q": "Aggressive drivers blow their horns and ____ their lights.",
+          "a": "flash",
+          "acc": [
+            "Flash"
+          ],
+          "lvl": "متوسط",
+          "hint": "To threaten others."
+        },
+        {
+          "t": "mc",
+          "q": "When you meet an aggressive driver, you should:",
+          "o": [
+            "get out of the way",
+            "race them",
+            "follow them",
+            "argue"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Stay safe."
+        },
+        {
+          "t": "mc",
+          "q": "Which is NOT aggressive driving?",
+          "o": [
+            "Being courteous to other motorists",
+            "Running red lights",
+            "Tailgating",
+            "Flashing lights"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The opposite."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In the listening, Brandon is having:",
+          "o": [
+            "a driving lesson",
+            "a race",
+            "a flight",
+            "a test at school"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Mark right and wrong."
+        },
+        {
+          "t": "tf",
+          "q": "You should challenge aggressive drivers.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Ignore them instead."
+        },
+        {
+          "t": "fill",
+          "q": "Avoid eye ____ with aggressive drivers.",
+          "a": "contact",
+          "acc": [
+            "Contact"
+          ],
+          "lvl": "متوسط",
+          "hint": "Don't look at them."
+        },
+        {
+          "t": "mc",
+          "q": "You must be ____ to get a license (in the book's example).",
+          "o": [
+            "18",
+            "16",
+            "21",
+            "15"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From pronunciation practice."
+        },
+        {
+          "t": "tf",
+          "q": "Report aggressive drivers to the authorities.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The right thing to do."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "You shouldn't pass on the ____.",
+          "a": "right",
+          "acc": [
+            "Right"
+          ],
+          "lvl": "متوسط",
+          "hint": "Pronunciation sentence."
+        },
+        {
+          "t": "mc",
+          "q": "An About You question:",
+          "o": [
+            "What is the driving age in your country?",
+            "What is your favorite food?",
+            "Where is the mall?",
+            "How old is your car's color?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "tf",
+          "q": "Making eye contact with aggressive drivers is advised.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Avoid it."
+        }
+      ],
+      "summary": "Mark aggressive driver behavior: driving dangerously and recklessly, going through stop signs and red lights, tailgating, and blowing horns and flashing lights. When you meet one: get out of the way, ignore them and their gestures, avoid eye contact, and report them to the authorities - never challenge them. Listening: mark what Brandon does right and wrong in his driving lesson (starting the car, holding the wheel, obeying the speed limit, parking). Pronunciation: the weak sound of should and must spoken quickly.",
+      "teacher": {
+        "materials": [
+          "Student Book page 88",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Mark the aggressive behaviors",
+          "Mark the right responses and discuss",
+          "Listening: Brandon's lesson",
+          "Pronunciation practice",
+          "About You: driving in your country"
+        ],
+        "misconceptions": [
+          "Thinking you should compete with aggressive drivers",
+          "Pronouncing should and must with full vowels"
+        ],
+        "diff": "Stronger students list three traffic problems in their town with solutions"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_08_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Conversation: Driving Dad to the Airport",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 89, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation between a father and son",
+        "Use driving language: speed limit, watch out, slow down",
+        "Use Real Talk: You can't be serious, I'm doing 60",
+        "Role-play giving driving advice"
+      ],
+      "hook": {
+        "q": "How early should you arrive at the airport before a flight?",
+        "a": "At least two hours before departure."
+      },
+      "vocab": [
+        [
+          "departure",
+          "the time a flight leaves"
+        ],
+        [
+          "highway",
+          "a big, fast road"
+        ],
+        [
+          "direct",
+          "straight, without turns"
+        ],
+        [
+          "intersection",
+          "where two roads cross"
+        ],
+        [
+          "cab",
+          "a taxi"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Father: George, I want you to drive slowly and carefully, and put on your seat belt. We have plenty of time.",
+            "The flight is at 6:00 p.m. - in three hours; the trip to the airport is less than an hour, but Father says you should always arrive at least two hours before departure because they might run into traffic.",
+            "Father wants the highway because it's faster and more direct; George took another road because it's quicker.",
+            "Father: Hey, don't go so fast. Slow down! George: Dad, the speed limit here is 70 kilometers per hour, and I'm doing 60.",
+            "Father: Be careful! You almost hit that car. You have to watch out for traffic."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: George's response",
+          "steps": [
+            "1 OK, Dad. You know the first rule of safety: Don't talk to the driver.",
+            "2 OK, Dad. You drive.",
+            "3 Dad, why don't you get a cab?",
+            "4 Your idea: write your own ending."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "You can't be serious! = used to express surprise or disbelief.",
+            "Hey = used to attract someone's attention.",
+            "I'm doing 60. = I'm driving 60 kilometers per hour."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How does the father want George to drive?",
+          "o": [
+            "Slowly and carefully",
+            "Fast",
+            "On the highway only",
+            "Without a belt"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "And put on your seat belt."
+        },
+        {
+          "t": "fill",
+          "q": "The trip to the airport is less than an ____.",
+          "a": "hour",
+          "acc": [
+            "Hour"
+          ],
+          "lvl": "سهل",
+          "hint": "But leave early."
+        },
+        {
+          "t": "mc",
+          "q": "Why does the father prefer the highway?",
+          "o": [
+            "It's faster because it's more direct",
+            "It's prettier",
+            "It's empty",
+            "It's cheaper"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His reason."
+        },
+        {
+          "t": "mc",
+          "q": "What is George's speed?",
+          "o": [
+            "60 in a 70 zone",
+            "90 in a 70 zone",
+            "70 in a 60 zone",
+            "50 in a 50 zone"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "I'm doing 60."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'You can't be serious!' shows:",
+          "o": [
+            "surprise or disbelief",
+            "agreement",
+            "happiness",
+            "thanks"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "The father says to arrive at least two hours before departure.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Like Unit 3's advice."
+        },
+        {
+          "t": "fill",
+          "q": "You have to watch out for ____.",
+          "a": "traffic",
+          "acc": [
+            "Traffic"
+          ],
+          "lvl": "سهل",
+          "hint": "You almost hit that car."
+        },
+        {
+          "t": "mc",
+          "q": "What must George watch out for?",
+          "o": [
+            "traffic",
+            "the radio",
+            "the map",
+            "the clock"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Be careful!"
+        },
+        {
+          "t": "tf",
+          "q": "George's father is flying at 6:00 p.m.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "In three hours."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Turn right at the next traffic ____.",
+          "a": "light",
+          "acc": [
+            "lights",
+            "Light"
+          ],
+          "lvl": "سهل",
+          "hint": "The father's directions."
+        },
+        {
+          "t": "mc",
+          "q": "A funny ending from the book:",
+          "o": [
+            "Dad, why don't you get a cab?",
+            "Dad, drive faster.",
+            "Let's fly instead.",
+            "Sell the car."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Option 3."
+        },
+        {
+          "t": "tf",
+          "q": "The father thinks the side road is better.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He says: use the highway."
+        }
+      ],
+      "summary": "George is driving his father to the airport for a 6:00 p.m. flight. His father wants him to drive slowly and carefully with his seat belt on and to take the highway because it's faster and more direct; George took a quicker-looking side road. When his father says Slow down, George answers that the speed limit is 70 and he's doing 60 - then almost hits a car and is told to watch out for traffic. Real Talk: You can't be serious!, Hey, I'm doing 60. Students role-play airport and taxi situations.",
+      "teacher": {
+        "materials": [
+          "Student Book page 89",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: airport timing",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn role-plays"
+        ],
+        "misconceptions": [
+          "Thinking George was speeding over the limit",
+          "Reading 'doing 60' as 60 miles"
+        ],
+        "diff": "Stronger students write a fourth funny ending for George"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_08_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Reading: Is Right, Right?",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 90-91, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read why countries drive on the right or the left",
+        "Answer true or false and match vocabulary in context",
+        "Discuss one world driving standard",
+        "Talk about problems when Sweden changed sides"
+      ],
+      "hook": {
+        "q": "On which side of the road do people drive in your country? And walk?",
+        "a": "For example: in Saudi Arabia we drive on the right."
+      },
+      "vocab": [
+        [
+          "to investigate",
+          "to study and research"
+        ],
+        [
+          "confusion",
+          "uncertainty about what happened"
+        ],
+        [
+          "to conquer",
+          "to take control by force"
+        ],
+        [
+          "custom",
+          "something that is usually done"
+        ],
+        [
+          "trend",
+          "a direction of change, a tendency"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Right or left today",
+          "b": [
+            "About a quarter of the world drives on the left, and most of those countries used to be British colonies.",
+            "In England people drive on the left, but on escalators they stand on the right so people in a hurry can pass on the left.",
+            "In Japan they drive on the left too, but people usually stand on the left on escalators."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Historical reasons",
+          "b": [
+            "Hundreds of years ago in Europe, people rode horses on the left so their sword was between them and anyone coming toward them, ready to fight with the right arm.",
+            "Ancient Greek, Egyptian, and Roman troops marched on the left, and Rome made it a law in the 1300s.",
+            "In the 1700s, wagon drivers in France and the U.S. sat on the left with a whip in the right hand and drove on the right, so they could see the distance when others passed."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Napoleon and the twentieth century",
+          "b": [
+            "Napoleon ordered people to drive on the right in the early 1800s; France conquered many countries, so those countries drove on the right - but France didn't conquer England, so England kept the left.",
+            "In the twentieth century there was a trend to the right: many cars were made in the United States for driving on the right.",
+            "As recently as 1967, Sweden changed its laws; now people in Sweden must drive on the right."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "About ____ of the world drives on the left.",
+          "o": [
+            "a quarter",
+            "half",
+            "three quarters",
+            "ten percent"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Mostly former British colonies."
+        },
+        {
+          "t": "fill",
+          "q": "In England, people stand on the ____ on escalators.",
+          "a": "right",
+          "acc": [
+            "Right"
+          ],
+          "lvl": "متوسط",
+          "hint": "So hurriers pass on the left."
+        },
+        {
+          "t": "mc",
+          "q": "Why did horsemen ride on the left?",
+          "o": [
+            "Their sword was ready between them and others",
+            "The horses liked it",
+            "The roads were better",
+            "The law said so"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "To defend with the right arm."
+        },
+        {
+          "t": "mc",
+          "q": "Who ordered driving on the right in the early 1800s?",
+          "o": [
+            "Napoleon",
+            "The Romans",
+            "The British king",
+            "Sweden"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A ruler of France."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Why did countries conquered by France drive on the right?",
+          "o": [
+            "France made them follow its custom",
+            "They liked it",
+            "Their cars were American",
+            "No reason"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "France conquered many countries."
+        },
+        {
+          "t": "tf",
+          "q": "France conquered England, so England drives on the right.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "France didn't conquer England."
+        },
+        {
+          "t": "fill",
+          "q": "Sweden changed its laws in ____.",
+          "a": "1967",
+          "acc": [
+            "nineteen sixty-seven"
+          ],
+          "lvl": "متوسط",
+          "hint": "Now they drive on the right."
+        },
+        {
+          "t": "mc",
+          "q": "A 'trend' is:",
+          "o": [
+            "a direction of change",
+            "a car",
+            "a law",
+            "a road"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary match."
+        },
+        {
+          "t": "tf",
+          "q": "In Japan, drivers keep left and escalator standers keep left too.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Different from England."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Wagon drivers held a ____ in the right hand.",
+          "a": "whip",
+          "acc": [
+            "Whip"
+          ],
+          "lvl": "متوسط",
+          "hint": "To control the horses."
+        },
+        {
+          "t": "mc",
+          "q": "Many countries use left or right because of:",
+          "o": [
+            "England and France",
+            "America and Japan",
+            "Sweden",
+            "Rome only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From After Reading."
+        },
+        {
+          "t": "tf",
+          "q": "The article says to follow the customs of the country where you are.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "And drive carefully."
+        }
+      ],
+      "summary": "Is Right, Right? About a quarter of the world drives on the left, mostly former British colonies; England drives left but stands right on escalators, while Japan stands left. History explains the split: riders kept left to keep their sword arm ready, Roman troops marched left by law in the 1300s, French and American wagon drivers kept right in the 1700s, and Napoleon spread right-side driving in the early 1800s - but never conquered England. In the twentieth century, American cars made right driving a trend, and Sweden switched as recently as 1967.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 90-91",
+          "World map",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: sides of the road",
+          "Read the article in sections",
+          "After Reading: true/false and vocabulary match",
+          "Discussion: one world standard and Sweden's problems",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking most of the world drives on the left",
+          "Believing Napoleon conquered England"
+        ],
+        "diff": "Stronger students summarize the three historical reasons in one sentence each"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_08_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Writing: The Driving Age + Cause and Result",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 92, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Discuss a licensing system with stages",
+        "Use cause phrases: because of, since, as, due to",
+        "Use result phrases: for this reason, as a result, consequently",
+        "Write an essay arguing for a higher driving age"
+      ],
+      "hook": {
+        "q": "What is the legal driving age in your country? Do you think it should change?",
+        "a": "For example: 18 - and I think it is right because young drivers need experience."
+      },
+      "vocab": [
+        [
+          "stage",
+          "a step in a process"
+        ],
+        [
+          "supervision",
+          "being watched by an adult"
+        ],
+        [
+          "reflexes",
+          "quick body reactions"
+        ],
+        [
+          "distracted",
+          "not paying attention"
+        ],
+        [
+          "prone to",
+          "likely to have (problems)"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Getting a license in Canada",
+          "steps": [
+            "In most provinces of Canada, the legal age to start driving is 16, but new drivers must complete several stages before a full license.",
+            "L - Learner's License: pass a written exam on the rules of the road; drive only under the supervision of an adult for one year with an L sign on the car.",
+            "N - Novice License: pass a road test with an examiner; drive alone or with one passenger with an N sign.",
+            "After two years of safe driving as a novice, pass another road test to get a full license."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Vocabulary in context (exercise B)",
+          "b": [
+            "Many adolescents are unable to control their emotions and impulses, so they are prone to road rage.",
+            "Teenagers are easily distracted by their cell phone or by other people in the car; as a result, they don't pay careful attention to the road.",
+            "Teenagers are still mentally young and immature; for this reason, they are not responsible drivers.",
+            "Since adolescents don't have much experience behind the wheel, they don't have the reflexes to react quickly; consequently, they are more likely to cause an accident."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Writing Corner: cause and result",
+          "b": [
+            "Cause/reason phrases: because (of), since, as, due to.",
+            "Result phrases: for this reason, as a result, consequently."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "In Canada, new drivers first get a:",
+          "o": [
+            "Learner's License",
+            "full license",
+            "Novice License",
+            "truck license"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The L stage."
+        },
+        {
+          "t": "fill",
+          "q": "Learners must drive under the ____ of an adult.",
+          "a": "supervision",
+          "acc": [
+            "Supervision"
+          ],
+          "lvl": "متوسط",
+          "hint": "For one year."
+        },
+        {
+          "t": "mc",
+          "q": "'Due to' expresses:",
+          "o": [
+            "a cause or reason",
+            "a result",
+            "a question",
+            "a suggestion"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Writing Corner."
+        },
+        {
+          "t": "mc",
+          "q": "Teenagers are easily distracted by:",
+          "o": [
+            "their cell phone",
+            "the weather",
+            "the radio only",
+            "nothing"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From exercise B."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "How long must a novice drive safely before the full license test?",
+          "o": [
+            "Two years",
+            "One year",
+            "Six months",
+            "Five years"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The N stage."
+        },
+        {
+          "t": "tf",
+          "q": "'Consequently' introduces a result.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Like as a result."
+        },
+        {
+          "t": "fill",
+          "q": "They don't have the ____ to react quickly.",
+          "a": "reflexes",
+          "acc": [
+            "Reflexes"
+          ],
+          "lvl": "متوسط",
+          "hint": "Quick body reactions."
+        },
+        {
+          "t": "mc",
+          "q": "'Road rage' happens when drivers cannot control their:",
+          "o": [
+            "emotions and impulses",
+            "cars",
+            "maps",
+            "radios"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the sentences."
+        },
+        {
+          "t": "tf",
+          "q": "Learners in Canada can drive alone immediately.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Only under supervision."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "For this ____, they are not responsible drivers.",
+          "a": "reason",
+          "acc": [
+            "Reason"
+          ],
+          "lvl": "متوسط",
+          "hint": "A result phrase."
+        },
+        {
+          "t": "mc",
+          "q": "The essay should argue that the driving age should be:",
+          "o": [
+            "raised to 18 or older",
+            "lowered to 14",
+            "removed",
+            "kept secret"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Exercise D."
+        },
+        {
+          "t": "tf",
+          "q": "The Novice License allows driving alone or with one passenger.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "With an N sign."
+        }
+      ],
+      "summary": "Canada's staged licensing: at 16, new drivers pass a written exam for a Learner's License and drive a year under adult supervision with an L sign; then a road test gives the Novice License (alone or one passenger, N sign); after two years of safe driving, a final road test gives the full license. Writing Corner: cause phrases (because of, since, as, due to) and result phrases (for this reason, as a result, consequently). Use them to write an essay arguing the driving age should be raised to 18: teens are easily distracted, young and immature, and lack the reflexes of experienced drivers.",
+      "teacher": {
+        "materials": [
+          "Student Book page 92",
+          "Chart paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Read the Canadian system and discuss in groups",
+          "Exercise B: vocabulary sentences",
+          "Present cause/result phrases",
+          "Exercise C: reasons and results chart",
+          "Exercise D: write the essay"
+        ],
+        "misconceptions": [
+          "Using due to for results",
+          "Thinking Canada gives full licenses at 16 directly"
+        ],
+        "diff": "Stronger students add a counterargument paragraph to their essay"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_08_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 8: Drive Slowly!",
+      "title": "Project: Safety Poster + Requests, Commands, Reporting",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 91-93, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Prepare a poster of driving tips for new drivers",
+        "Make requests with can, could, will, would",
+        "Give commands with the imperative",
+        "Report requests and commands with ask/tell + infinitive"
+      ],
+      "hook": {
+        "q": "What driving tips would you give a new driver?",
+        "a": "For example: always wear your seat belt and never use your phone."
+      },
+      "vocab": [
+        [
+          "request",
+          "asking someone to do something"
+        ],
+        [
+          "command",
+          "telling someone what to do"
+        ],
+        [
+          "imperative",
+          "the command form: Turn right"
+        ],
+        [
+          "to report",
+          "to say what someone said"
+        ],
+        [
+          "to pull over",
+          "to stop the car at the side of the road"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: safety poster",
+          "steps": [
+            "Work with a partner. Research driving tips and safety rules for new drivers.",
+            "Prepare a list of tips and rules.",
+            "Make a poster to display in class."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Requests: agreeing and refusing",
+          "head": [
+            "Part",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Request",
+              "Can/Could you help me? Will/Would you help me?"
+            ],
+            [
+              "Agreeing",
+              "Sure. No problem. Of course."
+            ],
+            [
+              "Refusing",
+              "Sorry, I can't. Not now. I'm busy."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Commands and reporting",
+          "b": [
+            "Use the imperative for commands: Turn right at the intersection. Don't park the car there.",
+            "Report with ask/tell + object + infinitive: 'Can you help me?' - My mother asked me to help her.",
+            "'Turn right,' said Omar to his brother - Omar told his brother to turn right.",
+            "'Don't be late,' said their parents - Their parents told them not to be late."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "The third driving lesson (exercise B)",
+          "steps": [
+            "The instructor told me to turn onto the highway carefully. What did he say? Turn onto the highway carefully.",
+            "He asked me to drive faster, so I sped up. - Drive faster.",
+            "He told me not to tailgate, so I passed the truck. - Don't tailgate.",
+            "He told me to watch out for the motorcycle. - Watch out for the motorcycle.",
+            "He asked me to pull over and stop the car. - Pull over and stop the car."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ you help me? (a polite request)",
+          "o": [
+            "Could",
+            "Must",
+            "Should",
+            "Shall not"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Can, could, will, would."
+        },
+        {
+          "t": "fill",
+          "q": "Omar told his brother to ____ right.",
+          "a": "turn",
+          "acc": [
+            "Turn"
+          ],
+          "lvl": "متوسط",
+          "hint": "tell + object + infinitive."
+        },
+        {
+          "t": "mc",
+          "q": "'Their parents told them not to be late' reports:",
+          "o": [
+            "Don't be late",
+            "Be early",
+            "They are late",
+            "Come here"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A negative command."
+        },
+        {
+          "t": "mc",
+          "q": "To agree to a request, say:",
+          "o": [
+            "Sure. No problem.",
+            "Sorry, I can't.",
+            "Not now.",
+            "Never."
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Agreeing."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which is a command?",
+          "o": [
+            "Turn right at the intersection.",
+            "I turn right.",
+            "He turned right.",
+            "Right is turning."
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The imperative."
+        },
+        {
+          "t": "tf",
+          "q": "'Don't park the car there' is a negative imperative.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Don't + verb."
+        },
+        {
+          "t": "fill",
+          "q": "The woman said: 'Please don't drive so fast.' - She asked her husband not to drive so ____.",
+          "a": "fast",
+          "acc": [
+            "Fast"
+          ],
+          "lvl": "متوسط",
+          "hint": "Report it."
+        },
+        {
+          "t": "mc",
+          "q": "In exercise B, the instructor asked the student to pull over because:",
+          "o": [
+            "he was driving dangerously",
+            "the car broke",
+            "it rained",
+            "class ended"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The last instruction."
+        },
+        {
+          "t": "tf",
+          "q": "The poster project is done with a partner.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Work with a partner."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Could you please fill up the gas ____?",
+          "a": "tank",
+          "acc": [
+            "Tank"
+          ],
+          "lvl": "متوسط",
+          "hint": "At the gas station."
+        },
+        {
+          "t": "mc",
+          "q": "My mother asked me ____ her.",
+          "o": [
+            "to help",
+            "help",
+            "helping",
+            "helped"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "ask + object + infinitive."
+        },
+        {
+          "t": "tf",
+          "q": "A poster should list tips and safety rules for new drivers.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the project."
+        }
+      ],
+      "summary": "Project: with a partner, research driving tips and safety rules for new drivers and make a poster. Form, Meaning and Function: requests with can/could/will/would (Could you help me? Sure. No problem. / Sorry, I can't); commands with the imperative (Turn right at the intersection; Don't park there); and reporting with ask/tell + object + infinitive (My mother asked me to help her; their parents told them not to be late).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 91-93",
+          "Poster paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the poster project",
+          "Present requests and commands",
+          "Exercise A: report the requests",
+          "Exercise B: what did the instructor say?",
+          "Groups make posters and wrap up"
+        ],
+        "misconceptions": [
+          "Reporting with 'told me that turn right'",
+          "Forgetting 'not' in reported negative commands"
+        ],
+        "diff": "Stronger students report three commands from their own driving lesson poster"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
