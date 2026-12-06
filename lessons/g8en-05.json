@@ -1,0 +1,1686 @@
+{
+ "8": [
+  {
+   "id": "g8en_05_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Sarah's Kitchen Menu",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, pages 40-41, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a restaurant menu: appetizers, salads, main courses, desserts, beverages",
+    "Put food words into categories: meat, seafood, vegetables, fruits, dessert",
+    "Order food: May I take your order? For here or to go?",
+    "Ask about food: Do you have any cheesecake?"
+   ],
+   "hook": {
+    "q": "What's the name of the restaurant on the menu?",
+    "a": "Sarah's Kitchen."
+   },
+   "vocab": [
+    [
+     "appetizer",
+     "a small dish before the main course"
+    ],
+    [
+     "main course",
+     "the biggest dish of a meal"
+    ],
+    [
+     "dessert",
+     "sweet food at the end of a meal"
+    ],
+    [
+     "beverage",
+     "a drink"
+    ],
+    [
+     "take-out",
+     "food you take away from the restaurant"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The menu",
+     "b": [
+      "Appetizers: Shrimp (grilled or fried), Soup (bean or vegetable).",
+      "Salads: Green salad (lettuce), Mixed salad (tomatoes, carrots, cucumbers, onions).",
+      "Main courses: Steak (grilled Argentine style), Chicken (roasted), Fish (steamed Japanese style), Pasta (with tomato or meat sauce). All main courses come with baked potato or rice.",
+      "Desserts: Apple pie, Cheesecake, Ice cream.",
+      "Beverages: Coffee/Tea (cup), Chocolate milk (glass), Fresh fruit juice (glass), Water (bottle), Soft drinks."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ordering food",
+     "b": [
+      "Worker: May I take your order?",
+      "Customer: I'd like the chicken sandwich.",
+      "Worker: For here or to go?",
+      "Customer: To go, please."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Asking about food",
+     "b": [
+      "Waiter: Would you like some dessert?",
+      "Customer: Yes, please. Do you have any cheesecake?",
+      "Waiter: Sorry, sir. We don't have any today. How about a piece of apple pie?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Is there any pie? Yes, there's some apple pie.",
+      "Are there any chocolate cookies? No, there aren't any.",
+      "What would you like? I'd like a salad, please. And to drink? Some water, please.",
+      "Would you like some coffee? Yes, please. / No, thank you."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The steak on the menu is grilled ____ style.",
+     "o": [
+      "Argentine",
+      "Japanese",
+      "Italian",
+      "Mexican"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the menu."
+    },
+    {
+     "t": "mc",
+     "q": "The fish is steamed ____ style.",
+     "o": [
+      "Japanese",
+      "Argentine",
+      "American",
+      "French"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the menu."
+    },
+    {
+     "t": "mc",
+     "q": "All main courses come with baked potato or ____.",
+     "o": [
+      "rice",
+      "fries",
+      "bread",
+      "salad"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the menu."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an appetizer?",
+     "o": [
+      "Shrimp",
+      "Apple pie",
+      "Ice cream",
+      "Coffee"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A small first dish."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "For here or to go? means ____.",
+     "o": [
+      "eat here or take it away",
+      "now or later",
+      "hot or cold",
+      "big or small"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Take-out."
+    },
+    {
+     "t": "mc",
+     "q": "Is there any pie? Yes, there's some ____ pie.",
+     "o": [
+      "apple",
+      "cherry",
+      "chocolate",
+      "lemon"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the menu."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a beverage?",
+     "o": [
+      "Fresh fruit juice",
+      "Steak",
+      "Cheesecake",
+      "Salad"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A drink."
+    },
+    {
+     "t": "fill",
+     "q": "May I take your ____?",
+     "a": "order",
+     "acc": [
+      "Order"
+     ],
+     "lvl": "سهل",
+     "hint": "At a restaurant."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "like",
+      "I",
+      "would",
+      "salad",
+      "a"
+     ],
+     "a": [
+      "I",
+      "would",
+      "like",
+      "a",
+      "salad"
+     ],
+     "lvl": "سهل",
+     "hint": "I first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A small dish before the main course is an ____.",
+     "a": "appetizer",
+     "acc": [
+      "Appetizer"
+     ],
+     "lvl": "متوسط",
+     "hint": "Starter."
+    },
+    {
+     "t": "mc",
+     "q": "Do any dishes come with French fries?",
+     "o": [
+      "No, they come with baked potato or rice",
+      "Yes, all of them",
+      "Only the steak",
+      "Only the pasta"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Check the menu."
+    },
+    {
+     "t": "tf",
+     "q": "The restaurant has cheesecake today.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "We don't have any today."
+    }
+   ],
+   "summary": [
+    "Menu parts: appetizers, salads, main courses, desserts, beverages",
+    "May I take your order? For here or to go?",
+    "Is there any pie? Yes, there's some apple pie.",
+    "Food categories: meat, seafood, vegetables, fruits, dessert"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), read the menu (10 min), food categories (8 min), the two dialogues (10 min), pair work ordering (12 min)",
+    "misconceptions": "Some and any mix-ups in questions",
+    "diff": "Support: the menu in front of them. Challenge: order a full meal with a partner"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_05_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Grammar: Count/Noncount Nouns, some/any, would like",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, pages 42-43, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Know count and noncount nouns: carrots, rice",
+    "Use some in affirmatives and offers, any in negatives and questions",
+    "Use would like for preferences",
+    "Use partitives: a bottle of juice, a cup of coffee, a piece of cake"
+   ],
+   "hook": {
+    "q": "Which is correct: I'd like a rice or I'd like some rice?",
+    "a": "I'd like some rice. Rice is a noncount noun."
+   },
+   "vocab": [
+    [
+     "count noun",
+     "something you can count: two carrots"
+    ],
+    [
+     "noncount noun",
+     "something you can't count: rice, tea"
+    ],
+    [
+     "partitive",
+     "a word for an amount: a cup of, a piece of"
+    ],
+    [
+     "preference",
+     "what you like or want"
+    ],
+    [
+     "delivery",
+     "bringing food to your home"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Count and noncount nouns",
+     "b": [
+      "Count nouns name things that you can count: one carrot, two carrots. They have singular and plural forms: a burger, two burgers; an egg, three eggs.",
+      "Noncount nouns name things that you can't count: rice, tea. They don't use a/an. They don't have plural forms.",
+      "Some nouns can be count or noncount: a salad or some salad; a soup or some soup."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Some / Any",
+     "head": [
+      "Affirmative (+)",
+      "Negative (-)",
+      "Question (?)"
+     ],
+     "rows": [
+      [
+       "There is some juice.",
+       "There isn't any juice.",
+       "Is there any juice?"
+      ],
+      [
+       "There are some fries.",
+       "There aren't any fries.",
+       "Are there any fries?"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Offers and would like",
+     "b": [
+      "Sometimes some is used in questions for offers: Do you want some pizza? How about some coffee?",
+      "Would like is for preferences: What would you like? I'd like a steak sandwich.",
+      "Would you like some mustard on it? Yes, please. / No, thank you."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Partitives",
+     "b": [
+      "a bottle of juice, a cup of coffee, a glass of water, a piece of cake."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which is a noncount noun?",
+     "o": [
+      "rice",
+      "potatoes",
+      "eggs",
+      "sandwiches"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You can't count it."
+    },
+    {
+     "t": "mc",
+     "q": "There isn't ____ juice.",
+     "o": [
+      "any",
+      "some",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Negative."
+    },
+    {
+     "t": "mc",
+     "q": "Do you want ____ pizza? (offer)",
+     "o": [
+      "some",
+      "any",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Offers use some."
+    },
+    {
+     "t": "mc",
+     "q": "I'd like ____ cheese sandwich and ____ soft drink.",
+     "o": [
+      "a, a",
+      "some, some",
+      "a, some",
+      "some, a"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sandwich is count, drink here is count."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "I'd like ____ piece of cheesecake for dessert.",
+     "o": [
+      "a",
+      "some",
+      "an",
+      "any"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Partitive."
+    },
+    {
+     "t": "mc",
+     "q": "I'm thirsty. May I have ____ glass of water?",
+     "o": [
+      "a",
+      "some",
+      "an",
+      "any"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Partitive."
+    },
+    {
+     "t": "mc",
+     "q": "Is there ____ apple juice? Sorry, we don't have ____ juice.",
+     "o": [
+      "any, any",
+      "some, some",
+      "any, some",
+      "some, any"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Question then negative."
+    },
+    {
+     "t": "fill",
+     "q": "Would you like ____ coffee? Yes, please. Two cups.",
+     "a": "some",
+     "acc": [
+      "Some"
+     ],
+     "lvl": "متوسط",
+     "hint": "An offer."
+    },
+    {
+     "t": "mc",
+     "q": "Don't forget to include ____ garlic bread. It's so delicious!",
+     "o": [
+      "some",
+      "any",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Affirmative."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A bottle ____ juice.",
+     "a": "of",
+     "acc": [
+      "Of"
+     ],
+     "lvl": "سهل",
+     "hint": "Partitive."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a count noun?",
+     "o": [
+      "tomatoes",
+      "cheese",
+      "chocolate",
+      "juice"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "You can count them."
+    },
+    {
+     "t": "tf",
+     "q": "Tea takes a/an.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Noncount."
+    }
+   ],
+   "summary": [
+    "Count nouns: a burger, two burgers; noncount: rice, tea",
+    "some in affirmatives and offers; any in negatives and questions",
+    "would like + noun for preferences",
+    "Partitives: a cup of coffee, a piece of cake"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), count/noncount (10 min), some/any (10 min), partitives (5 min), delivery conversation exercise (15 min)",
+    "misconceptions": "a rice; any in offers",
+    "diff": "Support: the C/N marking exercise. Challenge: role-play a delivery phone order"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_05_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Listening: Lunch Orders + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, pages 43-44, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and mark what Hameed and Aisha order for lunch",
+    "Practice the plural endings /s/, /z/, and /əz/",
+    "Talk about eating out and ethnic restaurants",
+    "Name popular foods in your country"
+   ],
+   "hook": {
+    "q": "Do you like to eat out? What foods do you like best?",
+    "a": "Yes, I like to eat out. I like grilled chicken best."
+   },
+   "vocab": [
+    [
+     "order",
+     "the food a customer asks for"
+    ],
+    [
+     "iced tea",
+     "cold tea with ice"
+    ],
+    [
+     "fish of the day",
+     "the fresh fish the restaurant offers today"
+    ],
+    [
+     "ethnic restaurant",
+     "a restaurant with food from a country or culture"
+    ],
+    [
+     "popular",
+     "liked by many people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: the orders",
+     "b": [
+      "Listen and mark what Hameed and Aisha order for lunch.",
+      "Order 316 for Hameed, Order 317 for Aisha.",
+      "Choose from: soup, salad, chicken, pasta, pizza, fish of the day, sandwich.",
+      "And: baked potato, fries, soda, iced tea, coffee, ice cream, cake."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: plural endings",
+     "b": [
+      "/s/: drinks, desserts, cups.",
+      "/z/: eggs, vegetables, fries.",
+      "/əz/: juices, sandwiches, dishes."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Do you like to eat out?",
+      "What kind of ethnic restaurants are there in your town?",
+      "Do you like to try different kinds of foods?",
+      "What foods do you like best?",
+      "What are the most popular foods in your country?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which plural ending is /s/?",
+     "o": [
+      "cups",
+      "eggs",
+      "dishes",
+      "vegetables"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like drinks."
+    },
+    {
+     "t": "mc",
+     "q": "Which plural ending is /əz/?",
+     "o": [
+      "sandwiches",
+      "fries",
+      "desserts",
+      "drinks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "An extra syllable."
+    },
+    {
+     "t": "mc",
+     "q": "Fish of the day is ____.",
+     "o": [
+      "the fresh fish offered today",
+      "frozen fish",
+      "fish with chips",
+      "fish soup"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Of the day."
+    },
+    {
+     "t": "fill",
+     "q": "Iced tea is cold tea with ____.",
+     "a": "ice",
+     "acc": [
+      "Ice"
+     ],
+     "lvl": "سهل",
+     "hint": "Cold."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "An ethnic restaurant serves food from ____.",
+     "o": [
+      "a country or culture",
+      "only fast food",
+      "only desserts",
+      "schools"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Ethnic."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a popular food question?",
+     "o": [
+      "What are the most popular foods in your country?",
+      "Where is the kitchen?",
+      "How old are you?",
+      "What time is lunch?"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Popular."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the /z/ ending?",
+     "o": [
+      "fries",
+      "cups",
+      "drinks",
+      "sandwiches"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like eggs."
+    },
+    {
+     "t": "tf",
+     "q": "Juices ends with the /s/ sound.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "/əz/."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A customer gives his ____ to the waiter.",
+     "a": "order",
+     "acc": [
+      "Order"
+     ],
+     "lvl": "سهل",
+     "hint": "The food he wants."
+    },
+    {
+     "t": "mc",
+     "q": "Do you like to try different kinds of foods? Yes, I like ____.",
+     "o": [
+      "trying new dishes",
+      "only rice",
+      "nothing new",
+      "no food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Open answer."
+    },
+    {
+     "t": "tf",
+     "q": "Order 316 is Aisha's order.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It's Hameed's."
+    }
+   ],
+   "summary": [
+    "Listening: mark the lunch orders for Hameed and Aisha",
+    "Plural endings: /s/ drinks, /z/ eggs, /əz/ juices",
+    "Talk about eating out and ethnic restaurants",
+    "Popular foods in your country"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and marking (15 min), pronunciation practice (10 min), About You discussion (15 min)",
+    "misconceptions": "/əz/ for all -es endings",
+    "diff": "Support: the ending table. Challenge: describe your favorite restaurant"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_05_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Conversation: At the Restaurant",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, page 44, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice ordering a meal in a restaurant",
+    "Order an appetizer, a main dish and a drink",
+    "Use Real Talk: Let me see, I'll have",
+    "Ask about the food: How big are they? What does it come with?"
+   ],
+   "hook": {
+    "q": "I'll have the steak. What does I'll have mean when ordering food?",
+    "a": "I want."
+   },
+   "vocab": [
+    [
+     "calamari",
+     "fried squid, a seafood appetizer"
+    ],
+    [
+     "grilled",
+     "cooked over fire"
+    ],
+    [
+     "medium rare",
+     "cooked a little, still red inside"
+    ],
+    [
+     "giant",
+     "very big"
+    ],
+    [
+     "to come with",
+     "to be served together with"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Server: Are you ready to order?",
+      "Brandon: Yes, please. I'd like to start with an appetizer. Do you have any calamari?",
+      "Server: I'm afraid we don't have any, but we have some great grilled shrimp.",
+      "Brandon: How big are they?",
+      "Server: Oh, they're giant, sir.",
+      "Brandon: OK. I'll have them.",
+      "Server: And what would you like for your main dish?",
+      "Brandon: Let me see. I'll have the steak. What does it come with?",
+      "Server: It comes with a baked potato or a salad.",
+      "Brandon: The salad, please.",
+      "Server: How do you want your steak?",
+      "Brandon: Medium rare.",
+      "Server: Anything to drink?",
+      "Brandon: Some water. No ice, please."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "Let me see. = I want to think. This is a way to have more time to answer.",
+      "I'll have... = I want, when ordering food."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending: Brandon's response",
+     "b": [
+      "These are your large shrimp?",
+      "If these are giant shrimp, imagine the small ones!",
+      "How big is my steak?",
+      "Your idea: ..."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Brandon want as an appetizer?",
+     "o": [
+      "Calamari",
+      "Soup",
+      "Salad",
+      "Bread"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Do you have any calamari?"
+    },
+    {
+     "t": "mc",
+     "q": "What does he order as a main dish?",
+     "o": [
+      "The steak",
+      "The chicken",
+      "The fish",
+      "Pasta"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "I'll have the steak."
+    },
+    {
+     "t": "mc",
+     "q": "What does he want with his steak?",
+     "o": [
+      "The salad",
+      "The baked potato",
+      "Rice",
+      "Fries"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The salad, please."
+    },
+    {
+     "t": "mc",
+     "q": "What would he like to drink?",
+     "o": [
+      "Some water, no ice",
+      "Coffee",
+      "Iced tea",
+      "Soda"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No ice, please."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Does he ask for any dessert?",
+     "o": [
+      "No, he doesn't",
+      "Yes, cheesecake",
+      "Yes, ice cream",
+      "Yes, apple pie"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Check the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "Let me see means ____.",
+     "o": [
+      "I want to think",
+      "I want to see the menu",
+      "Show me",
+      "I'm looking"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Medium rare steak is ____.",
+     "o": [
+      "cooked a little, still red inside",
+      "very cooked",
+      "not cooked",
+      "burned"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "How does the server describe the shrimp?",
+     "o": [
+      "They're giant",
+      "They're small",
+      "They're cold",
+      "They're old"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "ready",
+      "you",
+      "Are",
+      "order",
+      "to"
+     ],
+     "a": [
+      "Are",
+      "you",
+      "ready",
+      "to",
+      "order"
+     ],
+     "lvl": "سهل",
+     "hint": "Are first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "What does the steak come ____? A baked potato or a salad.",
+     "a": "with",
+     "acc": [
+      "With"
+     ],
+     "lvl": "متوسط",
+     "hint": "Served together."
+    },
+    {
+     "t": "mc",
+     "q": "Calamari is a kind of ____.",
+     "o": [
+      "seafood",
+      "meat",
+      "dessert",
+      "salad"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Squid."
+    },
+    {
+     "t": "tf",
+     "q": "The restaurant has calamari today.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "I'm afraid we don't have any."
+    }
+   ],
+   "summary": [
+    "Order: appetizer, main dish, drink",
+    "I'll have = I want when ordering; Let me see = thinking",
+    "Medium rare steak; no ice in the water",
+    "Role-play server and customer"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), role-play ordering (15 min)",
+    "misconceptions": "Let me see = look at; giant shrimp surprise",
+    "diff": "Support: the conversation frames. Challenge: write your own ending"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_05_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Reading: Globalization of Foods",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, page 45, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about international fast food around the world",
+    "Say how food changes with the tastes of different countries",
+    "Tell the stories of Inca Kola in Peru and Starbucks in China",
+    "Name ethnic foods that became global: pizza, shawarma"
+   ],
+   "hook": {
+    "q": "What is the most popular soft drink in Peru?",
+    "a": "Inca Kola."
+   },
+   "vocab": [
+    [
+     "globalization",
+     "things becoming the same all over the world"
+    ],
+    [
+     "brand",
+     "a company's product name"
+    ],
+    [
+     "to compete",
+     "to try to win against another"
+    ],
+    [
+     "originally",
+     "at first, in the beginning"
+    ],
+    [
+     "chain",
+     "many restaurants with the same name"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The text",
+     "b": [
+      "International fast-food chains are becoming more and more popular everywhere! You can have burgers, sandwiches, pizza, ice cream, coffee, and soft drinks in restaurants in the Americas, Europe, and Asia.",
+      "In general, pizza in New York tastes more or less like a pizza in Italy or Hong Kong. However, there are some changes in the food according to the tastes and culture of the different countries. For example, in Japan, you can get a shrimp burger at McDonald's, and in KSA, the McArabia sandwich with chicken or beef is very popular.",
+      "Some famous brands had difficulty when they first entered certain countries. In Peru, the most popular soft drink was and still is Inca Kola. Coca Cola couldn't compete against Inca Kola, so they bought the factory. Now they produce Coca Cola and Inca Kola.",
+      "In China, people usually drink tea, but coffee is becoming more and more popular. There are about 4,800 Starbucks coffee shops in the country.",
+      "Pizza is originally from Italy, but today there are over 78,000 pizzerias in the U.S., and the number is growing.",
+      "One of the most popular Middle Eastern foods around the world is shawarma, which is sometimes also called doner."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Pizza in New York tastes ____ a pizza in Italy.",
+     "o": [
+      "more or less like",
+      "completely different from",
+      "much better than",
+      "nothing like"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "In Japan, you can get a ____ at McDonald's.",
+     "o": [
+      "shrimp burger",
+      "shawarma",
+      "doner",
+      "taco"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The McArabia sandwich in KSA comes with chicken or ____.",
+     "o": [
+      "beef",
+      "fish",
+      "shrimp",
+      "cheese"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "What is the most popular soft drink in Peru?",
+     "o": [
+      "Inca Kola",
+      "Coca Cola",
+      "Pepsi",
+      "Sprite"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What did Coca Cola do in Peru?",
+     "o": [
+      "They bought the Inca Kola factory",
+      "They left the country",
+      "They made tea",
+      "They closed shops"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Couldn't compete."
+    },
+    {
+     "t": "mc",
+     "q": "Is Starbucks successful in China?",
+     "o": [
+      "Yes, there are about 4,800 coffee shops",
+      "No, people only drink tea",
+      "No, there are no shops",
+      "It closed"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "There are over ____ pizzerias in the U.S.",
+     "o": [
+      "78,000",
+      "7,800",
+      "780",
+      "4,800"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "Another name for shawarma is ____.",
+     "a": "doner",
+     "acc": [
+      "Doner",
+      "döner"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Pizza is originally from ____.",
+     "o": [
+      "Italy",
+      "the U.S.",
+      "France",
+      "Spain"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Many restaurants with the same name are a ____.",
+     "a": "chain",
+     "acc": [
+      "Chain"
+     ],
+     "lvl": "متوسط",
+     "hint": "Fast-food chain."
+    },
+    {
+     "t": "mc",
+     "q": "In China, people usually drink ____.",
+     "o": [
+      "tea",
+      "coffee",
+      "juice",
+      "soda"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Asian food is found in food courts everywhere.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Fast-food chains everywhere: burgers, pizza, coffee",
+    "Local tastes: shrimp burger in Japan, McArabia in KSA",
+    "Peru: Inca Kola wins, Coca Cola buys the factory; China: 4,800 Starbucks",
+    "Ethnic foods go global: 78,000 U.S. pizzerias; shawarma = doner"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), After Reading questions (12 min), discussion (10 min), wrap-up (6 min)",
+    "misconceptions": "Thinking brands never change their food abroad",
+    "diff": "Support: read paragraph by paragraph. Challenge: discuss what to eat at a class dinner"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_05_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Writing: A Recipe + Sequence Words",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, page 46, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use sequence words: first, next, then, after that, finally",
+    "Use time words: when and until",
+    "Put the steps of a recipe in order",
+    "Write a recipe for a dish you know how to make"
+   ],
+   "hook": {
+    "q": "Which sequence word comes last in a recipe?",
+    "a": "finally."
+   },
+   "vocab": [
+    [
+     "recipe",
+     "the steps to make a dish"
+    ],
+    [
+     "ingredient",
+     "one of the foods in a dish"
+    ],
+    [
+     "to boil",
+     "to cook in hot water"
+    ],
+    [
+     "to fry",
+     "to cook in oil"
+    ],
+    [
+     "to sprinkle",
+     "to drop small pieces over food"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "Use sequence words to show the order things happen: first, next, then, after that, finally.",
+      "To boil an egg, first boil the water in a pot. Next, put the egg into the water. Then, wait 3-5 minutes. After that, remove the egg from the water. Finally, serve the egg.",
+      "Use time words such as when and until: Fry the onion in oil until it is golden brown. When the water boils, put the spaghetti in the pot."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Cheese and mushroom omelet",
+     "steps": [
+      "First, break the eggs into a mixing bowl.",
+      "Add a little salt and pepper, and mix the eggs with a fork.",
+      "After that, put the butter in a frying pan.",
+      "Melt the butter, and fry the mushrooms until golden brown.",
+      "Next, pour the eggs into the frying pan with the mushrooms.",
+      "When the eggs start to cook, sprinkle the cheese on top.",
+      "Then, fold the omelet in half.",
+      "Finally, slide the omelet onto a plate."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your recipe",
+     "steps": [
+      "Choose a dish you know how to make.",
+      "Make a list of ingredients.",
+      "Use the imperative to write the directions.",
+      "Use sequence words and time words: first, next, then, after that, finally, when, until."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ boil the water in a pot. (the first step)",
+     "o": [
+      "First",
+      "Finally",
+      "Then",
+      "After that"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The start."
+    },
+    {
+     "t": "mc",
+     "q": "Fry the onion in oil ____ it is golden brown.",
+     "o": [
+      "until",
+      "when",
+      "after",
+      "next"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Keep frying to that point."
+    },
+    {
+     "t": "mc",
+     "q": "____ the water boils, put the spaghetti in the pot.",
+     "o": [
+      "When",
+      "Until",
+      "Finally",
+      "Next"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At that time."
+    },
+    {
+     "t": "mc",
+     "q": "____, serve the egg. (the last step)",
+     "o": [
+      "Finally",
+      "First",
+      "Next",
+      "Then"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The end."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "order",
+     "q": "Put the omelet steps in order.",
+     "items": [
+      "break the eggs into a bowl",
+      "mix the eggs with a fork",
+      "put the butter in a frying pan",
+      "fry the mushrooms"
+     ],
+     "a": [
+      "break the eggs into a bowl",
+      "mix the eggs with a fork",
+      "put the butter in a frying pan",
+      "fry the mushrooms"
+     ],
+     "lvl": "متوسط",
+     "hint": "Eggs first."
+    },
+    {
+     "t": "mc",
+     "q": "When the eggs start to cook, ____ the cheese on top.",
+     "o": [
+      "sprinkle",
+      "pour",
+      "melt",
+      "boil"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Small pieces over."
+    },
+    {
+     "t": "mc",
+     "q": "Then, ____ the omelet in half.",
+     "o": [
+      "fold",
+      "break",
+      "boil",
+      "mix"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Bend it."
+    },
+    {
+     "t": "fill",
+     "q": "Finally, slide the omelet onto a ____.",
+     "a": "plate",
+     "acc": [
+      "Plate"
+     ],
+     "lvl": "سهل",
+     "hint": "You serve it on one."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The foods in a dish are the ____.",
+     "a": "ingredients",
+     "acc": [
+      "Ingredients"
+     ],
+     "lvl": "متوسط",
+     "hint": "Eggs, butter, cheese."
+    },
+    {
+     "t": "mc",
+     "q": "Which word shows order?",
+     "o": [
+      "next",
+      "very",
+      "big",
+      "slowly"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sequence."
+    },
+    {
+     "t": "tf",
+     "q": "Recipes use the imperative: break, mix, fry.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the Writing Corner."
+    }
+   ],
+   "summary": [
+    "Sequence words: first, next, then, after that, finally",
+    "Time words: when, until",
+    "The omelet recipe in eight steps",
+    "Write your own recipe with ingredients and imperatives"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), sequence words (10 min), order the omelet steps (12 min), write your recipe (15 min), share (3 min)",
+    "misconceptions": "Until vs when; missing sequence words",
+    "diff": "Support: the boiled-egg model. Challenge: write a six-step recipe from memory"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_05_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 5: Is There Any Ice Cream?",
+   "title": "Project: A Menu + Too and Enough",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Is There Any Ice Cream?, page 47, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use too before adjectives: It's too salty",
+    "Use too much before noncount nouns and too many before count nouns",
+    "Use enough after adjectives and before nouns",
+    "Use too/enough with an infinitive phrase: too hot to eat"
+   ],
+   "hook": {
+    "q": "The soup is too hot to eat. Why can't you eat it?",
+    "a": "Because it's very hot. Too + adjective + infinitive."
+   },
+   "vocab": [
+    [
+     "too",
+     "more than you want: too salty"
+    ],
+    [
+     "enough",
+     "as much as you need: enough sugar"
+    ],
+    [
+     "salty",
+     "with a lot of salt"
+    ],
+    [
+     "crowded",
+     "full of people"
+    ],
+    [
+     "air conditioner",
+     "a machine that cools the room"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Too",
+     "b": [
+      "Too can be placed before adjectives: I don't like the soup. It's too salty.",
+      "Too much can be placed before noncount nouns: There's too much salt in it.",
+      "Too many before count nouns: There are too many carrots in it."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Enough",
+     "b": [
+      "Enough can be placed after adjectives: Don't add more salt. The soup is salty enough.",
+      "Enough can be placed before count and noncount nouns: We have enough eggs, but we don't have enough sugar."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "With an infinitive",
+     "b": [
+      "A phrase with too or enough can be followed by an infinitive phrase.",
+      "The soup is too hot to eat.",
+      "I have enough vegetables to make a salad."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a menu from your country",
+     "steps": [
+      "Make a typical menu from your country.",
+      "Include food for breakfast, lunch, and dinner.",
+      "Draw pictures or find photos.",
+      "Present your menu to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "I don't have ____ time to cook dinner.",
+     "o": [
+      "enough",
+      "too",
+      "too much",
+      "too many"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Need more time."
+    },
+    {
+     "t": "mc",
+     "q": "This restaurant is ____ crowded. Let's eat somewhere else.",
+     "o": [
+      "too",
+      "enough",
+      "too much",
+      "very enough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Before the adjective."
+    },
+    {
+     "t": "mc",
+     "q": "There were too ____ many sandwiches, but not enough ____.",
+     "o": [
+      "salad",
+      "salads",
+      "sugar",
+      "salt"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A noncount food here."
+    },
+    {
+     "t": "mc",
+     "q": "No more, thank you. That's ____ rice for me.",
+     "o": [
+      "enough",
+      "too",
+      "too much",
+      "many"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "As much as I need."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "These shoes are too big, and those shoes aren't big ____.",
+     "o": [
+      "enough",
+      "too",
+      "much",
+      "many"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "After the adjective."
+    },
+    {
+     "t": "mc",
+     "q": "There are ____ people in this restaurant. We can't find a table.",
+     "o": [
+      "too many",
+      "too much",
+      "enough",
+      "not enough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "People are countable."
+    },
+    {
+     "t": "mc",
+     "q": "____ sugar and ____ sweets aren't good for you.",
+     "o": [
+      "Too much, too many",
+      "Too many, too much",
+      "Enough, enough",
+      "Too, too"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Sugar noncount, sweets count."
+    },
+    {
+     "t": "fill",
+     "q": "I have too much work to do and not ____ free time to relax.",
+     "a": "enough",
+     "acc": [
+      "Enough"
+     ],
+     "lvl": "متوسط",
+     "hint": "Need more time."
+    },
+    {
+     "t": "mc",
+     "q": "He's still hungry. There was ____ food.",
+     "o": [
+      "not enough",
+      "too much",
+      "too many",
+      "enough"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He wants more."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The soup is too hot ____ eat.",
+     "a": "to",
+     "acc": [
+      "To"
+     ],
+     "lvl": "متوسط",
+     "hint": "Infinitive."
+    },
+    {
+     "t": "mc",
+     "q": "I have enough vegetables ____ a salad.",
+     "o": [
+      "to make",
+      "make",
+      "making",
+      "made"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Infinitive."
+    },
+    {
+     "t": "tf",
+     "q": "Enough comes before adjectives.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "After adjectives, before nouns."
+    }
+   ],
+   "summary": [
+    "too + adjective: too salty; too much + noncount; too many + count",
+    "enough after adjectives: salty enough; before nouns: enough eggs",
+    "too hot to eat; enough vegetables to make a salad",
+    "Project: a typical menu from your country"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), too/too much/too many (12 min), enough (8 min), infinitive phrases (8 min), menu project (12 min)",
+    "misconceptions": "too much before count nouns; enough before adjectives",
+    "diff": "Support: the position table. Challenge: complete exercise C with your own infinitive phrases"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
