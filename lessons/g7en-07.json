@@ -1,0 +1,1664 @@
+{
+ "7": [
+  {
+   "id": "g7en_07_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "My Neighborhood: Places and Directions",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, pages 56-57, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name places in a neighborhood: restaurant, park, mall, health club, bookstore, pharmacy, bank, supermarket",
+    "Talk about a new neighbor and where you live",
+    "Give simple directions: Go to the corner and turn left",
+    "Ask and answer: Are there any restaurants near here?"
+   ],
+   "hook": {
+    "q": "Is there a convenience store near here? Give directions from the school.",
+    "a": "Of course. Go to the corner and turn left. Then go straight ahead."
+   },
+   "vocab": [
+    [
+     "neighborhood",
+     "the area around your home"
+    ],
+    [
+     "convenience store",
+     "a small shop open long hours"
+    ],
+    [
+     "mall",
+     "a big building with many stores"
+    ],
+    [
+     "health club",
+     "a place to exercise"
+    ],
+    [
+     "pharmacy",
+     "a store that sells medicine"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Name the place",
+     "b": [
+      "A place to eat: a restaurant.",
+      "A place to take a walk: a park.",
+      "A place with many stores: a mall.",
+      "A place to exercise: a health club.",
+      "A place to buy a book: a bookstore."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The new neighbor",
+     "b": [
+      "I'm new to the neighborhood. I live in this apartment building. Where do you live?",
+      "I live here too, on the third floor. This neighborhood is great! It has everything!",
+      "So, is there a convenience store near here?",
+      "Of course. Go to the corner and turn left. Then go straight ahead."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Where do you live? I live on Park Street.",
+      "Are there any restaurants near here? Yes. There's a restaurant on Maple Avenue."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A place to take a walk is a ____.",
+     "o": [
+      "park",
+      "mall",
+      "bank",
+      "pharmacy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Green and open."
+    },
+    {
+     "t": "mc",
+     "q": "A place with many stores is a ____.",
+     "o": [
+      "mall",
+      "park",
+      "school",
+      "museum"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Shopping."
+    },
+    {
+     "t": "mc",
+     "q": "A place to exercise is a ____.",
+     "o": [
+      "health club",
+      "bookstore",
+      "restaurant",
+      "post office"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sports."
+    },
+    {
+     "t": "fill",
+     "q": "A place to buy a book is a ____.",
+     "a": "bookstore",
+     "acc": [
+      "Bookstore"
+     ],
+     "lvl": "سهل",
+     "hint": "Books."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The new neighbor lives on the ____ floor.",
+     "o": [
+      "third",
+      "first",
+      "second",
+      "fourth"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "To the convenience store: go to the corner and turn ____.",
+     "o": [
+      "left",
+      "right",
+      "around",
+      "back"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "Where do you live? I live ____ Park Street.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "from"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Street preposition."
+    },
+    {
+     "t": "mc",
+     "q": "Are there any restaurants near here? Yes, there's a restaurant ____ Maple Avenue.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Street preposition."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "left",
+      "Turn",
+      "corner",
+      "the",
+      "at"
+     ],
+     "a": [
+      "Turn",
+      "left",
+      "at",
+      "the",
+      "corner"
+     ],
+     "lvl": "سهل",
+     "hint": "The verb first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A store that sells medicine is a ____.",
+     "a": "pharmacy",
+     "acc": [
+      "Pharmacy"
+     ],
+     "lvl": "سهل",
+     "hint": "Medicine."
+    },
+    {
+     "t": "mc",
+     "q": "This neighborhood is great! It has ____.",
+     "o": [
+      "everything",
+      "nothing",
+      "one store",
+      "no parks"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "tf",
+     "q": "Go straight ahead means turn around.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Keep going forward."
+    }
+   ],
+   "summary": [
+    "Places: restaurant, park, mall, health club, bookstore, pharmacy, bank",
+    "I'm new to the neighborhood. Where do you live? On the third floor.",
+    "Directions: go to the corner, turn left, go straight ahead",
+    "There's a restaurant on Maple Avenue"
+   ],
+   "teacher": {
+    "materials": "Student book, neighborhood map",
+    "flow": "Warm-up (5 min), place names (12 min), the new neighbor dialogue (10 min), Quick Check (8 min), pair work (10 min)",
+    "misconceptions": "Mixing pharmacy and bookstore; left and right",
+    "diff": "Support: match places to pictures. Challenge: give directions to three places on the map"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_07_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "Grammar: Prepositions of Place + Imperatives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, pages 58-59, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Say where you live: in Jeddah, on the third floor, on First Avenue",
+    "Use prepositions: across from, between, next to, on, near, far from",
+    "Give directions with imperatives: Turn left, Turn right, Go straight",
+    "Notice syllable stress: airport, apartment, university"
+   ],
+   "hook": {
+    "q": "The bank is ____ the post office and the restaurant. Which preposition?",
+    "a": "between. It is in the middle of two places."
+   },
+   "vocab": [
+    [
+     "across from",
+     "on the other side of the street"
+    ],
+    [
+     "between",
+     "in the middle of two things"
+    ],
+    [
+     "next to",
+     "beside"
+    ],
+    [
+     "near",
+     "close to"
+    ],
+    [
+     "far from",
+     "not close to"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Verb: live + preposition",
+     "b": [
+      "I live in Jeddah. (city)",
+      "I live on the third floor. (building)",
+      "I live on First Avenue. (street)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Prepositions of place",
+     "b": [
+      "The park is across from the school.",
+      "The bank is between the post office and the restaurant.",
+      "The pharmacy is next to the bookstore.",
+      "The bus stop is on the corner.",
+      "The museum is near the hotel.",
+      "The airport is far from town."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Imperatives for directions",
+     "b": [
+      "Turn left. Turn right.",
+      "Go straight. Go up. Go down."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: syllable stress",
+     "b": [
+      "First syllable: airport, restaurant.",
+      "Second syllable: apartment, museum.",
+      "Third syllable: university, conversation."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "I live ____ Jeddah. (city)",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "from"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "City preposition."
+    },
+    {
+     "t": "mc",
+     "q": "I live ____ the third floor.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "between"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Floor preposition."
+    },
+    {
+     "t": "mc",
+     "q": "The park is ____ the school. (on the other side)",
+     "o": [
+      "across from",
+      "between",
+      "next to",
+      "far from"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Across."
+    },
+    {
+     "t": "mc",
+     "q": "The pharmacy is ____ the bookstore. (beside it)",
+     "o": [
+      "next to",
+      "between",
+      "far from",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Beside."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The airport is ____ town. (not close)",
+     "o": [
+      "far from",
+      "near",
+      "next to",
+      "between"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not close."
+    },
+    {
+     "t": "mc",
+     "q": "There's a bookstore ____ the supermarket and the pharmacy.",
+     "o": [
+      "between",
+      "across from",
+      "on",
+      "far"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the middle."
+    },
+    {
+     "t": "fill",
+     "q": "There's an English school ____ the corner.",
+     "a": "on",
+     "acc": [
+      "On"
+     ],
+     "lvl": "متوسط",
+     "hint": "Corner preposition."
+    },
+    {
+     "t": "mc",
+     "q": "The museum is ____ the hotel. (close)",
+     "o": [
+      "near",
+      "far from",
+      "across",
+      "under"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Close."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the stress on the second syllable?",
+     "o": [
+      "museum",
+      "airport",
+      "restaurant",
+      "convenience"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "mu-SE-um."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The bus stop is on the ____.",
+     "a": "corner",
+     "acc": [
+      "Corner"
+     ],
+     "lvl": "سهل",
+     "hint": "Where two streets meet."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an imperative for directions?",
+     "o": [
+      "Turn left.",
+      "The bank is on the corner.",
+      "I live on Park Street.",
+      "There is a park."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A command."
+    },
+    {
+     "t": "tf",
+     "q": "Between means on the other side of the street.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "In the middle of two."
+    }
+   ],
+   "summary": [
+    "live in a city, on a floor, on a street",
+    "across from, between, next to, on, near, far from",
+    "Imperatives: Turn left. Turn right. Go straight.",
+    "Stress: AIRport, a-PART-ment, u-ni-VER-si-ty"
+   ],
+   "teacher": {
+    "materials": "Student book, map with places",
+    "flow": "Warm-up (5 min), live + prepositions (8 min), prepositions of place (12 min), imperatives on the map (10 min), pronunciation (10 min)",
+    "misconceptions": "live in a street; mixing between and next to",
+    "diff": "Support: place objects on the desk and describe. Challenge: describe five places on the map with different prepositions"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_07_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "Listening: Places on the Map + About You",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, pages 59-60, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and write the names of places on a map",
+    "Locate: hotel, bookstore, supermarket, bank, restaurant, pharmacy",
+    "Say where you live and what your neighborhood is like",
+    "Name places in your neighborhood"
+   ],
+   "hook": {
+    "q": "What places are there in your neighborhood?",
+    "a": "There's a supermarket, a pharmacy, and a park in my neighborhood."
+   },
+   "vocab": [
+    [
+     "map",
+     "a drawing of streets and places"
+    ],
+    [
+     "to locate",
+     "to find where something is"
+    ],
+    [
+     "block",
+     "the area between two streets"
+    ],
+    [
+     "service",
+     "help a place gives: post office, bank"
+    ],
+    [
+     "You are here",
+     "the starting point on a map"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: places on the map",
+     "b": [
+      "Look at the map. You are here is the starting point.",
+      "Listen to the recording.",
+      "Write the names of the places on the map: hotel, bookstore, supermarket, bank, restaurant, pharmacy."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Where do you live? I live on Airport Road.",
+      "What's your neighborhood like? It's quiet and friendly.",
+      "What places are there in your neighborhood? There's a supermarket and a park."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "In the listening you write the names of the places on the ____.",
+     "o": [
+      "map",
+      "board",
+      "book",
+      "wall"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Streets and places."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a place for money?",
+     "o": [
+      "bank",
+      "hotel",
+      "restaurant",
+      "park"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Money."
+    },
+    {
+     "t": "fill",
+     "q": "What's your neighborhood like? It's quiet and ____.",
+     "a": "friendly",
+     "acc": [
+      "Friendly",
+      "nice"
+     ],
+     "lvl": "سهل",
+     "hint": "People are kind."
+    },
+    {
+     "t": "mc",
+     "q": "A place to sleep when you travel is a ____.",
+     "o": [
+      "hotel",
+      "bank",
+      "pharmacy",
+      "supermarket"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Rooms for travelers."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Where do you live? I live ____ Airport Road.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "near"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Street preposition."
+    },
+    {
+     "t": "mc",
+     "q": "A place to buy food for the week is a ____.",
+     "o": [
+      "supermarket",
+      "restaurant",
+      "hotel",
+      "bank"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Big food store."
+    },
+    {
+     "t": "mc",
+     "q": "You are here on a map shows ____.",
+     "o": [
+      "your starting point",
+      "the airport",
+      "the hotel",
+      "the end"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Where you start."
+    },
+    {
+     "t": "tf",
+     "q": "A pharmacy sells food for the week.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It sells medicine."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "There's a ____ in my neighborhood. (a place to take a walk)",
+     "a": "park",
+     "acc": [
+      "Park"
+     ],
+     "lvl": "سهل",
+     "hint": "Green place."
+    },
+    {
+     "t": "mc",
+     "q": "Which question asks for a description?",
+     "o": [
+      "What's your neighborhood like?",
+      "Where do you live?",
+      "Is there a bank?",
+      "How far is it?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like = describe."
+    },
+    {
+     "t": "tf",
+     "q": "A block is the area between two streets.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the unit."
+    }
+   ],
+   "summary": [
+    "Listening: locate places on the map from You are here",
+    "Places: hotel, bookstore, supermarket, bank, restaurant, pharmacy",
+    "Talk about your neighborhood: quiet, friendly",
+    "Name the places near your home"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and map (15 min), check answers (5 min), About You discussion (15 min), wrap-up (5 min)",
+    "misconceptions": "Answering What's it like? with a place name",
+    "diff": "Support: word bank on the board. Challenge: describe your neighborhood with three sentences"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_07_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "Conversation: How Do I Get to Bedford Park?",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, page 60, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation about getting to Bedford Park",
+    "Ask for directions: How do I get to...? Is it far from here?",
+    "Give directions by bus and by subway",
+    "Use You can't miss it and Trust me"
+   ],
+   "hook": {
+    "q": "You can't miss it. What does this mean?",
+    "a": "You are sure to see it."
+   },
+   "vocab": [
+    [
+     "bus stop",
+     "the place where the bus stops"
+    ],
+    [
+     "to get off",
+     "to leave a bus or train"
+    ],
+    [
+     "subway",
+     "a train under the city"
+    ],
+    [
+     "block",
+     "the area between two streets"
+    ],
+    [
+     "station",
+     "where trains stop"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Tom: Excuse me. How do I get to Bedford Park?",
+      "John: Take the number 20 bus. There's a bus stop over there. Get off at Dixie's Pharmacy. The park is on the next block. You can't miss it.",
+      "Tom: Is it far from here?",
+      "John: No, it's about 15 minutes away.",
+      "Luis: No, no. Take the F line on the subway, and get off at 52nd Street Station. The park is right across from the station. Trust me. I live in that neighborhood.",
+      "Tom: Thanks a lot.",
+      "Luis: You're welcome."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "You can't miss it. = You are sure to see it.",
+      "Trust me. = Believe me."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn",
+     "steps": [
+      "Think about your home and the center of town.",
+      "Tell a partner how to get to your home from the center of town.",
+      "Use: Take bus number ... Get off at ... Turn left. You can't miss it."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where is Tom going?",
+     "o": [
+      "Bedford Park",
+      "The pharmacy",
+      "The station",
+      "Home"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What's the bus number to Bedford Park?",
+     "o": [
+      "20",
+      "52",
+      "15",
+      "2"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "How far away is Bedford Park?",
+     "o": [
+      "About 15 minutes",
+      "About an hour",
+      "Very far",
+      "Two hours"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not far."
+    },
+    {
+     "t": "fill",
+     "q": "Take the F line on the ____.",
+     "a": "subway",
+     "acc": [
+      "Subway"
+     ],
+     "lvl": "سهل",
+     "hint": "Train under the city."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "By bus, Tom gets off at ____.",
+     "o": [
+      "Dixie's Pharmacy",
+      "52nd Street Station",
+      "Bedford Park",
+      "The hotel"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The bus stop."
+    },
+    {
+     "t": "mc",
+     "q": "By subway, the park is ____ the station.",
+     "o": [
+      "right across from",
+      "far from",
+      "next block from",
+      "behind"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Right across."
+    },
+    {
+     "t": "mc",
+     "q": "Does Luis take the bus or the subway?",
+     "o": [
+      "The subway",
+      "The bus",
+      "A car",
+      "A taxi"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "He lives there."
+    },
+    {
+     "t": "mc",
+     "q": "Trust me means ____.",
+     "o": [
+      "Believe me",
+      "Excuse me",
+      "Help me",
+      "See me"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "I",
+      "How",
+      "do",
+      "get",
+      "there"
+     ],
+     "a": [
+      "How",
+      "do",
+      "I",
+      "get",
+      "there"
+     ],
+     "lvl": "سهل",
+     "hint": "How first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Get off at 52nd Street ____.",
+     "a": "Station",
+     "acc": [
+      "station"
+     ],
+     "lvl": "متوسط",
+     "hint": "Where trains stop."
+    },
+    {
+     "t": "mc",
+     "q": "Luis says Trust me because ____.",
+     "o": [
+      "he lives in that neighborhood",
+      "he is a bus driver",
+      "he has a map",
+      "he works at the park"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "tf",
+     "q": "The park is far from Tom.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "About 15 minutes away."
+    }
+   ],
+   "summary": [
+    "Ask: How do I get to Bedford Park? Is it far from here?",
+    "Bus: number 20, get off at Dixie's Pharmacy",
+    "Subway: F line, get off at 52nd Street Station",
+    "You can't miss it = you are sure to see it; Trust me = believe me"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), role-play directions to your home (15 min)",
+    "misconceptions": "Mixing get off with get on; saying far when it's near",
+    "diff": "Support: role-play with the map. Challenge: give two routes, bus and walking"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_07_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "Reading: Famous Neighborhoods",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, page 61, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about Brooklyn, New York",
+    "Read about Coyoacan in Mexico City",
+    "Find what both neighborhoods have",
+    "Compare your neighborhood with the ones in the reading"
+   ],
+   "hook": {
+    "q": "What do you know about the two neighborhoods, Brooklyn and Coyoacan?",
+    "a": "Brooklyn is in New York and Coyoacan is a historic neighborhood of Mexico City."
+   },
+   "vocab": [
+    [
+     "culture",
+     "the art, food and life of a place"
+    ],
+    [
+     "tradition",
+     "something people do for a long time"
+    ],
+    [
+     "historic",
+     "old and important"
+    ],
+    [
+     "gallery",
+     "a place to see art"
+    ],
+    [
+     "square",
+     "an open place in a town"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Brooklyn",
+     "b": [
+      "My name is John. I'm from Brooklyn, New York. Brooklyn is a great place to live. There are so many different cultures and traditions here.",
+      "Everything is near. Manhattan is only ten minutes away by subway. And there is the famous Brooklyn Bridge.",
+      "Prospect Park has playgrounds, two lakes, and an ice-skating rink.",
+      "We have a museum and a botanical garden. We also have restaurants with foods from all over the world, and the best pizzerias anywhere! I love it here."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Coyoacan",
+     "b": [
+      "My name is Francisco, and I live in Coyoacan. Coyoacan is a historic neighborhood of Mexico City. It has a busy cultural life.",
+      "There are theaters, art galleries, and museums. Coyoacan has beautiful squares and houses.",
+      "The house of the famous Mexican painter Frida Kahlo is here. It's called the Blue House. It's now a museum.",
+      "There is also the Plaza Shopping Center, an Olympic pool, a gym, and a beautiful park. There are many restaurants and eating places with foods from all over the world. You can have great Mexican food, too."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Both neighborhoods have",
+     "b": [
+      "A museum: yes, both have one.",
+      "A park: yes, both have one.",
+      "Restaurants: yes, both have them.",
+      "A bridge, a pizzeria, a lake: only in Brooklyn."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Manhattan is only ten minutes away from Brooklyn by ____.",
+     "o": [
+      "subway",
+      "car",
+      "bus",
+      "boat"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Under the city."
+    },
+    {
+     "t": "mc",
+     "q": "Prospect Park has playgrounds, two lakes, and an ____ rink.",
+     "o": [
+      "ice-skating",
+      "Olympic",
+      "art",
+      "eating"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ice."
+    },
+    {
+     "t": "mc",
+     "q": "The Blue House is the house of ____.",
+     "o": [
+      "Frida Kahlo",
+      "John",
+      "Francisco",
+      "The mayor"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A famous painter."
+    },
+    {
+     "t": "tf",
+     "q": "Coyoacan is a historic neighborhood.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Old and important."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which do both neighborhoods have?",
+     "o": [
+      "A museum",
+      "A bridge",
+      "A pizzeria",
+      "A lake"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From After Reading."
+    },
+    {
+     "t": "mc",
+     "q": "Coyoacan has a busy ____ life.",
+     "o": [
+      "cultural",
+      "noisy",
+      "quiet",
+      "small"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Theaters and galleries."
+    },
+    {
+     "t": "fill",
+     "q": "The Blue House is now a ____.",
+     "a": "museum",
+     "acc": [
+      "Museum"
+     ],
+     "lvl": "سهل",
+     "hint": "People visit it."
+    },
+    {
+     "t": "mc",
+     "q": "Brooklyn has the best ____ anywhere.",
+     "o": [
+      "pizzerias",
+      "bridges",
+      "museums",
+      "lakes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Food."
+    },
+    {
+     "t": "tf",
+     "q": "Brooklyn has a botanical garden.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A place to see art is a ____.",
+     "a": "gallery",
+     "acc": [
+      "Gallery",
+      "art gallery"
+     ],
+     "lvl": "متوسط",
+     "hint": "Art."
+    },
+    {
+     "t": "mc",
+     "q": "Coyoacan has an Olympic ____ and a gym.",
+     "o": [
+      "pool",
+      "lake",
+      "bridge",
+      "rink"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "For swimming."
+    },
+    {
+     "t": "tf",
+     "q": "Only Brooklyn has restaurants.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Both have them."
+    }
+   ],
+   "summary": [
+    "Brooklyn: cultures, Brooklyn Bridge, Prospect Park, museum, pizzerias",
+    "Coyoacan: historic, theaters, galleries, the Blue House, Olympic pool",
+    "Both have a museum, a park, and restaurants",
+    "Compare: what's in your neighborhood?"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read both texts (12 min), After Reading A (10 min), compare neighborhoods (10 min), discussion (8 min)",
+    "misconceptions": "Thinking everything listed is in both neighborhoods",
+    "diff": "Support: make a two-column chart. Challenge: write three sentences comparing your neighborhood to Coyoacan"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_07_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "Writing: A Postcard to a Pen Pal + Personal Pronouns",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, page 62, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read a postcard about a historic neighborhood",
+    "Find the places in the postcard that are similar to your neighborhood",
+    "Use personal pronouns in place of nouns: it, they, we",
+    "Write a postcard to a pen pal about your neighborhood"
+   ],
+   "hook": {
+    "q": "The houses aren't modern. They are traditional. What does They replace?",
+    "a": "The houses."
+   },
+   "vocab": [
+    [
+     "postcard",
+     "a card you send from a place"
+    ],
+    [
+     "pen pal",
+     "a friend you write to"
+    ],
+    [
+     "personal pronoun",
+     "I, you, he, she, it, we, they"
+    ],
+    [
+     "traditional",
+     "old in style"
+    ],
+    [
+     "palace",
+     "a very big, grand house"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Robert's postcard",
+     "b": [
+      "Dear Khalid, I live in a historic neighborhood.",
+      "It has traditional buildings, but they have modern stores. We have cafés, and restaurants.",
+      "There's a supermarket, a bank, a pharmacy, a post office, and schools. My high school isn't far from my house.",
+      "Near my neighborhood there's a famous palace. It has beautiful gardens, a lake, and an old bridge.",
+      "There's a bus, but we walk everywhere. My neighborhood is nice. It has friendly people.",
+      "Tell me about your neighborhood. Your friend, Robert"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner: personal pronouns",
+     "b": [
+      "I live in a nice neighborhood. It has friendly people. (It = neighborhood)",
+      "The houses aren't modern. They are traditional. (They = houses)",
+      "My neighbors are nice people. They are friendly. (They = my neighbors)",
+      "My neighbors and I are friendly. We always say hello. (We = my neighbors and I)"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your postcard",
+     "steps": [
+      "Circle the places in Robert's postcard that are similar to your neighborhood.",
+      "Find the personal pronouns in the postcard. What noun does each one replace?",
+      "Write a postcard to a pen pal. Tell him or her about your neighborhood."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Robert's neighborhood is ____.",
+     "o": [
+      "historic",
+      "modern",
+      "new",
+      "small"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Old and important."
+    },
+    {
+     "t": "mc",
+     "q": "It has friendly people. It = ____",
+     "o": [
+      "neighborhood",
+      "city",
+      "school",
+      "palace"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I live in a nice neighborhood."
+    },
+    {
+     "t": "mc",
+     "q": "Near Robert's neighborhood there's a famous ____.",
+     "o": [
+      "palace",
+      "bridge",
+      "museum",
+      "mall"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Grand house."
+    },
+    {
+     "t": "fill",
+     "q": "My neighbors are nice people. ____ are friendly.",
+     "a": "They",
+     "acc": [
+      "they"
+     ],
+     "lvl": "سهل",
+     "hint": "Pronoun for people."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "My neighbors and I are friendly. ____ always say hello.",
+     "o": [
+      "We",
+      "They",
+      "It",
+      "He"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Neighbors and I."
+    },
+    {
+     "t": "mc",
+     "q": "In the postcard, they have modern stores. They = ____",
+     "o": [
+      "traditional buildings",
+      "the cafés",
+      "the schools",
+      "the gardens"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "There's a bus, but we ____ everywhere.",
+     "o": [
+      "walk",
+      "ride",
+      "drive",
+      "run"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the postcard."
+    },
+    {
+     "t": "mc",
+     "q": "Robert's high school isn't ____ from his house.",
+     "o": [
+      "far",
+      "near",
+      "across",
+      "next"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Close."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "are",
+      "They",
+      "traditional"
+     ],
+     "a": [
+      "They",
+      "are",
+      "traditional"
+     ],
+     "lvl": "سهل",
+     "hint": "Pronoun first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I live in a nice neighborhood. ____ has friendly people.",
+     "a": "It",
+     "acc": [
+      "it"
+     ],
+     "lvl": "سهل",
+     "hint": "Pronoun for the neighborhood."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a personal pronoun?",
+     "o": [
+      "they",
+      "palace",
+      "friendly",
+      "near"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "I, you, he, she..."
+    },
+    {
+     "t": "tf",
+     "q": "The palace has beautiful gardens, a lake, and an old bridge.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the postcard."
+    }
+   ],
+   "summary": [
+    "Robert's postcard: historic neighborhood, traditional buildings, modern stores",
+    "A famous palace nearby with gardens, a lake, and an old bridge",
+    "Pronouns replace nouns: it = neighborhood, they = houses, we = neighbors and I",
+    "Write your own postcard to a pen pal"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), read the postcard (10 min), circle similar places (5 min), pronouns practice (10 min), write your postcard (15 min)",
+    "misconceptions": "Losing track of what it/they refer to",
+    "diff": "Support: the pronoun table. Challenge: add a famous place near your neighborhood"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_07_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 7: Where Do You Live?",
+   "title": "Project: Brochure + Comparatives and Superlatives",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, pages 62-63, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make a brochure for your neighborhood",
+    "Make comparatives: adjective + -er or more + adjective",
+    "Make superlatives: the + adjective + -est or the most + adjective",
+    "Use irregular forms: good-better-the best, bad-worse-the worst"
+   ],
+   "hook": {
+    "q": "The hotel is the tallest building in the city. Why do we say the tallest?",
+    "a": "Because it is number one of all the buildings, so we use the superlative with the."
+   },
+   "vocab": [
+    [
+     "comparative",
+     "comparing two: taller than"
+    ],
+    [
+     "superlative",
+     "number one of all: the tallest"
+    ],
+    [
+     "syllable",
+     "a sound part of a word: un-i-ver-si-ty"
+    ],
+    [
+     "irregular",
+     "not following the rule: good, better, best"
+    ],
+    [
+     "brochure",
+     "a small book of information about a place"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Comparatives",
+     "b": [
+      "Use adjective + -er or more + adjective to make the comparative. The comparative is often used with than.",
+      "The hotel is taller than the office buildings.",
+      "The subway is more convenient than the bus."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Superlatives",
+     "b": [
+      "Use the + adjective + -est or the most + adjective.",
+      "The hotel is the tallest building in the city.",
+      "The subway is the fastest transport in the city. It is also the most modern and the most convenient."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Spelling rules",
+     "b": [
+      "Most adjectives: old, older, oldest.",
+      "Adjectives ending in e: nice, nicer, nicest.",
+      "Adjectives ending in y: easy, easier, easiest. (busy, busier, busiest)",
+      "One vowel + one consonant: big, bigger, biggest. hot, hotter, hottest.",
+      "Longer adjectives use more/most: convenient, more convenient, the most convenient.",
+      "Irregular: good, better, the best. bad, worse, the worst."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a neighborhood brochure",
+     "steps": [
+      "List stores, restaurants, services, parks in your neighborhood.",
+      "Make a brochure with the names and pictures.",
+      "Add sentences with comparatives: Our park is bigger than the school yard.",
+      "Share your brochure with the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Gino's Restaurant has ____ pizza in town. (good)",
+     "o": [
+      "the best",
+      "better",
+      "gooder",
+      "the goodest"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Irregular superlative."
+    },
+    {
+     "t": "mc",
+     "q": "I think that the pizza at Roma's is ____ than Gino's. (good)",
+     "o": [
+      "better",
+      "best",
+      "gooder",
+      "more good"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Irregular comparative."
+    },
+    {
+     "t": "mc",
+     "q": "Summer is ____ and ____ time of the year. (hot, dry)",
+     "o": [
+      "the hottest, driest",
+      "hotter, drier",
+      "the most hot",
+      "more hot"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Superlatives."
+    },
+    {
+     "t": "mc",
+     "q": "The supermarket is much ____ than the convenience store. (big)",
+     "o": [
+      "bigger",
+      "biger",
+      "biggest",
+      "more big"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Double the g."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The bookstore is ____ than the library. (popular)",
+     "o": [
+      "more popular",
+      "popularer",
+      "the most popular",
+      "popular"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Long adjective."
+    },
+    {
+     "t": "mc",
+     "q": "Don't eat there. That restaurant has ____ food in town. (bad)",
+     "o": [
+      "the worst",
+      "worse",
+      "the baddest",
+      "badder"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Irregular."
+    },
+    {
+     "t": "mc",
+     "q": "My room is ____ room in the house. (quiet)",
+     "o": [
+      "the quietest",
+      "quieter",
+      "more quiet",
+      "the most quiet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Superlative."
+    },
+    {
+     "t": "fill",
+     "q": "The park is ____ in the spring than in the winter. (beautiful)",
+     "a": "more beautiful",
+     "acc": [
+      "More beautiful"
+     ],
+     "lvl": "متوسط",
+     "hint": "Long adjective."
+    },
+    {
+     "t": "mc",
+     "q": "A: The health club is older than the school. B: No, it isn't. It's ____. (new)",
+     "o": [
+      "newer",
+      "newest",
+      "more new",
+      "the new"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Disagree."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The hotel is ____ building in the city. (tall)",
+     "a": "the tallest",
+     "acc": [
+      "the tallest"
+     ],
+     "lvl": "سهل",
+     "hint": "Superlative."
+    },
+    {
+     "t": "mc",
+     "q": "Buses are faster than trains. No, they aren't. They are ____. (slow)",
+     "o": [
+      "slower",
+      "slowest",
+      "more slow",
+      "the slow"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Disagree."
+    },
+    {
+     "t": "tf",
+     "q": "We use more with one-syllable adjectives.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Short adjectives take -er."
+    }
+   ],
+   "summary": [
+    "Comparative: -er or more + adjective, with than",
+    "Superlative: the + -est or the most",
+    "Spelling: older, nicer, easier, bigger, more convenient",
+    "Irregular: good-better-the best, bad-worse-the worst"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for brochures",
+    "flow": "Warm-up (5 min), comparative rules (12 min), superlative rules (8 min), exercise A (10 min), brochure project (10 min)",
+    "misconceptions": "gooder, the most tall; forgetting the before superlatives",
+    "diff": "Support: the spelling rules table. Challenge: disagree with three statements like exercise B"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
