@@ -1,0 +1,1641 @@
+{
+  "9": [
+    {
+      "id": "g9en_03_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Listen and Discuss: At the Airport",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 22-23, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about problems air travelers have nowadays",
+        "Understand airport conversations: boarding, checking bags, security, delays",
+        "Give advice to travelers",
+        "Answer questions about the airport pictures"
+      ],
+      "hook": {
+        "q": "What problems do air travelers have nowadays?",
+        "a": "For example: long lines, delayed flights, and security checks."
+      },
+      "vocab": [
+        [
+          "to board",
+          "to get on a plane"
+        ],
+        [
+          "carry-on",
+          "a small bag you take on the plane"
+        ],
+        [
+          "delayed",
+          "late, not on time"
+        ],
+        [
+          "belongings",
+          "the things you own and carry"
+        ],
+        [
+          "boarding pass",
+          "the paper or card that lets you board"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Airport conversations",
+          "b": [
+            "Globe Airlines flight 621 to Abu Dhabi is now boarding. Passengers, please proceed to gate C10.",
+            "May I see your ticket and passport, please? How many bags are you checking? One suitcase. And I have one carry-on.",
+            "What are you going to do in Hawaii? I'm going there to surf.",
+            "What are you doing tonight? Maybe I'll go to bed early. I'm flying to Japan tomorrow morning.",
+            "Take off your shoes and belt. Remove everything from your pockets. Do I have to take off my glasses? That won't be necessary.",
+            "What time is our flight leaving? It's delayed. It's leaving at ten."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Advice to travelers",
+          "b": [
+            "Keep your belongings with you at all times to ensure their safety.",
+            "Put a name tag on your suitcase to identify it.",
+            "Do not agree to pack any items from strangers.",
+            "Do not carry containers with liquids. Place liquids in your checked baggage.",
+            "Check that you have your photo identification (passport is required for international travel), ticket, and boarding pass.",
+            "Check with your travel agent about visas and vaccinations.",
+            "Carry a major credit card.",
+            "Always arrive at the airport at least two hours before departure."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How many bags is the man checking?",
+          "o": [
+            "One suitcase",
+            "Two suitcases",
+            "Three bags",
+            "None"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Plus one carry-on."
+        },
+        {
+          "t": "fill",
+          "q": "Passengers, please proceed to gate ____.",
+          "a": "C10",
+          "acc": [
+            "c10",
+            "C 10"
+          ],
+          "lvl": "سهل",
+          "hint": "Flight 621 to Abu Dhabi."
+        },
+        {
+          "t": "mc",
+          "q": "Why is the young man going to Hawaii?",
+          "o": [
+            "To surf",
+            "To study",
+            "To work",
+            "To visit family"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He says: I'm going there to surf."
+        },
+        {
+          "t": "mc",
+          "q": "Where should you put liquids when you travel?",
+          "o": [
+            "In your checked baggage",
+            "In your pockets",
+            "In your carry-on",
+            "In your jacket"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Do not carry containers with liquids."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Does the man need to take off his glasses?",
+          "o": [
+            "No, that won't be necessary",
+            "Yes, always",
+            "Only at night",
+            "Only in Japan"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The security answer."
+        },
+        {
+          "t": "tf",
+          "q": "A passport is required for international travel.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Photo identification."
+        },
+        {
+          "t": "fill",
+          "q": "Always arrive at the airport at least two hours before ____.",
+          "a": "departure",
+          "acc": [
+            "Departure"
+          ],
+          "lvl": "متوسط",
+          "hint": "Before the flight leaves."
+        },
+        {
+          "t": "mc",
+          "q": "Why is the pilot going to bed early?",
+          "o": [
+            "He's flying to Japan tomorrow morning",
+            "He is sick",
+            "He works at night",
+            "He's on vacation"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His flight is tomorrow morning."
+        },
+        {
+          "t": "tf",
+          "q": "You should agree to pack items from strangers.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Never do that."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Put a name ____ on your suitcase to identify it.",
+          "a": "tag",
+          "acc": [
+            "Tag"
+          ],
+          "lvl": "سهل",
+          "hint": "A small card with your name."
+        },
+        {
+          "t": "mc",
+          "q": "A carry-on is:",
+          "o": [
+            "a small bag you take on the plane",
+            "a big suitcase",
+            "a kind of ticket",
+            "a passport photo"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "And I have one carry-on."
+        },
+        {
+          "t": "tf",
+          "q": "The couple's flight is leaving at ten.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "It's delayed until ten."
+        }
+      ],
+      "summary": "Airport scenes: flight 621 to Abu Dhabi is boarding at gate C10; a traveler checks one suitcase and keeps one carry-on; a young man is going to Hawaii to surf; a pilot goes to bed early before flying to Japan; security asks a passenger to remove his shoes and belt but not his glasses; a delayed flight leaves at ten. Advice to travelers: keep belongings with you, tag your suitcase, never pack items from strangers, put liquids in checked baggage, carry passport, ticket and boarding pass, check visas and vaccinations, carry a credit card, and arrive two hours before departure.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 22-23",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: travel problems",
+          "Read the airport conversations",
+          "Read the Advice to Travelers list",
+          "Quick Check and Pair Work",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking carry-on means checked baggage",
+          "Believing liquids go in the carry-on"
+        ],
+        "diff": "Stronger students add two more pieces of advice for travelers"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_03_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Grammar: Present Progressive, Going to, Will, Infinitives of Purpose",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 24-25, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use the present progressive for actions now and future arrangements",
+        "Use going to for plans and will with maybe/probably for uncertain plans",
+        "Use infinitives of purpose to say why people do things",
+        "Ask and answer about flights and schedules"
+      ],
+      "hook": {
+        "q": "What are you doing tonight?",
+        "a": "For example: Maybe I'll go to bed early. I'm flying tomorrow morning."
+      },
+      "vocab": [
+        [
+          "arrangement",
+          "a fixed plan with a time"
+        ],
+        [
+          "definite",
+          "certain, sure"
+        ],
+        [
+          "uncertain",
+          "not sure"
+        ],
+        [
+          "purpose",
+          "the reason for doing something"
+        ],
+        [
+          "schedule",
+          "a plan of activities and times"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Present progressive: now and future",
+          "b": [
+            "Actions happening now: My friends are waiting for me at the airport. What are you doing now?",
+            "Definite arrangements in the future: My friends are arriving tomorrow. What are you doing tonight?",
+            "Time expressions that indicate the future: tonight, tomorrow, next week."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Going to vs. will",
+          "head": [
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "going to: plans",
+              "What are you going to do on your vacation? I'm going to travel to Europe."
+            ],
+            [
+              "going to: negative",
+              "I'm not going to travel this year."
+            ],
+            [
+              "will + maybe/probably: uncertain plans",
+              "Where will you stay? Maybe I'll stay with friends. I probably won't stay in a hotel."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Infinitives of purpose",
+          "b": [
+            "Use the infinitive to say why people do things.",
+            "I'm going to KSA to visit relatives.",
+            "He got up early to catch the plane."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Flight questions",
+          "steps": [
+            "What time is Flight 720 arriving? It's arriving at 9:45. Where is it coming from? It's coming from Dubai.",
+            "What time is Flight 239 leaving? It's leaving at ten o'clock. What gate is it going to depart from? It's going to depart from Gate D22."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "My friends ____ tomorrow. (definite arrangement)",
+          "o": [
+            "are arriving",
+            "will arriving",
+            "arrives",
+            "arrive"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Present progressive for arrangements."
+        },
+        {
+          "t": "fill",
+          "q": "I'm going to KSA ____ visit relatives.",
+          "a": "to",
+          "acc": [
+            "To"
+          ],
+          "lvl": "سهل",
+          "hint": "Infinitive of purpose."
+        },
+        {
+          "t": "mc",
+          "q": "For uncertain plans we use will with:",
+          "o": [
+            "maybe or probably",
+            "always or never",
+            "yesterday or today",
+            "here or there"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Maybe I'll stay with friends."
+        },
+        {
+          "t": "mc",
+          "q": "He got up early ____ the plane.",
+          "o": [
+            "to catch",
+            "catch",
+            "catching",
+            "caught"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Infinitive of purpose."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which time expression indicates the future?",
+          "o": [
+            "next week",
+            "yesterday",
+            "last night",
+            "two days ago"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "tonight, tomorrow, next week."
+        },
+        {
+          "t": "tf",
+          "q": "'What are you doing tonight?' can ask about a future arrangement.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "With a future time expression."
+        },
+        {
+          "t": "fill",
+          "q": "Flight 239 is going to ____ from Gate D22.",
+          "a": "depart",
+          "acc": [
+            "Depart"
+          ],
+          "lvl": "سهل",
+          "hint": "Leave."
+        },
+        {
+          "t": "mc",
+          "q": "'I'm not going to travel this year' is:",
+          "o": [
+            "a negative plan",
+            "a question",
+            "a past habit",
+            "an offer"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "going to negative."
+        },
+        {
+          "t": "tf",
+          "q": "'Maybe I'll stay with friends' shows a certain plan.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Maybe = uncertain."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "What time is Flight 720 ____? At 9:45.",
+          "a": "arriving",
+          "acc": [
+            "Arriving"
+          ],
+          "lvl": "سهل",
+          "hint": "Present progressive."
+        },
+        {
+          "t": "mc",
+          "q": "Where is Flight 720 coming from?",
+          "o": [
+            "Dubai",
+            "London",
+            "Paris",
+            "Abha"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the exercise."
+        },
+        {
+          "t": "tf",
+          "q": "An infinitive of purpose answers the question Why?",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "To catch the plane = why he got up early."
+        }
+      ],
+      "summary": "Present progressive for actions now (My friends are waiting for me) and for definite future arrangements (My friends are arriving tomorrow; tonight, tomorrow, next week show the future). Going to for plans (I'm going to travel to Europe); will with maybe/probably for uncertain plans (Maybe I'll stay with friends). Infinitives of purpose say why: He got up early to catch the plane.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 24-25",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review airport conversations' future forms",
+          "Present present progressive, going to/will, infinitives of purpose",
+          "Exercises A-B: flight questions and Why questions",
+          "Exercise D: schedule for next Saturday",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using will for fixed arrangements",
+          "Forgetting 'to' in infinitives of purpose"
+        ],
+        "diff": "Stronger students write five questions about a partner's next weekend plans"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_03_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Listening: Dan and Larry + Pronunciation -ing",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 26, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "List what a traveler needs for a trip to London",
+        "Understand a conversation between two travelers",
+        "Pronounce -ing naturally",
+        "Talk about my own travel experiences"
+      ],
+      "hook": {
+        "q": "Yahya lives in Dammam. He's going to London on vacation. What is he going to need?",
+        "a": "He is going to need a passport, and he's going to have to get a U.K. visa."
+      },
+      "vocab": [
+        [
+          "visa",
+          "official permission to enter a country"
+        ],
+        [
+          "industry",
+          "a type of business, like clothing"
+        ],
+        [
+          "architecture",
+          "the design of buildings"
+        ],
+        [
+          "designs",
+          "drawings or plans for new products"
+        ],
+        [
+          "experience",
+          "something that happened to you"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Language in Context: Yahya's trip",
+          "b": [
+            "Yahya lives in Dammam. He's going to London on vacation next month.",
+            "He is going to need a passport. He's going to have to get a U.K. visa.",
+            "What do you think he's going to do in London? He's going to take lots of photos."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Listening: true or false",
+          "b": [
+            "Dan and Larry last saw one another two years ago.",
+            "Dan is working in the clothing industry.",
+            "They are both traveling to Milan.",
+            "Larry is going to Florence to study architecture.",
+            "Dan is going to Milan to find new clothing designs."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: -ing",
+          "b": [
+            "The plane is arriving at two. Where are you going on vacation?",
+            "When are you leaving? He's coming tomorrow."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About You",
+          "b": [
+            "Have you ever traveled by plane? Are you afraid of flying?",
+            "What do you like/dislike about plane trips and airports?",
+            "What are the good and bad things about traveling?",
+            "Have you ever had a bad travel experience? Tell about it."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Yahya is going to London on ____.",
+          "o": [
+            "vacation",
+            "business",
+            "foot",
+            "a school bus"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Next month."
+        },
+        {
+          "t": "fill",
+          "q": "Larry is going to Florence to study ____.",
+          "a": "architecture",
+          "acc": [
+            "Architecture"
+          ],
+          "lvl": "متوسط",
+          "hint": "Design of buildings."
+        },
+        {
+          "t": "mc",
+          "q": "Dan works in the ____ industry.",
+          "o": [
+            "clothing",
+            "food",
+            "car",
+            "toy"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Listen to the conversation."
+        },
+        {
+          "t": "mc",
+          "q": "Dan is going to Milan to find new clothing ____.",
+          "o": [
+            "designs",
+            "visas",
+            "passports",
+            "photos"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "New styles."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "Dan and Larry last saw one another ten years ago.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Two years ago."
+        },
+        {
+          "t": "fill",
+          "q": "A visa is official permission to ____ a country.",
+          "a": "enter",
+          "acc": [
+            "Enter"
+          ],
+          "lvl": "متوسط",
+          "hint": "Go into."
+        },
+        {
+          "t": "mc",
+          "q": "The -ing in 'arriving' sounds like:",
+          "o": [
+            "ing",
+            "ink",
+            "een",
+            "ang"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Listen and practice."
+        },
+        {
+          "t": "tf",
+          "q": "Larry is going to Florence.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "To study architecture."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "He's going to take lots of ____ in London.",
+          "a": "photos",
+          "acc": [
+            "Photos",
+            "pictures"
+          ],
+          "lvl": "سهل",
+          "hint": "With a camera."
+        },
+        {
+          "t": "mc",
+          "q": "A good question about travel experiences:",
+          "o": [
+            "Have you ever had a bad travel experience?",
+            "What is a passport?",
+            "Where is gate C10?",
+            "How much is a ticket?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From About You."
+        },
+        {
+          "t": "tf",
+          "q": "Architecture is the design of buildings.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Larry studies it."
+        }
+      ],
+      "summary": "Yahya from Dammam is going to London on vacation: he needs a passport and a U.K. visa, and he'll probably take lots of photos. Listening: Dan and Larry meet while traveling; Dan works in the clothing industry and is going to Milan to find new designs, while Larry is going to Florence to study architecture. Practice the -ing sound and talk about your own plane trips and travel experiences.",
+      "teacher": {
+        "materials": [
+          "Student Book page 26",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Language in Context: Yahya's packing list",
+          "Listening: true or false about Dan and Larry",
+          "Pronunciation: -ing",
+          "About You discussion",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Mixing up Milan and Florence",
+          "Dropping the -g in -ing words"
+        ],
+        "diff": "Stronger students write five items for Yahya's London list with reasons"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_03_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Conversation: On the Plane to Saudi Arabia",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 27, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation between two passengers",
+        "Compare travel purposes: business, study, vacation",
+        "Use Real Talk: kind of, pretty, pick up",
+        "Role-play meeting someone on a plane"
+      ],
+      "hook": {
+        "q": "Are you going to Saudi Arabia on business or vacation?",
+        "a": "For example: I'm going on business. How about you?"
+      },
+      "vocab": [
+        [
+          "branch",
+          "an office of a company in another place"
+        ],
+        [
+          "conference",
+          "a large formal meeting"
+        ],
+        [
+          "exchange student",
+          "a student studying in another country"
+        ],
+        [
+          "climate",
+          "the usual weather of a place"
+        ],
+        [
+          "accent",
+          "the way a person pronounces a language"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Mr. Parker is going to Saudi Arabia on business. His company has a branch in Riyadh. He's attending a conference tomorrow morning, and then he'll probably fly back home to London next week.",
+            "Michael is going to Saudi Arabia to study Arabic at King Khalid University. He's an exchange student.",
+            "Michael is staying for a year, in Abha. Mr. Parker has been there: wonderful climate, but kind of slow for him, compared to Riyadh.",
+            "Michael's Arabic is pretty good; he lived in Dubai for a while. He still makes a lot of mistakes, but his Arab friends say he has a good accent.",
+            "Mr. Parker: I'm sure you'll pick up the language quickly."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "kind of = in some ways/slightly",
+            "pretty = very/quite",
+            "pick up = learn"
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Turn: role-play cues",
+          "steps": [
+            "1. Where / stay?",
+            "2. Why / go / name of place?",
+            "3. How long / stay?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Why is Mr. Parker going to Saudi Arabia?",
+          "o": [
+            "On business",
+            "To study Arabic",
+            "On vacation",
+            "To visit family"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "His company has a branch in Riyadh."
+        },
+        {
+          "t": "fill",
+          "q": "Michael is going to study Arabic at King Khalid ____.",
+          "a": "University",
+          "acc": [
+            "university"
+          ],
+          "lvl": "سهل",
+          "hint": "He's an exchange student."
+        },
+        {
+          "t": "mc",
+          "q": "How long is Michael staying?",
+          "o": [
+            "For a year",
+            "For a week",
+            "For a month",
+            "Forever"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "In Abha."
+        },
+        {
+          "t": "mc",
+          "q": "Mr. Parker thinks Abha has a wonderful climate but is kind of ____ compared to Riyadh.",
+          "o": [
+            "slow",
+            "hot",
+            "expensive",
+            "noisy"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "kind of = slightly."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Pick up the language' means:",
+          "o": [
+            "learn the language",
+            "lift the language",
+            "buy a book",
+            "call someone"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Michael lived in Dubai for a while.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "That's why his Arabic is pretty good."
+        },
+        {
+          "t": "fill",
+          "q": "My Arab friends say I have a good ____.",
+          "a": "accent",
+          "acc": [
+            "Accent"
+          ],
+          "lvl": "متوسط",
+          "hint": "Pronunciation."
+        },
+        {
+          "t": "mc",
+          "q": "'Pretty good' means:",
+          "o": [
+            "very good",
+            "bad",
+            "a little bad",
+            "perfect"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "pretty = quite."
+        },
+        {
+          "t": "tf",
+          "q": "Mr. Parker is attending a conference tomorrow morning.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Then he'll fly back to London."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "His company has a ____ in Riyadh.",
+          "a": "branch",
+          "acc": [
+            "Branch"
+          ],
+          "lvl": "متوسط",
+          "hint": "An office of the company."
+        },
+        {
+          "t": "mc",
+          "q": "In the role-play, cue 2 asks:",
+          "o": [
+            "Why are you going to this place?",
+            "What's your name?",
+            "How old are you?",
+            "Where is the airport?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Why / go / name of place."
+        },
+        {
+          "t": "tf",
+          "q": "Michael never makes mistakes in Arabic.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He still makes a lot of mistakes."
+        }
+      ],
+      "summary": "On the plane, Mr. Parker tells Michael he's going to Saudi Arabia on business: his company has a branch in Riyadh, he's attending a conference, and he'll fly back to London next week. Michael is an exchange student going to study Arabic at King Khalid University in Abha for a year; his Arabic is pretty good because he lived in Dubai. Real Talk: kind of = slightly, pretty = quite, pick up = learn. Students role-play meeting someone on a plane.",
+      "teacher": {
+        "materials": [
+          "Student Book page 27",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: talking to strangers on planes",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation: Michael vs. Mr. Parker",
+          "Your Turn role-play"
+        ],
+        "misconceptions": [
+          "Confusing who is the businessman and who is the student",
+          "Reading 'pretty good' as 'beautiful'"
+        ],
+        "diff": "Stronger students extend the role-play with two more questions about food and weather"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_03_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Reading: Study Arabic in Saudi Arabia - Why Abha?",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 28-29, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read a brochure about an Arabic language school in Abha",
+        "Choose the correct meaning of words from context",
+        "Answer questions about the brochure",
+        "Discuss exchange programs and world languages"
+      ],
+      "hook": {
+        "q": "Would you like to go on a student exchange or language study program abroad? Why or why not?",
+        "a": "For example: yes, to learn the language and experience a new culture."
+      },
+      "vocab": [
+        [
+          "unique",
+          "special"
+        ],
+        [
+          "to run out",
+          "to come to an end, be left without"
+        ],
+        [
+          "dialects",
+          "local varieties of language"
+        ],
+        [
+          "to recite",
+          "to repeat from memory"
+        ],
+        [
+          "buzzing",
+          "busy and lively"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Why learn Arabic in Saudi Arabia?",
+          "b": [
+            "Saudi Arabia is the perfect destination to learn the Arabic language and Islamic culture; it is unique, with lots of traditions, historic places, and contrasts in scenery.",
+            "There is so much to see and visit that you'll never run out of things to do before and after your Arabic classes.",
+            "Arabic is the language of the Holy Qur'an, spoken by more than 400 million people, mainly in the Middle East and North Africa.",
+            "Most speakers in Saudi Arabia, the U.A.E., Oman, Kuwait, Yemen, Bahrain, and Egypt understand each other despite different dialects."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The Arabic Language School",
+          "b": [
+            "You will study the language and the culture of Islam: recite the Holy Qur'an, practice conversation, listen, and learn to read and write Arabic.",
+            "Accommodations: you will live with a family, share their delicious food and experiences, and learn about everyday life in Saudi Arabia."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Why Abha?",
+          "b": [
+            "Abha is the capital of Asir province, located in the Asir Mountains, 2,200 meters above sea level.",
+            "Its mild climate (average 12-24 C) makes it a popular tourist destination.",
+            "With a population of over 250,000, Abha is neither big nor small; it is known for traditional stone and mud-brick houses, modern hospitals and universities.",
+            "Abha has a rich heritage and a buzzing marketplace with regional foods and crafts; visitors come to relax and enjoy the summer festivals, and some even enjoy paragliding."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Arabic is spoken by more than ____ million people.",
+          "o": [
+            "400",
+            "100",
+            "580",
+            "1000"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Mainly in the Middle East and North Africa."
+        },
+        {
+          "t": "fill",
+          "q": "Abha is the capital of ____ province.",
+          "a": "Asir",
+          "acc": [
+            "asir",
+            "Aseer"
+          ],
+          "lvl": "سهل",
+          "hint": "In the mountains."
+        },
+        {
+          "t": "mc",
+          "q": "'Unique' in the brochure means:",
+          "o": [
+            "special",
+            "strange",
+            "chosen",
+            "old"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "With traditions and historic places."
+        },
+        {
+          "t": "mc",
+          "q": "Where will students live during their stay?",
+          "o": [
+            "With a family",
+            "In a hotel",
+            "In a tent",
+            "At the school"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Accommodations."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'To run out' means:",
+          "o": [
+            "to come to an end, be left without",
+            "to go out the door",
+            "to run fast",
+            "to use up money"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "You'll never run out of things to do."
+        },
+        {
+          "t": "tf",
+          "q": "Abha is 2,200 meters above sea level.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "In the Asir Mountains."
+        },
+        {
+          "t": "fill",
+          "q": "At the school you will recite the Holy ____.",
+          "a": "Qur'an",
+          "acc": [
+            "Quran",
+            "Qur’an"
+          ],
+          "lvl": "سهل",
+          "hint": "And learn to read and write Arabic."
+        },
+        {
+          "t": "mc",
+          "q": "'Buzzing' marketplace means:",
+          "o": [
+            "busy and lively",
+            "chaotic",
+            "very hot",
+            "empty"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "With regional foods and crafts."
+        },
+        {
+          "t": "tf",
+          "q": "Abha's climate is very hot all year.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Mild: 12-24 C on average."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Local varieties of a language are called ____.",
+          "a": "dialects",
+          "acc": [
+            "Dialects"
+          ],
+          "lvl": "متوسط",
+          "hint": "Like English, Arabic has many."
+        },
+        {
+          "t": "mc",
+          "q": "Why is Abha popular with visitors?",
+          "o": [
+            "Its mild climate, heritage, and summer festivals",
+            "Its beaches",
+            "Its airports",
+            "Its malls"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Visitors relax and enjoy the lively atmosphere."
+        },
+        {
+          "t": "tf",
+          "q": "'Recite' means to repeat from memory.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The Holy Qur'an."
+        }
+      ],
+      "summary": "A brochure invites students to study Arabic in Abha: Saudi Arabia is a unique destination with traditions and historic places, and Arabic is the language of the Holy Qur'an spoken by over 400 million people. At the Arabic Language School students recite the Holy Qur'an, practice conversation, and read and write Arabic, living with a local family. Abha, the capital of Asir at 2,200 meters, has a mild climate, traditional stone and mud-brick houses, a buzzing marketplace, and summer festivals.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 28-29",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: exchange programs",
+          "Read the brochure in sections",
+          "After Reading: vocabulary in context and questions",
+          "Discussion: world languages",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Choosing the first dictionary meaning instead of the context meaning",
+          "Thinking Arabic has only one dialect"
+        ],
+        "diff": "Stronger students write three sentences inviting a friend to study in their city"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_03_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Writing: An Email from Abroad + Intensifiers",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 30, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read an email from a student abroad and say how he feels",
+        "Use intensifiers: very, quite, really, pretty, so, extremely",
+        "Place quite before the article with a singular noun",
+        "Write an email about my experience studying in a foreign country"
+      ],
+      "hook": {
+        "q": "Do you think Adnan is having a good time in Toronto?",
+        "a": "Yes: his classes are interesting, his teachers are helpful, and he has made new friends."
+      },
+      "vocab": [
+        [
+          "to adjust",
+          "to get used to a new situation"
+        ],
+        [
+          "cafeteria",
+          "a restaurant where you serve yourself"
+        ],
+        [
+          "campus",
+          "the grounds of a university"
+        ],
+        [
+          "intensifier",
+          "a word that makes an adjective stronger"
+        ],
+        [
+          "impressions",
+          "first feelings or opinions about a place"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Adnan's email",
+          "b": [
+            "It was a little difficult to adjust at first: the weather in Toronto is quite cold, and the food is strange, but the cafeteria meals are pretty good - nothing like Mom's cooking.",
+            "The university has quite a large campus; he got lost on the first day but made it to class on time.",
+            "Classes are really interesting, teachers are extremely helpful, and he has four hours of English every day, so he's learning quite fast.",
+            "His classmates are very friendly; they study together and hang out in the evenings.",
+            "Next week the class is going to visit Niagara Falls with a tour guide, and he'll send photos."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Writing Corner: intensifiers",
+          "b": [
+            "Intensifiers make adjectives and adverbs stronger: very, quite, really, pretty, so, extremely.",
+            "They come before the adjective or adverb: The people are really friendly. I'm learning quite fast. The weather is so cold.",
+            "With a singular noun, quite comes before the article: It has quite a large campus."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Paragraph plan for your email",
+          "steps": [
+            "1 Greetings: think of you, don't worry.",
+            "2 Differences: difficult to adjust - weather, food.",
+            "3 Campus and classes: large campus, interesting classes, helpful teachers, friendly classmates.",
+            "4 Plans: visit Niagara Falls - tour guide, photos.",
+            "5 Closing: library, talk on Skype Saturday, miss you."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Intensifiers come ____ the adjective.",
+          "o": [
+            "before",
+            "after",
+            "instead of",
+            "far from"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Really friendly."
+        },
+        {
+          "t": "fill",
+          "q": "The weather is ____ cold.",
+          "a": "so",
+          "acc": [
+            "So"
+          ],
+          "lvl": "سهل",
+          "hint": "An intensifier."
+        },
+        {
+          "t": "mc",
+          "q": "Which is correct with a singular noun?",
+          "o": [
+            "It has quite a large campus.",
+            "It has a quite large campus.",
+            "Quite it has a campus.",
+            "A quite campus it has."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "quite + a + adjective + noun."
+        },
+        {
+          "t": "mc",
+          "q": "Adnan has ____ hours of English every day.",
+          "o": [
+            "four",
+            "two",
+            "six",
+            "eight"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "So he's learning quite fast."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What was difficult for Adnan at first?",
+          "o": [
+            "Adjusting to the weather and food",
+            "Finding the airport",
+            "Speaking French",
+            "Buying clothes"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Everything was so different."
+        },
+        {
+          "t": "tf",
+          "q": "Adnan's teachers are extremely helpful.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "And his classmates are friendly."
+        },
+        {
+          "t": "fill",
+          "q": "Next week the class is going to visit Niagara ____.",
+          "a": "Falls",
+          "acc": [
+            "falls"
+          ],
+          "lvl": "سهل",
+          "hint": "A famous waterfall."
+        },
+        {
+          "t": "mc",
+          "q": "Which is an intensifier?",
+          "o": [
+            "extremely",
+            "slowly",
+            "yesterday",
+            "under"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "very, quite, really, pretty, so, extremely."
+        },
+        {
+          "t": "tf",
+          "q": "Adnan got lost on campus on the first day.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "But he made it to class on time."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "My teachers are ____ helpful.",
+          "a": "extremely",
+          "acc": [
+            "Extremely"
+          ],
+          "lvl": "متوسط",
+          "hint": "The strongest intensifier."
+        },
+        {
+          "t": "mc",
+          "q": "The email plan puts 'plans' in paragraph:",
+          "o": [
+            "4",
+            "1",
+            "2",
+            "5"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Greetings, differences, campus, plans, closing."
+        },
+        {
+          "t": "tf",
+          "q": "In your email you should describe your impressions and plans.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        }
+      ],
+      "summary": "Adnan's email from Toronto: adjusting was difficult at first (cold weather, strange food), but the campus is quite large, classes are really interesting, teachers are extremely helpful, and classmates are friendly; next week the class visits Niagara Falls. Writing Corner: intensifiers (very, quite, really, pretty, so, extremely) come before adjectives and adverbs, and quite comes before the article with a singular noun (quite a large campus). Write an email about your own experience abroad using a five-paragraph plan.",
+      "teacher": {
+        "materials": [
+          "Student Book page 30",
+          "Chart paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Read Adnan's email and answer the lead question",
+          "Present intensifiers and the quite rule",
+          "Exercise B: paragraph chart",
+          "Exercise C: write the email",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Putting the intensifier after the adjective",
+          "Writing 'a quite large' instead of 'quite a large'"
+        ],
+        "diff": "Stronger students use four different intensifiers in their email"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_03_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 3: When Are You Traveling?",
+      "title": "Project: Study Program + Time Clauses and Prepositions of Movement",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 3: When Are You Traveling?, pages 29-31, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Plan a study program for foreign students in groups",
+        "Use time clauses with after, as soon as, before, until, when, while",
+        "Use the present, not future forms, in time clauses",
+        "Use prepositions of movement: into, out of, through, across, along, around, to/towards, away from"
+      ],
+      "hook": {
+        "q": "What would foreign students need to know before studying in your country?",
+        "a": "For example: classes, accommodations, location, and entertainment."
+      },
+      "vocab": [
+        [
+          "time clause",
+          "a clause starting with when, before, after, until, while, as soon as"
+        ],
+        [
+          "conjunction",
+          "a word that joins clauses"
+        ],
+        [
+          "comma",
+          "the mark , used after a starting time clause"
+        ],
+        [
+          "movement",
+          "going from one place to another"
+        ],
+        [
+          "entertainment",
+          "fun activities"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: study program",
+          "steps": [
+            "Work in groups. Plan a study program for foreign students in your country.",
+            "Include information about the classes.",
+            "Include the accommodations, the location, and entertainment."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Time clauses: use the present",
+          "b": [
+            "Time clauses are introduced by after, as soon as, before, until, when, while.",
+            "We do not use future forms in a time clause; we use the present.",
+            "They'll probably go skiing when they are on vacation. (not: when they will be)",
+            "I'll go shopping while you cook dinner.",
+            "We place a comma after the time clause when it begins the sentence: As soon as we arrive, we're going straight to the hotel."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Match: time clauses from the exercise",
+          "b": [
+            "Take your ticket and passport with you before you leave for the airport.",
+            "You must go through the security check before you board the airplane.",
+            "Passengers should wait by the gate until they call for boarding.",
+            "You should arrive at the airport two hours before departure.",
+            "We're going to miss you while you're away at college."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Prepositions of movement",
+          "b": [
+            "into, out of, through",
+            "across, along, around",
+            "to/towards, away from"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "They'll go skiing when they ____ on vacation.",
+          "o": [
+            "are",
+            "will be",
+            "were being",
+            "being"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Present in the time clause."
+        },
+        {
+          "t": "fill",
+          "q": "As soon as we arrive, we're going straight to the ____.",
+          "a": "hotel",
+          "acc": [
+            "Hotel"
+          ],
+          "lvl": "سهل",
+          "hint": "A comma after the starting time clause."
+        },
+        {
+          "t": "mc",
+          "q": "We place a comma after the time clause when it ____ the sentence.",
+          "o": [
+            "begins",
+            "ends",
+            "has no verb",
+            "is negative"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "As soon as we arrive, ..."
+        },
+        {
+          "t": "mc",
+          "q": "Passengers should wait by the gate ____ they call for boarding.",
+          "o": [
+            "until",
+            "across",
+            "through",
+            "around"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Wait and don't move."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which is a preposition of movement?",
+          "o": [
+            "through",
+            "very",
+            "happy",
+            "slowly"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "into, out of, through..."
+        },
+        {
+          "t": "tf",
+          "q": "We use will in time clauses after when.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Use the present: when they are."
+        },
+        {
+          "t": "fill",
+          "q": "Take your ticket with you before you ____ for the airport.",
+          "a": "leave",
+          "acc": [
+            "Leave"
+          ],
+          "lvl": "سهل",
+          "hint": "Present tense."
+        },
+        {
+          "t": "mc",
+          "q": "The opposite of 'into' is:",
+          "o": [
+            "out of",
+            "along",
+            "around",
+            "towards"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "In and out."
+        },
+        {
+          "t": "tf",
+          "q": "The study program project includes classes, accommodations, location, and entertainment.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Four things."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "You must go through the security ____ before you board.",
+          "a": "check",
+          "acc": [
+            "Check"
+          ],
+          "lvl": "متوسط",
+          "hint": "At the airport."
+        },
+        {
+          "t": "mc",
+          "q": "Which sentence is correct?",
+          "o": [
+            "I'll call you when I arrive.",
+            "I'll call you when I will arrive.",
+            "I call when will arrive.",
+            "When arrive I will call."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Present in the time clause."
+        },
+        {
+          "t": "tf",
+          "q": "'Away from' is a preposition of movement.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Like to/towards."
+        }
+      ],
+      "summary": "Project: in groups, plan a study program for foreign students with classes, accommodations, location, and entertainment. Form, Meaning and Function: time clauses with after, as soon as, before, until, when, while take the present, not future forms (They'll go skiing when they are on vacation), and a comma follows a time clause that begins the sentence. Prepositions of movement: into, out of, through, across, along, around, to/towards, away from.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 29-31",
+          "Poster paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the study program project",
+          "Present time clauses and the present rule",
+          "Exercise A: match the time clauses",
+          "Present prepositions of movement",
+          "Groups draft their programs and wrap up"
+        ],
+        "misconceptions": [
+          "Writing 'when they will be' in a time clause",
+          "Confusing across and along"
+        ],
+        "diff": "Stronger students write three airport rules with until and before"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
