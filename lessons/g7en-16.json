@@ -199,8 +199,7 @@
       "did",
       "you",
       "do",
-      "yesterday",
-      "afternoon"
+      "yesterday afternoon"
      ],
      "lvl": "متوسط",
      "hint": "What did you do ...?"
@@ -941,8 +940,7 @@
       "did",
       "you",
       "do",
-      "last",
-      "week"
+      "last week"
      ],
      "lvl": "سهل",
      "hint": "Question order."

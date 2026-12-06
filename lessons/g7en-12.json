@@ -940,8 +940,7 @@
      "a": [
       "Good",
       "idea",
-      "What",
-      "time"
+      "What time"
      ],
      "lvl": "سهل",
      "hint": "Ali agrees."
@@ -1198,20 +1197,11 @@
       "We can help look after"
      ],
      "a": [
-      "We",
-      "can",
-      "help",
-      "look",
-      "after",
-      "our",
-      "natural",
-      "environment",
-      "so",
-      "all",
-      "people",
-      "can",
-      "enjoy",
-      "it"
+      "We can help look after",
+      "it so",
+      "all people",
+      "can enjoy",
+      "nature"
      ],
      "lvl": "متوسط",
      "hint": "Find the main idea."
@@ -1734,8 +1724,7 @@
       "like",
       "to watch TV",
       "but",
-      "I prefer",
-      "to play games online"
+      "I prefer to play games online"
      ],
      "lvl": "متوسط",
      "hint": "Two likes, two forms."
