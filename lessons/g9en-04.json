@@ -1,0 +1,1683 @@
+{
+  "9": [
+    {
+      "id": "g9en_04_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Listen and Discuss: At the Supermarket",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 38-39, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Classify foods into supermarket groups",
+        "Talk about special offers and prices",
+        "Understand a dinner shopping plan",
+        "Ask and answer about my last supermarket trip"
+      ],
+      "hook": {
+        "q": "How often do you go to the supermarket? What do you usually buy?",
+        "a": "For example: once a week; I usually buy fruit, bread, and milk."
+      },
+      "vocab": [
+        [
+          "special offer",
+          "a lower price for a short time"
+        ],
+        [
+          "appetizer",
+          "a small dish before the main dish"
+        ],
+        [
+          "ingredients",
+          "the foods you need for a recipe"
+        ],
+        [
+          "dessert",
+          "the sweet dish at the end of a meal"
+        ],
+        [
+          "dairy products",
+          "foods made from milk"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Food groups at Best Price Supermarket",
+          "b": [
+            "Meat: chicken, sausage, beef, lamb. Seafood: crab, squid, salmon, shrimp.",
+            "Fruit: strawberries, papaya, mango, pineapple, avocado, grapes, watermelons.",
+            "Vegetables: carrots, onions, peppers, potatoes, beans.",
+            "Dairy products: butter, cheese, milk, yogurt. Bread and grains: cereal, bread, rice.",
+            "Oils and condiments: corn oil, olive oil, salt, pepper. Drinks: tea, coffee. Other: flour, sugar."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "This week's offers",
+          "b": [
+            "Buy one and get the second for half price!",
+            "Grapes 7.45 a kilogram; milk 7.50 a carton; eggs 8.40 a dozen; mushrooms 13.45 a box; watermelons 18.65 each."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "The dinner plan",
+          "steps": [
+            "Appetizer: a salad - she'll get a few tomatoes, peppers, and onions; she has enough parsley and cucumbers; she has to get some olive oil - only a little left - and she doesn't have any lemons at all.",
+            "Main dish: chicken and rice - she'll need a whole chicken and some garlic; she has the other ingredients.",
+            "Dessert: maybe she'll bake some date cakes - she'll need some dates."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Classify 'tuna' into a food group:",
+          "o": [
+            "Seafood",
+            "Meat",
+            "Fruit",
+            "Dairy"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A fish."
+        },
+        {
+          "t": "fill",
+          "q": "Eggs cost 8.40 a ____.",
+          "a": "dozen",
+          "acc": [
+            "Dozen"
+          ],
+          "lvl": "سهل",
+          "hint": "Twelve."
+        },
+        {
+          "t": "mc",
+          "q": "What does the woman need for the appetizer?",
+          "o": [
+            "Tomatoes, peppers, onions, and olive oil",
+            "Chicken and rice",
+            "Dates",
+            "Chocolate"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For the salad."
+        },
+        {
+          "t": "mc",
+          "q": "Why does she need dates?",
+          "o": [
+            "For the date cakes",
+            "For the salad",
+            "For the chicken",
+            "For breakfast"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The dessert."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Buy one and get the second for half price' means the second item costs:",
+          "o": [
+            "50% of the price",
+            "nothing",
+            "double",
+            "the same"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Half = 50%."
+        },
+        {
+          "t": "tf",
+          "q": "The woman has enough parsley and cucumbers.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "She doesn't need to buy them."
+        },
+        {
+          "t": "fill",
+          "q": "She only has a ____ olive oil left.",
+          "a": "little",
+          "acc": [
+            "Little"
+          ],
+          "lvl": "متوسط",
+          "hint": "Noncount noun."
+        },
+        {
+          "t": "mc",
+          "q": "Ketchup belongs with:",
+          "o": [
+            "oils and condiments",
+            "fruit",
+            "meat",
+            "drinks"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A sauce."
+        },
+        {
+          "t": "tf",
+          "q": "She doesn't have any lemons at all.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "She must buy some."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Foods made from milk are ____ products.",
+          "a": "dairy",
+          "acc": [
+            "Dairy"
+          ],
+          "lvl": "سهل",
+          "hint": "Butter, cheese, yogurt."
+        },
+        {
+          "t": "mc",
+          "q": "How much are mushrooms?",
+          "o": [
+            "13.45 a box",
+            "7.45 a kilogram",
+            "18.65 each",
+            "8.40 a dozen"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Check the offers."
+        },
+        {
+          "t": "tf",
+          "q": "Couscous is a grain dish.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the vocabulary classification."
+        }
+      ],
+      "summary": "Best Price Supermarket has special offers this week: buy one, get the second for half price. Foods are grouped: meat, seafood, fruit, vegetables, dairy products, bread and grains, oils and condiments, drinks, and other. A woman plans dinner: a salad appetizer (tomatoes, peppers, onions, olive oil), chicken and rice as the main dish (a whole chicken and garlic), and date cakes for dessert (dates).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 38-39",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: supermarket habits",
+          "Read the food groups and offers",
+          "Listen to the dinner plan and complete the chart",
+          "Quick Check and Pair Work",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Classifying eggs as dairy",
+          "Thinking 'half price' means free"
+        ],
+        "diff": "Stronger students plan a three-dish dinner and list what they need to buy"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_04_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Grammar: Quantity, Something/Anything/Nothing, Sequence Words",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 40-41, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use a few, a little, many, much with count and noncount nouns",
+        "Use a lot of and enough with both kinds of nouns",
+        "Use something, anything, nothing",
+        "Use sequence words: first, then, after that, finally"
+      ],
+      "hook": {
+        "q": "Did you get any coffee? I got a little. How about lemons?",
+        "a": "I got a few."
+      },
+      "vocab": [
+        [
+          "count noun",
+          "a noun you can count: carrots, eggs"
+        ],
+        [
+          "noncount noun",
+          "a noun you cannot count: milk, bread"
+        ],
+        [
+          "quantity",
+          "how much or how many"
+        ],
+        [
+          "sequence",
+          "the order of steps"
+        ],
+        [
+          "recipe",
+          "the directions for making a dish"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Expressions of quantity",
+          "head": [
+            "Count",
+            "Noncount"
+          ],
+          "rows": [
+            [
+              "I eat a few carrots.",
+              "I eat a little seafood."
+            ],
+            [
+              "I eat many vegetables.",
+              "I don't eat much bread."
+            ],
+            [
+              "How many bananas do you eat?",
+              "How much milk do you drink?"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "A lot of and enough",
+          "b": [
+            "Use a lot of and enough for both count and noncount nouns.",
+            "I eat a lot of eggs, but I don't eat a lot of bread.",
+            "I don't eat enough fruit."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Something, anything, nothing",
+          "b": [
+            "I have something for lunch.",
+            "I don't have anything for lunch.",
+            "I have nothing for lunch."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Sequence words",
+          "steps": [
+            "First, you mix the flour and the eggs.",
+            "Then you add a little butter.",
+            "After that, you put in a teaspoon of baking powder.",
+            "Finally, you let it rise."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How ____ milk do you drink?",
+          "o": [
+            "much",
+            "many",
+            "few",
+            "a few"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Milk is noncount."
+        },
+        {
+          "t": "fill",
+          "q": "I eat a ____ carrots every day.",
+          "a": "few",
+          "acc": [
+            "Few"
+          ],
+          "lvl": "سهل",
+          "hint": "Count noun."
+        },
+        {
+          "t": "mc",
+          "q": "Which word works with both count and noncount nouns?",
+          "o": [
+            "a lot of",
+            "many",
+            "a few",
+            "much"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "And enough."
+        },
+        {
+          "t": "mc",
+          "q": "The refrigerator is empty. There is ____ to eat.",
+          "o": [
+            "nothing",
+            "something",
+            "anything",
+            "a few"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Zero food."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "____ you mix the flour and eggs. Then you add butter.",
+          "o": [
+            "First",
+            "Finally",
+            "After that",
+            "Last"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The first step."
+        },
+        {
+          "t": "tf",
+          "q": "We say 'How many bananas' and 'How much milk'.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Count vs. noncount."
+        },
+        {
+          "t": "fill",
+          "q": "There isn't ____ butter for a cake.",
+          "a": "enough",
+          "acc": [
+            "Enough"
+          ],
+          "lvl": "متوسط",
+          "hint": "We need more."
+        },
+        {
+          "t": "mc",
+          "q": "In the pizza recipe, what do you do after making the dough?",
+          "o": [
+            "Let it stand for about 30 minutes",
+            "Eat it",
+            "Add the cheese first",
+            "Freeze it"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Then spread it."
+        },
+        {
+          "t": "tf",
+          "q": "'Anything' is used in negative sentences.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "I don't have anything."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Aren't you having ____ for breakfast?",
+          "a": "anything",
+          "acc": [
+            "Anything"
+          ],
+          "lvl": "متوسط",
+          "hint": "A question with any-."
+        },
+        {
+          "t": "mc",
+          "q": "The last step word in a recipe is usually:",
+          "o": [
+            "finally",
+            "first",
+            "then",
+            "next"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Sequence words."
+        },
+        {
+          "t": "tf",
+          "q": "A dozen eggs means ten eggs.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Twelve."
+        }
+      ],
+      "summary": "Expressions of quantity: a few and many with count nouns (a few carrots, many vegetables, How many bananas?), a little and much with noncount nouns (a little seafood, How much milk?), and a lot of and enough with both. Pronouns: something (I have something for lunch), anything in negatives and questions, and nothing (I have nothing for lunch). Sequence words for recipes: first, then, after that, finally.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 40-41",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the dinner plan's quantity words",
+          "Present quantity table and pronouns",
+          "Exercises A-C: something/anything/nothing, How many/much, the cake conversation",
+          "Exercise D: the pizza recipe",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using many with noncount nouns",
+          "Using anything in affirmative sentences"
+        ],
+        "diff": "Stronger students write a short recipe with four sequence words"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_04_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Listening: Asma's Shopping Cart + Pronunciation",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 42, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Give advice about cooking methods",
+        "Write down the items in a shopping cart from a conversation",
+        "Practice three pronunciation sounds",
+        "Talk about food prices and cooking experiences"
+      ],
+      "hook": {
+        "q": "How should I cook the chicken?",
+        "a": "Why don't you roast it in the oven? I usually fry it. I think I prefer to grill it."
+      },
+      "vocab": [
+        [
+          "to fry",
+          "to cook in hot oil"
+        ],
+        [
+          "to roast",
+          "to cook in the oven"
+        ],
+        [
+          "to grill",
+          "to cook over fire or on a grill"
+        ],
+        [
+          "to steam",
+          "to cook with hot vapor"
+        ],
+        [
+          "to boil",
+          "to cook in hot water"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Language in Context: cooking advice",
+          "b": [
+            "How should I cook the chicken? Why don't you roast it in the oven?",
+            "I usually fry it. I think I prefer to grill it.",
+            "More pairs: eggs / fry, artichokes / steam, vegetables / boil, burgers / grill, cake / bake."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Listening: Asma and Mrs. Hassan",
+          "b": [
+            "Listen to the conversation between Asma and Mrs. Hassan.",
+            "Write down the things that Asma has in her shopping cart in the supermarket."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: three sounds",
+          "b": [
+            "Sound 1 (sh): shrimp, fish, sugar.",
+            "Sound 2 (ch): cheese, chocolate, chips.",
+            "Sound 3 (j): jam, juice, orange."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About You",
+          "b": [
+            "Do you like to go to the supermarket? When did you last go, and what did you buy?",
+            "What are food prices like in your country?",
+            "Can you cook? What's your favorite recipe? Have you ever baked a cake?",
+            "Have you ever eaten an unusual dish? Tell your partner about it."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Why don't you ____ the chicken in the oven?",
+          "o": [
+            "roast",
+            "boil",
+            "freeze",
+            "wash"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Cook in the oven."
+        },
+        {
+          "t": "fill",
+          "q": "I usually ____ eggs in hot oil.",
+          "a": "fry",
+          "acc": [
+            "Fry"
+          ],
+          "lvl": "سهل",
+          "hint": "Cooking method."
+        },
+        {
+          "t": "mc",
+          "q": "Which word has the sh sound?",
+          "o": [
+            "shrimp",
+            "cheese",
+            "jam",
+            "juice"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Also fish and sugar."
+        },
+        {
+          "t": "mc",
+          "q": "To cook vegetables in hot water is to ____ them.",
+          "o": [
+            "boil",
+            "grill",
+            "bake",
+            "fry"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like potatoes."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Burgers are best cooked on a:",
+          "o": [
+            "grill",
+            "cake pan",
+            "bowl",
+            "plate"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Over fire."
+        },
+        {
+          "t": "tf",
+          "q": "Jam and juice have the same first sound.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "The j sound."
+        },
+        {
+          "t": "fill",
+          "q": "You ____ a cake in the oven.",
+          "a": "bake",
+          "acc": [
+            "Bake"
+          ],
+          "lvl": "سهل",
+          "hint": "Like bread."
+        },
+        {
+          "t": "mc",
+          "q": "In the listening, you write down what is in Asma's:",
+          "o": [
+            "shopping cart",
+            "refrigerator",
+            "kitchen",
+            "restaurant"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "At the supermarket."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Artichokes can be cooked in hot vapor: ____ them.",
+          "a": "steam",
+          "acc": [
+            "Steam"
+          ],
+          "lvl": "متوسط",
+          "hint": "A healthy method."
+        },
+        {
+          "t": "mc",
+          "q": "Which is an unusual dish question?",
+          "o": [
+            "Have you ever eaten an unusual dish?",
+            "What is a cart?",
+            "How much is milk?",
+            "Where is the store?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From About You."
+        },
+        {
+          "t": "tf",
+          "q": "Chocolate and cheese start with the same sound.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "The ch sound."
+        }
+      ],
+      "summary": "Give cooking advice: Why don't you roast the chicken? I usually fry it. I prefer to grill it. Methods: fry eggs, steam artichokes, boil vegetables, grill burgers, bake a cake. Listening: write down the items in Asma's shopping cart. Pronunciation: the sh sound (shrimp, fish, sugar), the ch sound (cheese, chocolate, chips), and the j sound (jam, juice, orange). Then talk about shopping, prices, and your favorite recipes.",
+      "teacher": {
+        "materials": [
+          "Student Book page 42",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Language in Context: cooking methods role-play",
+          "Listening: Asma's cart",
+          "Pronunciation: three sounds",
+          "About You discussion",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Confusing roast and bake",
+          "Mixing the ch and sh sounds"
+        ],
+        "diff": "Stronger students add three more words to each pronunciation column"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_04_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Conversation: An International Menu",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 43, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation about a special family dinner",
+        "Name international dishes: guacamole, chicken tagine, couscous",
+        "Use Real Talk: you guys, I can't wait, under control, more than enough",
+        "Role-play inviting someone for a meal"
+      ],
+      "hook": {
+        "q": "If you cooked an international dinner, what dishes would you make?",
+        "a": "For example: a shrimp cocktail appetizer and chicken tagine for the main dish."
+      },
+      "vocab": [
+        [
+          "dip",
+          "a thick sauce for dipping food"
+        ],
+        [
+          "stew",
+          "meat and vegetables cooked slowly in liquid"
+        ],
+        [
+          "mousse",
+          "a light, creamy dessert"
+        ],
+        [
+          "to resemble",
+          "to look like"
+        ],
+        [
+          "FYI",
+          "For Your Information"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "The international menu",
+          "steps": [
+            "First, a Mexican dip - tortilla chips and guacamole.",
+            "Then for the appetizer, a shrimp cocktail, New Orleans style.",
+            "After that, Moroccan style chicken tagine and couscous.",
+            "Brazilian passion fruit mousse for dessert.",
+            "And finally, Colombian coffee."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "FYI: the dishes",
+          "b": [
+            "guacamole: an avocado dip - see page 45 for a recipe.",
+            "chicken tagine: a spicy chicken stew, often with olives and apricots.",
+            "couscous: grains of wheat dough that resemble rice."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "you guys = an informal way to address two or more people",
+            "I can't wait. = I am very eager for something.",
+            "Everything's under control. = Everything is organized.",
+            "I've had more than enough. = I can't eat any more."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "After dinner",
+          "b": [
+            "Father: The guacamole was great! Daughter: How do you make it? Mother: You just follow the recipe.",
+            "Daughter: You should start your own restaurant. Mother: I can teach you. It's lots of fun, and it's relaxing.",
+            "Father: Let's keep Mom's cooking for us. It's much cheaper and healthier than eating out."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The first dish on the menu is:",
+          "o": [
+            "a Mexican dip with tortilla chips and guacamole",
+            "chicken tagine",
+            "coffee",
+            "mousse"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "First..."
+        },
+        {
+          "t": "fill",
+          "q": "Chicken tagine is a spicy chicken ____.",
+          "a": "stew",
+          "acc": [
+            "Stew"
+          ],
+          "lvl": "متوسط",
+          "hint": "Often with olives and apricots."
+        },
+        {
+          "t": "mc",
+          "q": "Does the mother need help in the kitchen?",
+          "o": [
+            "No, everything's under control",
+            "Yes, with everything",
+            "Yes, with the dessert",
+            "Only with coffee"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Her answer to the daughter."
+        },
+        {
+          "t": "mc",
+          "q": "What does the daughter suggest?",
+          "o": [
+            "Her mother should start her own restaurant",
+            "Eating out",
+            "Ordering pizza",
+            "Buying a cookbook"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Over dinner."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Couscous resembles:",
+          "o": [
+            "rice",
+            "pasta",
+            "bread",
+            "soup"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Grains of wheat dough."
+        },
+        {
+          "t": "tf",
+          "q": "The father says home cooking is cheaper and healthier than eating out.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "His last line."
+        },
+        {
+          "t": "fill",
+          "q": "I've had more than ____.",
+          "a": "enough",
+          "acc": [
+            "Enough"
+          ],
+          "lvl": "متوسط",
+          "hint": "I can't eat any more."
+        },
+        {
+          "t": "mc",
+          "q": "'I can't wait' means:",
+          "o": [
+            "I am very eager",
+            "I am late",
+            "I am full",
+            "I am tired"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "The dessert is Brazilian passion fruit mousse.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Before the Colombian coffee."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Guacamole is an ____ dip.",
+          "a": "avocado",
+          "acc": [
+            "Avocado"
+          ],
+          "lvl": "سهل",
+          "hint": "From Mexico."
+        },
+        {
+          "t": "mc",
+          "q": "The mother says cooking is:",
+          "o": [
+            "lots of fun and relaxing",
+            "boring",
+            "too difficult",
+            "expensive"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "She can teach her daughter."
+        },
+        {
+          "t": "tf",
+          "q": "Guacamole is a Moroccan dish.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It's Mexican."
+        }
+      ],
+      "summary": "Mother cooks an international menu: Mexican guacamole with tortilla chips, a New Orleans shrimp cocktail, Moroccan chicken tagine with couscous, Brazilian passion fruit mousse, and Colombian coffee. The family loves it; the daughter says she should start a restaurant, and the mother offers to teach her to cook. Father says home cooking is cheaper and healthier than eating out. Real Talk: you guys, I can't wait, everything's under control, I've had more than enough.",
+      "teacher": {
+        "materials": [
+          "Student Book page 43",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: international dishes",
+          "Read and listen to the conversation",
+          "FYI dishes and Real Talk",
+          "About the Conversation questions",
+          "Your Turn: invite someone for a meal"
+        ],
+        "misconceptions": [
+          "Thinking tagine is a dessert",
+          "Reading 'more than enough' as 'not enough'"
+        ],
+        "diff": "Stronger students design their own four-course international menu"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_04_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Reading: Foods from the Americas",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 44-45, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about the history of tomatoes, avocados, and chocolate",
+        "Answer true or false questions about the texts",
+        "Read and follow recipes: pasta with tomato sauce, brownies, guacamole",
+        "Describe how to make a dish to a partner"
+      ],
+      "hook": {
+        "q": "What do you know about where tomatoes, avocados, and chocolate come from?",
+        "a": "For example: they all come from the Americas."
+      },
+      "vocab": [
+        [
+          "native to",
+          "originally from a place"
+        ],
+        [
+          "explorers",
+          "people who travel to discover new places"
+        ],
+        [
+          "poisonous",
+          "able to harm or kill if eaten"
+        ],
+        [
+          "ripe",
+          "ready to eat"
+        ],
+        [
+          "treasured",
+          "very valuable and loved"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Tomatoes",
+          "b": [
+            "Tomatoes are native to Mexico and Central America; the Aztecs grew them back in the eighth century.",
+            "In the sixteenth century, Spanish explorers introduced tomatoes to Spain, and their popularity spread quickly through Europe; the British thought they were poisonous at first.",
+            "In the nineteenth century, a British diplomat introduced tomatoes to the Middle East, and now Egypt is among the world's top tomato producers."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Avocado",
+          "b": [
+            "The Aztecs cultivated the avocado (they called it ahuactl).",
+            "The avocado is an oily fruit, rich in vitamins A, B, and C.",
+            "The fruit does not get ripe on the tree; people pick it before it develops its flavor and full maturity.",
+            "Sailors used to call avocados 'seaman's butter' because the fruit lasts for a long time and was good for sea voyages."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Chocolate",
+          "b": [
+            "Chocolate (chocolatl in the Aztec language) was the treasured drink of the Aztecs.",
+            "When Hernán Cortés arrived in Mexico in 1519, the Aztecs gave him chocolate as part of a royal welcome; Emperor Moctezuma is said to have drunk 50 cups a day from a gold cup.",
+            "The Spanish introduced chocolate to Europe, and only in the nineteenth century did Henri Nestlé create the first bar of chocolate in Switzerland."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Guacamole recipe",
+          "steps": [
+            "Ingredients: 2 ripe avocados, 2 tablespoons lemon juice, 1 small chopped onion, 1/2 teaspoon salt, hot sauce to taste.",
+            "Before you cut the avocados, make sure they are ripe. Mash them in a bowl with the lemon juice.",
+            "After that, add the chopped onion and the salt.",
+            "Finally, add the hot sauce to taste, mix well, and serve with tortilla chips."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The Spanish introduced tomatoes to Europe in the ____ century.",
+          "o": [
+            "sixteenth",
+            "eighth",
+            "nineteenth",
+            "twentieth"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "After the Aztecs."
+        },
+        {
+          "t": "fill",
+          "q": "Sailors called avocados 'seaman's ____'.",
+          "a": "butter",
+          "acc": [
+            "Butter"
+          ],
+          "lvl": "متوسط",
+          "hint": "They last a long time."
+        },
+        {
+          "t": "mc",
+          "q": "Who created the first bar of chocolate?",
+          "o": [
+            "Henri Nestlé",
+            "Moctezuma",
+            "Cortés",
+            "An Aztec farmer"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In Switzerland, 19th century."
+        },
+        {
+          "t": "mc",
+          "q": "The main ingredient of guacamole is:",
+          "o": [
+            "avocado",
+            "tomato",
+            "chocolate",
+            "cheese"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Two ripe ones."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "The British loved tomatoes at first.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They thought they were poisonous."
+        },
+        {
+          "t": "fill",
+          "q": "The Aztecs called chocolate ____.",
+          "a": "chocolatl",
+          "acc": [
+            "Chocolatl"
+          ],
+          "lvl": "متوسط",
+          "hint": "In their language."
+        },
+        {
+          "t": "mc",
+          "q": "Egypt is now among the world's top producers of:",
+          "o": [
+            "tomatoes",
+            "avocados",
+            "chocolate",
+            "pasta"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Since the 19th century."
+        },
+        {
+          "t": "tf",
+          "q": "Avocados get ripe on the tree.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "People pick them before they ripen."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Moctezuma drank chocolate from a ____ cup.",
+          "a": "gold",
+          "acc": [
+            "Gold"
+          ],
+          "lvl": "متوسط",
+          "hint": "50 cups a day."
+        },
+        {
+          "t": "mc",
+          "q": "In the brownie recipe, you bake at 180 C for:",
+          "o": [
+            "40 to 45 minutes",
+            "10 minutes",
+            "2 hours",
+            "20 minutes"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In a hot oven."
+        },
+        {
+          "t": "tf",
+          "q": "The Aztecs grew tomatoes in the eighth century.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Native to Mexico and Central America."
+        }
+      ],
+      "summary": "Foods from the Americas: tomatoes are native to Mexico and Central America, grown by the Aztecs in the eighth century, taken to Spain in the sixteenth century, and to the Middle East in the nineteenth - Egypt is now a top producer. The Aztecs also cultivated the avocado, an oily vitamin-rich fruit that sailors called 'seaman's butter'. Chocolate was the treasured Aztec drink; Moctezuma drank 50 cups a day from a gold cup, and Henri Nestlé made the first chocolate bar in the nineteenth century. Recipes: pasta with tomato sauce, brownies, and guacamole.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 44-45",
+          "Recipe cards",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: food origins",
+          "Read the three food histories",
+          "After Reading: true or false",
+          "Read the recipes and describe one to a partner",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Believing tomatoes come from Europe",
+          "Thinking chocolate was always a solid bar"
+        ],
+        "diff": "Stronger students retell one food's journey using first, then, after that, finally"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_04_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Writing: A Shopping Note + Recipe Directions",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 46, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Write a note asking someone to buy ingredients",
+        "Use sequence words: first, next, then, after that, finally",
+        "Use time words when and until in directions",
+        "Write the ingredients and directions for my favorite recipe"
+      ],
+      "hook": {
+        "q": "What ingredients do you need to prepare your favorite dish?",
+        "a": "For example: pasta, olive oil, garlic, spinach, and cheese."
+      },
+      "vocab": [
+        [
+          "note",
+          "a short informal written message"
+        ],
+        [
+          "grated",
+          "cut into small thin pieces"
+        ],
+        [
+          "to drain",
+          "to remove the water"
+        ],
+        [
+          "to stir",
+          "to mix with a spoon"
+        ],
+        [
+          "imperative",
+          "the command form: add, mix, boil"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Maha's note",
+          "b": [
+            "Dad, I'm going to make spinach pasta for dinner. Can you please pick up the following things when you go to the supermarket?",
+            "some grated Parmesan cheese; a package of pasta (spaghetti or linguine); some fresh baby spinach.",
+            "I think we have everything else. Wait... buy a bottle of olive oil since there isn't much left."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Writing Corner",
+          "b": [
+            "Use sequence words to show order: first, next, then, after that, finally.",
+            "To boil an egg: first boil the water; next, put the egg in; then, wait 3-5 minutes; after that, remove the egg; finally, serve it.",
+            "Use time words: Fry the onion in oil until it is golden brown. When the water boils, put the spaghetti in the pot."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Spinach pasta: correct order",
+          "steps": [
+            "1 Start by cooking the pasta according to the package directions.",
+            "2 Next, heat the olive oil in a large frying pan over medium heat.",
+            "3 Add the garlic to the hot oil and cook for about 1-2 minutes.",
+            "4 After that, slowly add the spinach and gently stir it with the garlic.",
+            "5 When the spinach is soft, stir in the cream cheese, the cooking water, and salt.",
+            "6 Then add the Parmesan cheese and nutmeg to the sauce and stir it well.",
+            "7 Drain the pasta and put aside 1/2 cup of the cooking water.",
+            "8 Finally, add the pasta and combine it with the sauce."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Sequence words show:",
+          "o": [
+            "the order things happen",
+            "prices",
+            "tastes",
+            "names"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "First, next, then..."
+        },
+        {
+          "t": "fill",
+          "q": "Fry the onion ____ it is golden brown.",
+          "a": "until",
+          "acc": [
+            "Until"
+          ],
+          "lvl": "متوسط",
+          "hint": "A time word."
+        },
+        {
+          "t": "mc",
+          "q": "In recipe directions we use the:",
+          "o": [
+            "imperative",
+            "passive only",
+            "future with will",
+            "past perfect"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Add, mix, boil."
+        },
+        {
+          "t": "mc",
+          "q": "Maha asks her dad to buy all EXCEPT:",
+          "o": [
+            "rice",
+            "Parmesan cheese",
+            "pasta",
+            "spinach"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Check her list."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which is the correct order word to start a recipe?",
+          "o": [
+            "First",
+            "Finally",
+            "After that",
+            "Then"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Step 1."
+        },
+        {
+          "t": "tf",
+          "q": "'When the water boils, put the spaghetti in the pot' uses a time word.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "When."
+        },
+        {
+          "t": "fill",
+          "q": "____ the pasta and put aside half a cup of the cooking water.",
+          "a": "Drain",
+          "acc": [
+            "drain"
+          ],
+          "lvl": "متوسط",
+          "hint": "Remove the water."
+        },
+        {
+          "t": "mc",
+          "q": "Maha says to buy olive oil because:",
+          "o": [
+            "there isn't much left",
+            "it's on sale",
+            "it's cheap",
+            "her dad likes it"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "since there isn't much left."
+        },
+        {
+          "t": "tf",
+          "q": "A shopping note should list the ingredients clearly.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Like Maha's note."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "____ add the pasta and combine it with the sauce.",
+          "a": "Finally",
+          "acc": [
+            "finally"
+          ],
+          "lvl": "سهل",
+          "hint": "The last step."
+        },
+        {
+          "t": "mc",
+          "q": "'Stir in the cream cheese' means:",
+          "o": [
+            "mix it in",
+            "remove it",
+            "eat it",
+            "buy it"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "With a spoon."
+        },
+        {
+          "t": "tf",
+          "q": "Your recipe should have ingredients and directions.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        }
+      ],
+      "summary": "Write a note to a family member going to the supermarket, like Maha's note for spinach pasta: grated Parmesan cheese, a package of pasta, fresh baby spinach, and a bottle of olive oil since there isn't much left. Writing Corner: use sequence words (first, next, then, after that, finally) and time words (when, until) in directions. Put the spinach pasta steps in order, then write the ingredients and directions for your favorite recipe using the imperative.",
+      "teacher": {
+        "materials": [
+          "Student Book page 46",
+          "Recipe paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Read Maha's note and discuss its parts",
+          "Present sequence and time words",
+          "Exercise B: order the spinach pasta steps",
+          "Exercise C: write your own recipe",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using sequence words in the wrong order",
+          "Writing directions without imperatives"
+        ],
+        "diff": "Stronger students add a serving suggestion like the book's black pepper dash"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_04_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 4: What Do I Need to Buy?",
+      "title": "Project: International Meal + Reflexive Pronouns, Because and So",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 45-47, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Plan a meal with foods from different countries in a group",
+        "Use reflexive pronouns when subject and object are the same",
+        "Use reflexive pronouns for 'without help': I made it myself",
+        "Use because for reasons and so for results"
+      ],
+      "hook": {
+        "q": "If your group planned an international meal, which dishes would you choose?",
+        "a": "For example: guacamole from Mexico, pasta from Italy, and brownies from America."
+      },
+      "vocab": [
+        [
+          "reflexive pronoun",
+          "myself, yourself, himself, herself, itself, ourselves, yourselves, themselves"
+        ],
+        [
+          "mirror",
+          "glass you look into to see yourself"
+        ],
+        [
+          "reason",
+          "why something happens (because)"
+        ],
+        [
+          "result",
+          "what happens next (so)"
+        ],
+        [
+          "stale",
+          "old and dry, not fresh"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: plan a meal",
+          "steps": [
+            "Work in a group. Plan a meal with foods from different countries or your own country.",
+            "Write the recipes and illustrate them.",
+            "Present your meal to the class."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Reflexive pronouns",
+          "head": [
+            "Subject",
+            "Reflexive"
+          ],
+          "rows": [
+            [
+              "I",
+              "myself"
+            ],
+            [
+              "you (sing.)",
+              "yourself"
+            ],
+            [
+              "he",
+              "himself"
+            ],
+            [
+              "she",
+              "herself"
+            ],
+            [
+              "it",
+              "itself"
+            ],
+            [
+              "we",
+              "ourselves"
+            ],
+            [
+              "you (pl.)",
+              "yourselves"
+            ],
+            [
+              "they",
+              "themselves"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Using reflexive pronouns",
+          "b": [
+            "Use the reflexive pronoun when the subject and the object are the same person: He likes to look at himself in the mirror.",
+            "You can also use it to say you did something without anyone's help: I made the cake myself.",
+            "Nawal cut herself while she was peeling potatoes. The children are old enough to look after themselves."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Because vs. so",
+          "b": [
+            "Because introduces a reason - it tells why: You should eat a good breakfast because it gives you energy.",
+            "So introduces a consequence or result: We didn't have anything to eat at home, so we went out for dinner.",
+            "The bread was stale, so we threw it away. Maha is on a diet, so she avoids foods with lots of calories."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "He likes to look at ____ in the mirror.",
+          "o": [
+            "himself",
+            "hisself",
+            "themselves",
+            "itself"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "he → himself."
+        },
+        {
+          "t": "fill",
+          "q": "I made the cake ____.",
+          "a": "myself",
+          "acc": [
+            "Myself"
+          ],
+          "lvl": "سهل",
+          "hint": "Without anyone's help."
+        },
+        {
+          "t": "mc",
+          "q": "You should eat breakfast ____ it gives you energy.",
+          "o": [
+            "because",
+            "so",
+            "but",
+            "or"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A reason."
+        },
+        {
+          "t": "mc",
+          "q": "We had nothing to eat at home, ____ we went out for dinner.",
+          "o": [
+            "so",
+            "because",
+            "but",
+            "when"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A result."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The children are old enough to look after ____.",
+          "o": [
+            "themselves",
+            "theirself",
+            "himself",
+            "ourselves"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "they → themselves."
+        },
+        {
+          "t": "tf",
+          "q": "'She bought four pizzas because they were on sale' gives a reason.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "because = why."
+        },
+        {
+          "t": "fill",
+          "q": "The service was excellent, ____ they left a big tip.",
+          "a": "so",
+          "acc": [
+            "So"
+          ],
+          "lvl": "متوسط",
+          "hint": "A result."
+        },
+        {
+          "t": "mc",
+          "q": "Nawal cut ____ while peeling potatoes.",
+          "o": [
+            "herself",
+            "himself",
+            "itself",
+            "myself"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "she → herself."
+        },
+        {
+          "t": "tf",
+          "q": "'Do it yourself' uses a reflexive pronoun.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The instructions on the box."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Please help ____ to coffee and snacks.",
+          "a": "yourself",
+          "acc": [
+            "yourselves",
+            "Yourself"
+          ],
+          "lvl": "متوسط",
+          "hint": "To one guest."
+        },
+        {
+          "t": "mc",
+          "q": "Join: 'I can't make cookies. I don't have all the ingredients.'",
+          "o": [
+            "I can't make cookies because I don't have all the ingredients.",
+            "I can't make cookies so I have all the ingredients.",
+            "Because cookies, so ingredients.",
+            "So because cookies."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The second sentence is the reason."
+        },
+        {
+          "t": "tf",
+          "q": "In the project, groups write and illustrate recipes.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Then present the meal."
+        }
+      ],
+      "summary": "Project: in groups, plan a meal with foods from different countries, write and illustrate the recipes, and present the meal. Form, Meaning and Function: reflexive pronouns (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) when subject and object are the same (He looks at himself) or for 'without help' (I made the cake myself); because introduces a reason (eat breakfast because it gives you energy) and so introduces a result (we had nothing at home, so we went out).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 45-47",
+          "Poster paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the international meal project",
+          "Present reflexive pronouns table",
+          "Exercise A: reflexive pronouns",
+          "Exercises B-C: because and so",
+          "Groups plan their meals and wrap up"
+        ],
+        "misconceptions": [
+          "Saying 'hisself' or 'theirselves'",
+          "Swapping because and so"
+        ],
+        "diff": "Stronger students write three joined sentences with because and so about their meal plan"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
