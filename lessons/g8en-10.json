@@ -1,0 +1,1741 @@
+{
+ "8": [
+  {
+   "id": "g8en_10_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "At the Department Store",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, pages 86-87, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Find your way around a department store directory",
+    "Say where things are: the Women's Department, the second floor",
+    "Ask: Where can I find sheets and pillowcases?",
+    "Shop for clothes: This belt is a bargain."
+   ],
+   "hook": {
+    "q": "Where can you find sheets and pillowcases?",
+    "a": "In the Home Department, on the fourth floor."
+   },
+   "vocab": [
+    [
+     "bargain",
+     "something good at a low price"
+    ],
+    [
+     "department",
+     "a section of a big store"
+    ],
+    [
+     "accessories",
+     "extra things: jewelry, belts, wallets"
+    ],
+    [
+     "escalator",
+     "moving stairs"
+    ],
+    [
+     "on sale",
+     "at a lower price"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Store directory",
+     "b": [
+      "2nd floor: Women's Department: coats, dresses, skirts, blouses; accessories: jewelry, makeup, perfume; shoes and boots.",
+      "3rd floor: Men's Department: coats, suits, shirts, ties.",
+      "4th floor: Home Department: electronics/appliances, furniture, housewares."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "At the store",
+     "b": [
+      "This color eye shadow suits you. I prefer the gold ones.",
+      "I think I like the other one better. Yeah. It's really cheap.",
+      "This belt is a bargain.",
+      "Excuse me. Where can I find sheets and pillowcases? In the Home Department, on the fourth floor.",
+      "How do I look in this windbreaker? It's too big for you.",
+      "Whose backpack is that? Oh, it's mine. Thank you! You should keep it with you at all times."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pair work",
+     "b": [
+      "Where can I buy a wallet? In accessories. Wallets are on sale now.",
+      "Which boots do you like? The black ones.",
+      "Excuse me? Where is the women's department? Take the escalator. It's on the second floor.",
+      "Are these sunglasses yours? Yes, they're mine."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where can you find a blender and a microwave?",
+     "o": [
+      "Home Department",
+      "Women's Department",
+      "Men's Department",
+      "Accessories"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Appliances."
+    },
+    {
+     "t": "mc",
+     "q": "Perfume is in ____.",
+     "o": [
+      "accessories",
+      "the Men's Department",
+      "housewares",
+      "furniture"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "With jewelry and makeup."
+    },
+    {
+     "t": "mc",
+     "q": "A man's suit is on the ____ floor.",
+     "o": [
+      "third",
+      "second",
+      "fourth",
+      "first"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Men's Department."
+    },
+    {
+     "t": "mc",
+     "q": "Which pair of earrings does the girl prefer?",
+     "o": [
+      "The gold ones",
+      "The silver ones",
+      "The cheap ones",
+      "The big ones"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "I prefer the gold ones."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What's wrong with the windbreaker?",
+     "o": [
+      "It's too big",
+      "It's too expensive",
+      "It's too small",
+      "It's the wrong color"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the dialogue."
+    },
+    {
+     "t": "mc",
+     "q": "A bargain is ____.",
+     "o": [
+      "something good at a low price",
+      "an expensive thing",
+      "a broken thing",
+      "a gift"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Cheap and good."
+    },
+    {
+     "t": "mc",
+     "q": "Wallets are on sale now. On sale means ____.",
+     "o": [
+      "at a lower price",
+      "sold out",
+      "new",
+      "expensive"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Lower price."
+    },
+    {
+     "t": "mc",
+     "q": "Take the escalator. It's on the second floor. An escalator is ____.",
+     "o": [
+      "moving stairs",
+      "an elevator door",
+      "a store",
+      "a sale"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Stairs."
+    },
+    {
+     "t": "fill",
+     "q": "Where can I ____ sheets and pillowcases?",
+     "a": "find",
+     "acc": [
+      "Find",
+      "buy",
+      "get"
+     ],
+     "lvl": "سهل",
+     "hint": "The question."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "You should keep your backpack ____ you at all times.",
+     "a": "with",
+     "acc": [
+      "With"
+     ],
+     "lvl": "متوسط",
+     "hint": "Don't lose it."
+    },
+    {
+     "t": "mc",
+     "q": "Sheets and pillows are in the ____ Department.",
+     "o": [
+      "Home",
+      "Women's",
+      "Men's",
+      "Toy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Fourth floor."
+    },
+    {
+     "t": "tf",
+     "q": "The girl prefers the silver earrings.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "The gold ones."
+    }
+   ],
+   "summary": [
+    "Directory: 2nd Women's, 3rd Men's, 4th Home",
+    "Where can I find...? In the Home Department, on the fourth floor",
+    "This belt is a bargain; wallets are on sale",
+    "Whose backpack is that? It's mine."
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), store directory (10 min), at the store dialogues (10 min), Quick Check (8 min), pair work (12 min)",
+    "misconceptions": "Floors and departments mixed up",
+    "diff": "Support: the directory. Challenge: plan what you would buy on each floor"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_10_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "Grammar: Whose, Possessives, One/Ones, Too",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, pages 88-89, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use possessive adjectives and pronouns: my/mine, her/hers",
+    "Ask and answer with whose: Whose backpack is this? It's mine.",
+    "Use one/ones: The green one. The leather ones.",
+    "Use too: too small, too big"
+   ],
+   "hook": {
+    "q": "Whose glasses are these?",
+    "a": "They're hers. They belong to that lady."
+   },
+   "vocab": [
+    [
+     "belong to",
+     "be owned by"
+    ],
+    [
+     "windbreaker",
+     "a light jacket for wind"
+    ],
+    [
+     "hole",
+     "an opening in cloth"
+    ],
+    [
+     "size",
+     "how big or small clothes are"
+    ],
+    [
+     "leather",
+     "material from animal skin"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Possessives",
+     "head": [
+      "Possessive adjective",
+      "Possessive pronoun"
+     ],
+     "rows": [
+      [
+       "my backpack",
+       "mine"
+      ],
+      [
+       "your backpack",
+       "yours"
+      ],
+      [
+       "his backpack",
+       "his"
+      ],
+      [
+       "her backpack",
+       "hers"
+      ],
+      [
+       "our backpack",
+       "ours"
+      ],
+      [
+       "their backpack",
+       "theirs"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Whose + one/ones + too",
+     "b": [
+      "Whose backpack is this? It's mine. It belongs to me.",
+      "Whose glasses are these? They're hers. They belong to that lady.",
+      "Which coat do you like? The green one.",
+      "Which boots do you prefer? The leather ones.",
+      "This jacket is too small for me, and the shoes are too big."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Is this Ali's windbreaker? Yes, it's ____.",
+     "o": [
+      "his",
+      "him",
+      "he",
+      "hers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ali is a boy."
+    },
+    {
+     "t": "mc",
+     "q": "Whose windbreaker is this? It's ____.",
+     "o": [
+      "Ali's",
+      "Ali",
+      "he",
+      "him"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Ali + 's."
+    },
+    {
+     "t": "mc",
+     "q": "Are these your socks? They aren't ____.",
+     "o": [
+      "mine",
+      "my",
+      "me",
+      "I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No noun after."
+    },
+    {
+     "t": "mc",
+     "q": "I think they're Ali's. They're ____ size.",
+     "o": [
+      "his",
+      "him",
+      "he",
+      "hers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Before a noun."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "My socks don't have holes. I think they're Fahd's. Are these yours? Yes, they smell like ____.",
+     "o": [
+      "mine",
+      "my",
+      "me",
+      "I"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like my socks."
+    },
+    {
+     "t": "mc",
+     "q": "Which coat do you like? The green ____.",
+     "o": [
+      "one",
+      "ones",
+      "coat's",
+      "it"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Singular."
+    },
+    {
+     "t": "mc",
+     "q": "Which boots do you prefer? The leather ____.",
+     "o": [
+      "ones",
+      "one",
+      "it",
+      "them"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Plural."
+    },
+    {
+     "t": "mc",
+     "q": "The shoes are too big. Too means ____.",
+     "o": [
+      "more than wanted",
+      "a little",
+      "not",
+      "very good"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Too much."
+    },
+    {
+     "t": "fill",
+     "q": "Whose backpack is this? It belongs ____ me.",
+     "a": "to",
+     "acc": [
+      "To"
+     ],
+     "lvl": "متوسط",
+     "hint": "belong..."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "This jacket is too small ____ me.",
+     "a": "for",
+     "acc": [
+      "For"
+     ],
+     "lvl": "متوسط",
+     "hint": "too small..."
+    },
+    {
+     "t": "mc",
+     "q": "Which is a possessive pronoun?",
+     "o": [
+      "ours",
+      "our",
+      "us",
+      "we"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Stands alone."
+    },
+    {
+     "t": "tf",
+     "q": "Hers is a possessive adjective.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It's a possessive pronoun."
+    }
+   ],
+   "summary": [
+    "my/mine, your/yours, his/his, her/hers, our/ours, their/theirs",
+    "Whose backpack is this? It's mine. It belongs to me.",
+    "The green one; the leather ones",
+    "Too small, too big"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), possessives (10 min), whose questions (8 min), one/ones and too (10 min), conversation exercise (12 min)",
+    "misconceptions": "its vs it's; one for plural nouns",
+    "diff": "Support: the table. Challenge: ask and answer whose about five classroom objects"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_10_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "Listening: Store Ad + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, pages 89-90, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and fill in the missing information in an ad",
+    "Practice linked sounds between words",
+    "Talk about your shopping habits",
+    "Say what you spend your money on"
+   ],
+   "hook": {
+    "q": "Do you shop online? Why or why not?",
+    "a": "No, I don't. I like to see things before I buy them."
+   },
+   "vocab": [
+    [
+     "ad",
+     "advertisement: a notice that sells something"
+    ],
+    [
+     "link",
+     "join sounds together when speaking"
+    ],
+    [
+     "habit",
+     "something you do regularly"
+    ],
+    [
+     "spend",
+     "use money to buy things"
+    ],
+    [
+     "expensive",
+     "costing a lot of money"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: the ad",
+     "b": [
+      "Listen to the store advertisement.",
+      "Fill in the missing information: prices, items, floors, times.",
+      "Write what is on sale and where to find it."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: linked sounds",
+     "b": [
+      "Certain sounds are often linked between words. They are pronounced together.",
+      "The shoes are too small.",
+      "The belt is on sale. The hats are on sale.",
+      "The child is in the toy department."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Do you shop online? Why or why not? What do you buy online?",
+      "Do you like to go shopping? Where do you usually shop?",
+      "What are popular places for shopping?",
+      "What things do you spend your money on? How much money do you spend each week?",
+      "What is the most expensive thing you have ever bought?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "An ad is ____.",
+     "o": [
+      "a notice that sells something",
+      "a kind of shop",
+      "a price",
+      "a floor"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Advertisement."
+    },
+    {
+     "t": "mc",
+     "q": "Linked sounds are pronounced ____.",
+     "o": [
+      "together",
+      "separately",
+      "slowly",
+      "loudly"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Between words."
+    },
+    {
+     "t": "mc",
+     "q": "A habit is ____.",
+     "o": [
+      "something you do regularly",
+      "a one-time event",
+      "a store",
+      "a price"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Regular."
+    },
+    {
+     "t": "fill",
+     "q": "What things do you spend your money ____?",
+     "a": "on",
+     "acc": [
+      "On"
+     ],
+     "lvl": "سهل",
+     "hint": "spend...on."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The child is in the ____ department.",
+     "o": [
+      "toy",
+      "home",
+      "men's",
+      "women's"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The most expensive thing I ever bought was ____.",
+     "o": [
+      "a phone",
+      "free",
+      "cheap",
+      "on sale"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Your answer."
+    },
+    {
+     "t": "mc",
+     "q": "Popular places for shopping are malls and ____.",
+     "o": [
+      "souqs",
+      "schools",
+      "hospitals",
+      "libraries"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Traditional markets."
+    },
+    {
+     "t": "tf",
+     "q": "On sale means at a higher price.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Lower."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "How much money do you spend each ____?",
+     "a": "week",
+     "acc": [
+      "Week"
+     ],
+     "lvl": "سهل",
+     "hint": "Every seven days."
+    },
+    {
+     "t": "mc",
+     "q": "The hats are on sale has linked sounds between ____.",
+     "o": [
+      "the words",
+      "letters",
+      "sentences",
+      "speakers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Words join."
+    },
+    {
+     "t": "tf",
+     "q": "Expensive means costing little money.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "A lot."
+    }
+   ],
+   "summary": [
+    "Listening: complete the store ad",
+    "Pronunciation: linked sounds between words",
+    "Talk about where you shop and what you buy",
+    "Say what you spend your money on each week"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and ad completion (15 min), pronunciation (8 min), About You discussion (17 min)",
+    "misconceptions": "Words spoken separately in natural speech",
+    "diff": "Support: the ad frame. Challenge: write your own store ad"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_10_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "Conversation: Teenage Shopping Habits",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, page 90, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the interview about shopping habits",
+    "Use Real Talk: Do you mind + -ing, Not at all, Not really",
+    "Say why some teens don't shop online",
+    "Do a survey about classmates' shopping habits"
+   ],
+   "hook": {
+    "q": "Why doesn't Faisal shop online?",
+    "a": "He doesn't trust the security features on the Internet."
+   },
+   "vocab": [
+    [
+     "survey",
+     "questions asked to many people"
+    ],
+    [
+     "trust",
+     "believe something is safe or true"
+    ],
+    [
+     "security",
+     "protection from danger or theft"
+    ],
+    [
+     "payment",
+     "giving money for something"
+    ],
+    [
+     "designer clothes",
+     "clothes by famous brands"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Interviewer: I'm from Teenage Express magazine. We're doing a survey of teenage shopping habits. Do you mind answering a few questions?",
+      "Faisal: Not at all. What do you want to know?",
+      "Interviewer: Do you shop online? Faisal: No, I never shop online.",
+      "Interviewer: Why not? Faisal: I don't trust the security features on the Internet.",
+      "Interviewer: What about your friends? Faisal: Very few shop online or make payments via the computer.",
+      "Interviewer: And do you like to buy designer clothes? Faisal: Not really. I like clothes that aren't too expensive and that are comfortable.",
+      "Interviewer: And in general, what do you spend most of your money on? Faisal: I spend my money mostly on food, video games, and... electronic stuff."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "Do you mind + verb + -ing = a polite request.",
+      "Not at all. = a response to Do you mind? to agree to the request.",
+      "Not really. = a polite way to answer no.",
+      "stuff = things in general."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Do a similar survey about the shopping habits of your classmates.",
+      "Ask: Do you shop online? What do you buy?",
+      "Ask: What do they spend their money on?",
+      "Report the results to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What is the interviewer doing in the mall?",
+     "o": [
+      "Doing a survey of teenage shopping habits",
+      "Selling clothes",
+      "Buying shoes",
+      "Meeting friends"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From Teenage Express."
+    },
+    {
+     "t": "mc",
+     "q": "Why doesn't Faisal shop online?",
+     "o": [
+      "He doesn't trust the security features on the Internet",
+      "He has no computer",
+      "It is too expensive",
+      "He can't type"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Trust."
+    },
+    {
+     "t": "mc",
+     "q": "Faisal likes clothes that ____.",
+     "o": [
+      "aren't too expensive and are comfortable",
+      "are designer",
+      "are very expensive",
+      "are from the Internet"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "He spends his money mostly on ____.",
+     "o": [
+      "food, video games, and electronic stuff",
+      "books",
+      "clothes",
+      "toys"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Do you mind answering a few questions? is ____.",
+     "o": [
+      "a polite request",
+      "an order",
+      "a complaint",
+      "a joke"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Not at all means ____.",
+     "o": [
+      "yes, I agree to the request",
+      "no, go away",
+      "maybe later",
+      "I don't know"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Agreeing."
+    },
+    {
+     "t": "mc",
+     "q": "Not really is a polite way to say ____.",
+     "o": [
+      "no",
+      "yes",
+      "maybe",
+      "always"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Stuff means ____.",
+     "o": [
+      "things in general",
+      "money only",
+      "clothes only",
+      "food only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "mind",
+      "Do",
+      "answering",
+      "you",
+      "questions",
+      "a few"
+     ],
+     "a": [
+      "Do",
+      "you",
+      "mind",
+      "answering",
+      "a",
+      "few",
+      "questions"
+     ],
+     "lvl": "متوسط",
+     "hint": "Do first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Very few shop online or make payments ____ the computer.",
+     "a": "via",
+     "acc": [
+      "Via",
+      "on",
+      "through"
+     ],
+     "lvl": "متوسط",
+     "hint": "By way of."
+    },
+    {
+     "t": "mc",
+     "q": "A survey asks questions to ____.",
+     "o": [
+      "many people",
+      "one person",
+      "nobody",
+      "only friends"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Many."
+    },
+    {
+     "t": "tf",
+     "q": "Faisal always shops online.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Never."
+    }
+   ],
+   "summary": [
+    "Interview: survey of teenage shopping habits",
+    "Faisal never shops online: he doesn't trust security",
+    "He spends on food, video games, electronic stuff",
+    "Real Talk: Do you mind...? Not at all. Not really. stuff"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), About the Conversation (8 min), class survey (14 min)",
+    "misconceptions": "Not at all as a refusal",
+    "diff": "Support: the conversation. Challenge: survey five classmates and report"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_10_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "Reading: The Best Place to Shop - and Be!",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, page 91, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about traditional markets around the world and in Riyadh",
+    "Know what Haraj, Al-Bat'ha, Al-Thumairi and Al-Deira sell",
+    "Find words that mean low cost: bargains, cheap, a fraction of the price",
+    "Discuss the cultural experience of souqs"
+   ],
+   "hook": {
+    "q": "Looking for a camel? Where do you go in Riyadh?",
+    "a": "Souq Al-Jimal. They come in all shapes, colors, and sizes."
+   },
+   "vocab": [
+    [
+     "souq",
+     "a traditional market"
+    ],
+    [
+     "secondhand",
+     "used, not new"
+    ],
+    [
+     "boutique",
+     "a small shop for fashion"
+    ],
+    [
+     "antiques",
+     "old valuable things"
+    ],
+    [
+     "livestock",
+     "farm animals like camels and sheep"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Street markets",
+     "b": [
+      "In an age where you can buy almost anything on the Internet, thousands of people all over the world still prefer to do their shopping in traditional places.",
+      "In general, shoppers look for bargains, and the best prices are usually found in street markets.",
+      "Many markets around the world have a similar lively atmosphere and sell nearly anything you can imagine: from jewelry and clothes, fresh produce, spices, and fish, to carpets, electronics, and livestock."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Haraj and Al-Bat'ha",
+     "b": [
+      "Riyadh has some of the world's most beautiful modern shopping malls, with designer boutiques and brand names. But if you're looking for real bargains, you'll head for some of the traditional souqs in town.",
+      "Haraj is a secondhand market just east of the city. Dress in Chanel and Armani for a fraction of the price, or get that new kitchen appliance. Many of the so-called used items aren't used at all.",
+      "Al-Bat'ha District is home to many traditional markets: electronics and watches, jewelry, perfume, furniture, car accessories, bicycles, or food, at often ridiculous prices."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Al-Thumairi, Al-Deira, Souq Al-Jimal",
+     "b": [
+      "For more traditional goods, antiques, and souvenirs check out Al-Thumairi near the Al-Masmak Fort. This is particularly popular with tourists.",
+      "Nearby is the Al-Deira market where everything is worth its weight in gold, literally.",
+      "Looking for a camel? They come in all shapes, colors, and sizes at Souq Al-Jimal."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "More than shopping",
+     "b": [
+      "Visitors go to the local souqs for more than just shopping.",
+      "You can see and meet an amazing mixture of people from around the world.",
+      "Many feel that the cultural experience is the main attraction of these markets."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What is similar about street markets around the world?",
+     "o": [
+      "A lively atmosphere and they sell nearly anything",
+      "They all sell gold",
+      "They are all new",
+      "They are expensive"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Does Haraj only sell used items?",
+     "o": [
+      "No, many so-called used items aren't used at all",
+      "Yes, everything is old",
+      "Only furniture",
+      "Only clothes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "For a fraction of the price means ____.",
+     "o": [
+      "much cheaper",
+      "more expensive",
+      "free",
+      "the same price"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A small part."
+    },
+    {
+     "t": "mc",
+     "q": "Al-Thumairi is popular with ____.",
+     "o": [
+      "tourists",
+      "farmers",
+      "children only",
+      "pilots"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Souvenirs and antiques."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Al-Deira market: everything is worth its weight in ____.",
+     "o": [
+      "gold",
+      "silver",
+      "water",
+      "paper"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Literally."
+    },
+    {
+     "t": "mc",
+     "q": "Where can you find a camel?",
+     "o": [
+      "Souq Al-Jimal",
+      "Al-Deira",
+      "Haraj",
+      "the mall"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Al-Bat'ha sells electronics, watches, jewelry, perfume, furniture and ____.",
+     "o": [
+      "food and bicycles",
+      "camels",
+      "gold only",
+      "books only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They sell it all."
+    },
+    {
+     "t": "mc",
+     "q": "The main attraction of traditional markets for many visitors is ____.",
+     "o": [
+      "the cultural experience",
+      "the air conditioning",
+      "the fast food",
+      "the parking"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Meet people."
+    },
+    {
+     "t": "fill",
+     "q": "Shoppers look for ____, and the best prices are usually found in street markets.",
+     "a": "bargains",
+     "acc": [
+      "Bargains"
+     ],
+     "lvl": "متوسط",
+     "hint": "Low prices."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Haraj is a ____ market just east of the city.",
+     "a": "secondhand",
+     "acc": [
+      "Secondhand",
+      "second-hand",
+      "used"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not new."
+    },
+    {
+     "t": "mc",
+     "q": "A ridiculous price is ____.",
+     "o": [
+      "very low, hard to believe",
+      "very high",
+      "normal",
+      "fixed"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Riyadh has no modern shopping malls.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It has beautiful modern malls."
+    }
+   ],
+   "summary": [
+    "Street markets: lively, sell nearly anything, best prices",
+    "Haraj: secondhand; Al-Bat'ha: everything at low prices",
+    "Al-Thumairi: antiques and souvenirs; Al-Deira: gold; Souq Al-Jimal: camels",
+    "The cultural experience is the main attraction"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the text (12 min), the four markets (10 min), After Reading (10 min), discussion (8 min)",
+    "misconceptions": "Haraj = only used items",
+    "diff": "Support: the market cards. Challenge: describe a souq you visited"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_10_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "Writing: Shopping Online vs in a Store",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, page 92, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about the advantages of e-shopping",
+    "Use you for people in general in informal writing",
+    "Compare advantages and disadvantages of both ways to shop",
+    "Write which you prefer and why"
+   ],
+   "hook": {
+    "q": "What are the advantages of shopping online?",
+    "a": "It's convenient, quick, and easy. You can compare prices in a few minutes."
+   },
+   "vocab": [
+    [
+     "convenient",
+     "easy and saving time"
+    ],
+    [
+     "compare",
+     "look at two things and see the differences"
+    ],
+    [
+     "guarantee",
+     "a promise from the store"
+    ],
+    [
+     "refund",
+     "money back for a returned product"
+    ],
+    [
+     "exchange",
+     "give back a thing and take another"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Against the malls",
+     "b": [
+      "Personally, I can't stand shopping in department stores or malls.",
+      "They're too crowded, and it takes too long to find what you want.",
+      "You buy something and then a week later, you see it on sale."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "For e-shopping",
+     "b": [
+      "I prefer to do my shopping online. It's convenient, quick, and easy.",
+      "When you know what you want, it takes just a few minutes to compare prices.",
+      "A lot of e-stores guarantee the lowest price, and they also make exchanges or refund your money when you are not satisfied with a product.",
+      "Many people think e-shopping isn't safe, but that's not true. You need to choose well-known and secure websites.",
+      "You don't have to use a credit card because there are other ways to pay without giving personal information."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "What the writer buys",
+     "b": [
+      "I usually buy electronic stuff, accessories for my bike, and sports clothes.",
+      "I am never disappointed with the things I buy. Only once, I exchanged a bicycle helmet because it was too small.",
+      "I think that I save money this way, because I only buy what I want. I don't spend money on things that I don't need."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Writing Corner",
+     "b": [
+      "In informal writing, the subject you can refer to any person or people in general.",
+      "You can save time when you shop online, but you can't see the product in person.",
+      "When you shop in a store, you can try clothes on before you buy them."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The writer can't stand malls because ____.",
+     "o": [
+      "they're too crowded and it takes too long",
+      "they are too cheap",
+      "they are closed",
+      "they are small"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Crowded."
+    },
+    {
+     "t": "mc",
+     "q": "E-shopping is convenient, quick and ____.",
+     "o": [
+      "easy",
+      "slow",
+      "dangerous",
+      "expensive"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "E-stores guarantee the lowest price and also ____.",
+     "o": [
+      "make exchanges or refund your money",
+      "deliver by camel",
+      "give free food",
+      "close early"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Money back."
+    },
+    {
+     "t": "mc",
+     "q": "To shop safely online, choose ____.",
+     "o": [
+      "well-known and secure websites",
+      "any website",
+      "the cheapest site",
+      "new sites"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Secure."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The writer usually buys ____.",
+     "o": [
+      "electronic stuff, bike accessories and sports clothes",
+      "books",
+      "food",
+      "toys"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "He exchanged a bicycle helmet because ____.",
+     "o": [
+      "it was too small",
+      "it was broken",
+      "it was expensive",
+      "he didn't like the color"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Size."
+    },
+    {
+     "t": "mc",
+     "q": "He saves money because he only buys ____.",
+     "o": [
+      "what he wants",
+      "expensive things",
+      "gifts",
+      "sale items"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "No extra spending."
+    },
+    {
+     "t": "mc",
+     "q": "In informal writing, you can refer to ____.",
+     "o": [
+      "any person or people in general",
+      "only the writer",
+      "only the reader",
+      "children"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Writing Corner."
+    },
+    {
+     "t": "fill",
+     "q": "You don't have to use a credit card. There are other ways to ____ without giving personal information.",
+     "a": "pay",
+     "acc": [
+      "Pay"
+     ],
+     "lvl": "متوسط",
+     "hint": "Payment."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "A refund is your ____ back for a returned product.",
+     "a": "money",
+     "acc": [
+      "Money"
+     ],
+     "lvl": "سهل",
+     "hint": "Return."
+    },
+    {
+     "t": "mc",
+     "q": "In a store, you can try clothes ____ before you buy them.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "for"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "try on."
+    },
+    {
+     "t": "tf",
+     "q": "The writer is always disappointed with what he buys.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Never disappointed."
+    }
+   ],
+   "summary": [
+    "Malls: crowded, slow; e-shopping: convenient, quick, easy",
+    "E-stores: lowest price, exchanges, refunds",
+    "Choose well-known, secure websites; pay without a credit card",
+    "Write: compare store and online shopping, say your preference"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), read the text (10 min), Writing Corner (8 min), advantages/disadvantages chart (10 min), write the comparison (12 min)",
+    "misconceptions": "All websites are safe; refund vs exchange",
+    "diff": "Support: the chart. Challenge: give three advantages for each way"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_10_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 10: It's a Bargain!",
+   "title": "Project: Store Advertisement + Can/May/Could, May/Might",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 10 It's a Bargain!, page 93, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Ask for permission with can, may, could",
+    "Give and refuse permission: Yes, you can. No, you can't.",
+    "Use may and might for possibility",
+    "Design a department store advertisement for teenagers"
+   ],
+   "hook": {
+    "q": "May I use your computer? Give permission.",
+    "a": "Yes, you may."
+   },
+   "vocab": [
+    [
+     "permission",
+     "asking to be allowed to do something"
+    ],
+    [
+     "possibility",
+     "something that can happen"
+    ],
+    [
+     "refund",
+     "money back"
+    ],
+    [
+     "discount",
+     "a lower price"
+    ],
+    [
+     "gift wrap",
+     "pretty paper around a present"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Asking for permission",
+     "b": [
+      "Can I have another cookie? Yes, you can. / No, you can't.",
+      "May I use your computer? Yes, you may. / No, you may not.",
+      "Could we come with you? May and could are more formal.",
+      "Can and could also make requests and offers: Could you bring me some water? We can gift wrap that for you."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "May / might for possibility",
+     "b": [
+      "We use may and might to show possibility or uncertainty.",
+      "We may go shopping this evening.",
+      "She might not come to class today."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Questions and answers at the store",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "Can I try these shoes on?",
+       "Yes. What size do you take?"
+      ],
+      [
+       "May I pay by check?",
+       "Sorry, we only take cash and credit cards."
+      ],
+      [
+       "Can you lend me some money?",
+       "That depends. How much?"
+      ],
+      [
+       "May I have a bigger bag, please?",
+       "Sure. Is this one big enough?"
+      ],
+      [
+       "Could I see that gold necklace?",
+       "Certainly. Do you like this color?"
+      ],
+      [
+       "Could you wrap this? It's a gift.",
+       "Of course."
+      ],
+      [
+       "Could I have a student discount?",
+       "Of course. May I see your student card?"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: a store advertisement",
+     "steps": [
+      "In a group, brainstorm ideas for a department store advertisement to attract teenagers.",
+      "Write the ad: store name, sales, prices, floors.",
+      "Design the advertisement with colors and drawings.",
+      "Display it in class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Can I try these shoes on? Yes. What ____ do you take?",
+     "o": [
+      "size",
+      "color",
+      "price",
+      "brand"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Shoes."
+    },
+    {
+     "t": "mc",
+     "q": "May I pay by check? Sorry, we only take ____.",
+     "o": [
+      "cash and credit cards",
+      "checks",
+      "gifts",
+      "coupons"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not checks."
+    },
+    {
+     "t": "mc",
+     "q": "Can you lend me some money? That depends. ____?",
+     "o": [
+      "How much",
+      "What color",
+      "Where",
+      "When"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Money."
+    },
+    {
+     "t": "mc",
+     "q": "Could I have a student discount? Of course. May I see your ____?",
+     "o": [
+      "student card",
+      "money",
+      "bag",
+      "jacket"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Proof."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Can I return this jacket? There's a hole in the ____.",
+     "o": [
+      "sleeve",
+      "pocket",
+      "collar",
+      "button"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the exercise."
+    },
+    {
+     "t": "mc",
+     "q": "We can't give refunds, but you ____ choose another item from the store.",
+     "o": [
+      "can",
+      "may not",
+      "can't",
+      "must"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Permission."
+    },
+    {
+     "t": "mc",
+     "q": "We may go shopping this evening. May shows ____.",
+     "o": [
+      "possibility",
+      "permission",
+      "obligation",
+      "ability"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Maybe."
+    },
+    {
+     "t": "mc",
+     "q": "She might not come to class today. Might means she ____.",
+     "o": [
+      "possibly won't come",
+      "must come",
+      "always comes",
+      "can't come ever"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Uncertain."
+    },
+    {
+     "t": "fill",
+     "q": "Could you wrap this? It's a ____.",
+     "a": "gift",
+     "acc": [
+      "Gift",
+      "present"
+     ],
+     "lvl": "سهل",
+     "hint": "A present."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I can give you a ten percent ____ the next time you shop here.",
+     "a": "discount",
+     "acc": [
+      "Discount"
+     ],
+     "lvl": "متوسط",
+     "hint": "Lower price."
+    },
+    {
+     "t": "mc",
+     "q": "Which is more formal?",
+     "o": [
+      "May I use your computer?",
+      "Can I use your computer?",
+      "Gimme your computer",
+      "I use your computer"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "May."
+    },
+    {
+     "t": "tf",
+     "q": "Could is only for the past here.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Polite requests and permission."
+    }
+   ],
+   "summary": [
+    "Ask permission: can, may, could (may/could more formal)",
+    "Give: Yes, you can/may; refuse: No, you can't/may not",
+    "May/might show possibility",
+    "Project: design a store ad for teenagers"
+   ],
+   "teacher": {
+    "materials": "Student book, paper for the ad",
+    "flow": "Warm-up (5 min), permission modals (10 min), may/might (8 min), match questions and answers (10 min), ad project (12 min)",
+    "misconceptions": "may not = don't have to; could as past only",
+    "diff": "Support: the table. Challenge: role-play returning an item to a store"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
