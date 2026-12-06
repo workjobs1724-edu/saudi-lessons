@@ -1,0 +1,978 @@
+{
+ "7": [
+  {
+   "id": "g7en_exp3_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 9-12",
+   "title": "Language Review: Units 9-12",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 9-12, pages 110-113, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Review likes and dislikes with jobs and activities",
+    "Review schedules, adverbs of frequency, can/can't, should, and must",
+    "Read English signs and say what they mean"
+   ],
+   "hook": {
+    "q": "Do you like to work with computers? What job is good for you?",
+    "a": "A website designer. The job questions match your likes to jobs."
+   },
+   "vocab": [
+    [
+     "graduation",
+     "the celebration when you finish school"
+    ],
+    [
+     "celebrate",
+     "to do something special for a happy event"
+    ],
+    [
+     "fireworks",
+     "colored lights that explode in the sky"
+    ],
+    [
+     "formal",
+     "clothes for special events, not casual"
+    ],
+    [
+     "sign",
+     "words and pictures that give information in public places"
+    ],
+    [
+     "survey",
+     "questions you ask many people"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Jobs and likes",
+     "b": [
+      "Do you like to be with people? work with computers? work outdoors? make things? sit at a desk all day? cook? drive vehicles? draw? work with plants or animals? write stories? talk on the phone? solve problems?",
+      "Jobs in the pictures: website designer, doctor, writer, artist, carpenter, veterinarian.",
+      "Share in a group: What jobs are good for you? Do they agree on a job? Do you agree with them?"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Schedules and activities",
+     "steps": [
+      "Write your schedule, then interview classmates: What time do you usually get up? eat breakfast? leave for school? eat lunch? have math class? have science class? eat dinner? do your homework? go to bed? get up on Saturday?",
+      "Whose schedule is most like yours?",
+      "Find people in your class who: ride a horse, repair a car, ski, like to draw, are good at sports, play basketball, play chess, like to act, drive, are good at math, ice-skate, write stories, rollerblade, surf the Internet, like to travel, work out at a gym, take photographs, use computer software, like to sew, cook, speak two languages, like to tell jokes.",
+      "Choose four activities and write how often you do them: I never drive a car."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "should, shouldn't, must, mustn't",
+     "head": [
+      "Question",
+      "Example answer"
+     ],
+     "rows": [
+      [
+       "What should your class do to celebrate graduation?",
+       "We should watch fireworks. / We should decorate the school."
+      ],
+      [
+       "What should you wear to graduation? What shouldn't you wear?",
+       "You should wear formal clothes. You shouldn't wear sandals."
+      ],
+      [
+       "What should Fahd wear at the beach?",
+       "He should wear a raincoat? No - sunglasses and casual clothes."
+      ],
+      [
+       "What must the students do at the museum? What mustn't they do?",
+       "They must be quiet. They mustn't touch the objects."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "English signs",
+     "b": [
+      "We can hear and read English every day: in malls and hotels, at the beach and the airport, on TV and the Internet, and in the streets.",
+      "Look at the signs and write what they mean. Example: EXIT = Go out this way.",
+      "Find and draw more signs in English. Present them to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What should your class do to celebrate graduation?",
+     "o": [
+      "Watch fireworks.",
+      "Open an account.",
+      "Ride a canoe.",
+      "Go to the dentist."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A celebration!"
+    },
+    {
+     "t": "mc",
+     "q": "At the museum, students mustn't ____ the objects.",
+     "o": [
+      "touch",
+      "see",
+      "look at",
+      "photograph"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hands off!"
+    },
+    {
+     "t": "mc",
+     "q": "Write your schedule: What time do you usually ____? (first question)",
+     "o": [
+      "get up",
+      "got up",
+      "getting up",
+      "gets up"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "usually + base verb."
+    },
+    {
+     "t": "fill",
+     "q": "You should wear ____ clothes to graduation.",
+     "a": "formal",
+     "acc": [
+      "Formal"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not casual!"
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "An EXIT sign means ____.",
+     "o": [
+      "Go out this way.",
+      "Come in.",
+      "Be quiet.",
+      "Don't touch."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Out!"
+    },
+    {
+     "t": "tf",
+     "q": "You should wear sandals to graduation.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Formal event!"
+    },
+    {
+     "t": "fill",
+     "q": "I never ____ a car. (0% of the time)",
+     "a": "drive",
+     "acc": [
+      "drives"
+     ],
+     "lvl": "سهل",
+     "hint": "never + base verb."
+    },
+    {
+     "t": "mc",
+     "q": "Which job fits a person who likes to work with plants or animals?",
+     "o": [
+      "veterinarian",
+      "website designer",
+      "writer",
+      "carpenter"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Animals!"
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "should",
+      "We",
+      "decorate",
+      "the school"
+     ],
+     "a": [
+      "We",
+      "should",
+      "decorate",
+      "the",
+      "school"
+     ],
+     "lvl": "سهل",
+     "hint": "Subject + should + verb."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "At the beach, Fahd should wear ____.",
+     "o": [
+      "sunglasses",
+      "a suit",
+      "a tie",
+      "boots"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Sunny!"
+    },
+    {
+     "t": "fill",
+     "q": "Students must be ____ at the museum.",
+     "a": "quiet",
+     "acc": [
+      "Quiet"
+     ],
+     "lvl": "سهل",
+     "hint": "No noise."
+    },
+    {
+     "t": "mc",
+     "q": "The word bank has nouns (boots, fireworks), verbs (decorate, hang out), and ____.",
+     "o": [
+      "adjectives (casual, formal, quiet, traditional)",
+      "adverbs",
+      "prepositions",
+      "numbers"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Three groups."
+    }
+   ],
+   "summary": [
+    "Review: Do you like to ...? matches likes to jobs (website designer, doctor, writer, artist, carpenter, veterinarian)",
+    "Schedules: What time do you usually ...? + always/usually/sometimes/never",
+    "should/shouldn't for advice; must/mustn't for rules",
+    "English is everywhere: read signs and say what they mean"
+   ],
+   "teacher": {
+    "materials": "Student book, schedule chart, signs",
+    "flow": "Warm-up (5 min), jobs and likes (10 min), schedule interview (10 min), should/must practice (12 min), signs (8 min)",
+    "misconceptions": "Mixing should (advice) and must (rule); using to after should and must",
+    "diff": "Support: word bank sorted on the board. Challenge: write five rules for your classroom with must/mustn't"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp3_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 9-12",
+   "title": "Reading: English Everywhere",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 9-12, pages 114-115, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about English in everyday life",
+    "Find examples of English words in food, computers, clothes, and greetings",
+    "Discuss why it is important to know English"
+   ],
+   "hook": {
+    "q": "Name an English word you used today outside the classroom.",
+    "a": "Examples: burger, jeans, OK, mouse, T-shirt. English is everywhere!"
+   },
+   "vocab": [
+    [
+     "come across",
+     "to find or meet by chance"
+    ],
+    [
+     "complain",
+     "to say you are not happy about something"
+    ],
+    [
+     "jargon",
+     "special words used by a group, like computer words"
+    ],
+    [
+     "abbreviation",
+     "a short form of a word, like OK"
+    ],
+    [
+     "label",
+     "the writing on a product"
+    ],
+    [
+     "subtitles",
+     "words at the bottom of a film"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "English Everywhere",
+     "b": [
+      "Some teachers and students complain that they don't use any English outside the classroom. Think about it: we read, hear, and use English all the time.",
+      "Words for food like burger or chips.",
+      "Computer jargon that is also used in general English, such as window, mouse, click, drag.",
+      "Words for clothes like jeans or T-shirt.",
+      "Short greetings or abbreviations like Hello or OK."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "English outside the classroom",
+     "b": [
+      "Think of all the video games, social networks, websites, and other material on the Internet. When students search for information, they look up sources in English.",
+      "Most of the films and programs on cable TV are available in English.",
+      "Any time you walk into a mall or a supermarket and pick up different products, check the label or the instructions. Most of the information is in English.",
+      "English is everywhere, outside the classroom!"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Some students complain that they don't use any English ____.",
+     "o": [
+      "outside the classroom",
+      "in the classroom",
+      "at school",
+      "in books"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "They are wrong!"
+    },
+    {
+     "t": "mc",
+     "q": "Which is computer jargon used in general English?",
+     "o": [
+      "mouse",
+      "table",
+      "karate",
+      "sandals"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Click it!"
+    },
+    {
+     "t": "mc",
+     "q": "Most of the films on cable TV are available in ____.",
+     "o": [
+      "English",
+      "Arabic only",
+      "French",
+      "Spanish"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Read the text."
+    },
+    {
+     "t": "fill",
+     "q": "Words for clothes like ____ or T-shirt.",
+     "a": "jeans",
+     "acc": [
+      "Jeans"
+     ],
+     "lvl": "سهل",
+     "hint": "You wear them."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Yes or no: There are no English labels on products at the supermarket.",
+     "o": [
+      "No",
+      "Yes"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Check the label!"
+    },
+    {
+     "t": "tf",
+     "q": "Students don't need English when they search for information on the Internet.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "They look up sources in English."
+    },
+    {
+     "t": "fill",
+     "q": "Short greetings or abbreviations like Hello or ____.",
+     "a": "OK",
+     "acc": [
+      "ok",
+      "Ok"
+     ],
+     "lvl": "سهل",
+     "hint": "Two letters."
+    },
+    {
+     "t": "mc",
+     "q": "When you pick up a product, you can check the label or the ____.",
+     "o": [
+      "instructions",
+      "homework",
+      "schedule",
+      "survey"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "How to use it."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "What is computer jargon? ____.",
+     "o": [
+      "Special computer words like window, mouse, click, drag",
+      "Words for food",
+      "Long films",
+      "School rules"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Find it in the text."
+    },
+    {
+     "t": "fill",
+     "q": "English words for food: burger or ____.",
+     "a": "chips",
+     "acc": [
+      "Chips"
+     ],
+     "lvl": "سهل",
+     "hint": "Fast food."
+    },
+    {
+     "t": "mc",
+     "q": "Discussion: Why is it important to know English?",
+     "o": [
+      "Games, the Internet, films, travel, and information are often in English",
+      "It is not important",
+      "Only teachers need it",
+      "Only for tests"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "English is everywhere."
+    }
+   ],
+   "summary": [
+    "English outside the classroom: food (burger, chips), computers (window, mouse, click, drag), clothes (jeans, T-shirt), greetings (Hello, OK)",
+    "Internet, video games, films, and product labels are often in English",
+    "Answer yes/no about the text; discuss English words you use",
+    "English is everywhere, outside the classroom!"
+   ],
+   "teacher": {
+    "materials": "Student book, product labels",
+    "flow": "Before Reading (5 min), read the text (12 min), yes/no exercise (8 min), questions (8 min), discussion (12 min)",
+    "misconceptions": "Believing English is only a school subject; jargon means difficult words only",
+    "diff": "Support: example cards. Challenge: find five English words at home tonight and report them"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp3_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 9-12",
+   "title": "Vocabulary: Words in Groups",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 9-12, pages 117, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Match expressions with their uses",
+    "Group words into Classroom, Transportation, and Technology",
+    "Answer yes/no comprehension questions"
+   ],
+   "hook": {
+    "q": "Put these in groups: bus, mouse, pen, drone, chair, plane.",
+    "a": "Transportation: bus, plane. Technology: mouse, drone. Classroom: pen, chair."
+   },
+   "vocab": [
+    [
+     "expression",
+     "a group of words with a meaning"
+    ],
+    [
+     "reply",
+     "to answer"
+    ],
+    [
+     "transportation",
+     "ways to travel: bus, car, plane"
+    ],
+    [
+     "technology",
+     "machines and computers we use"
+    ],
+    [
+     "drone",
+     "a small flying machine with no pilot"
+    ],
+    [
+     "USB flash drive",
+     "a small thing that saves computer files"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Match the two parts",
+     "head": [
+      "Expression",
+      "When we use it"
+     ],
+     "rows": [
+      [
+       "Repeat after me",
+       "is something the teacher says."
+      ],
+      [
+       "We say How are you?",
+       "when we meet a friend."
+      ],
+      [
+       "We say How do you do?",
+       "when we meet someone for the first time."
+      ],
+      [
+       "We reply",
+       "when we write an answer to an email."
+      ],
+      [
+       "We use the mouse",
+       "to move on the screen and click."
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Put the words into groups",
+     "steps": [
+      "Classroom: bus? no - book, pen, paper, pencil, chair, partner",
+      "Transportation: bus, car, train, plane, bike, motorcycle",
+      "Technology: drone, USB flash drive, mouse, keyboard, video game, email",
+      "Words: bus, drone, USB flash drive, book, mouse, keyboard, car, train, video game, pen, email, motorcycle, paper, plane, bike, pencil, partner, chair"
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Comprehension: yes or no",
+     "head": [
+      "Sentence",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "A circle has 4 sides.",
+       "No"
+      ],
+      [
+       "When you spell your name, you need to say each letter separately.",
+       "Yes"
+      ],
+      [
+       "We put a pad under the keyboard.",
+       "No - under the mouse."
+      ],
+      [
+       "We click with the mouse.",
+       "Yes"
+      ],
+      [
+       "There are sites on the Internet.",
+       "Yes"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We say How do you do? ____.",
+     "o": [
+      "when we meet someone for the first time",
+      "when we meet a friend",
+      "in an email",
+      "in class only"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Formal first meeting."
+    },
+    {
+     "t": "mc",
+     "q": "Repeat after me is something ____ says.",
+     "o": [
+      "the teacher",
+      "the doctor",
+      "the driver",
+      "a friend"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "In class."
+    },
+    {
+     "t": "mc",
+     "q": "A drone belongs in the ____ group.",
+     "o": [
+      "Technology",
+      "Classroom",
+      "Transportation",
+      "Clothes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A machine."
+    },
+    {
+     "t": "fill",
+     "q": "We say How are you? when we meet a ____.",
+     "a": "friend",
+     "acc": [
+      "Friend"
+     ],
+     "lvl": "سهل",
+     "hint": "Friendly greeting."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A circle has 4 sides.",
+     "o": [
+      "No",
+      "Yes"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A circle has no sides."
+    },
+    {
+     "t": "mc",
+     "q": "We click with the ____.",
+     "o": [
+      "mouse",
+      "keyboard",
+      "pad",
+      "screen"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Click, click."
+    },
+    {
+     "t": "tf",
+     "q": "We put a pad under the keyboard.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Under the mouse."
+    },
+    {
+     "t": "fill",
+     "q": "A USB flash ____ saves computer files.",
+     "a": "drive",
+     "acc": [
+      "Drive"
+     ],
+     "lvl": "متوسط",
+     "hint": "USB flash ____"
+    },
+    {
+     "t": "mc",
+     "q": "bus, car, train, plane, bike, motorcycle = ____.",
+     "o": [
+      "Transportation",
+      "Technology",
+      "Classroom",
+      "Food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Ways to travel."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "We reply when we write an answer to an ____.",
+     "o": [
+      "email",
+      "exam",
+      "apple",
+      "exit"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Write back."
+    },
+    {
+     "t": "tf",
+     "q": "There are sites on the Internet.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Websites!"
+    },
+    {
+     "t": "fill",
+     "q": "When you spell your name, you say each letter ____.",
+     "a": "separately",
+     "acc": [
+      "Separately"
+     ],
+     "lvl": "متوسط",
+     "hint": "One by one."
+    }
+   ],
+   "summary": [
+    "Expressions: How are you? (a friend) vs How do you do? (first time); Repeat after me (teacher); reply (email); mouse (move and click)",
+    "Groups: Classroom (book, pen, paper, pencil, chair, partner); Transportation (bus, car, train, plane, bike, motorcycle); Technology (drone, USB flash drive, mouse, keyboard, video game, email)",
+    "Yes/no: a circle has no sides; we click with the mouse; there are sites on the Internet",
+    "Say each letter separately when you spell your name"
+   ],
+   "teacher": {
+    "materials": "Student book, word cards",
+    "flow": "Warm-up (5 min), match expressions (10 min), group the words (12 min), yes/no comprehension (10 min), review game (8 min)",
+    "misconceptions": "Mixing How are you? and How do you do?; putting a mouse only in Classroom",
+    "diff": "Support: three labeled boxes. Challenge: add two new words to each group"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_exp3_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "EXPANSION Units 9-12",
+   "title": "Chant: The English Class + Project: English Every Day",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 9-12, pages 116-117, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Chant The English Class and number the verses in order",
+    "Keep a record of what you do in English each day",
+    "Do a class survey about how much English classmates use"
+   ],
+   "hook": {
+    "q": "What's this? It's a book. What's that? What comes next in the chant?",
+    "a": "It's a pencil and crayon. The chant names classroom and transport words."
+   },
+   "vocab": [
+    [
+     "chant",
+     "words you say again and again with a rhythm"
+    ],
+    [
+     "verse",
+     "one part of a song or chant"
+    ],
+    [
+     "record",
+     "notes you keep about something"
+    ],
+    [
+     "survey",
+     "questions you ask many people"
+    ],
+    [
+     "rhythm",
+     "a regular beat in words or music"
+    ],
+    [
+     "compare",
+     "to look at two things and see what is the same or different"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Chant Along: The English Class",
+     "b": [
+      "It's a car. It's a plane. It's a bus and a train.",
+      "It's a table, a chair. It's an apple, a pear.",
+      "What's this? It's a book. It's a pen.",
+      "What's that? It's a pencil and crayon.",
+      "It's a ball. It's a bat. It's a bag and a hat.",
+      "Number the verses in the correct order. Then chant along!"
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: English every day",
+     "steps": [
+      "Keep a record of what you do in English each day. Think about what you hear, read, and see.",
+      "Compare with a partner.",
+      "Do a class survey. Find out how much English your classmates use.",
+      "Present your survey results to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The chant starts: It's a car. It's a ____.",
+     "o": [
+      "plane",
+      "train",
+      "bus",
+      "bike"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "It flies!"
+    },
+    {
+     "t": "mc",
+     "q": "What's this? It's a book. It's a ____.",
+     "o": [
+      "pen",
+      "pear",
+      "bat",
+      "hat"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You write with it."
+    },
+    {
+     "t": "mc",
+     "q": "In the project, you keep a ____ of what you do in English each day.",
+     "o": [
+      "record",
+      "resort",
+      "brochure",
+      "chant"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Notes about your day."
+    },
+    {
+     "t": "fill",
+     "q": "It's a bus and a ____.",
+     "a": "train",
+     "acc": [
+      "Train"
+     ],
+     "lvl": "سهل",
+     "hint": "On rails."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "It's a table, a chair. It's an apple, a ____.",
+     "o": [
+      "pear",
+      "pen",
+      "ball",
+      "plane"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A fruit."
+    },
+    {
+     "t": "tf",
+     "q": "In the project, you compare your record with a partner.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Step 2."
+    },
+    {
+     "t": "fill",
+     "q": "It's a ball. It's a ____. It's a bag and a hat.",
+     "a": "bat",
+     "acc": [
+      "Bat"
+     ],
+     "lvl": "سهل",
+     "hint": "For baseball."
+    },
+    {
+     "t": "mc",
+     "q": "The class survey finds out ____.",
+     "o": [
+      "how much English classmates use",
+      "who is tallest",
+      "the homework",
+      "the test date"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "About English use."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "What's that? It's a pencil and ____.",
+     "o": [
+      "crayon",
+      "chair",
+      "car",
+      "apple"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "You color with it."
+    },
+    {
+     "t": "fill",
+     "q": "Think about what you hear, ____, and see in English.",
+     "a": "read",
+     "acc": [
+      "Read"
+     ],
+     "lvl": "متوسط",
+     "hint": "Three things."
+    },
+    {
+     "t": "mc",
+     "q": "Chants help students ____.",
+     "o": [
+      "remember words with rhythm",
+      "sleep",
+      "cook",
+      "drive"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Rhythm helps memory."
+    }
+   ],
+   "summary": [
+    "Chant: It's a car. It's a plane. / It's a bus and a train. / It's a table, a chair. / It's an apple, a pear. / What's this? ... / It's a bag and a hat.",
+    "Project: keep a daily record of English you hear, read, and see",
+    "Compare with a partner; do a class survey",
+    "English is everywhere - notice it every day"
+   ],
+   "teacher": {
+    "materials": "Student book, chant audio, survey paper",
+    "flow": "Warm-up (5 min), order the verses (8 min), chant along (8 min), project record-keeping plan (12 min), class survey (12 min)",
+    "misconceptions": "Reading the chant flat without rhythm; recording only reading, not hearing and seeing English",
+    "diff": "Support: verse cards to order. Challenge: present survey results with numbers"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
