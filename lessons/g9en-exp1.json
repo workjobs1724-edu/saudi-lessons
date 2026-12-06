@@ -1,0 +1,929 @@
+{
+  "9": [
+    {
+      "id": "g9en_exp1_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 1-3",
+      "title": "Language Review: Units 1-3",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-3, pages 32-33, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Write about my childhood memories in complete sentences",
+        "Write questions for answers using the underlined words",
+        "Complete a text about Siberian tigers with the correct verb forms",
+        "Ask and answer questions about pandas"
+      ],
+      "hook": {
+        "q": "What is your earliest memory?",
+        "a": "For example: I remember playing with my favorite toy in our old house."
+      },
+      "vocab": [
+        [
+          "endangered",
+          "in danger of disappearing forever"
+        ],
+        [
+          "species",
+          "a kind of animal or plant"
+        ],
+        [
+          "in the wild",
+          "in nature, not in zoos"
+        ],
+        [
+          "vulnerable",
+          "easily hurt or in danger"
+        ],
+        [
+          "habitat",
+          "the natural home of an animal"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Childhood memories: write about",
+          "b": [
+            "Place and date of birth; earliest memories; favorite toy",
+            "Favorite teacher and best friend in elementary school",
+            "Favorite pastime as a child",
+            "Things you used to do; things you didn't use to do"
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Write questions for the answers",
+          "steps": [
+            "I don't know what I'm doing next Thursday. What are you doing next Thursday?",
+            "No, I'm going to do my homework tonight. Are you going out tonight?",
+            "He'll probably go to college after high school. What will he do after high school?",
+            "Their friends are arriving from Syria tomorrow. When are their friends arriving?",
+            "She's going to meet her sister at the mall. Where is she going to meet her sister?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Siberian tigers",
+          "b": [
+            "The Siberian tiger is an endangered species; there are now only about 400 to 500 in the wild.",
+            "They live in the forests of eastern Asia, northern China, and Manchuria, but the majority survive in the Ussuriland region of Russia.",
+            "An adult male normally weighs 440 to 660 pounds (200 to 300 kilograms) and measures about 13 feet (4 meters) from head to tail.",
+            "At one meal, a Siberian tiger can eat up to 95 pounds (45 kilograms) of meat; they sometimes hide some of their catch in trees."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pandas: ask and answer",
+          "b": [
+            "Where do pandas live? In the dense bamboo forests of southwestern China.",
+            "How many pandas remain in the wild? Only about 1,900.",
+            "How are they protected? The Chinese government and conservation organizations maintain a 'bamboo corridor' so pandas can move freely.",
+            "How much do they eat? Up to 95 pounds (45 kilograms) of bamboo per day, over about 16 hours; bamboo is 99 percent of their diet."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How many Siberian tigers are there in the wild?",
+          "o": [
+            "About 400 to 500",
+            "About 1,900",
+            "About 5,000",
+            "Millions"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Fewer than pandas."
+        },
+        {
+          "t": "fill",
+          "q": "Bamboo shoots and leaves account for 99 percent of a panda's ____.",
+          "a": "diet",
+          "acc": [
+            "Diet"
+          ],
+          "lvl": "متوسط",
+          "hint": "What it eats."
+        },
+        {
+          "t": "mc",
+          "q": "What is a 'bamboo corridor'?",
+          "o": [
+            "A protected path where pandas can move freely",
+            "A bamboo house",
+            "A zoo cage",
+            "A kind of bamboo"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The Chinese government maintains it."
+        },
+        {
+          "t": "mc",
+          "q": "Siberian tigers sometimes hide their catch in ____.",
+          "o": [
+            "trees",
+            "water",
+            "caves",
+            "sand"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "So other predators can't see it."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which question matches 'She's going to meet her sister at the mall'?",
+          "o": [
+            "Where is she going to meet her sister?",
+            "Who is her sister?",
+            "When did she meet her?",
+            "Why is she at the mall?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The underlined place."
+        },
+        {
+          "t": "tf",
+          "q": "The majority of Siberian tigers survive in the Ussuriland region of Russia.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        },
+        {
+          "t": "fill",
+          "q": "An adult giant panda eats bamboo over about ____ hours a day.",
+          "a": "16",
+          "acc": [
+            "16",
+            "sixteen"
+          ],
+          "lvl": "متوسط",
+          "hint": "More than half a day."
+        },
+        {
+          "t": "mc",
+          "q": "'Things you didn't use to do' needs:",
+          "o": [
+            "used to for past habits",
+            "the present perfect",
+            "the future with will",
+            "a time clause"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Unit 2 grammar."
+        },
+        {
+          "t": "tf",
+          "q": "Pandas live in India and China.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Only southwestern China."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "An animal in danger of disappearing forever is an ____ species.",
+          "a": "endangered",
+          "acc": [
+            "Endangered"
+          ],
+          "lvl": "سهل",
+          "hint": "Like the Siberian tiger."
+        },
+        {
+          "t": "mc",
+          "q": "Are there endangered species in your country? This question starts a:",
+          "o": [
+            "discussion",
+            "reading",
+            "listening",
+            "chant"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The Discussion box."
+        },
+        {
+          "t": "tf",
+          "q": "A Siberian tiger can eat up to 95 pounds of meat at one meal.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "45 kilograms."
+        }
+      ],
+      "summary": "Review Units 1-3: write about childhood memories (birth, earliest memories, favorite toy, teacher, friend, pastimes, things you used to do); write questions for underlined answers with the present progressive, going to, and will; complete a text about the endangered Siberian tiger (400-500 in the wild, up to 95 pounds of meat at one meal); and ask and answer about pandas (about 1,900 in the wild, protected by a bamboo corridor, eating 95 pounds of bamboo a day).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 32-33",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Childhood memories writing and pair comparison",
+          "Question-writing exercise",
+          "Siberian tigers verb forms",
+          "Pandas questions and answers, Discussion",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Mixing up panda and tiger numbers",
+          "Using will in questions about fixed arrangements"
+        ],
+        "diff": "Stronger students write two more panda questions with How long and Why"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp1_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 1-3",
+      "title": "Writing: Protect an Endangered Species",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-3, pages 33, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Imagine I work for an organization that protects animals",
+        "Choose one species to help with limited funds",
+        "Write a report about the animal I chose",
+        "Use facts and reasons to support my choice"
+      ],
+      "hook": {
+        "q": "If you could protect only one animal species, which would you choose?",
+        "a": "For example: the Arabian leopard, because it is endangered and lives in our region."
+      },
+      "vocab": [
+        [
+          "organization",
+          "a group that works for a goal"
+        ],
+        [
+          "funds",
+          "money for a purpose"
+        ],
+        [
+          "to protect",
+          "to keep safe"
+        ],
+        [
+          "report",
+          "a factual piece of writing"
+        ],
+        [
+          "reason",
+          "why you decide something"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "The writing task",
+          "steps": [
+            "Imagine you belong to an organization that helps to protect endangered or vulnerable animals.",
+            "Unfortunately, you only have funds to help one species.",
+            "Decide which animal you would like to help protect.",
+            "Write a report about it."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Ideas from this unit",
+          "b": [
+            "Siberian tiger: only 400 to 500 in the wild.",
+            "Giant panda: about 1,900 in the wild; needs a bamboo corridor.",
+            "Think of endangered or vulnerable species in your own country."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Report checklist",
+          "b": [
+            "Name the animal and where it lives.",
+            "Say how many remain and why it is in danger.",
+            "Explain what people are doing to protect it.",
+            "Say why your organization should choose this species."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The organization in the task has funds to help ____ species.",
+          "o": [
+            "one",
+            "two",
+            "ten",
+            "all"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Only one."
+        },
+        {
+          "t": "fill",
+          "q": "Money kept for a special purpose is called ____.",
+          "a": "funds",
+          "acc": [
+            "Funds"
+          ],
+          "lvl": "متوسط",
+          "hint": "The organization has limited funds."
+        },
+        {
+          "t": "mc",
+          "q": "A report about an animal should include:",
+          "o": [
+            "facts and reasons",
+            "only opinions",
+            "a story",
+            "a poem"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Factual writing."
+        },
+        {
+          "t": "mc",
+          "q": "Which animal is endangered according to the review?",
+          "o": [
+            "Siberian tiger",
+            "Camel",
+            "Horse",
+            "Sheep"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "400 to 500 in the wild."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "Vulnerable means completely safe.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Easily hurt or in danger."
+        },
+        {
+          "t": "fill",
+          "q": "A group that works for a goal is an ____.",
+          "a": "organization",
+          "acc": [
+            "Organization"
+          ],
+          "lvl": "سهل",
+          "hint": "Like a charity."
+        },
+        {
+          "t": "mc",
+          "q": "The best closing for the report:",
+          "o": [
+            "For these reasons, we should protect this species.",
+            "The end. Bye!",
+            "I don't know.",
+            "Ask someone else."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A conclusion with reasons."
+        },
+        {
+          "t": "tf",
+          "q": "The giant panda's diet is 99 percent bamboo.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Bamboo shoots and leaves."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "An animal's natural home is its ____.",
+          "a": "habitat",
+          "acc": [
+            "Habitat"
+          ],
+          "lvl": "متوسط",
+          "hint": "The panda's is the bamboo forest."
+        },
+        {
+          "t": "mc",
+          "q": "Which is a good report title?",
+          "o": [
+            "Save the Siberian Tiger",
+            "My Summer",
+            "A Funny Story",
+            "Cats and Dogs"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Matches the task."
+        },
+        {
+          "t": "tf",
+          "q": "You should explain why you chose this animal.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Reasons support your choice."
+        }
+      ],
+      "summary": "Writing task: imagine you belong to an organization that protects endangered or vulnerable animals, but you have funds to help only one species. Decide which animal to protect and write a report about it: name the animal and its habitat, how many remain and why it is in danger, what is being done to protect it, and why your organization should choose it.",
+      "teacher": {
+        "materials": [
+          "Student Book page 33",
+          "Notes from the review",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Read the task and discuss the idea of funds",
+          "Brainstorm endangered animals",
+          "Build the report checklist",
+          "Draft, share, and revise",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Writing a story instead of a report",
+          "Forgetting to justify the choice"
+        ],
+        "diff": "Stronger students add a paragraph on what the funds would pay for"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp1_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 1-3",
+      "title": "Reading: Water for Life + Campaign Project",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-3, pages 34-35, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about freshwater and water conservation",
+        "Answer multiple choice and true/false questions",
+        "Discuss how humans depend on water",
+        "Prepare a campaign to persuade people to save water"
+      ],
+      "hook": {
+        "q": "What do you know about ways of conserving water and providing freshwater?",
+        "a": "For example: recycling wastewater and turning off the faucet."
+      },
+      "vocab": [
+        [
+          "to take for granted",
+          "to not appreciate something because it seems always there"
+        ],
+        [
+          "freshwater",
+          "water that is not salty"
+        ],
+        [
+          "glacier",
+          "a huge mass of ice"
+        ],
+        [
+          "wastewater",
+          "used water from homes and factories"
+        ],
+        [
+          "to irrigate",
+          "to give water to crops"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The facts about water",
+          "b": [
+            "The water we use now is the very same water that the dinosaurs used millions of years ago; it is recycled over and over.",
+            "97% of the water on our planet is salt water in oceans; 3 percent is freshwater, and most of that is locked up in ice caps and glaciers.",
+            "Less than 1 percent of the planet's water is usable freshwater.",
+            "At the projected rate of population growth, humanity will use up more than 70 percent of all accessible freshwater by 2025."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Why water is essential",
+          "b": [
+            "We need water for cooking, bathing, transportation, and recreation.",
+            "We eat aquatic plants and fish; we use water to irrigate crops, produce hydroelectric power, and manufacture products.",
+            "People can live for two months without food, but will die in less than a week without water.",
+            "The United Nations proclaimed 2005 to 2015 as the International Decade for Action 'Water for Life'."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Recycling wastewater",
+          "steps": [
+            "Stensund Folk College near Stockholm, Sweden, treats wastewater in a greenhouse, where it provides water to plants and fish in an integrated cultivation system.",
+            "In Lima, Peru, ponds full of algae and other small organisms clean up the wastewater; after 20 days it is safe for reuse.",
+            "Many factories, hotel chains, and apartment buildings are installing water recycling systems."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Project: WATER - USE IT WISELY",
+          "steps": [
+            "Work in a group. Research ways to save water in our everyday lives.",
+            "Find a title for your campaign.",
+            "List everyday suggestions to save water.",
+            "Present to the class."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Why do many people take water for granted?",
+          "o": [
+            "It's easily available",
+            "It's cheap",
+            "It cools you down",
+            "It's salty"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They think there's plenty of it."
+        },
+        {
+          "t": "fill",
+          "q": "Less than 1 percent of the planet's water is usable ____.",
+          "a": "freshwater",
+          "acc": [
+            "Freshwater",
+            "fresh water"
+          ],
+          "lvl": "متوسط",
+          "hint": "Not salt water."
+        },
+        {
+          "t": "mc",
+          "q": "How long can people live without water?",
+          "o": [
+            "Less than one week",
+            "Two weeks",
+            "One month",
+            "Two months"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Two months without food, but..."
+        },
+        {
+          "t": "mc",
+          "q": "What cleans the wastewater in Lima, Peru?",
+          "o": [
+            "Algae and small organisms",
+            "Fish",
+            "The sun",
+            "Machines"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In ponds."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "There is more freshwater today than at the time of the dinosaurs.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The same water is recycled."
+        },
+        {
+          "t": "fill",
+          "q": "The U.N. called 2005-2015 the International Decade for Action 'Water for ____'.",
+          "a": "Life",
+          "acc": [
+            "life"
+          ],
+          "lvl": "متوسط",
+          "hint": "The reading's title."
+        },
+        {
+          "t": "mc",
+          "q": "At Stensund Folk College, fish live in:",
+          "o": [
+            "recycled water",
+            "the ocean",
+            "bottles",
+            "rice fields"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In the greenhouse system."
+        },
+        {
+          "t": "tf",
+          "q": "At least one-fifth of the world's population lacks easy access to safe drinking water.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "20 percent or more."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "We use water to ____ our crops.",
+          "a": "irrigate",
+          "acc": [
+            "Irrigate"
+          ],
+          "lvl": "متوسط",
+          "hint": "Give water to plants."
+        },
+        {
+          "t": "mc",
+          "q": "A good campaign suggestion:",
+          "o": [
+            "Turn off the faucet while brushing your teeth",
+            "Take longer showers",
+            "Wash cars every day",
+            "Water the street"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Everyday ways to save water."
+        },
+        {
+          "t": "tf",
+          "q": "97% of Earth's water is freshwater.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It is salt water."
+        }
+      ],
+      "summary": "Water for Life: Earth's water is recycled over and over; 97% is salt water, less than 1 percent is usable freshwater, and humanity may use up over 70 percent of accessible freshwater by 2025. Water is essential for cooking, crops, power, and health; people die in less than a week without it. Solutions: recycling wastewater, like the greenhouse system at Stensund Folk College in Sweden and algae ponds in Lima, Peru. Project: research everyday ways to save water and prepare a campaign - Water, Use It Wisely.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 34-35",
+          "Poster paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: conserving water",
+          "Read the text in sections",
+          "After Reading: multiple choice and true/false",
+          "Discussion: how we depend on water",
+          "Campaign project"
+        ],
+        "misconceptions": [
+          "Believing freshwater is unlimited",
+          "Thinking recycled water cannot be reused safely"
+        ],
+        "diff": "Stronger students calculate what 3 percent and 1 percent mean for a class water tank example"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp1_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 1-3",
+      "title": "Chant: What Have They Done to You? + Green Organizations Project",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 1-3, pages 36-37, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a chant about damage to nature",
+        "Find vocabulary in the song from meanings",
+        "Explain lines from the song in my own words",
+        "Research environmental organizations in my country"
+      ],
+      "hook": {
+        "q": "What has happened to the parrot in the song?",
+        "a": "They put it in a cage, cut its wings, and made it walk and talk."
+      },
+      "vocab": [
+        [
+          "ranch",
+          "a kind of farm"
+        ],
+        [
+          "to flow",
+          "to move, like water in a river"
+        ],
+        [
+          "lily",
+          "a kind of flower"
+        ],
+        [
+          "bee",
+          "a kind of insect"
+        ],
+        [
+          "pollution",
+          "dirty and harmful things in nature"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The chant: three verses",
+          "b": [
+            "Parrot, parrot, what have they done to you? They put you in a cage and made you talk. They cut your wings and made you walk.",
+            "River, river, what have they done to you? Your crystal waters no longer flow. The fish and the lilies no longer grow.",
+            "Forest, forest, what have they done to you? They cut your trunks and cut your branches. They said they needed you for ranches."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The solution verse",
+          "b": [
+            "But we can save the birds and bees, mountains, rivers, flowers, and trees.",
+            "It's a problem that we all must face. If we all just do our share...",
+            "Save the water, clean the air. We can make the world a better place."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Understanding the lines",
+          "b": [
+            "'It's a problem that we all must face' means everyone is responsible for the environment.",
+            "'If we all just do our share' means each person should do their part to help."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Project: environmental organizations",
+          "steps": [
+            "Many environmental organizations are concerned about wildlife and ecology.",
+            "Research some environmental organizations in your country on the Internet.",
+            "Discuss your findings with the class.",
+            "Example from the book photo: Coral Reef in the Red Sea, Saudi Arabia."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "What happened to the parrot?",
+          "o": [
+            "It was put in a cage and its wings were cut",
+            "It flew away",
+            "It learned to swim",
+            "It became free"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "They made it walk."
+        },
+        {
+          "t": "fill",
+          "q": "The river's crystal ____ no longer flow.",
+          "a": "waters",
+          "acc": [
+            "Waters"
+          ],
+          "lvl": "سهل",
+          "hint": "The fish and lilies no longer grow."
+        },
+        {
+          "t": "mc",
+          "q": "Why did they cut the trees down?",
+          "o": [
+            "They said they needed them for ranches",
+            "For paper only",
+            "To build a school",
+            "For fun"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A ranch is a kind of farm."
+        },
+        {
+          "t": "mc",
+          "q": "Who are 'they' in the song?",
+          "o": [
+            "People who harm nature",
+            "The animals",
+            "The teachers",
+            "The singers"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Discuss with the class."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A word in the song that means a kind of farm:",
+          "o": [
+            "ranch",
+            "river",
+            "lily",
+            "cage"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Vocabulary 1."
+        },
+        {
+          "t": "tf",
+          "q": "In the song, fish still live in the river.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The fish no longer grow."
+        },
+        {
+          "t": "fill",
+          "q": "Save the water, clean the ____.",
+          "a": "air",
+          "acc": [
+            "Air"
+          ],
+          "lvl": "سهل",
+          "hint": "The solution verse."
+        },
+        {
+          "t": "mc",
+          "q": "'Do our share' means:",
+          "o": [
+            "each person does their part",
+            "share food",
+            "give money",
+            "divide the cake"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Everyone helps."
+        },
+        {
+          "t": "tf",
+          "q": "The chant says we can make the world a better place.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The last line."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A lily is a kind of ____.",
+          "a": "flower",
+          "acc": [
+            "Flower"
+          ],
+          "lvl": "سهل",
+          "hint": "It grows in the river."
+        },
+        {
+          "t": "mc",
+          "q": "How can people prevent forests from being cut down?",
+          "o": [
+            "Plant trees and protect forests",
+            "Cut more trees",
+            "Build more ranches",
+            "Burn the wood"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Discussion question."
+        },
+        {
+          "t": "tf",
+          "q": "The project asks you to research environmental organizations in your country.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Then discuss with the class."
+        }
+      ],
+      "summary": "The chant asks a parrot, a river, and a forest what 'they' have done: the parrot is caged with cut wings, the river's crystal waters no longer flow and its fish and lilies no longer grow, and the forest's trunks and branches are cut for ranches. The answer: we can save the birds and bees, mountains, rivers, flowers, and trees; if we all do our share - save the water, clean the air - we can make the world a better place. Project: research environmental organizations in your country, like those protecting the Red Sea coral reefs.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 36-37",
+          "Audio of the chant",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Listen to the chant and follow the words",
+          "Vocabulary from meanings",
+          "Comprehension questions",
+          "Explain the two key lines and discuss solutions",
+          "Organizations project"
+        ],
+        "misconceptions": [
+          "Thinking 'they' are animals",
+          "Missing that the last verse offers hope"
+        ],
+        "diff": "Stronger students write a fourth verse about the sea or the air"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
