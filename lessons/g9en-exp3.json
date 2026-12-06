@@ -1,0 +1,708 @@
+{
+  "9": [
+    {
+      "id": "g9en_exp3_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 7-9",
+      "title": "Language Review: Units 7-9",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 7-9, pages 104-105, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Review tag questions from Unit 7",
+        "Use must/must not and should/shouldn't",
+        "Form adverbs and use past progressive vs. simple past",
+        "Complete a career questionnaire with personality adjectives"
+      ],
+      "hook": {
+        "q": "You're ambitious, aren't you? Answer honestly.",
+        "a": "For example: Yes, I am. I want to be an engineer."
+      },
+      "vocab": [
+        [
+          "tag question",
+          "a short question at the end: isn't it?"
+        ],
+        [
+          "litter",
+          "trash thrown in the streets"
+        ],
+        [
+          "to honk",
+          "to sound the car horn"
+        ],
+        [
+          "aptitude test",
+          "a test of natural abilities"
+        ],
+        [
+          "questionnaire",
+          "a list of questions to answer"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Tag questions",
+          "b": [
+            "Mr. Morris is a driving instructor, isn't he?",
+            "Fadwa was on the phone at the time of the earthquake, wasn't she?",
+            "Mahmoud didn't have a driver's license, did he?",
+            "Your new bike is going to arrive next week, isn't it?",
+            "Mr. Yunus won the Nobel Peace Prize in 2006, didn't he?",
+            "You've lived in this neighborhood for a long time, haven't you?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Must or should?",
+          "b": [
+            "You shouldn't drive so slowly on the highway. You'll get a fine.",
+            "People must not throw litter in the streets. It makes the town look ugly.",
+            "He must put his cell phone away while he's driving. It's the law.",
+            "You shouldn't honk your horn. It's a hospital area.",
+            "You must not speed, or else I'm getting out of your car."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Past progressive or simple past: the crash",
+          "steps": [
+            "The other day I was on my way to school on my scooter. As I was driving along, I noticed that the car in front of me was going slowly and it was moving from side to side.",
+            "I realized that the driver was talking on his cell phone. He was having an argument. He was making gestures with his hand while he was driving.",
+            "Suddenly he lost control of the car and crashed into a tree. I stopped and rushed to help him.",
+            "Fortunately, he wasn't hurt, because he was wearing his seat belt."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Career questionnaire",
+          "b": [
+            "Your personality: talkative, shy, outgoing, creative, calm, nervous, ambitious, persuasive, hardworking, reliable, efficient.",
+            "Your interests: sports, technology, environment, economics, languages, geography, science/math, reading/literature, history/archaeology, art/design, psychology.",
+            "Ask for confirmation: You're ambitious, aren't you? - Yes, I am. You like sports, don't you? - No, I don't."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Mr. Morris is a driving instructor, ____?",
+          "o": [
+            "isn't he",
+            "is he",
+            "doesn't he",
+            "wasn't he"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Positive statement, negative tag."
+        },
+        {
+          "t": "fill",
+          "q": "People must not throw ____ in the streets.",
+          "a": "litter",
+          "acc": [
+            "Litter"
+          ],
+          "lvl": "سهل",
+          "hint": "It makes the town look ugly."
+        },
+        {
+          "t": "mc",
+          "q": "Khalid isn't careful when he drives. He doesn't drive ____.",
+          "o": [
+            "carefully",
+            "careful",
+            "care",
+            "caring"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "An adverb."
+        },
+        {
+          "t": "mc",
+          "q": "Mariam is a good writer. She writes very ____.",
+          "o": [
+            "well",
+            "good",
+            "goodly",
+            "best"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "good → well."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In the story, the other driver was talking on his:",
+          "o": [
+            "cell phone",
+            "radio",
+            "map",
+            "passenger"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "That's why he crashed."
+        },
+        {
+          "t": "tf",
+          "q": "The driver was wearing his seat belt, so he wasn't hurt.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Fortunately."
+        },
+        {
+          "t": "fill",
+          "q": "He must put his cell phone away while driving. It's the ____.",
+          "a": "law",
+          "acc": [
+            "Law"
+          ],
+          "lvl": "سهل",
+          "hint": "must = law."
+        },
+        {
+          "t": "mc",
+          "q": "You've lived here a long time, ____?",
+          "o": [
+            "haven't you",
+            "have you",
+            "didn't you",
+            "aren't you"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Present perfect tag."
+        },
+        {
+          "t": "tf",
+          "q": "Aptitude tests help you choose a career.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the questionnaire."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Fahad takes his time when he eats. He eats ____.",
+          "a": "slowly",
+          "acc": [
+            "Slowly"
+          ],
+          "lvl": "سهل",
+          "hint": "An adverb."
+        },
+        {
+          "t": "mc",
+          "q": "Ahmed likes extreme sports. He enjoys living ____.",
+          "o": [
+            "dangerously",
+            "dangerous",
+            "danger",
+            "dangers"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "An adverb."
+        },
+        {
+          "t": "tf",
+          "q": "The questionnaire asks about personality and interests.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Two sections."
+        }
+      ],
+      "summary": "Review Units 7-9: tag questions (Mr. Morris is a driving instructor, isn't he?), must/should (He must put his cell phone away - it's the law), adverbs (She writes well; he eats slowly), and past progressive vs. simple past in the crash story (He was talking on his cell phone... suddenly he crashed into a tree, but he was wearing his seat belt). Then complete the Career Pathways questionnaire with personality words and interests, and confirm guesses: You're ambitious, aren't you?",
+      "teacher": {
+        "materials": [
+          "Student Book pages 104-105",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: tag questions",
+          "Exercise A-B: tags and must/should",
+          "Exercise C-D: adverbs and the crash story",
+          "Exercise E-G: the career questionnaire",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Positive tags after positive statements",
+          "Using adjectives instead of adverbs after verbs"
+        ],
+        "diff": "Stronger students write six more I like/don't like people who... sentences"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp3_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 7-9",
+      "title": "Reading: Aptitude and IQ - What's the Difference?",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 7-9, pages 106-107, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about aptitude tests and IQ tests",
+        "Choose word meanings from context",
+        "Answer true or false about the texts",
+        "Discuss careers, aptitude, and personality"
+      ],
+      "hook": {
+        "q": "What do you know about aptitude tests and IQ tests? Have you ever taken one?",
+        "a": "For example: an aptitude test shows what you are naturally good at."
+      },
+      "vocab": [
+        [
+          "aptitude",
+          "a natural talent for learning certain tasks"
+        ],
+        [
+          "beneficial",
+          "helpful or good for you"
+        ],
+        [
+          "to assess",
+          "to measure value or ability"
+        ],
+        [
+          "average",
+          "the typical or normal level"
+        ],
+        [
+          "concept",
+          "a general idea"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Aptitude tests",
+          "b": [
+            "Millions of people use aptitude tests to decide on a career path or a career change; employers use them to select new employees.",
+            "They are especially beneficial for high school students who are uncertain about their career path.",
+            "Aptitudes are natural talents - special abilities for learning to do certain tasks quickly and easily; skills are learned, but aptitude is something you are born with.",
+            "A career aptitude test determines strengths, weaknesses, and natural ability in logical reasoning, mathematical ability, mechanical understanding, spatial awareness, and communication."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "IQ tests",
+          "b": [
+            "IQ stands for Intelligence Quotient; the test compares your cognitive ability to the general population.",
+            "A score between 90 and 110 is average; over 130 shows exceptional intelligence - a genius.",
+            "An IQ test measures the ability to understand concepts and solve problems using logic: spatial ability, mathematical reasoning, language ability, and memory.",
+            "IQ tests are not particularly useful in career planning: two people with the same IQ may have very different aptitudes."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Word meanings (exercise A)",
+          "b": [
+            "beneficial = helpful or good for you; to assess = to measure value",
+            "to combine = to put together; average = the typical level",
+            "to confuse = to think two things are connected by mistake",
+            "concept = the general idea"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Aptitude tests help people decide on:",
+          "o": [
+            "a career path",
+            "a holiday",
+            "a car",
+            "a house"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Or a career change."
+        },
+        {
+          "t": "fill",
+          "q": "Aptitude is something you are ____ with.",
+          "a": "born",
+          "acc": [
+            "Born"
+          ],
+          "lvl": "متوسط",
+          "hint": "A natural talent."
+        },
+        {
+          "t": "mc",
+          "q": "IQ stands for:",
+          "o": [
+            "Intelligence Quotient",
+            "Intelligent Questions",
+            "Internal Quality",
+            "Idea Quotient"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The abbreviation."
+        },
+        {
+          "t": "mc",
+          "q": "An average IQ score is:",
+          "o": [
+            "between 90 and 110",
+            "over 130",
+            "under 50",
+            "exactly 100 only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The typical range."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A score over 130 shows:",
+          "o": [
+            "exceptional intelligence",
+            "average ability",
+            "low ability",
+            "nothing"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A genius."
+        },
+        {
+          "t": "tf",
+          "q": "Skills are learned, but aptitude is natural.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The key difference."
+        },
+        {
+          "t": "fill",
+          "q": "Career tests assess logical reasoning and spatial ____.",
+          "a": "awareness",
+          "acc": [
+            "Awareness"
+          ],
+          "lvl": "متوسط",
+          "hint": "Common testing areas."
+        },
+        {
+          "t": "mc",
+          "q": "Which is NOT an IQ test area?",
+          "o": [
+            "personality",
+            "mathematical reasoning",
+            "memory",
+            "language ability"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "IQ measures logic."
+        },
+        {
+          "t": "tf",
+          "q": "Two people with the same IQ always have the same talents.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They may have very different aptitudes."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "To assess means to measure value, importance, or ____.",
+          "a": "size",
+          "acc": [
+            "Size"
+          ],
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "Famous people with high IQs include:",
+          "o": [
+            "authors, scientists, and race car drivers",
+            "only scientists",
+            "only actors",
+            "nobody"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Many occupations."
+        },
+        {
+          "t": "tf",
+          "q": "IQ tests are the best tool for career planning.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Not particularly useful."
+        }
+      ],
+      "summary": "Aptitude and IQ: aptitude tests measure natural talents - abilities you are born with for learning tasks quickly - in areas like logical reasoning, mathematical ability, mechanical understanding, spatial awareness, and communication, helping students and employers choose careers. IQ (Intelligence Quotient) compares cognitive ability to the population: 90-110 is average, over 130 is genius, measuring logic, math reasoning, language, and memory. But IQ tests are not particularly useful in career planning because people with the same IQ can have very different aptitudes.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 106-107",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: test experiences",
+          "Read the two texts",
+          "After Reading: meanings and true/false",
+          "Discussion: your aptitude and career",
+          "Writing: an occupation and your aptitude"
+        ],
+        "misconceptions": [
+          "Confusing aptitude with intelligence",
+          "Thinking a high IQ guarantees career success"
+        ],
+        "diff": "Stronger students explain why an accountant with the wrong aptitude finds work unrewarding"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp3_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 7-9",
+      "title": "Chant Along: Career Path + Project",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 7-9, pages 108-109, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a chant about choosing a career",
+        "Match job vocabulary to meanings",
+        "Complete sentences about occupations",
+        "Research common aptitude and IQ test questions"
+      ],
+      "hook": {
+        "q": "Have you decided on a career? Who do you ask for advice?",
+        "a": "For example: not yet - I ask my parents and teachers for guidance."
+      },
+      "vocab": [
+        [
+          "rewarding",
+          "satisfying"
+        ],
+        [
+          "to obtain",
+          "to get something with effort"
+        ],
+        [
+          "qualifications",
+          "skills or knowledge for a job"
+        ],
+        [
+          "salary",
+          "regular payment for work"
+        ],
+        [
+          "guidance",
+          "advice"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The chant: Career Path",
+          "b": [
+            "You should choose a career that you'll find rewarding, a satisfying line of work that you'll never find boring.",
+            "If you attend university, you'll obtain a degree. You'll have qualifications to earn a high salary.",
+            "Chorus: What is the right job for me? I just don't know what I should be. I am still in high school, I'm only sixteen and a half. How can I choose a lifelong career?",
+            "You could be a carpenter who designs chairs and tables, an electrician who repairs overhead cables, a race car driver, or an author or journalist who is gifted at writing.",
+            "Choose a profession or a vocation: pilot, baker, lawyer, dentist, teacher, plumber, chef, accountant, artist, engineer, scientist."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Vocabulary match",
+          "b": [
+            "rewarding = satisfying; to obtain = to get with effort",
+            "qualifications = skills or knowledge for a job",
+            "salary = regular payment for work",
+            "to be adept at = to be good at; guidance = advice"
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Project: test questions",
+          "steps": [
+            "Research some common questions on aptitude and IQ tests.",
+            "Collect examples of logical and mathematical questions.",
+            "Present them to the class."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'Rewarding' means:",
+          "o": [
+            "satisfying",
+            "boring",
+            "easy",
+            "rich"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Vocabulary match."
+        },
+        {
+          "t": "fill",
+          "q": "A salary is regular ____ for work.",
+          "a": "payment",
+          "acc": [
+            "Payment"
+          ],
+          "lvl": "سهل",
+          "hint": "Your pay."
+        },
+        {
+          "t": "mc",
+          "q": "A carpenter is someone who:",
+          "o": [
+            "designs chairs and tables",
+            "repairs cables",
+            "writes articles",
+            "drives races"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the chant."
+        },
+        {
+          "t": "mc",
+          "q": "An electrician repairs:",
+          "o": [
+            "overhead cables",
+            "cars",
+            "teeth",
+            "roads"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the chant."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In the chant, the boy is:",
+          "o": [
+            "still in high school",
+            "a graduate",
+            "a teacher",
+            "a pilot"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Sixteen and a half."
+        },
+        {
+          "t": "tf",
+          "q": "The career advisor tells the boy exactly which job is best.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He suggests a variety."
+        },
+        {
+          "t": "fill",
+          "q": "If you attend university, you'll obtain a ____.",
+          "a": "degree",
+          "acc": [
+            "Degree"
+          ],
+          "lvl": "سهل",
+          "hint": "Qualifications."
+        },
+        {
+          "t": "mc",
+          "q": "'To be adept at' means:",
+          "o": [
+            "to be good at",
+            "to hate",
+            "to avoid",
+            "to try"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "tf",
+          "q": "A journalist is gifted at writing.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the chant."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Please give me some ____. Help me choose the right path.",
+          "a": "guidance",
+          "acc": [
+            "Guidance"
+          ],
+          "lvl": "متوسط",
+          "hint": "Advice."
+        },
+        {
+          "t": "mc",
+          "q": "A 'vocation' is a type of:",
+          "o": [
+            "job",
+            "holiday",
+            "school",
+            "test"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A profession."
+        },
+        {
+          "t": "tf",
+          "q": "The project asks for common aptitude and IQ test questions.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Research and present."
+        }
+      ],
+      "summary": "Chant Along: Career Path - choose a career you'll find rewarding; attend university, obtain a degree, and get qualifications to earn a high salary. The chorus asks: What is the right job for me? I'm only sixteen and a half - please give me some guidance. Job words: carpenter, electrician, race car driver, author, journalist, pilot, baker, lawyer, dentist, teacher, plumber, chef, accountant, artist, engineer, scientist. Vocabulary: rewarding, obtain, qualifications, salary, adept at, guidance. Project: research common aptitude and IQ test questions and present them.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 108-109",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: dream jobs",
+          "Listen to the chant",
+          "Vocabulary match and job words",
+          "Comprehension and discussion",
+          "Project: research test questions"
+        ],
+        "misconceptions": [
+          "Mixing salary with qualifications",
+          "Thinking the chant tells you which job to take"
+        ],
+        "diff": "Stronger students write two more verses with jobs they like"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
