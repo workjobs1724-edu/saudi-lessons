@@ -1,1686 +1,1686 @@
 {
- "8": [
-  {
-   "id": "g8en_11_01",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Amazing Facts: Sport, Hotel, Shark",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 94-95, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Read amazing facts about the world's most popular sport",
-    "Read about the world's most expensive hotel, the Burj Al Arab",
-    "Read about the great white shark, the most dangerous fish",
-    "Compare things: bigger than, the most popular"
-   ],
-   "hook": {
-    "q": "Which is the world's most dangerous fish?",
-    "a": "It's the great white shark."
-   },
-   "vocab": [
-    [
-     "popular",
-     "liked by many people"
-    ],
-    [
-     "luxurious",
-     "very expensive and comfortable"
-    ],
-    [
-     "predatory",
-     "hunting other animals for food"
-    ],
-    [
-     "species",
-     "a kind of animal or plant"
-    ],
-    [
-     "endangered",
-     "in danger of dying out"
-    ]
-   ],
-   "slides": [
+  "8": [
     {
-     "kind": "cards",
-     "h": "The world's most popular sport",
-     "b": [
-      "Football is the most popular international team sport. It is much more popular than American football, basketball, or baseball.",
-      "FIFA has approximately 7.1 million teams in 301,000 clubs, with 265 million players around the globe. It has more members than the United Nations.",
-      "The World Cup is one of the most spectacular sporting events in the world. Every four years, over a billion people follow the month-long competition between the top 32 football-playing nations on TV."
-     ]
+      "id": "g8en_11_01",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Amazing Facts: Sport, Hotel, Shark",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 94-95, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read amazing facts about the world's most popular sport",
+        "Read about the world's most expensive hotel, the Burj Al Arab",
+        "Read about the great white shark, the most dangerous fish",
+        "Compare things: bigger than, the most popular"
+      ],
+      "hook": {
+        "q": "Which is the world's most dangerous fish?",
+        "a": "It's the great white shark."
+      },
+      "vocab": [
+        [
+          "popular",
+          "liked by many people"
+        ],
+        [
+          "luxurious",
+          "very expensive and comfortable"
+        ],
+        [
+          "predatory",
+          "hunting other animals for food"
+        ],
+        [
+          "species",
+          "a kind of animal or plant"
+        ],
+        [
+          "endangered",
+          "in danger of dying out"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The world's most popular sport",
+          "b": [
+            "Football is the most popular international team sport. It is much more popular than American football, basketball, or baseball.",
+            "FIFA has approximately 7.1 million teams in 301,000 clubs, with 265 million players around the globe. It has more members than the United Nations.",
+            "The World Cup is one of the most spectacular sporting events in the world. Every four years, over a billion people follow the month-long competition between the top 32 football-playing nations on TV."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The world's most expensive hotel",
+          "b": [
+            "The Burj Al Arab Hotel in Dubai is the world's most famous seven-star hotel. It looks like a huge sail.",
+            "Its height is 1,053 feet (321 meters), making it one of the world's tallest hotels. It is built on a human-made island.",
+            "It is the world's most luxurious hotel: marble and glass from Italy, 24-karat-gold-plated faucets and doorknobs, mirrors that turn into TV screens, rotating beds.",
+            "The cheapest suite is more than $1,500 per night, and the most expensive suite can cost over $25,000."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The great white shark",
+          "b": [
+            "The great white shark is one of the oldest living species on Earth: it existed 350 million years ago.",
+            "It is the largest and the most dangerous predatory fish, and it is the most feared by humans.",
+            "Great white sharks can grow up to 20 feet (6 meters) long and weigh up to 4,400 pounds (2,000 kilograms). They have about 3,000 teeth arranged in several rows.",
+            "Sharks' hearing is very sensitive, and they can hear their prey many miles away. They can also detect one part per million of blood in seawater."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Did you know?",
+          "b": [
+            "Tokyo is bigger than Shanghai and Mexico City. It is the world's biggest city with the most people.",
+            "The banana is the most popular fruit in the world.",
+            "Diamonds are the world's hardest elements and the most expensive precious stones.",
+            "The Arabian Oryx is one of the most endangered species in the Arabian Peninsula. It was extinct in the wild in the 1970s, but it was saved by zoos and reintroduced to its habitat.",
+            "The Peregrine Falcon is the fastest moving creature on Earth. It can dive at speeds of up to 200 miles (320 kilometers) per hour!"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The most popular international team sport is ____.",
+          "o": [
+            "football",
+            "basketball",
+            "baseball",
+            "tennis"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "FIFA."
+        },
+        {
+          "t": "mc",
+          "q": "The Burj Al Arab looks like ____.",
+          "o": [
+            "a huge sail",
+            "a tower clock",
+            "a ship",
+            "a pyramid"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        },
+        {
+          "t": "mc",
+          "q": "Great white sharks have about ____ teeth.",
+          "o": [
+            "3,000",
+            "300",
+            "30",
+            "30,000"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Several rows."
+        },
+        {
+          "t": "mc",
+          "q": "The fastest moving creature on Earth is ____.",
+          "o": [
+            "the Peregrine Falcon",
+            "the cheetah",
+            "the shark",
+            "the horse"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It can dive at 320 km/h."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The world's biggest city with the most people is ____.",
+          "o": [
+            "Tokyo",
+            "Mexico City",
+            "Shanghai",
+            "Riyadh"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Did you know?"
+        },
+        {
+          "t": "mc",
+          "q": "The most popular fruit in the world is ____.",
+          "o": [
+            "the banana",
+            "the apple",
+            "the mango",
+            "the orange"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Did you know?"
+        },
+        {
+          "t": "mc",
+          "q": "The Arabian Oryx was extinct in the wild in the ____.",
+          "o": [
+            "1970s",
+            "1920s",
+            "1990s",
+            "2000s"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Saved by zoos."
+        },
+        {
+          "t": "mc",
+          "q": "Is Mexico City bigger than Tokyo?",
+          "o": [
+            "No, it's smaller",
+            "Yes, it is",
+            "They are the same",
+            "No one knows"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Tokyo is biggest."
+        },
+        {
+          "t": "fill",
+          "q": "The World Cup happens every ____ years.",
+          "a": "four",
+          "acc": [
+            "Four",
+            "4"
+          ],
+          "lvl": "متوسط",
+          "hint": "From the text."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The Burj Al Arab is built on a human-made ____.",
+          "a": "island",
+          "acc": [
+            "Island"
+          ],
+          "lvl": "متوسط",
+          "hint": "In the sea."
+        },
+        {
+          "t": "mc",
+          "q": "Sharks can hear their prey many ____ away.",
+          "o": [
+            "miles",
+            "meters",
+            "inches",
+            "days"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Sensitive hearing."
+        },
+        {
+          "t": "tf",
+          "q": "Diamonds are the world's cheapest precious stones.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Most expensive."
+        }
+      ],
+      "summary": [
+        "Football: most popular team sport; World Cup every four years",
+        "Burj Al Arab: seven-star, on a human-made island, most luxurious",
+        "Great white shark: oldest species, 3,000 teeth, sensitive hearing",
+        "Tokyo biggest city; banana most popular fruit; diamonds hardest"
+      ],
+      "teacher": {
+        "materials": "Student book",
+        "flow": "Warm-up (5 min), read the three texts (15 min), Did you know? (8 min), Quick Check (8 min), pair work (9 min)",
+        "misconceptions": "Most vs more; the with superlatives",
+        "diff": "Support: the fact cards. Challenge: ask five comparison questions from the page"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
     },
     {
-     "kind": "cards",
-     "h": "The world's most expensive hotel",
-     "b": [
-      "The Burj Al Arab Hotel in Dubai is the world's most famous seven-star hotel. It looks like a huge sail.",
-      "Its height is 1,053 feet (321 meters), making it one of the world's tallest hotels. It is built on a human-made island.",
-      "It is the world's most luxurious hotel: marble and glass from Italy, 24-karat-gold-plated faucets and doorknobs, mirrors that turn into TV screens, rotating beds.",
-      "The cheapest suite is more than $1,500 per night, and the most expensive suite can cost over $25,000."
-     ]
+      "id": "g8en_11_02",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Grammar: Comparatives and Superlatives",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 96-97, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Form comparatives: taller than, more intelligent than",
+        "Form superlatives: the tallest, the most intelligent",
+        "Apply spelling rules: big-bigger, easy-easier, nice-nicer",
+        "Use irregular forms: good-better-best, bad-worse-worst"
+      ],
+      "hook": {
+        "q": "Compare: Jeddah is ____ place I know. (interesting)",
+        "a": "Jeddah is the most interesting place I know."
+      },
+      "vocab": [
+        [
+          "comparative",
+          "comparing two things: taller than"
+        ],
+        [
+          "superlative",
+          "the top of all: the tallest"
+        ],
+        [
+          "syllable",
+          "a beat in a word: hap-py"
+        ],
+        [
+          "irregular",
+          "not following the rule"
+        ],
+        [
+          "mercury",
+          "a heavy silver metal"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The comparative",
+          "b": [
+            "Use adjective + -er or more + adjective to make the comparative.",
+            "Imad is tall. Ahmed is taller than Imad.",
+            "Imad is intelligent. Ahmed is more intelligent than Imad.",
+            "Note: The comparative is often used with than."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The superlative",
+          "b": [
+            "Use the + adjective + -est or the most + adjective to make the superlative.",
+            "Ahmed is the tallest boy in the class.",
+            "Ahmed is the most intelligent boy in the class.",
+            "He is also the smartest. He is also the most athletic."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Formation and spelling",
+          "b": [
+            "Use -er or -est for one-syllable adjectives and adjectives that end in y: happy-happier-happiest.",
+            "Use more or most for longer adjectives.",
+            "Most adjectives: old-older-oldest. Ending in e: nice-nicer-nicest. Ending in y: easy-easier-easiest.",
+            "One vowel + one consonant: big-bigger-biggest, hot-hotter-hottest.",
+            "Irregular: good-better-the best; bad-worse-the worst."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Gold is ____ and ____ than mercury. (heavy, expensive)",
+          "o": [
+            "heavier, more expensive",
+            "more heavy, expensiver",
+            "heaviest, most expensive",
+            "heavy, expensive"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Comparative + than."
+        },
+        {
+          "t": "mc",
+          "q": "I think that blue jacket looks ____ on you than the red one. (good)",
+          "o": [
+            "better",
+            "gooder",
+            "best",
+            "more good"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Irregular."
+        },
+        {
+          "t": "mc",
+          "q": "Summer is ____ and ____ time of the year. (warm, dry)",
+          "o": [
+            "the warmest, the driest",
+            "warmer, drier",
+            "warm, dry",
+            "most warm, most dry"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Of the year = superlative."
+        },
+        {
+          "t": "mc",
+          "q": "My room is ____ room in the house. (quiet)",
+          "o": [
+            "the quietest",
+            "quieter",
+            "quiet",
+            "most quiet"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In the house."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The Taj Mahal in India is one of ____ buildings in the world. (beautiful)",
+          "o": [
+            "the most beautiful",
+            "most beautiful",
+            "beautifuler",
+            "the beautifulest"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Long adjective."
+        },
+        {
+          "t": "mc",
+          "q": "The Sahara Desert is much ____ than the Arabian Desert. (big)",
+          "o": [
+            "bigger",
+            "biger",
+            "biggest",
+            "more big"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Double the g."
+        },
+        {
+          "t": "mc",
+          "q": "Disagree: The Amazon is longer than the Nile. No, it isn't. It's ____.",
+          "o": [
+            "shorter",
+            "shortest",
+            "short",
+            "more short"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Opposite."
+        },
+        {
+          "t": "mc",
+          "q": "Disagree: Steel is much harder than diamonds. No, it isn't. It's ____.",
+          "o": [
+            "softer",
+            "softest",
+            "soft",
+            "more soft"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Opposite."
+        },
+        {
+          "t": "fill",
+          "q": "I think cheetahs are the ____ animals on land. (fast)",
+          "a": "fastest",
+          "acc": [
+            "Fastest"
+          ],
+          "lvl": "متوسط",
+          "hint": "Superlative."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Bad, ____, the worst.",
+          "a": "worse",
+          "acc": [
+            "Worse"
+          ],
+          "lvl": "متوسط",
+          "hint": "Irregular."
+        },
+        {
+          "t": "mc",
+          "q": "Which is correct?",
+          "o": [
+            "happy-happier-happiest",
+            "happy-happyer-happyest",
+            "happy-more happy-most happy",
+            "happy-happier-most happy"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "y to i."
+        },
+        {
+          "t": "tf",
+          "q": "We use the before superlatives.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The tallest."
+        }
+      ],
+      "summary": [
+        "Comparative: -er or more + adjective, with than",
+        "Superlative: the + -est or the most",
+        "Spelling: big-bigger, easy-easier, nice-nicer",
+        "Irregular: good-better-best, bad-worse-worst"
+      ],
+      "teacher": {
+        "materials": "Student book, whiteboard",
+        "flow": "Warm-up (5 min), comparative (10 min), superlative (8 min), spelling rules (8 min), exercises and opinions (14 min)",
+        "misconceptions": "more tall; the most fastest; missing than",
+        "diff": "Support: the spelling cards. Challenge: compare three things in your class"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
     },
     {
-     "kind": "cards",
-     "h": "The great white shark",
-     "b": [
-      "The great white shark is one of the oldest living species on Earth: it existed 350 million years ago.",
-      "It is the largest and the most dangerous predatory fish, and it is the most feared by humans.",
-      "Great white sharks can grow up to 20 feet (6 meters) long and weigh up to 4,400 pounds (2,000 kilograms). They have about 3,000 teeth arranged in several rows.",
-      "Sharks' hearing is very sensitive, and they can hear their prey many miles away. They can also detect one part per million of blood in seawater."
-     ]
+      "id": "g8en_11_03",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Listening: Diamond Mine Tour + About You",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 97-98, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Listen to facts about diamonds and answer yes/no",
+        "Practice the -er sound: better, faster, hotter",
+        "Talk about the best and most famous in your country",
+        "Compare your neighborhood now and five years ago"
+      ],
+      "hook": {
+        "q": "Which is the hottest city in your country?",
+        "a": "I think Dammam is one of the hottest cities in the summer."
+      },
+      "vocab": [
+        [
+          "mine",
+          "a deep hole where minerals are dug out"
+        ],
+        [
+          "hammer",
+          "a tool for hitting nails"
+        ],
+        [
+          "karat",
+          "a unit of weight for precious stones"
+        ],
+        [
+          "neighborhood",
+          "the area around your home"
+        ],
+        [
+          "famous",
+          "known by many people"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Listening: the diamond mine",
+          "b": [
+            "Listen to the guide giving interesting facts about diamonds on a tour of a diamond mine. Answer yes or no.",
+            "Diamonds are formed deep down in the Earth.",
+            "You can't break a diamond with a hammer.",
+            "The world's largest diamond was found in Britain.",
+            "The Great Star of Africa weighs over 530 karats."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: the -er sound",
+          "b": [
+            "better, faster, hotter, stronger.",
+            "Summer is better than winter.",
+            "Is a cheetah faster than a horse?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About you",
+          "b": [
+            "What kind of computer do you prefer? Why?",
+            "Who is the youngest / oldest student in your class? Who is the smartest / best student?",
+            "Which is the hottest / coldest city in your country? Which is the most famous city?",
+            "Who is the best football player in your country?",
+            "Where can you eat the best food in your town?",
+            "What things are better or worse in your neighborhood now than five years ago?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Diamonds are formed ____.",
+          "o": [
+            "deep down in the Earth",
+            "in rivers",
+            "in the sea",
+            "in factories"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the listening."
+        },
+        {
+          "t": "mc",
+          "q": "Which word has the -er ending sound?",
+          "o": [
+            "better",
+            "good",
+            "best",
+            "well"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Comparative."
+        },
+        {
+          "t": "mc",
+          "q": "Summer is better ____ winter.",
+          "o": [
+            "than",
+            "then",
+            "that",
+            "from"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Comparison."
+        },
+        {
+          "t": "fill",
+          "q": "Is a cheetah ____ than a horse?",
+          "a": "faster",
+          "acc": [
+            "Faster"
+          ],
+          "lvl": "سهل",
+          "hint": "Speed."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A mine is ____.",
+          "o": [
+            "a deep hole where minerals are dug",
+            "a kind of jewel",
+            "a tool",
+            "a museum"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Digging."
+        },
+        {
+          "t": "mc",
+          "q": "A karat measures the weight of ____.",
+          "o": [
+            "precious stones",
+            "fruit",
+            "gold rings' size",
+            "water"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Diamonds."
+        },
+        {
+          "t": "mc",
+          "q": "What things are better in your neighborhood now? Give a ____ answer.",
+          "o": [
+            "comparative",
+            "passive",
+            "negative",
+            "future"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Better."
+        },
+        {
+          "t": "tf",
+          "q": "Hotter has a doubled t.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "hot-hotter."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The best food in my town is at ____.",
+          "a": "the fish restaurant",
+          "acc": [
+            "a fish restaurant",
+            "my grandmother's house",
+            "home"
+          ],
+          "lvl": "سهل",
+          "hint": "Your answer."
+        },
+        {
+          "t": "mc",
+          "q": "The most famous city in my country is ____.",
+          "o": [
+            "Riyadh",
+            "Tokyo",
+            "London",
+            "Paris"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Your country."
+        },
+        {
+          "t": "tf",
+          "q": "Best is the comparative of good.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Superlative."
+        }
+      ],
+      "summary": [
+        "Listening: diamond facts, yes or no",
+        "Pronunciation: the -er sound in comparatives",
+        "Talk about the youngest, the smartest, the best in your class and country",
+        "Compare your neighborhood now and five years ago"
+      ],
+      "teacher": {
+        "materials": "Student book, audio recording",
+        "flow": "Warm-up (5 min), listening yes/no (15 min), pronunciation (8 min), About You discussion (17 min)",
+        "misconceptions": "the before comparatives",
+        "diff": "Support: the question list. Challenge: five superlative sentences about your class"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
     },
     {
-     "kind": "cards",
-     "h": "Did you know?",
-     "b": [
-      "Tokyo is bigger than Shanghai and Mexico City. It is the world's biggest city with the most people.",
-      "The banana is the most popular fruit in the world.",
-      "Diamonds are the world's hardest elements and the most expensive precious stones.",
-      "The Arabian Oryx is one of the most endangered species in the Arabian Peninsula. It was extinct in the wild in the 1970s, but it was saved by zoos and reintroduced to its habitat.",
-      "The Peregrine Falcon is the fastest moving creature on Earth. It can dive at speeds of up to 200 miles (320 kilometers) per hour!"
-     ]
+      "id": "g8en_11_04",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Conversation: Laptops vs Desktops",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 98, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Practice the conversation comparing laptops and desktops",
+        "Give reasons for preferences with comparatives",
+        "Agree and disagree: I don't agree. I still think...",
+        "Argue for and against a high-tech device or a sport"
+      ],
+      "hook": {
+        "q": "Why does Badr think laptops are the best?",
+        "a": "You can surf the Net, send emails, and study anywhere. You don't have to wait until you get home."
+      },
+      "vocab": [
+        [
+          "laptop",
+          "a small computer you can carry"
+        ],
+        [
+          "desktop",
+          "a computer that stays on a desk"
+        ],
+        [
+          "install",
+          "set up a program or service"
+        ],
+        [
+          "recharge",
+          "fill the battery again"
+        ],
+        [
+          "convenient",
+          "easy and comfortable to use"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Ali: So, ... What's new? Badr: I bought myself a computer. Ali: What kind?",
+            "Badr: A laptop. Laptops are friendlier to use and are cheaper than other computers.",
+            "Ali: Does it have Internet? Badr: Not yet. I'm going to install that next week.",
+            "Ali: I don't like laptops. I prefer desktops. Desktops are easier to use, especially if you have to write and print a lot. Laptops... you have to recharge them all the time, and their screen is much smaller.",
+            "Badr: I don't agree. Laptops are the best. You can surf the Net, send emails, and study anywhere. You don't have to wait until you get home.",
+            "Ali: Well, I still think desktops are much more convenient than laptops. Badr: Yeah, but you can't take one with you."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "What's new? = Tell me about what happened to you recently."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Your turn",
+          "b": [
+            "Work in a group. Choose a high-tech device or a sport.",
+            "Argue for and against it with another group.",
+            "Use comparatives: A phone is smaller than a tablet. Tablets are better for reading."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "What does Badr say about laptops?",
+          "o": [
+            "They are friendlier to use and cheaper",
+            "They are too expensive",
+            "They break easily",
+            "They are slow"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the conversation."
+        },
+        {
+          "t": "mc",
+          "q": "Why does Ali prefer desktops?",
+          "o": [
+            "They are easier to use, especially for writing and printing",
+            "They are smaller",
+            "They are cheaper",
+            "They need no electricity"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the conversation."
+        },
+        {
+          "t": "mc",
+          "q": "Why doesn't Ali like laptops?",
+          "o": [
+            "You have to recharge them all the time and the screen is much smaller",
+            "They are too big",
+            "They have no Internet",
+            "They are ugly"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Recharge."
+        },
+        {
+          "t": "mc",
+          "q": "Why does Badr think laptops are the best?",
+          "o": [
+            "You can surf the Net, send emails and study anywhere",
+            "They never break",
+            "They are free",
+            "They print fast"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Anywhere."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What's new? means ____.",
+          "o": [
+            "tell me what happened to you recently",
+            "what is the news on TV",
+            "what did you buy",
+            "how are you"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "mc",
+          "q": "I don't agree is a way to ____.",
+          "o": [
+            "disagree",
+            "agree",
+            "ask",
+            "suggest"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Opposite opinion."
+        },
+        {
+          "t": "mc",
+          "q": "Ali still thinks desktops are more ____ than laptops.",
+          "o": [
+            "convenient",
+            "expensive",
+            "portable",
+            "difficult"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the conversation."
+        },
+        {
+          "t": "mc",
+          "q": "But you can't take one with you is Badr's point about ____.",
+          "o": [
+            "desktops",
+            "laptops",
+            "tablets",
+            "phones"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Not portable."
+        },
+        {
+          "t": "order",
+          "q": "Put the words in order.",
+          "items": [
+            "easier",
+            "Desktops",
+            "to",
+            "are",
+            "use"
+          ],
+          "a": [
+            "Desktops",
+            "are",
+            "easier",
+            "to",
+            "use"
+          ],
+          "lvl": "متوسط",
+          "hint": "Desktops first."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "You have to ____ laptops all the time. The battery finishes.",
+          "a": "recharge",
+          "acc": [
+            "Recharge",
+            "charge"
+          ],
+          "lvl": "متوسط",
+          "hint": "Battery."
+        },
+        {
+          "t": "mc",
+          "q": "Install means to ____.",
+          "o": [
+            "set up a program or service",
+            "break a computer",
+            "buy a computer",
+            "turn off"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Set up."
+        },
+        {
+          "t": "tf",
+          "q": "Badr already has the Internet on his laptop.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Next week."
+        }
+      ],
+      "summary": [
+        "Badr bought a laptop: friendlier and cheaper",
+        "Ali prefers desktops: easier for writing and printing",
+        "Laptops: recharge all the time, smaller screen; but work anywhere",
+        "Argue for and against a device or a sport"
+      ],
+      "teacher": {
+        "materials": "Student book",
+        "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), group argument (15 min)",
+        "misconceptions": "Comparing with as...as instead of -er/more",
+        "diff": "Support: the conversation. Challenge: argue for a sport with three comparatives"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g8en_11_05",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Reading: Vision 2030: Building a Brighter Future for All",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 99, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about Saudi Arabia's Vision 2030",
+        "Name the Kingdom's natural resources",
+        "Describe the social services and business environment of 2030",
+        "Say how technology will help people"
+      ],
+      "hook": {
+        "q": "What will connect Africa, Asia, and Europe in 2030?",
+        "a": "The Kingdom will become the hub that connects Africa, Asia, and Europe."
+      },
+      "vocab": [
+        [
+          "resource",
+          "something valuable a country has: oil, gold"
+        ],
+        [
+          "potential",
+          "ability that can grow in the future"
+        ],
+        [
+          "ambition",
+          "a strong wish to succeed"
+        ],
+        [
+          "citizen",
+          "a person who belongs to a country"
+        ],
+        [
+          "hub",
+          "a center that connects places"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The Kingdom's wealth",
+          "b": [
+            "The Kingdom of Saudi Arabia has a great amount of natural resources, such as oil, gold, phosphate, uranium, and other valuable minerals.",
+            "But more importantly, it is blessed with the strength, potential, and ambition of its people.",
+            "The children of the Kingdom's family-oriented, Islamic society will be the force of the future."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Society and services",
+          "b": [
+            "Families will receive all the support they need to raise their children according to Islamic values and help them develop their abilities.",
+            "There will be more libraries, galleries, and museums in different areas. Cultural events and activities will be organized to educate and provide entertainment.",
+            "Health care and education will be available to all citizens making their lives happier and more secure."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Economy and jobs",
+          "b": [
+            "A healthy economy will offer opportunities to large and small businesses.",
+            "Quality services and facilities will attract investors from different countries.",
+            "A renewed business environment will provide professional opportunities to all citizens.",
+            "A high quality educational system that meets the needs of the job market will provide Saudi professionals with the necessary knowledge and skills."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Position and technology",
+          "b": [
+            "The Kingdom's strategic position will make it an international trade and transportation center. It will become the hub that will connect Africa, Asia, and Europe.",
+            "Telecommunications and information technology will be developed in and around cities. This will make it easier for people to communicate across the globe and access information.",
+            "Government services will support the growth and development of private and non-profit organizations and help them to operate successfully."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Which is a natural resource of Saudi Arabia?",
+          "o": [
+            "Gold",
+            "Rice",
+            "Wood",
+            "Coffee"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the text."
+        },
+        {
+          "t": "mc",
+          "q": "More important than resources is the ____, potential and ambition of the people.",
+          "o": [
+            "strength",
+            "money",
+            "land",
+            "weather"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        },
+        {
+          "t": "mc",
+          "q": "What kind of society does the Kingdom have?",
+          "o": [
+            "A family-oriented, Islamic society",
+            "A farming society",
+            "An industrial society",
+            "A tourist society"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        },
+        {
+          "t": "mc",
+          "q": "Health care and education will be available to ____.",
+          "o": [
+            "all citizens",
+            "only cities",
+            "only adults",
+            "visitors"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Everyone."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What will attract investors from different countries?",
+          "o": [
+            "Quality services and facilities",
+            "Cheap oil only",
+            "Camels",
+            "Deserts"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        },
+        {
+          "t": "mc",
+          "q": "The educational system will meet the needs of ____.",
+          "o": [
+            "the job market",
+            "other countries",
+            "tourism",
+            "sports"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Jobs."
+        },
+        {
+          "t": "mc",
+          "q": "The Kingdom will become a hub connecting Africa, Asia and ____.",
+          "o": [
+            "Europe",
+            "America",
+            "Australia",
+            "the poles"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Three continents."
+        },
+        {
+          "t": "mc",
+          "q": "Technology will make it easier to communicate across the globe and ____.",
+          "o": [
+            "access information",
+            "buy camels",
+            "travel by ship",
+            "grow food"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Information."
+        },
+        {
+          "t": "fill",
+          "q": "Families will receive support to raise their children according to Islamic ____.",
+          "a": "values",
+          "acc": [
+            "Values"
+          ],
+          "lvl": "متوسط",
+          "hint": "From the text."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "There will be more libraries, galleries and ____ in different areas.",
+          "a": "museums",
+          "acc": [
+            "Museums"
+          ],
+          "lvl": "متوسط",
+          "hint": "Culture."
+        },
+        {
+          "t": "mc",
+          "q": "A renewed business environment will provide professional opportunities to ____.",
+          "o": [
+            "all citizens",
+            "only big companies",
+            "foreigners only",
+            "students only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Everyone."
+        },
+        {
+          "t": "tf",
+          "q": "The Vision text was adapted from vision2030.gov.sa.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        }
+      ],
+      "summary": [
+        "Natural resources: oil, gold, phosphate, uranium",
+        "People are the real wealth: strength, potential, ambition",
+        "Health care and education for all; more libraries, galleries, museums",
+        "A hub connecting Africa, Asia, Europe; better communications"
+      ],
+      "teacher": {
+        "materials": "Student book",
+        "flow": "Before reading (5 min), read the text (12 min), the four areas (10 min), After Reading (10 min), discussion (8 min)",
+        "misconceptions": "Vision 2030 is only about oil; it's about people and services",
+        "diff": "Support: the area cards. Challenge: describe your city in 2030"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g8en_11_06",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Writing: The Passive: Diamonds",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 100, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Form the passive: be + past participle",
+        "Use the passive to emphasize the action, not the doer",
+        "Use by to show the agent",
+        "Write about a record holder using the passive"
+      ],
+      "hook": {
+        "q": "Diamonds are made entirely of carbon. Why the passive?",
+        "a": "Because the action matters, not who or what does it."
+      },
+      "vocab": [
+        [
+          "substance",
+          "a material: diamond, gold"
+        ],
+        [
+          "carbon",
+          "the element in diamonds and pencils"
+        ],
+        [
+          "molecular structure",
+          "how atoms are arranged"
+        ],
+        [
+          "volcanic activity",
+          "movement from a volcano"
+        ],
+        [
+          "gemstone",
+          "a cut precious stone"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Writing Corner: the passive",
+          "b": [
+            "Use the passive to emphasize the action and not who or what does it.",
+            "To make the passive, use the verb be and a past participle.",
+            "Simple present: Diamonds are made entirely of carbon.",
+            "Simple past: The Cullinan diamond was found in Africa.",
+            "Use by to show the agent. Diamonds are pushed to the surface by volcanic activity. The pencil was invented by an Italian couple named Bernacotti."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Diamonds and graphite",
+          "b": [
+            "Diamonds are the hardest natural substance on Earth. They are made entirely of carbon.",
+            "Graphite, which is used to make pencils, is another material that is made entirely of carbon, but it is one of the softest substances.",
+            "The difference is the molecular structure that is formed by the bonds between the carbon atoms.",
+            "Diamonds are formed under high temperature and pressure deep within Earth's crust. The process can take from one to three billion years. Then the diamonds are pushed gradually to the surface by volcanic activity."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The Cullinan diamond",
+          "b": [
+            "The Cullinan is the world's largest diamond. It was found in South Africa in 1905. It weighed 3,106.75 karats (621.35 grams).",
+            "It was cut into 9 large gemstones. The largest of the cut diamonds is called the Great Star of Africa and weighs 530.2 karats.",
+            "The Lesser Star of Africa is 317.4 karats. These diamonds belong to the British Crown.",
+            "Today, there is a man-made substance that is even harder than diamonds: the nanodiamond. It is produced by the compression of graphite. It is the hardest substance known to man."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Diamonds ____ entirely of carbon. (make)",
+          "o": [
+            "are made",
+            "made",
+            "is made",
+            "are making"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Plural, present."
+        },
+        {
+          "t": "mc",
+          "q": "Graphite, which ____ to make pencils, is very soft. (use)",
+          "o": [
+            "is used",
+            "used",
+            "are used",
+            "is using"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Singular."
+        },
+        {
+          "t": "mc",
+          "q": "The Cullinan ____ in South Africa in 1905. (find)",
+          "o": [
+            "was found",
+            "found",
+            "is found",
+            "were found"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Past, singular."
+        },
+        {
+          "t": "mc",
+          "q": "It ____ into 9 large gemstones. (cut)",
+          "o": [
+            "was cut",
+            "cut",
+            "is cut",
+            "were cut"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Past."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The largest of the cut diamonds ____ the Great Star of Africa. (call)",
+          "o": [
+            "is called",
+            "called",
+            "was calling",
+            "calls"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Present passive."
+        },
+        {
+          "t": "mc",
+          "q": "The nanodiamond ____ by the compression of graphite. (produce)",
+          "o": [
+            "is produced",
+            "produced",
+            "was producing",
+            "produces"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Passive + by."
+        },
+        {
+          "t": "mc",
+          "q": "Use ____ to show the agent: The pencil was invented ____ an Italian couple.",
+          "o": [
+            "by",
+            "with",
+            "from",
+            "at"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The agent word."
+        },
+        {
+          "t": "mc",
+          "q": "Diamonds are pushed to the surface by ____.",
+          "o": [
+            "volcanic activity",
+            "rivers",
+            "wind",
+            "people"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the text."
+        },
+        {
+          "t": "fill",
+          "q": "Diamonds are formed under high temperature and ____ deep within Earth's crust.",
+          "a": "pressure",
+          "acc": [
+            "Pressure"
+          ],
+          "lvl": "متوسط",
+          "hint": "From the text."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The passive is be + past ____.",
+          "a": "participle",
+          "acc": [
+            "Participle"
+          ],
+          "lvl": "متوسط",
+          "hint": "made, found, cut."
+        },
+        {
+          "t": "mc",
+          "q": "The Great Star of Africa weighs ____ karats.",
+          "o": [
+            "530.2",
+            "317.4",
+            "3,106.75",
+            "621"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The largest."
+        },
+        {
+          "t": "tf",
+          "q": "The Cullinan was found in Britain.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "South Africa."
+        }
+      ],
+      "summary": [
+        "Passive: be + past participle; are made, was found",
+        "Use by for the agent: pushed by volcanic activity",
+        "Diamonds and graphite are both carbon, different structures",
+        "The Cullinan: found 1905, cut into 9 gemstones"
+      ],
+      "teacher": {
+        "materials": "Student book, writing paper",
+        "flow": "Warm-up (5 min), Writing Corner (10 min), read and complete the passive text (12 min), check (8 min), write about a record holder (10 min)",
+        "misconceptions": "be missing; past form instead of participle: was found not was find",
+        "diff": "Support: the participle list. Challenge: write five passive sentences about a famous thing"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g8en_11_07",
+      "grade": 8,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 11: There's No Comparison",
+      "title": "Project: Ancient Monument + So...That / Such...That",
+      "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 101, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use so + adjective/adverb + that for cause and effect",
+        "Use so many + plural noun and so much + noncount noun",
+        "Use such + adjective + noun + that",
+        "Research an ancient monument in your country"
+      ],
+      "hook": {
+        "q": "It was ____ a beautiful day that we decided to go for a drive. so or such?",
+        "a": "Such. Such + adjective + noun + that."
+      },
+      "vocab": [
+        [
+          "cause",
+          "the reason something happens"
+        ],
+        [
+          "effect",
+          "the result"
+        ],
+        [
+          "noncount noun",
+          "a noun you can't count: homework, traffic"
+        ],
+        [
+          "monument",
+          "an old important building or structure"
+        ],
+        [
+          "ancient",
+          "very old"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "So...that",
+          "b": [
+            "So and such make the meaning of an adjective or adverb stronger.",
+            "So...that and such...that are used to show cause and effect.",
+            "so + adjective/adverb + that: He is so fast that he won the race. He ran so quickly that he won the race.",
+            "so + many + plural count noun + that: He has so many books that he can hardly carry them.",
+            "so + much + noncount noun + that: I have so much homework that I can't go out tonight."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Such...that",
+          "b": [
+            "such + adjective + noun + that.",
+            "It was such a difficult test that none of the students did well.",
+            "Ali is such a smart boy that he has the best grades in school."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Project: an ancient monument",
+          "steps": [
+            "Choose an ancient monument in your country: Al-Masmak Fort, Madain Saleh, old Jeddah.",
+            "Do research: where it is, when it was built, why it is important.",
+            "Write about it. Use the passive and so...that where you can.",
+            "Present your research to the class."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Diamonds are ____ hard that you can't break them with a hammer.",
+          "o": [
+            "so",
+            "such",
+            "too",
+            "very"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "so + adjective."
+        },
+        {
+          "t": "mc",
+          "q": "Sharks have ____ sensitive hearing that they can hear their prey miles away.",
+          "o": [
+            "such",
+            "so",
+            "too",
+            "very"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "such + adjective + noun."
+        },
+        {
+          "t": "mc",
+          "q": "It is ____ a luxurious hotel that the cheapest suite is $1,000 per night.",
+          "o": [
+            "such",
+            "so",
+            "too",
+            "very"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "such + a + adjective + noun."
+        },
+        {
+          "t": "mc",
+          "q": "He came into the room ____ quietly that no one heard him.",
+          "o": [
+            "so",
+            "such",
+            "too",
+            "very"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "so + adverb."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Our neighbors made ____ noise that I couldn't sleep.",
+          "o": [
+            "so much",
+            "so many",
+            "such",
+            "so"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Noise = noncount."
+        },
+        {
+          "t": "mc",
+          "q": "There are ____ species of animals that it's impossible to count them all.",
+          "o": [
+            "so many",
+            "so much",
+            "such",
+            "so"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Species = plural."
+        },
+        {
+          "t": "mc",
+          "q": "The leather shoes were ____ a bargain that she bought three pairs.",
+          "o": [
+            "such",
+            "so",
+            "too",
+            "very"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "such + a + noun."
+        },
+        {
+          "t": "mc",
+          "q": "Combine: The children were tired after their school trip. They fell asleep on the bus.",
+          "o": [
+            "The children were so tired after their school trip that they fell asleep on the bus.",
+            "The children were such tired that they fell asleep.",
+            "So tired children fell asleep.",
+            "The children slept so that they were tired."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "so + adjective + that."
+        },
+        {
+          "t": "fill",
+          "q": "I have so ____ homework that I can't go out tonight.",
+          "a": "much",
+          "acc": [
+            "Much"
+          ],
+          "lvl": "متوسط",
+          "hint": "Noncount."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "He spends so much time working that he ____ sees his friends.",
+          "a": "rarely",
+          "acc": [
+            "Rarely",
+            "hardly ever",
+            "never"
+          ],
+          "lvl": "متوسط",
+          "hint": "Almost never."
+        },
+        {
+          "t": "mc",
+          "q": "Ahmed was so hungry that he ate ____.",
+          "o": [
+            "three burgers and two sides of fries",
+            "an apple",
+            "nothing",
+            "soup only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the exercise."
+        },
+        {
+          "t": "tf",
+          "q": "We say such fast that he won.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "so + adverb."
+        }
+      ],
+      "summary": [
+        "so + adjective/adverb + that: so fast that he won",
+        "so many + plural; so much + noncount",
+        "such + (a) + adjective + noun + that: such a difficult test",
+        "Project: research an ancient monument and present"
+      ],
+      "teacher": {
+        "materials": "Student book",
+        "flow": "Warm-up (5 min), so...that (10 min), such...that (8 min), so many/so much (8 min), combine sentences and project (14 min)",
+        "misconceptions": "such + adjective alone; so much + count noun",
+        "diff": "Support: the cards. Challenge: combine three more sentence pairs"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
     }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "The most popular international team sport is ____.",
-     "o": [
-      "football",
-      "basketball",
-      "baseball",
-      "tennis"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "FIFA."
-    },
-    {
-     "t": "mc",
-     "q": "The Burj Al Arab looks like ____.",
-     "o": [
-      "a huge sail",
-      "a tower clock",
-      "a ship",
-      "a pyramid"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the text."
-    },
-    {
-     "t": "mc",
-     "q": "Great white sharks have about ____ teeth.",
-     "o": [
-      "3,000",
-      "300",
-      "30",
-      "30,000"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Several rows."
-    },
-    {
-     "t": "mc",
-     "q": "The fastest moving creature on Earth is ____.",
-     "o": [
-      "the Peregrine Falcon",
-      "the cheetah",
-      "the shark",
-      "the horse"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "It can dive at 320 km/h."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "The world's biggest city with the most people is ____.",
-     "o": [
-      "Tokyo",
-      "Mexico City",
-      "Shanghai",
-      "Riyadh"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Did you know?"
-    },
-    {
-     "t": "mc",
-     "q": "The most popular fruit in the world is ____.",
-     "o": [
-      "the banana",
-      "the apple",
-      "the mango",
-      "the orange"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "Did you know?"
-    },
-    {
-     "t": "mc",
-     "q": "The Arabian Oryx was extinct in the wild in the ____.",
-     "o": [
-      "1970s",
-      "1920s",
-      "1990s",
-      "2000s"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Saved by zoos."
-    },
-    {
-     "t": "mc",
-     "q": "Is Mexico City bigger than Tokyo?",
-     "o": [
-      "No, it's smaller",
-      "Yes, it is",
-      "They are the same",
-      "No one knows"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Tokyo is biggest."
-    },
-    {
-     "t": "fill",
-     "q": "The World Cup happens every ____ years.",
-     "a": "four",
-     "acc": [
-      "Four",
-      "4"
-     ],
-     "lvl": "متوسط",
-     "hint": "From the text."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "The Burj Al Arab is built on a human-made ____.",
-     "a": "island",
-     "acc": [
-      "Island"
-     ],
-     "lvl": "متوسط",
-     "hint": "In the sea."
-    },
-    {
-     "t": "mc",
-     "q": "Sharks can hear their prey many ____ away.",
-     "o": [
-      "miles",
-      "meters",
-      "inches",
-      "days"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Sensitive hearing."
-    },
-    {
-     "t": "tf",
-     "q": "Diamonds are the world's cheapest precious stones.",
-     "a": 1,
-     "lvl": "سهل",
-     "hint": "Most expensive."
-    }
-   ],
-   "summary": [
-    "Football: most popular team sport; World Cup every four years",
-    "Burj Al Arab: seven-star, on a human-made island, most luxurious",
-    "Great white shark: oldest species, 3,000 teeth, sensitive hearing",
-    "Tokyo biggest city; banana most popular fruit; diamonds hardest"
-   ],
-   "teacher": {
-    "materials": "Student book",
-    "flow": "Warm-up (5 min), read the three texts (15 min), Did you know? (8 min), Quick Check (8 min), pair work (9 min)",
-    "misconceptions": "Most vs more; the with superlatives",
-    "diff": "Support: the fact cards. Challenge: ask five comparison questions from the page"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  },
-  {
-   "id": "g8en_11_02",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Grammar: Comparatives and Superlatives",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 96-97, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Form comparatives: taller than, more intelligent than",
-    "Form superlatives: the tallest, the most intelligent",
-    "Apply spelling rules: big-bigger, easy-easier, nice-nicer",
-    "Use irregular forms: good-better-best, bad-worse-worst"
-   ],
-   "hook": {
-    "q": "Compare: Jeddah is ____ place I know. (interesting)",
-    "a": "Jeddah is the most interesting place I know."
-   },
-   "vocab": [
-    [
-     "comparative",
-     "comparing two things: taller than"
-    ],
-    [
-     "superlative",
-     "the top of all: the tallest"
-    ],
-    [
-     "syllable",
-     "a beat in a word: hap-py"
-    ],
-    [
-     "irregular",
-     "not following the rule"
-    ],
-    [
-     "mercury",
-     "a heavy silver metal"
-    ]
-   ],
-   "slides": [
-    {
-     "kind": "cards",
-     "h": "The comparative",
-     "b": [
-      "Use adjective + -er or more + adjective to make the comparative.",
-      "Imad is tall. Ahmed is taller than Imad.",
-      "Imad is intelligent. Ahmed is more intelligent than Imad.",
-      "Note: The comparative is often used with than."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "The superlative",
-     "b": [
-      "Use the + adjective + -est or the most + adjective to make the superlative.",
-      "Ahmed is the tallest boy in the class.",
-      "Ahmed is the most intelligent boy in the class.",
-      "He is also the smartest. He is also the most athletic."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Formation and spelling",
-     "b": [
-      "Use -er or -est for one-syllable adjectives and adjectives that end in y: happy-happier-happiest.",
-      "Use more or most for longer adjectives.",
-      "Most adjectives: old-older-oldest. Ending in e: nice-nicer-nicest. Ending in y: easy-easier-easiest.",
-      "One vowel + one consonant: big-bigger-biggest, hot-hotter-hottest.",
-      "Irregular: good-better-the best; bad-worse-the worst."
-     ]
-    }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "Gold is ____ and ____ than mercury. (heavy, expensive)",
-     "o": [
-      "heavier, more expensive",
-      "more heavy, expensiver",
-      "heaviest, most expensive",
-      "heavy, expensive"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Comparative + than."
-    },
-    {
-     "t": "mc",
-     "q": "I think that blue jacket looks ____ on you than the red one. (good)",
-     "o": [
-      "better",
-      "gooder",
-      "best",
-      "more good"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Irregular."
-    },
-    {
-     "t": "mc",
-     "q": "Summer is ____ and ____ time of the year. (warm, dry)",
-     "o": [
-      "the warmest, the driest",
-      "warmer, drier",
-      "warm, dry",
-      "most warm, most dry"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Of the year = superlative."
-    },
-    {
-     "t": "mc",
-     "q": "My room is ____ room in the house. (quiet)",
-     "o": [
-      "the quietest",
-      "quieter",
-      "quiet",
-      "most quiet"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "In the house."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "The Taj Mahal in India is one of ____ buildings in the world. (beautiful)",
-     "o": [
-      "the most beautiful",
-      "most beautiful",
-      "beautifuler",
-      "the beautifulest"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Long adjective."
-    },
-    {
-     "t": "mc",
-     "q": "The Sahara Desert is much ____ than the Arabian Desert. (big)",
-     "o": [
-      "bigger",
-      "biger",
-      "biggest",
-      "more big"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Double the g."
-    },
-    {
-     "t": "mc",
-     "q": "Disagree: The Amazon is longer than the Nile. No, it isn't. It's ____.",
-     "o": [
-      "shorter",
-      "shortest",
-      "short",
-      "more short"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Opposite."
-    },
-    {
-     "t": "mc",
-     "q": "Disagree: Steel is much harder than diamonds. No, it isn't. It's ____.",
-     "o": [
-      "softer",
-      "softest",
-      "soft",
-      "more soft"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Opposite."
-    },
-    {
-     "t": "fill",
-     "q": "I think cheetahs are the ____ animals on land. (fast)",
-     "a": "fastest",
-     "acc": [
-      "Fastest"
-     ],
-     "lvl": "متوسط",
-     "hint": "Superlative."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "Bad, ____, the worst.",
-     "a": "worse",
-     "acc": [
-      "Worse"
-     ],
-     "lvl": "متوسط",
-     "hint": "Irregular."
-    },
-    {
-     "t": "mc",
-     "q": "Which is correct?",
-     "o": [
-      "happy-happier-happiest",
-      "happy-happyer-happyest",
-      "happy-more happy-most happy",
-      "happy-happyer-happyest"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "y to i."
-    },
-    {
-     "t": "tf",
-     "q": "We use the before superlatives.",
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "The tallest."
-    }
-   ],
-   "summary": [
-    "Comparative: -er or more + adjective, with than",
-    "Superlative: the + -est or the most",
-    "Spelling: big-bigger, easy-easier, nice-nicer",
-    "Irregular: good-better-best, bad-worse-worst"
-   ],
-   "teacher": {
-    "materials": "Student book, whiteboard",
-    "flow": "Warm-up (5 min), comparative (10 min), superlative (8 min), spelling rules (8 min), exercises and opinions (14 min)",
-    "misconceptions": "more tall; the most fastest; missing than",
-    "diff": "Support: the spelling cards. Challenge: compare three things in your class"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  },
-  {
-   "id": "g8en_11_03",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Listening: Diamond Mine Tour + About You",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 97-98, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Listen to facts about diamonds and answer yes/no",
-    "Practice the -er sound: better, faster, hotter",
-    "Talk about the best and most famous in your country",
-    "Compare your neighborhood now and five years ago"
-   ],
-   "hook": {
-    "q": "Which is the hottest city in your country?",
-    "a": "I think Dammam is one of the hottest cities in the summer."
-   },
-   "vocab": [
-    [
-     "mine",
-     "a deep hole where minerals are dug out"
-    ],
-    [
-     "hammer",
-     "a tool for hitting nails"
-    ],
-    [
-     "karat",
-     "a unit of weight for precious stones"
-    ],
-    [
-     "neighborhood",
-     "the area around your home"
-    ],
-    [
-     "famous",
-     "known by many people"
-    ]
-   ],
-   "slides": [
-    {
-     "kind": "cards",
-     "h": "Listening: the diamond mine",
-     "b": [
-      "Listen to the guide giving interesting facts about diamonds on a tour of a diamond mine. Answer yes or no.",
-      "Diamonds are formed deep down in the Earth.",
-      "You can't break a diamond with a hammer.",
-      "The world's largest diamond was found in Britain.",
-      "The Great Star of Africa weighs over 530 karats."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Pronunciation: the -er sound",
-     "b": [
-      "better, faster, hotter, stronger.",
-      "Summer is better than winter.",
-      "Is a cheetah faster than a horse?"
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "About you",
-     "b": [
-      "What kind of computer do you prefer? Why?",
-      "Who is the youngest / oldest student in your class? Who is the smartest / best student?",
-      "Which is the hottest / coldest city in your country? Which is the most famous city?",
-      "Who is the best football player in your country?",
-      "Where can you eat the best food in your town?",
-      "What things are better or worse in your neighborhood now than five years ago?"
-     ]
-    }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "Diamonds are formed ____.",
-     "o": [
-      "deep down in the Earth",
-      "in rivers",
-      "in the sea",
-      "in factories"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the listening."
-    },
-    {
-     "t": "mc",
-     "q": "Which word has the -er ending sound?",
-     "o": [
-      "better",
-      "good",
-      "best",
-      "well"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "Comparative."
-    },
-    {
-     "t": "mc",
-     "q": "Summer is better ____ winter.",
-     "o": [
-      "than",
-      "then",
-      "that",
-      "from"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "Comparison."
-    },
-    {
-     "t": "fill",
-     "q": "Is a cheetah ____ than a horse?",
-     "a": "faster",
-     "acc": [
-      "Faster"
-     ],
-     "lvl": "سهل",
-     "hint": "Speed."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "A mine is ____.",
-     "o": [
-      "a deep hole where minerals are dug",
-      "a kind of jewel",
-      "a tool",
-      "a museum"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Digging."
-    },
-    {
-     "t": "mc",
-     "q": "A karat measures the weight of ____.",
-     "o": [
-      "precious stones",
-      "fruit",
-      "gold rings' size",
-      "water"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Diamonds."
-    },
-    {
-     "t": "mc",
-     "q": "What things are better in your neighborhood now? Give a ____ answer.",
-     "o": [
-      "comparative",
-      "passive",
-      "negative",
-      "future"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Better."
-    },
-    {
-     "t": "tf",
-     "q": "Hotter has a doubled t.",
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "hot-hotter."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "The best food in my town is at ____.",
-     "a": "the fish restaurant",
-     "acc": [
-      "a fish restaurant",
-      "my grandmother's house",
-      "home"
-     ],
-     "lvl": "سهل",
-     "hint": "Your answer."
-    },
-    {
-     "t": "mc",
-     "q": "The most famous city in my country is ____.",
-     "o": [
-      "Riyadh",
-      "Tokyo",
-      "London",
-      "Paris"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "Your country."
-    },
-    {
-     "t": "tf",
-     "q": "Best is the comparative of good.",
-     "a": 1,
-     "lvl": "متوسط",
-     "hint": "Superlative."
-    }
-   ],
-   "summary": [
-    "Listening: diamond facts, yes or no",
-    "Pronunciation: the -er sound in comparatives",
-    "Talk about the youngest, the smartest, the best in your class and country",
-    "Compare your neighborhood now and five years ago"
-   ],
-   "teacher": {
-    "materials": "Student book, audio recording",
-    "flow": "Warm-up (5 min), listening yes/no (15 min), pronunciation (8 min), About You discussion (17 min)",
-    "misconceptions": "the before comparatives",
-    "diff": "Support: the question list. Challenge: five superlative sentences about your class"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  },
-  {
-   "id": "g8en_11_04",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Conversation: Laptops vs Desktops",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 98, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Practice the conversation comparing laptops and desktops",
-    "Give reasons for preferences with comparatives",
-    "Agree and disagree: I don't agree. I still think...",
-    "Argue for and against a high-tech device or a sport"
-   ],
-   "hook": {
-    "q": "Why does Badr think laptops are the best?",
-    "a": "You can surf the Net, send emails, and study anywhere. You don't have to wait until you get home."
-   },
-   "vocab": [
-    [
-     "laptop",
-     "a small computer you can carry"
-    ],
-    [
-     "desktop",
-     "a computer that stays on a desk"
-    ],
-    [
-     "install",
-     "set up a program or service"
-    ],
-    [
-     "recharge",
-     "fill the battery again"
-    ],
-    [
-     "convenient",
-     "easy and comfortable to use"
-    ]
-   ],
-   "slides": [
-    {
-     "kind": "cards",
-     "h": "The conversation",
-     "b": [
-      "Ali: So, ... What's new? Badr: I bought myself a computer. Ali: What kind?",
-      "Badr: A laptop. Laptops are friendlier to use and are cheaper than other computers.",
-      "Ali: Does it have Internet? Badr: Not yet. I'm going to install that next week.",
-      "Ali: I don't like laptops. I prefer desktops. Desktops are easier to use, especially if you have to write and print a lot. Laptops... you have to recharge them all the time, and their screen is much smaller.",
-      "Badr: I don't agree. Laptops are the best. You can surf the Net, send emails, and study anywhere. You don't have to wait until you get home.",
-      "Ali: Well, I still think desktops are much more convenient than laptops. Badr: Yeah, but you can't take one with you."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Real Talk",
-     "b": [
-      "What's new? = Tell me about what happened to you recently."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Your turn",
-     "b": [
-      "Work in a group. Choose a high-tech device or a sport.",
-      "Argue for and against it with another group.",
-      "Use comparatives: A phone is smaller than a tablet. Tablets are better for reading."
-     ]
-    }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "What does Badr say about laptops?",
-     "o": [
-      "They are friendlier to use and cheaper",
-      "They are too expensive",
-      "They break easily",
-      "They are slow"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the conversation."
-    },
-    {
-     "t": "mc",
-     "q": "Why does Ali prefer desktops?",
-     "o": [
-      "They are easier to use, especially for writing and printing",
-      "They are smaller",
-      "They are cheaper",
-      "They need no electricity"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the conversation."
-    },
-    {
-     "t": "mc",
-     "q": "Why doesn't Ali like laptops?",
-     "o": [
-      "You have to recharge them all the time and the screen is much smaller",
-      "They are too big",
-      "They have no Internet",
-      "They are ugly"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Recharge."
-    },
-    {
-     "t": "mc",
-     "q": "Why does Badr think laptops are the best?",
-     "o": [
-      "You can surf the Net, send emails and study anywhere",
-      "They never break",
-      "They are free",
-      "They print fast"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Anywhere."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "What's new? means ____.",
-     "o": [
-      "tell me what happened to you recently",
-      "what is the news on TV",
-      "what did you buy",
-      "how are you"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Real Talk."
-    },
-    {
-     "t": "mc",
-     "q": "I don't agree is a way to ____.",
-     "o": [
-      "disagree",
-      "agree",
-      "ask",
-      "suggest"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "Opposite opinion."
-    },
-    {
-     "t": "mc",
-     "q": "Ali still thinks desktops are more ____ than laptops.",
-     "o": [
-      "convenient",
-      "expensive",
-      "portable",
-      "difficult"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the conversation."
-    },
-    {
-     "t": "mc",
-     "q": "But you can't take one with you is Badr's point about ____.",
-     "o": [
-      "desktops",
-      "laptops",
-      "tablets",
-      "phones"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Not portable."
-    },
-    {
-     "t": "order",
-     "q": "Put the words in order.",
-     "items": [
-      "easier",
-      "Desktops",
-      "to",
-      "are",
-      "use"
-     ],
-     "a": [
-      "Desktops",
-      "are",
-      "easier",
-      "to",
-      "use"
-     ],
-     "lvl": "متوسط",
-     "hint": "Desktops first."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "You have to ____ laptops all the time. The battery finishes.",
-     "a": "recharge",
-     "acc": [
-      "Recharge",
-      "charge"
-     ],
-     "lvl": "متوسط",
-     "hint": "Battery."
-    },
-    {
-     "t": "mc",
-     "q": "Install means to ____.",
-     "o": [
-      "set up a program or service",
-      "break a computer",
-      "buy a computer",
-      "turn off"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Set up."
-    },
-    {
-     "t": "tf",
-     "q": "Badr already has the Internet on his laptop.",
-     "a": 1,
-     "lvl": "متوسط",
-     "hint": "Next week."
-    }
-   ],
-   "summary": [
-    "Badr bought a laptop: friendlier and cheaper",
-    "Ali prefers desktops: easier for writing and printing",
-    "Laptops: recharge all the time, smaller screen; but work anywhere",
-    "Argue for and against a device or a sport"
-   ],
-   "teacher": {
-    "materials": "Student book",
-    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (10 min), group argument (15 min)",
-    "misconceptions": "Comparing with as...as instead of -er/more",
-    "diff": "Support: the conversation. Challenge: argue for a sport with three comparatives"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  },
-  {
-   "id": "g8en_11_05",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Reading: Vision 2030: Building a Brighter Future for All",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 99, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Read about Saudi Arabia's Vision 2030",
-    "Name the Kingdom's natural resources",
-    "Describe the social services and business environment of 2030",
-    "Say how technology will help people"
-   ],
-   "hook": {
-    "q": "What will connect Africa, Asia, and Europe in 2030?",
-    "a": "The Kingdom will become the hub that connects Africa, Asia, and Europe."
-   },
-   "vocab": [
-    [
-     "resource",
-     "something valuable a country has: oil, gold"
-    ],
-    [
-     "potential",
-     "ability that can grow in the future"
-    ],
-    [
-     "ambition",
-     "a strong wish to succeed"
-    ],
-    [
-     "citizen",
-     "a person who belongs to a country"
-    ],
-    [
-     "hub",
-     "a center that connects places"
-    ]
-   ],
-   "slides": [
-    {
-     "kind": "cards",
-     "h": "The Kingdom's wealth",
-     "b": [
-      "The Kingdom of Saudi Arabia has a great amount of natural resources, such as oil, gold, phosphate, uranium, and other valuable minerals.",
-      "But more importantly, it is blessed with the strength, potential, and ambition of its people.",
-      "The children of the Kingdom's family-oriented, Islamic society will be the force of the future."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Society and services",
-     "b": [
-      "Families will receive all the support they need to raise their children according to Islamic values and help them develop their abilities.",
-      "There will be more libraries, galleries, and museums in different areas. Cultural events and activities will be organized to educate and provide entertainment.",
-      "Health care and education will be available to all citizens making their lives happier and more secure."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Economy and jobs",
-     "b": [
-      "A healthy economy will offer opportunities to large and small businesses.",
-      "Quality services and facilities will attract investors from different countries.",
-      "A renewed business environment will provide professional opportunities to all citizens.",
-      "A high quality educational system that meets the needs of the job market will provide Saudi professionals with the necessary knowledge and skills."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Position and technology",
-     "b": [
-      "The Kingdom's strategic position will make it an international trade and transportation center. It will become the hub that will connect Africa, Asia, and Europe.",
-      "Telecommunications and information technology will be developed in and around cities. This will make it easier for people to communicate across the globe and access information.",
-      "Government services will support the growth and development of private and non-profit organizations and help them to operate successfully."
-     ]
-    }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "Which is a natural resource of Saudi Arabia?",
-     "o": [
-      "Gold",
-      "Rice",
-      "Wood",
-      "Coffee"
-     ],
-     "a": 0,
-     "lvl": "سهل",
-     "hint": "From the text."
-    },
-    {
-     "t": "mc",
-     "q": "More important than resources is the ____, potential and ambition of the people.",
-     "o": [
-      "strength",
-      "money",
-      "land",
-      "weather"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the text."
-    },
-    {
-     "t": "mc",
-     "q": "What kind of society does the Kingdom have?",
-     "o": [
-      "A family-oriented, Islamic society",
-      "A farming society",
-      "An industrial society",
-      "A tourist society"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the text."
-    },
-    {
-     "t": "mc",
-     "q": "Health care and education will be available to ____.",
-     "o": [
-      "all citizens",
-      "only cities",
-      "only adults",
-      "visitors"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Everyone."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "What will attract investors from different countries?",
-     "o": [
-      "Quality services and facilities",
-      "Cheap oil only",
-      "Camels",
-      "Deserts"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the text."
-    },
-    {
-     "t": "mc",
-     "q": "The educational system will meet the needs of ____.",
-     "o": [
-      "the job market",
-      "other countries",
-      "tourism",
-      "sports"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Jobs."
-    },
-    {
-     "t": "mc",
-     "q": "The Kingdom will become a hub connecting Africa, Asia and ____.",
-     "o": [
-      "Europe",
-      "America",
-      "Australia",
-      "the poles"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Three continents."
-    },
-    {
-     "t": "mc",
-     "q": "Technology will make it easier to communicate across the globe and ____.",
-     "o": [
-      "access information",
-      "buy camels",
-      "travel by ship",
-      "grow food"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Information."
-    },
-    {
-     "t": "fill",
-     "q": "Families will receive support to raise their children according to Islamic ____.",
-     "a": "values",
-     "acc": [
-      "Values"
-     ],
-     "lvl": "متوسط",
-     "hint": "From the text."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "There will be more libraries, galleries and ____ in different areas.",
-     "a": "museums",
-     "acc": [
-      "Museums"
-     ],
-     "lvl": "متوسط",
-     "hint": "Culture."
-    },
-    {
-     "t": "mc",
-     "q": "A renewed business environment will provide professional opportunities to ____.",
-     "o": [
-      "all citizens",
-      "only big companies",
-      "foreigners only",
-      "students only"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Everyone."
-    },
-    {
-     "t": "tf",
-     "q": "The Vision text was adapted from vision2030.gov.sa.",
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the text."
-    }
-   ],
-   "summary": [
-    "Natural resources: oil, gold, phosphate, uranium",
-    "People are the real wealth: strength, potential, ambition",
-    "Health care and education for all; more libraries, galleries, museums",
-    "A hub connecting Africa, Asia, Europe; better communications"
-   ],
-   "teacher": {
-    "materials": "Student book",
-    "flow": "Before reading (5 min), read the text (12 min), the four areas (10 min), After Reading (10 min), discussion (8 min)",
-    "misconceptions": "Vision 2030 is only about oil; it's about people and services",
-    "diff": "Support: the area cards. Challenge: describe your city in 2030"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  },
-  {
-   "id": "g8en_11_06",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Writing: The Passive: Diamonds",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 100, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Form the passive: be + past participle",
-    "Use the passive to emphasize the action, not the doer",
-    "Use by to show the agent",
-    "Write about a record holder using the passive"
-   ],
-   "hook": {
-    "q": "Diamonds are made entirely of carbon. Why the passive?",
-    "a": "Because the action matters, not who or what does it."
-   },
-   "vocab": [
-    [
-     "substance",
-     "a material: diamond, gold"
-    ],
-    [
-     "carbon",
-     "the element in diamonds and pencils"
-    ],
-    [
-     "molecular structure",
-     "how atoms are arranged"
-    ],
-    [
-     "volcanic activity",
-     "movement from a volcano"
-    ],
-    [
-     "gemstone",
-     "a cut precious stone"
-    ]
-   ],
-   "slides": [
-    {
-     "kind": "cards",
-     "h": "Writing Corner: the passive",
-     "b": [
-      "Use the passive to emphasize the action and not who or what does it.",
-      "To make the passive, use the verb be and a past participle.",
-      "Simple present: Diamonds are made entirely of carbon.",
-      "Simple past: The Cullinan diamond was found in Africa.",
-      "Use by to show the agent. Diamonds are pushed to the surface by volcanic activity. The pencil was invented by an Italian couple named Bernacotti."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Diamonds and graphite",
-     "b": [
-      "Diamonds are the hardest natural substance on Earth. They are made entirely of carbon.",
-      "Graphite, which is used to make pencils, is another material that is made entirely of carbon, but it is one of the softest substances.",
-      "The difference is the molecular structure that is formed by the bonds between the carbon atoms.",
-      "Diamonds are formed under high temperature and pressure deep within Earth's crust. The process can take from one to three billion years. Then the diamonds are pushed gradually to the surface by volcanic activity."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "The Cullinan diamond",
-     "b": [
-      "The Cullinan is the world's largest diamond. It was found in South Africa in 1905. It weighed 3,106.75 karats (621.35 grams).",
-      "It was cut into 9 large gemstones. The largest of the cut diamonds is called the Great Star of Africa and weighs 530.2 karats.",
-      "The Lesser Star of Africa is 317.4 karats. These diamonds belong to the British Crown.",
-      "Today, there is a man-made substance that is even harder than diamonds: the nanodiamond. It is produced by the compression of graphite. It is the hardest substance known to man."
-     ]
-    }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "Diamonds ____ entirely of carbon. (make)",
-     "o": [
-      "are made",
-      "made",
-      "is made",
-      "are making"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Plural, present."
-    },
-    {
-     "t": "mc",
-     "q": "Graphite, which ____ to make pencils, is very soft. (use)",
-     "o": [
-      "is used",
-      "used",
-      "are used",
-      "is using"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Singular."
-    },
-    {
-     "t": "mc",
-     "q": "The Cullinan ____ in South Africa in 1905. (find)",
-     "o": [
-      "was found",
-      "found",
-      "is found",
-      "were found"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Past, singular."
-    },
-    {
-     "t": "mc",
-     "q": "It ____ into 9 large gemstones. (cut)",
-     "o": [
-      "was cut",
-      "cut",
-      "is cut",
-      "were cut"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Past."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "The largest of the cut diamonds ____ the Great Star of Africa. (call)",
-     "o": [
-      "is called",
-      "called",
-      "was calling",
-      "calls"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Present passive."
-    },
-    {
-     "t": "mc",
-     "q": "The nanodiamond ____ by the compression of graphite. (produce)",
-     "o": [
-      "is produced",
-      "produced",
-      "was producing",
-      "produces"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Passive + by."
-    },
-    {
-     "t": "mc",
-     "q": "Use ____ to show the agent: The pencil was invented ____ an Italian couple.",
-     "o": [
-      "by",
-      "with",
-      "from",
-      "at"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "The agent word."
-    },
-    {
-     "t": "mc",
-     "q": "Diamonds are pushed to the surface by ____.",
-     "o": [
-      "volcanic activity",
-      "rivers",
-      "wind",
-      "people"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the text."
-    },
-    {
-     "t": "fill",
-     "q": "Diamonds are formed under high temperature and ____ deep within Earth's crust.",
-     "a": "pressure",
-     "acc": [
-      "Pressure"
-     ],
-     "lvl": "متوسط",
-     "hint": "From the text."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "The passive is be + past ____.",
-     "a": "participle",
-     "acc": [
-      "Participle"
-     ],
-     "lvl": "متوسط",
-     "hint": "made, found, cut."
-    },
-    {
-     "t": "mc",
-     "q": "The Great Star of Africa weighs ____ karats.",
-     "o": [
-      "530.2",
-      "317.4",
-      "3,106.75",
-      "621"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "The largest."
-    },
-    {
-     "t": "tf",
-     "q": "The Cullinan was found in Britain.",
-     "a": 1,
-     "lvl": "متوسط",
-     "hint": "South Africa."
-    }
-   ],
-   "summary": [
-    "Passive: be + past participle; are made, was found",
-    "Use by for the agent: pushed by volcanic activity",
-    "Diamonds and graphite are both carbon, different structures",
-    "The Cullinan: found 1905, cut into 9 gemstones"
-   ],
-   "teacher": {
-    "materials": "Student book, writing paper",
-    "flow": "Warm-up (5 min), Writing Corner (10 min), read and complete the passive text (12 min), check (8 min), write about a record holder (10 min)",
-    "misconceptions": "be missing; past form instead of participle: was found not was find",
-    "diff": "Support: the participle list. Challenge: write five passive sentences about a famous thing"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  },
-  {
-   "id": "g8en_11_07",
-   "grade": 8,
-   "subject": "English",
-   "lang": "en",
-   "unit": "Unit 11: There's No Comparison",
-   "title": "Project: Ancient Monument + So...That / Such...That",
-   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, page 101, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
-   "time": 45,
-   "outcomes": [
-    "Use so + adjective/adverb + that for cause and effect",
-    "Use so many + plural noun and so much + noncount noun",
-    "Use such + adjective + noun + that",
-    "Research an ancient monument in your country"
-   ],
-   "hook": {
-    "q": "It was ____ a beautiful day that we decided to go for a drive. so or such?",
-    "a": "Such. Such + adjective + noun + that."
-   },
-   "vocab": [
-    [
-     "cause",
-     "the reason something happens"
-    ],
-    [
-     "effect",
-     "the result"
-    ],
-    [
-     "noncount noun",
-     "a noun you can't count: homework, traffic"
-    ],
-    [
-     "monument",
-     "an old important building or structure"
-    ],
-    [
-     "ancient",
-     "very old"
-    ]
-   ],
-   "slides": [
-    {
-     "kind": "cards",
-     "h": "So...that",
-     "b": [
-      "So and such make the meaning of an adjective or adverb stronger.",
-      "So...that and such...that are used to show cause and effect.",
-      "so + adjective/adverb + that: He is so fast that he won the race. He ran so quickly that he won the race.",
-      "so + many + plural count noun + that: He has so many books that he can hardly carry them.",
-      "so + much + noncount noun + that: I have so much homework that I can't go out tonight."
-     ]
-    },
-    {
-     "kind": "cards",
-     "h": "Such...that",
-     "b": [
-      "such + adjective + noun + that.",
-      "It was such a difficult test that none of the students did well.",
-      "Ali is such a smart boy that he has the best grades in school."
-     ]
-    },
-    {
-     "kind": "worked",
-     "h": "Project: an ancient monument",
-     "steps": [
-      "Choose an ancient monument in your country: Al-Masmak Fort, Madain Saleh, old Jeddah.",
-      "Do research: where it is, when it was built, why it is important.",
-      "Write about it. Use the passive and so...that where you can.",
-      "Present your research to the class."
-     ]
-    }
-   ],
-   "guided": [
-    {
-     "t": "mc",
-     "q": "Diamonds are ____ hard that you can't break them with a hammer.",
-     "o": [
-      "so",
-      "such",
-      "too",
-      "very"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "so + adjective."
-    },
-    {
-     "t": "mc",
-     "q": "Sharks have ____ sensitive hearing that they can hear their prey miles away.",
-     "o": [
-      "such",
-      "so",
-      "too",
-      "very"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "such + adjective + noun."
-    },
-    {
-     "t": "mc",
-     "q": "It is ____ a luxurious hotel that the cheapest suite is $1,000 per night.",
-     "o": [
-      "such",
-      "so",
-      "too",
-      "very"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "such + a + adjective + noun."
-    },
-    {
-     "t": "mc",
-     "q": "He came into the room ____ quietly that no one heard him.",
-     "o": [
-      "so",
-      "such",
-      "too",
-      "very"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "so + adverb."
-    }
-   ],
-   "quiz": [
-    {
-     "t": "mc",
-     "q": "Our neighbors made ____ noise that I couldn't sleep.",
-     "o": [
-      "so much",
-      "so many",
-      "such",
-      "so"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Noise = noncount."
-    },
-    {
-     "t": "mc",
-     "q": "There are ____ species of animals that it's impossible to count them all.",
-     "o": [
-      "so many",
-      "so much",
-      "such",
-      "so"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "Species = plural."
-    },
-    {
-     "t": "mc",
-     "q": "The leather shoes were ____ a bargain that she bought three pairs.",
-     "o": [
-      "such",
-      "so",
-      "too",
-      "very"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "such + a + noun."
-    },
-    {
-     "t": "mc",
-     "q": "Combine: The children were tired after their school trip. They fell asleep on the bus.",
-     "o": [
-      "The children were so tired after their school trip that they fell asleep on the bus.",
-      "The children were such tired that they fell asleep.",
-      "So tired children fell asleep.",
-      "The children slept so that they were tired."
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "so + adjective + that."
-    },
-    {
-     "t": "fill",
-     "q": "I have so ____ homework that I can't go out tonight.",
-     "a": "much",
-     "acc": [
-      "Much"
-     ],
-     "lvl": "متوسط",
-     "hint": "Noncount."
-    }
-   ],
-   "exit": [
-    {
-     "t": "fill",
-     "q": "He spends so much time working that he ____ sees his friends.",
-     "a": "rarely",
-     "acc": [
-      "Rarely",
-      "hardly ever",
-      "never"
-     ],
-     "lvl": "متوسط",
-     "hint": "Almost never."
-    },
-    {
-     "t": "mc",
-     "q": "Ahmed was so hungry that he ate ____.",
-     "o": [
-      "three burgers and two sides of fries",
-      "an apple",
-      "nothing",
-      "soup only"
-     ],
-     "a": 0,
-     "lvl": "متوسط",
-     "hint": "From the exercise."
-    },
-    {
-     "t": "tf",
-     "q": "We say such fast that he won.",
-     "a": 1,
-     "lvl": "متوسط",
-     "hint": "so + adverb."
-    }
-   ],
-   "summary": [
-    "so + adjective/adverb + that: so fast that he won",
-    "so many + plural; so much + noncount",
-    "such + (a) + adjective + noun + that: such a difficult test",
-    "Project: research an ancient monument and present"
-   ],
-   "teacher": {
-    "materials": "Student book",
-    "flow": "Warm-up (5 min), so...that (10 min), such...that (8 min), so many/so much (8 min), combine sentences and project (14 min)",
-    "misconceptions": "such + adjective alone; so much + count noun",
-    "diff": "Support: the cards. Challenge: combine three more sentence pairs"
-   },
-   "accent": "#7c3aed",
-   "pptx": ""
-  }
- ]
+  ]
 }
