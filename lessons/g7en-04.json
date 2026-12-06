@@ -1,0 +1,1753 @@
+{
+ "7": [
+  {
+   "id": "g7en_04_01",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Countries, Nationalities and Capitals",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, pages 26-27, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Name countries, nationalities and capitals",
+    "Ask and answer Where are you from? I'm from Shanghai, China.",
+    "Talk about being a tourist or on business",
+    "Ask What's your nationality? and What's the capital of your country?"
+   ],
+   "hook": {
+    "q": "A man from Cairo is in New York for work. Is he a tourist or on business, and what is his nationality?",
+    "a": "He is on business, and he is Egyptian."
+   },
+   "vocab": [
+    [
+     "tourist",
+     "a person who visits a place for fun"
+    ],
+    [
+     "on business",
+     "traveling for work"
+    ],
+    [
+     "nationality",
+     "the country you belong to: Saudi, Chinese"
+    ],
+    [
+     "capital",
+     "the main city of a country: Riyadh"
+    ],
+    [
+     "viewers",
+     "people watching a TV show"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "In Times Square",
+     "b": [
+      "This is Dan Ramirez in Times Square, with people from all around the world.",
+      "Hello. Are you a tourist? No, I'm not. I'm here on business.",
+      "And where are you from? I'm from Shanghai, China.",
+      "Here is Tom Lennon. He's from Australia. Say hi to our viewers.",
+      "So you're English. Are you from London? No, we aren't. Actually, we're from Liverpool."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Country, nationality, capital",
+     "head": [
+      "Country",
+      "Nationality",
+      "Capital"
+     ],
+     "rows": [
+      [
+       "Saudi Arabia",
+       "Saudi",
+       "Riyadh"
+      ],
+      [
+       "Egypt",
+       "Egyptian",
+       "Cairo"
+      ],
+      [
+       "China",
+       "Chinese",
+       "Beijing"
+      ],
+      [
+       "England",
+       "English",
+       "London"
+      ],
+      [
+       "France",
+       "French",
+       "Paris"
+      ],
+      [
+       "Mexico",
+       "Mexican",
+       "Mexico City"
+      ],
+      [
+       "United States",
+       "American",
+       "Washington, D.C."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Ask and answer about yourself",
+     "b": [
+      "Where are you from? I'm from Jeddah.",
+      "What's your nationality? I'm Saudi.",
+      "What's the capital of your country? It's Riyadh."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where is Dan?",
+     "o": [
+      "New York",
+      "London",
+      "Paris",
+      "Cairo"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Times Square."
+    },
+    {
+     "t": "mc",
+     "q": "The man from China is ____.",
+     "o": [
+      "on business",
+      "a tourist",
+      "on vacation",
+      "a student"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not a tourist."
+    },
+    {
+     "t": "fill",
+     "q": "I'm from Shanghai, ____. (the country)",
+     "a": "China",
+     "acc": [
+      "china"
+     ],
+     "lvl": "سهل",
+     "hint": "Shanghai is in this country."
+    },
+    {
+     "t": "mc",
+     "q": "John and Paul are from ____.",
+     "o": [
+      "Liverpool",
+      "London",
+      "New York",
+      "Sydney"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Not London."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "What is the capital of France?",
+     "o": [
+      "Paris",
+      "London",
+      "Madrid",
+      "Rome"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "mc",
+     "q": "A person from Canada is ____.",
+     "o": [
+      "Canadian",
+      "Chinese",
+      "American",
+      "Mexican"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "fill",
+     "q": "What's your ____? I'm Saudi.",
+     "a": "nationality",
+     "acc": [
+      "Nationality"
+     ],
+     "lvl": "متوسط",
+     "hint": "The country you belong to."
+    },
+    {
+     "t": "tf",
+     "q": "The capital of Egypt is Amman.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It's Cairo."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "Where",
+      "from",
+      "are"
+     ],
+     "a": [
+      "Where",
+      "are",
+      "you",
+      "from"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Muscat is the capital of ____.",
+     "o": [
+      "Oman",
+      "Jordan",
+      "Syria",
+      "Qatar"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "fill",
+     "q": "Are you a ____? (visiting for fun)",
+     "a": "tourist",
+     "acc": [
+      "Tourist"
+     ],
+     "lvl": "سهل",
+     "hint": "Visiting for fun."
+    },
+    {
+     "t": "tf",
+     "q": "I'm here on business means the person is traveling for work.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Business = work."
+    }
+   ],
+   "summary": [
+    "Where are you from? I'm from Shanghai, China.",
+    "Countries, nationalities and capitals: China/Chinese/Beijing, Egypt/Egyptian/Cairo",
+    "A tourist visits for fun; on business means for work",
+    "What's your nationality? What's the capital of your country?"
+   ],
+   "teacher": {
+    "materials": "Student book, world map",
+    "flow": "Warm-up (5 min), listen and discuss (12 min), country chart (12 min), pair work (10 min), exit ticket (6 min)",
+    "misconceptions": "Mixing country and nationality; saying the capital is the biggest city",
+    "diff": "Support: chart with flags. Challenge: add three more countries to the chart"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_04_02",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Grammar: be Questions and Negatives + Contact Info",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, pages 28-29, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make negatives with be: I'm not, isn't, aren't",
+    "Ask yes/no questions with be and give short answers",
+    "Use Where with be: Where are you from?",
+    "Say telephone numbers with oh for zero and emails with at and dot"
+   ],
+   "hook": {
+    "q": "Question: Is she from Saudi Arabia? Give a short negative answer.",
+    "a": "No, she isn't."
+   },
+   "vocab": [
+    [
+     "negative",
+     "a sentence with not: I'm not from the U.S."
+    ],
+    [
+     "short answer",
+     "Yes, I am. / No, they aren't."
+    ],
+    [
+     "area code",
+     "the first part of a telephone number: (908)"
+    ],
+    [
+     "country code",
+     "the telephone code of a country: 966 for Saudi Arabia"
+    ],
+    [
+     "underscore",
+     "the line _ in an email address"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "be: negatives",
+     "head": [
+      "Person",
+      "Negative",
+      "Short form"
+     ],
+     "rows": [
+      [
+       "I",
+       "am not",
+       "I'm not"
+      ],
+      [
+       "he / she / it",
+       "is not",
+       "isn't"
+      ],
+      [
+       "you / we / they",
+       "are not",
+       "aren't"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "be: questions and short answers",
+     "head": [
+      "Question",
+      "Short answer +",
+      "Short answer -"
+     ],
+     "rows": [
+      [
+       "Are you from Saudi Arabia?",
+       "Yes, I am.",
+       "No, I'm not."
+      ],
+      [
+       "Is he from Egypt?",
+       "Yes, he is.",
+       "No, he isn't."
+      ],
+      [
+       "Are they Russian?",
+       "Yes, they are.",
+       "No, they aren't."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Where + prepositions",
+     "b": [
+      "Where are you from? Where is she from?",
+      "Sally is from England. Rome is in Italy.",
+      "Mr. Omar is here on business. Pat is on vacation."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Telephone numbers and emails",
+     "b": [
+      "With telephone numbers and addresses, we often say oh for zero.",
+      "Emails: @ = at, . = dot, _ = underscore.",
+      "bwilson@web.com = b wilson at web dot com."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "____ they Russian? No, they ____.",
+     "o": [
+      "Are, aren't",
+      "Is, isn't",
+      "Are, are",
+      "Am, am not"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "they + are."
+    },
+    {
+     "t": "fill",
+     "q": "isn't = is ____",
+     "a": "not",
+     "acc": [
+      "Not"
+     ],
+     "lvl": "سهل",
+     "hint": "The negative."
+    },
+    {
+     "t": "mc",
+     "q": "Where ____ he from? He's from Vietnam.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "he + is."
+    },
+    {
+     "t": "mc",
+     "q": "In an email address, @ is said as ____.",
+     "o": [
+      "at",
+      "dot",
+      "underscore",
+      "oh"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "at."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Are you on vacation? ____ (positive short answer)",
+     "o": [
+      "Yes, we are.",
+      "Yes, we aren't.",
+      "No, we are.",
+      "Yes, we is."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Yes + are."
+    },
+    {
+     "t": "mc",
+     "q": "The country code for Saudi Arabia is ____.",
+     "o": [
+      "966",
+      "61",
+      "20",
+      "1"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "fill",
+     "q": "lia_byrd@spark.com: the line _ is called an ____.",
+     "a": "underscore",
+     "acc": [
+      "Underscore"
+     ],
+     "lvl": "متوسط",
+     "hint": "under + score."
+    },
+    {
+     "t": "tf",
+     "q": "The capital of Korea is Manila.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Disagree: it isn't."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "you",
+      "Are",
+      "Jordan",
+      "from"
+     ],
+     "a": [
+      "Are",
+      "you",
+      "from",
+      "Jordan"
+     ],
+     "lvl": "سهل",
+     "hint": "Verb first in yes/no questions."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "No, it ____. It's Portuguese.",
+     "a": "isn't",
+     "acc": [
+      "is not"
+     ],
+     "lvl": "متوسط",
+     "hint": "Negative short answer."
+    },
+    {
+     "t": "mc",
+     "q": "Manchester and Liverpool are in ____.",
+     "o": [
+      "England",
+      "Spain",
+      "France",
+      "Brazil"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Disagree with the book's sentence."
+    },
+    {
+     "t": "tf",
+     "q": "With phone numbers we can say oh for zero.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "oh = 0."
+    }
+   ],
+   "summary": [
+    "Negatives: I'm not, isn't, aren't",
+    "Short answers: Yes, I am. No, they aren't.",
+    "Where are you from? from/in/on",
+    "Say oh for zero; @ = at, . = dot, _ = underscore"
+   ],
+   "teacher": {
+    "materials": "Student book, phone number cards",
+    "flow": "Warm-up (5 min), negatives (10 min), questions and short answers (10 min), contact info pronunciation (10 min), pair work (10 min)",
+    "misconceptions": "Saying Yes, I'm; mixing area code and country code",
+    "diff": "Support: short answer cards. Challenge: say your own phone number and email in English"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_04_03",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Listening and About You: Contact Details",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, pages 29-30, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen and mark the correct telephone numbers, addresses and emails",
+    "Know international country codes: 61 Australia, 86 China, 20 Egypt, 966 Saudi Arabia",
+    "Ask and answer What's your telephone number? and What's your address?",
+    "Talk about your first language and your friends' countries"
+   ],
+   "hook": {
+    "q": "In the listening you hear (781) 342-7568 and (718) 342-7568. Why must you listen carefully to the first numbers?",
+    "a": "Because the area codes are very close: 781 and 718. Mark the one you hear."
+   },
+   "vocab": [
+    [
+     "cell phone",
+     "a mobile phone"
+    ],
+    [
+     "address",
+     "where you live: 56 Maple Road"
+    ],
+    [
+     "email address",
+     "your electronic mail: linda@web.com"
+    ],
+    [
+     "first language",
+     "the language you learned first"
+    ],
+    [
+     "repeat",
+     "to say again: Can you repeat that, please?"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "International country codes",
+     "head": [
+      "Country",
+      "Code",
+      "Country",
+      "Code"
+     ],
+     "rows": [
+      [
+       "Saudi Arabia",
+       "966",
+       "China",
+       "86"
+      ],
+      [
+       "Egypt",
+       "20",
+       "Australia",
+       "61"
+      ],
+      [
+       "U.S.A.",
+       "1",
+       "Germany",
+       "49"
+      ],
+      [
+       "Mexico",
+       "52",
+       "Spain",
+       "34"
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Listening practice",
+     "b": [
+      "Listen and mark the correct answer: (212) or (202)?",
+      "60 Green Street or 16 Green Street?",
+      "nat@star.com or ned@star.com?",
+      "80 Park Lane or 18 Park Lane? Country code 13 or 30?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "Where are you from? What's your nationality?",
+      "What's your first language?",
+      "What's your address and email address?",
+      "What's your telephone number?",
+      "What countries are your friends from?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The country code for Egypt is ____.",
+     "o": [
+      "20",
+      "86",
+      "61",
+      "49"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "mc",
+     "q": "What's your address? A good answer is ____.",
+     "o": [
+      "56 Maple Road.",
+      "I'm Saudi.",
+      "At the museum.",
+      "In May."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Where you live."
+    },
+    {
+     "t": "tf",
+     "q": "Your first language is the language you learned first.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "First = from the start."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which country has the code 91?",
+     "o": [
+      "India",
+      "China",
+      "Spain",
+      "Mexico"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Look at the chart."
+    },
+    {
+     "t": "fill",
+     "q": "What's your cell ____ number?",
+     "a": "phone",
+     "acc": [
+      "Phone"
+     ],
+     "lvl": "سهل",
+     "hint": "Mobile."
+    },
+    {
+     "t": "mc",
+     "q": "(604) 943-2805: the part (604) is the ____.",
+     "o": [
+      "area code",
+      "country code",
+      "cell number",
+      "email"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "First part of the number."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "telephone",
+      "your",
+      "What's",
+      "number"
+     ],
+     "a": [
+      "What's",
+      "your",
+      "telephone",
+      "number"
+     ],
+     "lvl": "سهل",
+     "hint": "Question word first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Can you ____ that, please?",
+     "a": "repeat",
+     "acc": [
+      "Repeat"
+     ],
+     "lvl": "سهل",
+     "hint": "Say again."
+    },
+    {
+     "t": "mc",
+     "q": "c_chen@spark.com: c _ chen is read with ____.",
+     "o": [
+      "an underscore",
+      "a dash",
+      "a dot",
+      "an at"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The _ line."
+    },
+    {
+     "t": "tf",
+     "q": "The U.S.A. country code is 1.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Look at the chart."
+    }
+   ],
+   "summary": [
+    "Country codes: Saudi Arabia 966, Egypt 20, China 86",
+    "Listen carefully to close numbers: 781 and 718",
+    "Ask about addresses, emails and phone numbers",
+    "Talk about your first language and friends' countries"
+   ],
+   "teacher": {
+    "materials": "Student book, audio",
+    "flow": "Warm-up (5 min), country codes (8 min), listening (12 min), about you interviews (12 min), exit ticket (8 min)",
+    "misconceptions": "Mixing area and country codes; hearing 16 for 60",
+    "diff": "Support: numbers written as words. Challenge: write and say a full contact card"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_04_04",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Conversation: At the Bus Stop",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, page 30, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Understand a conversation between two travelers",
+    "Use Excuse me to get someone's attention",
+    "Use How about you? to ask the same question back",
+    "Exchange emails and cell numbers politely"
+   ],
+   "hook": {
+    "q": "Someone asks you: Where are you from? You answer, then want to ask them the same thing. What do you say?",
+    "a": "How about you?"
+   },
+   "vocab": [
+    [
+     "Excuse me",
+     "an expression to get someone's attention"
+    ],
+    [
+     "How about you?",
+     "a way to ask someone the same question"
+    ],
+    [
+     "shuttle",
+     "a bus that goes between two places, like the airport and the city"
+    ],
+    [
+     "stop",
+     "the place where a bus stops"
+    ],
+    [
+     "enjoy",
+     "to have a good time: Enjoy your visit."
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Excuse me. Is this the Airport Shuttle stop? Yes, it is.",
+      "Where are you from? I'm from Saudi Arabia. How about you? I'm from Egypt.",
+      "Are you on vacation? Yes. How about you? I'm a student here. My name is Mahmoud.",
+      "Here's our bus. Thank you."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your endings",
+     "b": [
+      "This is my stop. Bye.",
+      "Here's my email and cell number.",
+      "My name is Hussain. Nice to meet you. Enjoy your visit."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Your turn: role-play",
+     "steps": [
+      "Work with a partner. You are two travelers at a bus stop.",
+      "Start with Excuse me and ask about the bus.",
+      "Ask Where are you from? and answer with different countries.",
+      "Ask Are you on vacation? and answer.",
+      "Choose an ending: say bye, exchange emails, or say Enjoy your visit."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where is Mahmoud from?",
+     "o": [
+      "Egypt",
+      "Saudi Arabia",
+      "China",
+      "France"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From About the Conversation."
+    },
+    {
+     "t": "tf",
+     "q": "Mahmoud is a student.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "He studies here."
+    },
+    {
+     "t": "mc",
+     "q": "____ = an expression to get someone's attention.",
+     "o": [
+      "Excuse me",
+      "How about you",
+      "Guess what",
+      "You're welcome"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Before a question to a stranger."
+    },
+    {
+     "t": "fill",
+     "q": "I'm from Saudi Arabia. How ____ you?",
+     "a": "about",
+     "acc": [
+      "About"
+     ],
+     "lvl": "متوسط",
+     "hint": "Ask the same question back."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Is Hussain on business?",
+     "o": [
+      "No, he's on vacation.",
+      "Yes, he is.",
+      "No, he's a student.",
+      "He's a guide."
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Are you on vacation? Yes."
+    },
+    {
+     "t": "mc",
+     "q": "What's Hussain's nationality?",
+     "o": [
+      "Saudi",
+      "Egyptian",
+      "English",
+      "Chinese"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From Saudi Arabia."
+    },
+    {
+     "t": "fill",
+     "q": "Enjoy your ____. (have a good time here)",
+     "a": "visit",
+     "acc": [
+      "Visit"
+     ],
+     "lvl": "سهل",
+     "hint": "A friendly ending."
+    },
+    {
+     "t": "order",
+     "q": "Put the conversation in order.",
+     "items": [
+      "Where are you from?",
+      "Excuse me. Is this the Airport Shuttle stop?",
+      "I'm from Saudi Arabia.",
+      "Yes, it is."
+     ],
+     "a": [
+      "Excuse me. Is this the Airport Shuttle stop?",
+      "Yes, it is.",
+      "Where are you from?",
+      "I'm from Saudi Arabia."
+     ],
+     "lvl": "متوسط",
+     "hint": "Excuse me first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Here's our ____. Thank you.",
+     "a": "bus",
+     "acc": [
+      "Bus"
+     ],
+     "lvl": "سهل",
+     "hint": "It's here now."
+    },
+    {
+     "t": "mc",
+     "q": "A shuttle is ____.",
+     "o": [
+      "a bus between two places",
+      "a plane",
+      "a taxi",
+      "a train to space"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Airport to city."
+    },
+    {
+     "t": "tf",
+     "q": "How about you? asks a new, different question.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "It asks the same question back."
+    }
+   ],
+   "summary": [
+    "Excuse me gets attention; How about you? asks the same question back",
+    "Two travelers: one from Saudi Arabia, one from Egypt",
+    "Endings: say bye, exchange contacts, or say Enjoy your visit",
+    "Role-play with different countries"
+   ],
+   "teacher": {
+    "materials": "Student book, role cards",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (8 min), role-play (15 min), exit ticket (7 min)",
+    "misconceptions": "Using How about you? to start a conversation; forgetting Excuse me with strangers",
+    "diff": "Support: the conversation on the board. Challenge: use all three endings in three rounds"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_04_05",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Reading: Lapland, the Land of the Midnight Sun",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, page 31, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read about Lapland, a region in Finland",
+    "Understand the midnight sun: light all day in summer",
+    "Complete a chart with a person, region, country and famous town",
+    "Learn facts about the Arctic: dark winters, light summers"
+   ],
+   "hook": {
+    "q": "In Lapland, the sun comes out again on March 21st and there is light all day for the whole summer. What is this called?",
+    "a": "The midnight sun."
+   },
+   "vocab": [
+    [
+     "region",
+     "a part of a country: Lapland is a region in Finland"
+    ],
+    [
+     "Arctic Circle",
+     "the line around the cold north of the Earth"
+    ],
+    [
+     "reindeer",
+     "a northern deer"
+    ],
+    [
+     "midnight sun",
+     "when there is light all day and all night in summer"
+    ],
+    [
+     "dark",
+     "with no light"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Lapland",
+     "b": [
+      "My name is Hannun, and I'm from Lapland. Lapland is a region in Finland near the Arctic Circle.",
+      "It's very cold, and from December to January, it's dark most of the time.",
+      "I live here with my family and my reindeer.",
+      "The main city of Lapland is Rovaniemi. It's a famous town in the north of Finland."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Dark winter, light summer",
+     "b": [
+      "In the Arctic, people see beautiful skies.",
+      "The darkest time of the year is on December 21st. There is no sunlight from October.",
+      "The sun comes out again on March 21st.",
+      "The Arctic has light all day for the whole summer. This is called the midnight sun."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "After reading chart",
+     "head": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "Name of person",
+       "Hannun"
+      ],
+      [
+       "Region",
+       "Lapland"
+      ],
+      [
+       "Country",
+       "Finland"
+      ],
+      [
+       "Famous town",
+       "Rovaniemi"
+      ]
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Hannun is from ____.",
+     "o": [
+      "Lapland",
+      "Norway",
+      "Russia",
+      "Canada"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A region in Finland."
+    },
+    {
+     "t": "mc",
+     "q": "Lapland is in ____.",
+     "o": [
+      "Finland",
+      "France",
+      "Spain",
+      "Egypt"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The country."
+    },
+    {
+     "t": "tf",
+     "q": "From December to January, Lapland is light most of the time.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It's dark."
+    },
+    {
+     "t": "fill",
+     "q": "The main city of Lapland is ____.",
+     "a": "Rovaniemi",
+     "acc": [
+      "rovaniemi"
+     ],
+     "lvl": "متوسط",
+     "hint": "A famous town."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The darkest time of the year is on ____.",
+     "o": [
+      "December 21st",
+      "March 21st",
+      "June 1st",
+      "October 5th"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In winter."
+    },
+    {
+     "t": "mc",
+     "q": "The sun comes out again on ____.",
+     "o": [
+      "March 21st",
+      "December 21st",
+      "January 1st",
+      "October 1st"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In spring."
+    },
+    {
+     "t": "fill",
+     "q": "Light all day in summer is called the midnight ____.",
+     "a": "sun",
+     "acc": [
+      "Sun"
+     ],
+     "lvl": "سهل",
+     "hint": "In the title."
+    },
+    {
+     "t": "tf",
+     "q": "Hannun lives with his family and his reindeer.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "A reindeer is ____.",
+     "o": [
+      "a northern deer",
+      "a kind of dog",
+      "a big fish",
+      "a bird"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A deer."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Lapland is near the Arctic ____.",
+     "a": "Circle",
+     "acc": [
+      "circle"
+     ],
+     "lvl": "متوسط",
+     "hint": "The line around the north."
+    },
+    {
+     "t": "mc",
+     "q": "In the Arctic summer there is ____.",
+     "o": [
+      "light all day",
+      "dark all day",
+      "rain all day",
+      "snow all day"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "The midnight sun."
+    },
+    {
+     "t": "tf",
+     "q": "There is no sunlight from October in Lapland.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "summary": [
+    "Lapland: a region in Finland near the Arctic Circle",
+    "Hannun lives with his family and reindeer; main city Rovaniemi",
+    "Darkest time: December 21st; sun returns March 21st",
+    "The midnight sun: light all day for the whole summer"
+   ],
+   "teacher": {
+    "materials": "Student book, map of Finland",
+    "flow": "Before reading prediction (5 min), read Lapland (12 min), complete the chart (10 min), discussion (10 min), exit ticket (8 min)",
+    "misconceptions": "Thinking Lapland is a country; mixing the December and March dates",
+    "diff": "Support: fill the chart together. Challenge: compare Lapland's winter with your city's winter"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_04_06",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Writing: Addresses, Phone Numbers and Emails",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, page 32, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Say and write addresses with capital letters for street names",
+    "Write telephone numbers with the area code in parentheses and a dash",
+    "Say phone numbers one number at a time, and say zero or oh for 0",
+    "Say email addresses with at and dot"
+   ],
+   "hook": {
+    "q": "How do you say the phone number (555) 920-1433?",
+    "a": "Five, five, five, nine, two, oh, one, four, three, three. Say each number one at a time and say oh or zero for 0."
+   },
+   "vocab": [
+    [
+     "parentheses",
+     "the round marks ( ) around an area code"
+    ],
+    [
+     "dash",
+     "the short line - in a phone number"
+    ],
+    [
+     "street",
+     "a road in a town: Tower Road"
+    ],
+    [
+     "directory",
+     "a list of names and contact details"
+    ],
+    [
+     "server",
+     "the part after @ in an email: mail.sa"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Writing corner",
+     "b": [
+      "Street names begin with a capital letter: His address is 194 Tower Road.",
+      "Put the area code in parentheses. Put a dash after three numbers: (555) 920-1433.",
+      "Say each number one at a time. For 0 we say zero or oh.",
+      "Email addresses usually don't have capital letters. After the name we say at and write @. After the server we say dot and write a period."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Say the contact info",
+     "head": [
+      "Written",
+      "Said"
+     ],
+     "rows": [
+      [
+       "(555) 920-1433",
+       "five, five, five, nine, two, oh, one, four, three, three"
+      ],
+      [
+       "myname@server.com",
+       "my name at server dot com"
+      ],
+      [
+       "b.smith@mail.ca",
+       "B dot Smith at mail dot C A"
+      ]
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Class directory",
+     "steps": [
+      "Write your name, address, telephone, cell phone and email on a form.",
+      "Ask two classmates the questions and complete their forms.",
+      "Check the information: repeat it, or ask Can you repeat that, please?",
+      "Give your form to your teacher for a class directory."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which address is written correctly?",
+     "o": [
+      "194 Tower Road",
+      "194 tower road",
+      "194 Tower road",
+      "194 tower Road"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Street names take capitals."
+    },
+    {
+     "t": "mc",
+     "q": "In (321) 867-4950, the 0 is said as ____.",
+     "o": [
+      "oh or zero",
+      "at",
+      "dot",
+      "dash"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Two ways to say 0."
+    },
+    {
+     "t": "fill",
+     "q": "Put the area code in ____.",
+     "a": "parentheses",
+     "acc": [
+      "Parentheses"
+     ],
+     "lvl": "متوسط",
+     "hint": "The round marks ( )."
+    },
+    {
+     "t": "tf",
+     "q": "Email addresses usually have capital letters.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "They usually don't."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "a.friend@mail.sa is said: a ____ friend at mail dot sa.",
+     "o": [
+      "dot",
+      "at",
+      "dash",
+      "underscore"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ". = dot."
+    },
+    {
+     "t": "mc",
+     "q": "Where does the dash go in 920-1433?",
+     "o": [
+      "after three numbers",
+      "after two numbers",
+      "at the start",
+      "at the end"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "920-1433."
+    },
+    {
+     "t": "fill",
+     "q": "Can you ____ that, please? (say again)",
+     "a": "repeat",
+     "acc": [
+      "Repeat"
+     ],
+     "lvl": "سهل",
+     "hint": "To check information."
+    },
+    {
+     "t": "order",
+     "q": "Put the email in the said order.",
+     "items": [
+      "dot com",
+      "my name",
+      "at server"
+     ],
+     "a": [
+      "my name",
+      "at server",
+      "dot com"
+     ],
+     "lvl": "متوسط",
+     "hint": "Name, at, dot."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A class directory is ____.",
+     "o": [
+      "a list of names and contact details",
+      "a map of the school",
+      "a museum book",
+      "a phone book of countries"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Names and details."
+    },
+    {
+     "t": "fill",
+     "q": "My email address is mike_jones@worldnet.com. The _ is an ____.",
+     "a": "underscore",
+     "acc": [
+      "Underscore"
+     ],
+     "lvl": "متوسط",
+     "hint": "The line _."
+    },
+    {
+     "t": "tf",
+     "q": "We say phone numbers one number at a time.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Five, five, five..."
+    }
+   ],
+   "summary": [
+    "Street names take capital letters",
+    "Phone: area code in parentheses, dash after three numbers",
+    "Say 0 as zero or oh, one number at a time",
+    "Email: @ = at, . = dot, no capitals"
+   ],
+   "teacher": {
+    "materials": "Student book, student information forms",
+    "flow": "Warm-up (5 min), writing corner rules (12 min), say the numbers practice (10 min), information forms and interviews (12 min), exit ticket (6 min)",
+    "misconceptions": "Writing capitals in emails; grouping numbers instead of saying them one at a time",
+    "diff": "Support: read numbers in pairs. Challenge: dictate your contact info to a partner without showing it"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g7en_04_07",
+   "grade": 7,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Around the World",
+   "title": "Project: Country Poster + Requests and Offers",
+   "src": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, pages 32-33, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Make a poster about your country: capital, population, languages, main cities, places of interest",
+    "Use can and will for requests: Will you help me?",
+    "Agree or refuse requests politely: Sure. / Sorry. I'm busy.",
+    "Use can and will for offers: I can help you."
+   ],
+   "hook": {
+    "q": "Your partner says: Will you be my partner? Give one way to agree and one way to refuse politely.",
+    "a": "Agree: Of course. Refuse: Sorry. I can't."
+   },
+   "vocab": [
+    [
+     "request",
+     "asking someone to do something: Can you open the window?"
+    ],
+    [
+     "offer",
+     "saying you will do something: I can help you."
+    ],
+    [
+     "refuse",
+     "to say no"
+    ],
+    [
+     "agree",
+     "to say yes"
+    ],
+    [
+     "population",
+     "the number of people in a country"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "worked",
+     "h": "Project: country poster",
+     "steps": [
+      "Work in a group. Choose your country.",
+      "Find the capital and the population.",
+      "Write the language(s) and the main cities.",
+      "Add places of interest.",
+      "Make the poster and present it."
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Requests with can and will",
+     "head": [
+      "Request",
+      "Agree",
+      "Refuse"
+     ],
+     "rows": [
+      [
+       "Will you help me?",
+       "Sure.",
+       "Sorry. I'm busy."
+      ],
+      [
+       "Will you be my partner?",
+       "Of course.",
+       "Sorry. I can't."
+      ],
+      [
+       "Can you open the window?",
+       "OK.",
+       "—"
+      ],
+      [
+       "Can you give me a pencil?",
+       "No problem.",
+       "—"
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "h": "Offers with can and will",
+     "head": [
+      "Offer",
+      "Accept",
+      "Refuse"
+     ],
+     "rows": [
+      [
+       "I can help you.",
+       "Thank you.",
+       "No thanks."
+      ],
+      [
+       "I will be your partner.",
+       "All right.",
+       "No, that's all right."
+      ],
+      [
+       "I will open the window.",
+       "OK.",
+       "No, that's OK."
+      ],
+      [
+       "I can give you a pencil.",
+       "Thanks.",
+       "Sure."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Be polite",
+     "b": [
+      "Can you open the window, please?",
+      "Thank you.",
+      "You're welcome."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Will you help me? ____ (agree)",
+     "o": [
+      "Sure.",
+      "Sorry. I'm busy.",
+      "No thanks.",
+      "I can't."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A yes."
+    },
+    {
+     "t": "mc",
+     "q": "Will you be my partner? ____ (refuse politely)",
+     "o": [
+      "Sorry. I can't.",
+      "Of course.",
+      "Sure.",
+      "No problem."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "A polite no."
+    },
+    {
+     "t": "fill",
+     "q": "____ you open the window, please?",
+     "a": "Can",
+     "acc": [
+      "can",
+      "Will",
+      "will"
+     ],
+     "lvl": "سهل",
+     "hint": "A request."
+    },
+    {
+     "t": "tf",
+     "q": "I can help you is a request.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "It's an offer."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which is an offer?",
+     "o": [
+      "I can give you a pencil.",
+      "Can you give me a pencil?",
+      "Give me a pencil.",
+      "A pencil, please?"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Offering to do something."
+    },
+    {
+     "t": "mc",
+     "q": "I can help you. ____ (accept)",
+     "o": [
+      "Thank you.",
+      "No thanks.",
+      "Sorry.",
+      "I can't."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Accept the offer."
+    },
+    {
+     "t": "fill",
+     "q": "Can you give me a pencil? No ____.",
+     "a": "problem",
+     "acc": [
+      "Problem"
+     ],
+     "lvl": "سهل",
+     "hint": "An easy yes."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "help",
+      "you",
+      "Will",
+      "me"
+     ],
+     "a": [
+      "Will",
+      "you",
+      "help",
+      "me"
+     ],
+     "lvl": "سهل",
+     "hint": "Will first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "A country poster needs all EXCEPT ____.",
+     "o": [
+      "your favorite food",
+      "capital",
+      "population",
+      "main cities"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not on the list."
+    },
+    {
+     "t": "fill",
+     "q": "I will open the window. OK. / No, that's ____.",
+     "a": "OK",
+     "acc": [
+      "ok",
+      "all right"
+     ],
+     "lvl": "متوسط",
+     "hint": "A polite refuse."
+    },
+    {
+     "t": "tf",
+     "q": "Be polite: say please, thank you and you're welcome.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Polite words."
+    }
+   ],
+   "summary": [
+    "Poster: capital, population, language(s), main cities, places of interest",
+    "Requests: Can you...? Will you...? Agree: Sure. Refuse: Sorry. I'm busy.",
+    "Offers: I can help you. Accept: Thank you. Refuse: No thanks.",
+    "Be polite: please, thank you, you're welcome"
+   ],
+   "teacher": {
+    "materials": "Student book, poster paper, markers",
+    "flow": "Warm-up (5 min), requests table (10 min), offers table (10 min), polite practice (8 min), poster project (12 min)",
+    "misconceptions": "Mixing requests and offers; refusing without Sorry",
+    "diff": "Support: role cards for requests and offers. Challenge: make five requests and five offers in pairs"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
