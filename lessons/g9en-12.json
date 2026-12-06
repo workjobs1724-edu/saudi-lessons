@@ -1,0 +1,1665 @@
+{
+  "9": [
+    {
+      "id": "g9en_12_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Listen and Discuss: When in Rome, Do as the Romans Do",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 130-131, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Learn customs from different countries",
+        "Give advice and recommendations to travelers",
+        "Answer true or false about the customs",
+        "Compare customs with your country"
+      ],
+      "hook": {
+        "q": "What should visitors remember to do in your country?",
+        "a": "For example: take off their shoes before entering a home."
+      },
+      "vocab": [
+        [
+          "custom",
+          "a traditional way of behaving"
+        ],
+        [
+          "customary",
+          "usual in a culture"
+        ],
+        [
+          "punctual",
+          "on time"
+        ],
+        [
+          "to tip",
+          "to give extra money for service"
+        ],
+        [
+          "chopsticks",
+          "two sticks used for eating"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Customs around the world (1)",
+          "b": [
+            "England: say please, thank you, excuse me, and sorry; queue up and wait your turn; talk about the weather - a favorite topic.",
+            "Mediterranean countries: dinner is late - no one goes out before 9 p.m.; many stores close for 3 hours in the afternoon.",
+            "Japan: exchange business cards; read the card and comment on it - putting it away at once is impolite.",
+            "Asian countries: don't play with chopsticks or spear food; don't leave them standing in rice; place them on the holder."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Customs around the world (2)",
+          "b": [
+            "Mexico: university graduates have a title - call a lawyer or engineer Licenciado.",
+            "India: remove your shoes before entering a home.",
+            "United States: tip porters, taxi drivers, and waiters - 15 percent of the meal; in China tipping is not practiced.",
+            "Germany: being punctual is important; arrive a few minutes early - being late makes a bad impression."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Advice expressions",
+          "b": [
+            "It's a good idea to talk about the weather in England.",
+            "It's advisable to ask for a spoon if you can't use chopsticks.",
+            "Try not to spread dust and mud in your host's house.",
+            "Make sure you tip taxi drivers in the United States."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "In England, a favorite topic of conversation is:",
+          "o": [
+            "the weather",
+            "football scores",
+            "food",
+            "politics"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Talk about the weather."
+        },
+        {
+          "t": "fill",
+          "q": "In India, remove your ____ before entering a home.",
+          "a": "shoes",
+          "acc": [
+            "Shoes"
+          ],
+          "lvl": "سهل",
+          "hint": "Customary."
+        },
+        {
+          "t": "mc",
+          "q": "In Japan, when you receive a business card:",
+          "o": [
+            "read it and comment on it",
+            "pocket it at once",
+            "fold it",
+            "sign it"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It is impolite not to."
+        },
+        {
+          "t": "mc",
+          "q": "Waiters in the U.S. expect a tip of:",
+          "o": [
+            "15 percent of the meal",
+            "half the meal",
+            "nothing",
+            "one dollar"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Tipping."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In Mediterranean countries, dinner is:",
+          "o": [
+            "late - after 9 p.m.",
+            "at 5 p.m.",
+            "at noon",
+            "never"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Restaurants open past midnight."
+        },
+        {
+          "t": "tf",
+          "q": "Tipping is common in China.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Almost no one asks for tips."
+        },
+        {
+          "t": "fill",
+          "q": "In Germany, being ____ is very important.",
+          "a": "punctual",
+          "acc": [
+            "Punctual"
+          ],
+          "lvl": "متوسط",
+          "hint": "Arrive a few minutes early."
+        },
+        {
+          "t": "mc",
+          "q": "In Mexico, call a university graduate:",
+          "o": [
+            "Licenciado",
+            "Senor only",
+            "Doctor",
+            "Professor"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They expect the title."
+        },
+        {
+          "t": "tf",
+          "q": "Standing chopsticks in rice is polite.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It is rude."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "In England, stand in line - or queue up - and wait your ____.",
+          "a": "turn",
+          "acc": [
+            "Turn"
+          ],
+          "lvl": "سهل",
+          "hint": "Patiently."
+        },
+        {
+          "t": "mc",
+          "q": "'It's advisable to' is an expression of:",
+          "o": [
+            "advice",
+            "anger",
+            "thanks",
+            "apology"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Quick Check A."
+        },
+        {
+          "t": "tf",
+          "q": "Many Mediterranean stores close three hours in the afternoon.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "An afternoon break."
+        }
+      ],
+      "summary": "When in Rome, Do as the Romans Do: act as local people do. England - say please, thank you, excuse me, sorry; queue up; talk about the weather. Mediterranean - late dinners after 9 p.m. and afternoon store breaks. Japan - read and comment on business cards. Asia - never play with chopsticks or stand them in rice. Mexico - use graduates' titles (Licenciado). India - remove shoes at the door. U.S. - tip 15 percent; China - no tipping. Germany - be punctual; lateness makes a bad impression.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 130-131",
+          "World map",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: advice for visitors to our country",
+          "Read the customs article",
+          "Quick Check: advice expressions and true/false",
+          "Pair Work: advice for travelers",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking tipping is global",
+          "Confusing Mexican and German customs"
+        ],
+        "diff": "Stronger students add one custom from another country they know"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_12_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Grammar: Infinitives, Advice Expressions, and Gerund Subjects",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 132-133, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use verb + infinitive after afford, decide, manage, and more",
+        "Use verb + noun/pronoun + infinitive",
+        "Give advice with It's polite to and Remember to",
+        "Use gerunds as subjects"
+      ],
+      "hook": {
+        "q": "What did you forget to bring on a trip once?",
+        "a": "For example: I forgot to bring my toothbrush."
+      },
+      "vocab": [
+        [
+          "infinitive",
+          "to + verb: to arrive, to tip"
+        ],
+        [
+          "to afford",
+          "to have enough money for"
+        ],
+        [
+          "to refuse",
+          "to say no to"
+        ],
+        [
+          "to manage",
+          "to succeed with difficulty"
+        ],
+        [
+          "gerund subject",
+          "an -ing form starting a sentence"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Verb + infinitive",
+          "b": [
+            "afford, choose, decide, expect, forget, hope, learn, manage, offer, promise, refuse, remember, try.",
+            "We didn't expect to arrive so late.",
+            "They managed to get an earlier flight.",
+            "The airline refused to pay for our hotel.",
+            "I didn't remember to bring my toothbrush."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Verb + noun/pronoun + infinitive",
+          "b": [
+            "In Latin America, families allow children to stay up late.",
+            "In China, people don't expect you to tip."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Advice expressions with infinitives",
+          "head": [
+            "It's... + infinitive",
+            "Imperative advice"
+          ],
+          "rows": [
+            [
+              "It's polite to / impolite to",
+              "Try to / Try not to"
+            ],
+            [
+              "It's rude to / common to / wrong to",
+              "Remember to / Don't forget to"
+            ],
+            [
+              "It's advisable to / a good idea to",
+              "Make sure to / Be sure to"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Gerunds as subjects",
+          "b": [
+            "Traveling is a good way to learn about other cultures.",
+            "Tipping is not common in Japan."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "They managed ____ an earlier flight.",
+          "o": [
+            "to get",
+            "getting",
+            "get",
+            "got"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "manage + infinitive."
+        },
+        {
+          "t": "fill",
+          "q": "I didn't remember to bring my ____.",
+          "a": "toothbrush",
+          "acc": [
+            "Toothbrush"
+          ],
+          "lvl": "سهل",
+          "hint": "From the example."
+        },
+        {
+          "t": "mc",
+          "q": "It's polite ____ in line.",
+          "o": [
+            "to stand",
+            "standing",
+            "stand",
+            "stood"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It's... + infinitive."
+        },
+        {
+          "t": "mc",
+          "q": "Families in Latin America allow children ____ up late.",
+          "o": [
+            "to stay",
+            "staying",
+            "stay",
+            "stayed"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "verb + object + infinitive."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which verb takes an infinitive?",
+          "o": [
+            "refuse",
+            "enjoy",
+            "can't stand",
+            "finish"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "refuse to; the others take gerunds."
+        },
+        {
+          "t": "tf",
+          "q": "Traveling is a good way to learn - 'traveling' is the subject.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "A gerund subject."
+        },
+        {
+          "t": "fill",
+          "q": "Make ____ to tip taxi drivers in the U.S.",
+          "a": "sure",
+          "acc": [
+            "Sure"
+          ],
+          "lvl": "سهل",
+          "hint": "Advice expression."
+        },
+        {
+          "t": "mc",
+          "q": "We enjoyed ____ along the scenic route.",
+          "o": [
+            "driving",
+            "to drive",
+            "drive",
+            "drove"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "enjoy + gerund."
+        },
+        {
+          "t": "tf",
+          "q": "Some verbs take gerunds, some take infinitives.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Review Unit 10's list."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I tried to ____ some customs before I traveled.",
+          "a": "learn",
+          "acc": [
+            "Learn"
+          ],
+          "lvl": "متوسط",
+          "hint": "try + infinitive."
+        },
+        {
+          "t": "mc",
+          "q": "It's not advisable ____ a lot of money.",
+          "o": [
+            "to carry",
+            "carrying",
+            "carry",
+            "carried"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Advice + infinitive."
+        },
+        {
+          "t": "tf",
+          "q": "'Tipping is not common in Japan' has a gerund subject.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the grammar box."
+        }
+      ],
+      "summary": "Verb + infinitive: afford, choose, decide, expect, forget, hope, learn, manage, offer, promise, refuse, remember, try (We didn't expect to arrive so late; the airline refused to pay for our hotel). Verb + noun + infinitive: families allow children to stay up late. Advice with infinitives: It's polite to stand in line, It's advisable to carry little money, Remember to bring your passport, Make sure to tip. Gerunds as subjects: Traveling is a good way to learn about other cultures.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 132-133",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: things I forgot on trips",
+          "Present verb + infinitive",
+          "Present advice expressions",
+          "Exercises A-B: sentences about customs",
+          "Exercises C-D: gerund or infinitive"
+        ],
+        "misconceptions": [
+          "Using gerunds after manage and refuse",
+          "Forgetting 'to' in It's polite to"
+        ],
+        "diff": "Stronger students write four travel tips with different advice expressions"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_12_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Listening: Travel Advice for the U.S. + Customs in Your Country",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 134, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Listen to advice about traveling to the U.S.",
+        "Answer true or false about American customs",
+        "Discuss how your country handles situations",
+        "Practice reduced 'to' pronunciation"
+      ],
+      "hook": {
+        "q": "Which customs are different in other parts of your country?",
+        "a": "For example: greeting styles and food traditions vary by region."
+      },
+      "vocab": [
+        [
+          "gesture",
+          "a hand or body movement with meaning"
+        ],
+        [
+          "to introduce",
+          "to present yourself to someone"
+        ],
+        [
+          "event",
+          "a party, meeting, or occasion"
+        ],
+        [
+          "house guest",
+          "a visitor staying in your home"
+        ],
+        [
+          "to adjust",
+          "to get used to something new"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Listening: true or false about the U.S.",
+          "b": [
+            "Gestures are very similar all over the world - false; they differ.",
+            "Americans usually introduce themselves with their last names - false.",
+            "Americans like to stand really close when talking - false.",
+            "People are expected to arrive on time at all events - true.",
+            "It's polite for house guests to give a small gift - true."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Language in Context: in your country",
+          "b": [
+            "Discuss: standing in line, tipping, shaking hands, arriving late.",
+            "eating late at night, taking a rest in the afternoon, taking your shoes off in the house.",
+            "Example: Standing in line to catch a bus is common. / It isn't common."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: reduced 'to'",
+          "b": [
+            "It's polite to shake hands. It's advisable to study the customs.",
+            "It's impolite to stare at someone. It's common to exchange business cards."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "In the U.S., people are expected to arrive:",
+          "o": [
+            "on time at all events",
+            "late",
+            "whenever",
+            "never"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the listening."
+        },
+        {
+          "t": "fill",
+          "q": "It's polite for house guests to give a small ____.",
+          "a": "gift",
+          "acc": [
+            "Gift"
+          ],
+          "lvl": "متوسط",
+          "hint": "True in the U.S."
+        },
+        {
+          "t": "mc",
+          "q": "Gestures around the world are:",
+          "o": [
+            "different",
+            "identical",
+            "unimportant",
+            "illegal"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Not similar everywhere."
+        },
+        {
+          "t": "mc",
+          "q": "Which is discussed in Language in Context?",
+          "o": [
+            "tipping",
+            "flying",
+            "driving",
+            "cooking"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "One of the topics."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Americans usually introduce themselves with:",
+          "o": [
+            "their first names",
+            "titles",
+            "last names only",
+            "nicknames only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Not last names."
+        },
+        {
+          "t": "tf",
+          "q": "Americans like to stand really close when talking.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They keep distance."
+        },
+        {
+          "t": "fill",
+          "q": "In our country, taking your ____ off in the house is common.",
+          "a": "shoes",
+          "acc": [
+            "Shoes"
+          ],
+          "lvl": "سهل",
+          "hint": "A discussion topic."
+        },
+        {
+          "t": "mc",
+          "q": "Reduced 'to' sounds like:",
+          "o": [
+            "tuh",
+            "too",
+            "toe",
+            "tea"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Pronunciation."
+        },
+        {
+          "t": "tf",
+          "q": "It's impolite to stare at someone.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From pronunciation practice."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Shaking ____ is common when meeting in our country.",
+          "a": "hands",
+          "acc": [
+            "Hands"
+          ],
+          "lvl": "سهل",
+          "hint": "A discussion topic."
+        },
+        {
+          "t": "mc",
+          "q": "An About You question:",
+          "o": [
+            "Have you ever lived or traveled abroad?",
+            "What is 2+2?",
+            "How old is your school?",
+            "Where is the mall?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the list."
+        },
+        {
+          "t": "tf",
+          "q": "The listening is about travel advice for the United States.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "True or false."
+        }
+      ],
+      "summary": "Listening: advice for travelers to the United States - gestures differ around the world, Americans introduce themselves with first names, they don't stand very close, they arrive on time at events, and house guests politely bring a small gift. Language in Context: discuss how your country handles standing in line, tipping, shaking hands, arriving late, eating late, afternoon rests, and shoes in the house. Pronunciation: reduced to (It's polite to shake hands).",
+      "teacher": {
+        "materials": [
+          "Student Book page 134",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: regional customs",
+          "Listening: U.S. travel advice, true or false",
+          "Discuss the situations for our country",
+          "Pronunciation practice",
+          "About You"
+        ],
+        "misconceptions": [
+          "Thinking gestures are universal",
+          "Pronouncing 'to' fully in fast speech"
+        ],
+        "diff": "Stronger students list three gestures from their culture with meanings"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_12_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Conversation: Living and Working in China",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 135, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation about working abroad",
+        "Use Real Talk: to be honest, get the hang of, No kidding",
+        "Talk about cultural differences",
+        "Role-play a conversation about another country"
+      ],
+      "hook": {
+        "q": "What would be difficult for you about living in another country?",
+        "a": "For example: the food and the language at first."
+      },
+      "vocab": [
+        [
+          "globalized",
+          "connected around the world"
+        ],
+        [
+          "skyscraper",
+          "a very tall building"
+        ],
+        [
+          "tricky",
+          "difficult at first"
+        ],
+        [
+          "surname",
+          "family name"
+        ],
+        [
+          "colleague",
+          "a person you work with"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Edgar lives in Shanghai: in a globalized world, big cities feel the same - traffic, crowded subways, skyscrapers, modern malls.",
+            "The food is very different, and eating rice and noodles with chopsticks was tricky at first, but he got the hang of it.",
+            "Most colleagues speak English well; he is still learning Chinese for everyday situations.",
+            "One weird thing: in China the family name comes before the first name, and millions share the same surname - Wang, Li, Zhang, Chen.",
+            "At work, when he called out Zhou, three colleagues used to answer!"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "to be honest = used to state something more directly",
+            "to get the hang of = to get used to doing something the right way",
+            "kind of = rather; No kidding! = surprise and disbelief"
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: Edgar's solution",
+          "steps": [
+            "1 I found out the first name of each one.",
+            "2 Together we came up with a Western name for each: John, George, and Joe.",
+            "3 I left my work station and went and talked to each one.",
+            "4 Your idea: write your own ending."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Edgar is based in:",
+          "o": [
+            "Shanghai",
+            "Beijing",
+            "Tokyo",
+            "London"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A big city in China."
+        },
+        {
+          "t": "fill",
+          "q": "Eating with chopsticks was ____ at first.",
+          "a": "tricky",
+          "acc": [
+            "Tricky"
+          ],
+          "lvl": "متوسط",
+          "hint": "But he got the hang of it."
+        },
+        {
+          "t": "mc",
+          "q": "'To get the hang of' means:",
+          "o": [
+            "to get used to doing something right",
+            "to hang clothes",
+            "to stop trying",
+            "to give up"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "mc",
+          "q": "In China, the family name comes:",
+          "o": [
+            "before the first name",
+            "after the first name",
+            "in the middle",
+            "nowhere"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The weird thing."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "When Edgar called out 'Zhou', how many answered?",
+          "o": [
+            "three",
+            "one",
+            "ten",
+            "none"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Millions share surnames."
+        },
+        {
+          "t": "tf",
+          "q": "Most of Edgar's colleagues speak English well.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the conversation."
+        },
+        {
+          "t": "fill",
+          "q": "'No kidding!' expresses surprise and ____.",
+          "a": "disbelief",
+          "acc": [
+            "Disbelief"
+          ],
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "mc",
+          "q": "What is Edgar still learning?",
+          "o": [
+            "Chinese for everyday situations",
+            "French",
+            "cooking",
+            "driving"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "To handle daily life."
+        },
+        {
+          "t": "tf",
+          "q": "Edgar has not adjusted to the way of life.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He HAS adjusted."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Wang, Li, Zhang, and Chen are common Chinese ____.",
+          "a": "surnames",
+          "acc": [
+            "Surnames"
+          ],
+          "lvl": "متوسط",
+          "hint": "Family names."
+        },
+        {
+          "t": "mc",
+          "q": "A possible ending: Edgar gave each colleague:",
+          "o": [
+            "a Western name",
+            "a gift",
+            "a card",
+            "a day off"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "John, George, and Joe."
+        },
+        {
+          "t": "tf",
+          "q": "Big cities in a globalized world feel very different, says Edgar.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They feel the same."
+        }
+      ],
+      "summary": "Edgar tells Will about living in Shanghai: in today's globalized world, big cities feel alike - traffic, crowded subways, skyscrapers, malls. The food was very different and chopsticks were tricky at first, but he got the hang of it; colleagues speak English well while he learns Chinese. The one weird thing: Chinese family names come first, millions share surnames like Wang, Li, Zhang, Chen, and when he called out Zhou, three colleagues answered. Real Talk: to be honest, get the hang of, kind of, No kidding!",
+      "teacher": {
+        "materials": [
+          "Student Book page 135",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: difficulties of living abroad",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn: role-play another country"
+        ],
+        "misconceptions": [
+          "Thinking Chinese first names come first",
+          "Reading 'get the hang of' as quitting"
+        ],
+        "diff": "Stronger students write a fourth ending for Edgar"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_12_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Reading: A Fish Out of Water - The Five Stages of Culture Shock",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 136-137, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about culture shock and its five stages",
+        "Match vocabulary: flexible, homesick, values",
+        "Explain 'a fish out of water'",
+        "Discuss culture shock experiences"
+      ],
+      "hook": {
+        "q": "What problems do people have adapting to a different culture?",
+        "a": "For example: food, language, and feeling homesick."
+      },
+      "vocab": [
+        [
+          "culture shock",
+          "the stress of adjusting to a new culture"
+        ],
+        [
+          "flexible",
+          "able to change in different situations"
+        ],
+        [
+          "homesick",
+          "missing home and family"
+        ],
+        [
+          "newcomer",
+          "a person who has arrived recently"
+        ],
+        [
+          "reverse culture shock",
+          "shock when returning home"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "What is culture shock?",
+          "b": [
+            "Almost everyone who studies, lives, or works abroad experiences some culture shock.",
+            "Adjustment means getting used to the food, the language, and small things like the telephone.",
+            "Feeling frustrated, depressed, or homesick is totally normal - you are not alone.",
+            "The term was first used by writer Kalervo Oberg in 1954; he identified five stages."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "The five stages",
+          "steps": [
+            "1 Adjustment phase: six months or longer; the newcomer is excited, people are helpful, problems seem part of the novelty.",
+            "2 Emptiness or rejection phase: problems with housing, transport, shopping, and language; the newcomer complains about and may reject the new country.",
+            "3 Conformist phase: understanding the culture's ideals and values brings pleasure; the crisis is over, but adjustment isn't complete.",
+            "4 Assimilation phase: the person accepts the food, habits, and customs - some things even seem better than back home.",
+            "5 Reverse culture shock: back home, the returnee gets a re-entry shock; many things changed, and home takes getting used to again."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Vocabulary match",
+          "b": [
+            "flexible = able to change; frustrating = annoying when you can't do what you want",
+            "homesick = missing home; stage = one phase in a series",
+            "newcomer = recently arrived; novelty = something new and interesting",
+            "values = beliefs about right and wrong; to cherish = to remember warmly for a long time"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The term 'culture shock' was first used in:",
+          "o": [
+            "1954",
+            "2001",
+            "1854",
+            "1990"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "By Kalervo Oberg."
+        },
+        {
+          "t": "fill",
+          "q": "A person missing home and family is ____.",
+          "a": "homesick",
+          "acc": [
+            "Homesick"
+          ],
+          "lvl": "سهل",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "How many stages of culture shock did Oberg identify?",
+          "o": [
+            "five",
+            "three",
+            "seven",
+            "two"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From the reading."
+        },
+        {
+          "t": "mc",
+          "q": "In the adjustment phase, the newcomer feels:",
+          "o": [
+            "excited and welcome",
+            "angry",
+            "rejected",
+            "bored"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The novelty."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In the rejection phase, the newcomer:",
+          "o": [
+            "complains about the new country",
+            "is always happy",
+            "goes home",
+            "speaks fluently"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Emptiness or rejection."
+        },
+        {
+          "t": "tf",
+          "q": "Reverse culture shock happens when you return home.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Re-entry shock."
+        },
+        {
+          "t": "fill",
+          "q": "Values are beliefs about what is right or ____.",
+          "a": "wrong",
+          "acc": [
+            "Wrong"
+          ],
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "'A fish out of water' means:",
+          "o": [
+            "feeling uncomfortable in a new place",
+            "swimming well",
+            "catching fish",
+            "being thirsty"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Explain in your own words."
+        },
+        {
+          "t": "tf",
+          "q": "In assimilation, some new things may seem better than home.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Complete adjustment."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "To cherish means to remember a pleasant feeling for a long ____.",
+          "a": "time",
+          "acc": [
+            "Time"
+          ],
+          "lvl": "متوسط",
+          "hint": "Vocabulary."
+        },
+        {
+          "t": "mc",
+          "q": "The conformist phase brings:",
+          "o": [
+            "a new feeling of pleasure",
+            "rejection",
+            "illness",
+            "departure"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Understanding the culture."
+        },
+        {
+          "t": "tf",
+          "q": "Feeling frustrated abroad means something is wrong with you.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Totally normal."
+        }
+      ],
+      "summary": "A Fish Out of Water: almost everyone abroad experiences culture shock - adjusting to food, language, and small daily things, sometimes feeling frustrated or homesick, which is normal. Kalervo Oberg named it in 1954 and described five stages: the excited adjustment phase, the complaining emptiness or rejection phase, the understanding conformist phase, the comfortable assimilation phase (some foreign things seem better than home), and reverse culture shock - the re-entry shock of coming home to a changed country.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 136-137",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: adaptation problems",
+          "Read the article",
+          "After Reading: vocabulary match and questions",
+          "Classify the five stages in your own words",
+          "Discussion: culture shock experiences"
+        ],
+        "misconceptions": [
+          "Reversing the order of the stages",
+          "Thinking culture shock is an illness"
+        ],
+        "diff": "Stronger students give advice for surviving the rejection phase"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_12_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Writing: Used To, Get Used To, and Quotes About Culture",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 138, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Discuss quotes about culture and travel",
+        "Use be used to, get used to, and used to",
+        "Write an email about cultural differences",
+        "Choose gerund or infinitive correctly"
+      ],
+      "hook": {
+        "q": "What does 'a foreign country is designed to make its own people comfortable' mean to you?",
+        "a": "For example: travelers must adapt, not expect the country to change for them."
+      },
+      "vocab": [
+        [
+          "to be used to",
+          "to be familiar with something"
+        ],
+        [
+          "to get used to",
+          "to become familiar with something"
+        ],
+        [
+          "used to (past)",
+          "a repeated past action that stopped"
+        ],
+        [
+          "nap",
+          "a short afternoon sleep"
+        ],
+        [
+          "cuisine",
+          "the food style of a place"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Quotes about culture and travel",
+          "b": [
+            "Marcus Garvey: A people without the knowledge of their past history, origin, and culture is like a tree without roots.",
+            "Emerson: Though we travel the world over to find the beautiful, we must carry it with us or we find it not.",
+            "Clifton Fadiman: A foreign country is not designed to make you comfortable; it is designed to make its own people comfortable.",
+            "Paulo Coelho: Culture makes people understand each other better - your neighbor is, in the end, just like you.",
+            "T.S. Eliot: The end of all our exploring will be to arrive where we started and know the place for the first time."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "used to: three patterns",
+          "head": [
+            "Pattern",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "be used to + gerund/noun",
+              "be familiar with",
+              "I am not used to eating with chopsticks."
+            ],
+            [
+              "get used to + gerund/noun",
+              "become familiar with",
+              "I am getting used to some of the local customs."
+            ],
+            [
+              "used to + infinitive",
+              "a repeated past action, now stopped",
+              "We used to walk to school. We didn't use to take the bus."
+            ]
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Exercise B: the answers",
+          "steps": [
+            "The people here are used to standing in line at the bus stop.",
+            "It isn't easy to get used to living in a new cultural environment.",
+            "She used to drink coffee in the morning, but now she drinks tea.",
+            "He has gotten used to driving on the left side of the road.",
+            "I didn't use to take a nap, but now I rest for an hour every afternoon."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "I am not used to ____ with chopsticks.",
+          "o": [
+            "eating",
+            "eat",
+            "ate",
+            "eaten"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "be used to + gerund."
+        },
+        {
+          "t": "fill",
+          "q": "We used to ____ to school, but now we take the bus.",
+          "a": "walk",
+          "acc": [
+            "Walk"
+          ],
+          "lvl": "متوسط",
+          "hint": "Past habit, now stopped."
+        },
+        {
+          "t": "mc",
+          "q": "'Get used to' means:",
+          "o": [
+            "become familiar with",
+            "stop doing",
+            "hate",
+            "forget"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Writing Corner."
+        },
+        {
+          "t": "mc",
+          "q": "She used to drink coffee, but now she drinks:",
+          "o": [
+            "tea",
+            "water",
+            "juice",
+            "milk"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From exercise B."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which refers to a past habit that stopped?",
+          "o": [
+            "used to + infinitive",
+            "be used to",
+            "get used to",
+            "be familiar"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Pattern 3."
+        },
+        {
+          "t": "tf",
+          "q": "'He has gotten used to driving on the left' uses a gerund.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "get used to + gerund."
+        },
+        {
+          "t": "fill",
+          "q": "You'll get used to ____ the food.",
+          "a": "eating",
+          "acc": [
+            "Eating"
+          ],
+          "lvl": "متوسط",
+          "hint": "Gerund after to here."
+        },
+        {
+          "t": "mc",
+          "q": "Marcus Garvey compares people without history to:",
+          "o": [
+            "a tree without roots",
+            "a fish without water",
+            "a bird without wings",
+            "a house without doors"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The quote."
+        },
+        {
+          "t": "tf",
+          "q": "The negative of 'used to take' is 'didn't use to take'.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the note."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I'm used to ____ the language now.",
+          "a": "speaking",
+          "acc": [
+            "Speaking"
+          ],
+          "lvl": "متوسط",
+          "hint": "be used to + gerund."
+        },
+        {
+          "t": "mc",
+          "q": "Paulo Coelho says culture helps people:",
+          "o": [
+            "understand each other better",
+            "travel more",
+            "earn money",
+            "cook"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The quote."
+        },
+        {
+          "t": "tf",
+          "q": "The writing task is an email about cultural differences.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        }
+      ],
+      "summary": "Discuss five quotes about culture and travel - Garvey's tree without roots, Emerson's carrying beauty within, Fadiman's reminder that countries are designed for their own people, Coelho's shared humanity, and Eliot's return to the beginning. Writing Corner: be used to + gerund (I am not used to eating with chopsticks), get used to + gerund (getting used to local customs), and used to + infinitive for stopped past habits (We used to walk to school; didn't use to take the bus). Write an email to a friend about cultural differences you've experienced abroad.",
+      "teacher": {
+        "materials": [
+          "Student Book page 138",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: read and discuss the quotes",
+          "Present the three used-to patterns",
+          "Exercise B: gerund or infinitive",
+          "Research a country's customs",
+          "Write the email"
+        ],
+        "misconceptions": [
+          "Mixing be used to with used to",
+          "Using infinitive after be used to"
+        ],
+        "diff": "Stronger students include one quote in their email"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_12_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 12: Culture Shock",
+      "title": "Project: Tips for Travelers + Past Perfect",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 12: Culture Shock, pages 137-139, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Make a list of tips for travelers to your country",
+        "Use the past perfect for earlier past actions",
+        "Combine past perfect with simple past",
+        "Write about a trip with the correct past tenses"
+      ],
+      "hook": {
+        "q": "What tips would you give travelers to help them fit into our culture?",
+        "a": "For example: dress modestly and accept coffee when offered."
+      },
+      "vocab": [
+        [
+          "past perfect",
+          "had + past participle"
+        ],
+        [
+          "boarding",
+          "getting on a plane"
+        ],
+        [
+          "in advance",
+          "beforehand"
+        ],
+        [
+          "reservation",
+          "a booking"
+        ],
+        [
+          "spectacular",
+          "amazing to see"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: tips for travelers",
+          "steps": [
+            "Work in groups. Think of advice to give travelers to your country.",
+            "Make a list of tips to help them fit into the local culture.",
+            "Share your tips with the class."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Past perfect",
+          "b": [
+            "had + past participle, for an action before another past action.",
+            "Time expressions: after, already, before, by the time, ever, never, until.",
+            "By the time we got to the airport, our flight had already left.",
+            "Had you ever eaten sushi before you traveled to Japan? - No, I'd never tasted sushi until I visited Japan.",
+            "The contraction of had is 'd: I'd, you'd, he'd."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Exercise A: the answers",
+          "steps": [
+            "They had already started boarding the plane when I arrived at the gate.",
+            "Sabah didn't know how to use chopsticks because she had never eaten in a Chinese restaurant before.",
+            "We didn't manage to get a hotel room because we hadn't made a reservation in advance.",
+            "I had never been abroad until I traveled to Paris last summer.",
+            "By the time Faris finished his studies, he had lived in London for five years.",
+            "Everyone had taken off their shoes before they entered the mosque."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Exercise B: the China trip",
+          "steps": [
+            "I had always wanted to visit China, and last year my dream came true. Before I left home, I had planned my trip carefully.",
+            "I got maps and advice from my travel agent. I had studied the Chinese customs, and I had even taken a course to learn some basic Chinese.",
+            "I spent one month in China. I saw amazing sights like the Great Wall, which was more spectacular than I had ever imagined.",
+            "The scenery was so incredible that I took over 300 pictures in one day!"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "By the time we got to the airport, our flight ____ already left.",
+          "o": [
+            "had",
+            "has",
+            "was",
+            "did"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "had + past participle."
+        },
+        {
+          "t": "fill",
+          "q": "I'd never tasted sushi ____ I visited Japan.",
+          "a": "until",
+          "acc": [
+            "Until"
+          ],
+          "lvl": "متوسط",
+          "hint": "A time expression."
+        },
+        {
+          "t": "mc",
+          "q": "The past perfect shows:",
+          "o": [
+            "an action before another past action",
+            "a future action",
+            "a habit",
+            "a wish"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The rule."
+        },
+        {
+          "t": "mc",
+          "q": "The contraction of had is:",
+          "o": [
+            "'d",
+            "'s",
+            "'ll",
+            "'re"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "I'd, he'd, they'd."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Sabah couldn't use chopsticks because she ____ never eaten in a Chinese restaurant.",
+          "o": [
+            "had",
+            "has",
+            "was",
+            "did"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Earlier past."
+        },
+        {
+          "t": "tf",
+          "q": "'After she had gone to the hotel, Amal exchanged money' is correct.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Past perfect + simple past."
+        },
+        {
+          "t": "fill",
+          "q": "We didn't manage to get a room because we hadn't made a ____.",
+          "a": "reservation",
+          "acc": [
+            "Reservation"
+          ],
+          "lvl": "متوسط",
+          "hint": "In advance."
+        },
+        {
+          "t": "mc",
+          "q": "In the China text, the writer took over ____ pictures in one day.",
+          "o": [
+            "300",
+            "30",
+            "1000",
+            "3"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Incredible scenery."
+        },
+        {
+          "t": "tf",
+          "q": "The project makes tips for travelers to your country.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Group work."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "By the time Faris finished his studies, he had lived in London for five ____.",
+          "a": "years",
+          "acc": [
+            "Years"
+          ],
+          "lvl": "متوسط",
+          "hint": "Exercise A."
+        },
+        {
+          "t": "mc",
+          "q": "The Great Wall was more spectacular than he had ever ____.",
+          "o": [
+            "imagined",
+            "seen",
+            "built",
+            "visited"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Past perfect."
+        },
+        {
+          "t": "tf",
+          "q": "Past perfect uses will + have.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "had + past participle."
+        }
+      ],
+      "summary": "Project: in groups, list tips to help travelers fit into your country's local culture. Form, Meaning and Function: the past perfect (had + past participle) marks an action before another past action, with after, already, before, by the time, ever, never, until (By the time we got to the airport, our flight had already left; I'd never tasted sushi until I visited Japan). Practice with Sabah's chopsticks, a missed hotel reservation, Faris's five years in London, and a China trip text about the Great Wall.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 137-139",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the tips project",
+          "Present the past perfect",
+          "Exercise A: complete the sentences",
+          "Exercise B: the China trip text",
+          "Project work time"
+        ],
+        "misconceptions": [
+          "Using past perfect for the later action",
+          "Forgetting 'd is had, not would, in these sentences"
+        ],
+        "diff": "Stronger students write three past perfect sentences about their own firsts"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
