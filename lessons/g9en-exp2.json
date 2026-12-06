@@ -1,0 +1,721 @@
+{
+  "9": [
+    {
+      "id": "g9en_exp2_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 4-6",
+      "title": "Language Review: Units 4-6",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 4-6, pages 68-69, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use expressions of quantity correctly",
+        "Choose sentences with the same meaning (as...as, superlatives)",
+        "Use the present perfect and simple past",
+        "Give opinions about adventures with comparatives and superlatives"
+      ],
+      "hook": {
+        "q": "Which adventure would you try: go-kart racing, skydiving, or white-water rafting?",
+        "a": "For example: go-kart racing, because it is the least dangerous."
+      },
+      "vocab": [
+        [
+          "allergic",
+          "getting sick from certain foods"
+        ],
+        [
+          "to lose weight",
+          "to become lighter"
+        ],
+        [
+          "adventure",
+          "an exciting, unusual experience"
+        ],
+        [
+          "crazy",
+          "very unusual or wild"
+        ],
+        [
+          "tiring",
+          "making you tired"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Expressions of quantity (exercise A)",
+          "b": [
+            "We only have a little olive oil left. Don't forget to buy some oil.",
+            "Tony doesn't eat any seafood at all. He's allergic to it.",
+            "I'm trying to lose weight. Please give me only a few french fries.",
+            "How much milk do you drink in a day? How many eggs do you eat in a week?",
+            "Have some hot tea. It'll make you feel better."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Same meaning (exercise B)",
+          "b": [
+            "The cost of living in Rome is just about the same as in Paris. = There isn't much difference.",
+            "My new air conditioner isn't as noisy as the old one. = The new one is less noisy.",
+            "This is the most crowded restaurant I've ever been in, but it's always like this. = It's as crowded as usual.",
+            "Our TV screen is as large as yours, but yours has a higher definition. = One has a better definition."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Present perfect or simple past (exercise C)",
+          "b": [
+            "Sahar and Asma have been friends for 10 years, and they call each other often.",
+            "Qassim worked as a guide before he started his travel agency.",
+            "The team have won all their games so far this season.",
+            "Ashraf has lived in a dorm since he went to college.",
+            "Hameed and Adel met when they were at school."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Adventures: opinions",
+          "b": [
+            "Adventures in the pictures: go-kart racing, exploring a cave, mountain climbing, white-water rafting, skydiving, riding a camel.",
+            "Opinions to compare: the most exciting, the cheapest, the most dangerous, the shortest, the longest, the most tiring, the craziest.",
+            "Defend your opinions: White-water rafting is less dangerous than skydiving, and it's just as exciting."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "We only have ____ olive oil left.",
+          "o": [
+            "a little",
+            "a few",
+            "many",
+            "much"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Oil is noncount."
+        },
+        {
+          "t": "fill",
+          "q": "How ____ eggs do you eat in a week?",
+          "a": "many",
+          "acc": [
+            "Many"
+          ],
+          "lvl": "سهل",
+          "hint": "Eggs are countable."
+        },
+        {
+          "t": "mc",
+          "q": "Tony doesn't eat seafood because he is ____.",
+          "o": [
+            "allergic to it",
+            "on a diet",
+            "cooking",
+            "fasting"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "From exercise A."
+        },
+        {
+          "t": "mc",
+          "q": "Sahar and Asma ____ friends for 10 years.",
+          "o": [
+            "have been",
+            "were being",
+            "are being",
+            "be"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "for + period → present perfect."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Isn't as noisy as the old one' means:",
+          "o": [
+            "the new one is less noisy",
+            "the new one is noisier",
+            "they are equal",
+            "the old one is quiet"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Same meaning."
+        },
+        {
+          "t": "tf",
+          "q": "Hameed and Adel met when they were at school.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Simple past - finished time."
+        },
+        {
+          "t": "fill",
+          "q": "White-water rafting is less dangerous than ____.",
+          "a": "skydiving",
+          "acc": [
+            "Skydiving"
+          ],
+          "lvl": "متوسط",
+          "hint": "And just as exciting."
+        },
+        {
+          "t": "mc",
+          "q": "Which adventure uses a boat?",
+          "o": [
+            "white-water rafting",
+            "skydiving",
+            "go-kart racing",
+            "riding a camel"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "On a river."
+        },
+        {
+          "t": "tf",
+          "q": "The team have won all their games so far this season.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "so far → present perfect."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Qassim ____ as a guide before he started his travel agency.",
+          "a": "worked",
+          "acc": [
+            "Worked"
+          ],
+          "lvl": "متوسط",
+          "hint": "Before = simple past."
+        },
+        {
+          "t": "mc",
+          "q": "The superlative for 'dangerous' is:",
+          "o": [
+            "the most dangerous",
+            "the dangerousest",
+            "dangerouser",
+            "the more dangerous"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Long adjective."
+        },
+        {
+          "t": "tf",
+          "q": "In exercise F you defend your opinions in a group.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Give reasons."
+        }
+      ],
+      "summary": "Review Units 4-6: expressions of quantity (a little oil, a few fries, How much milk, How many eggs); same-meaning sentences with as...as and superlatives (isn't as noisy = less noisy); present perfect vs. simple past (have been friends for 10 years vs. met when they were at school); and opinions about adventures - go-kart racing, cave exploring, mountain climbing, white-water rafting, skydiving, camel riding - defended with comparatives: white-water rafting is less dangerous than skydiving, and just as exciting.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 68-69",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Exercise A: quantity expressions",
+          "Exercise B: same meanings",
+          "Exercise C: present perfect vs. past",
+          "Exercises D-F: adventures and opinions",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using a few with noncount nouns",
+          "Using the present perfect with finished time words"
+        ],
+        "diff": "Stronger students write two same-meaning pairs of their own with as...as"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp2_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 4-6",
+      "title": "Reading: Adventure Trips + Brochure Writing",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 4-6, pages 70-71, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Discuss the pros and cons of adventure sports",
+        "Read three adventure trip brochures",
+        "Complete a sense chart from customers' comments",
+        "Write a brochure for an adventure trip in my country"
+      ],
+      "hook": {
+        "q": "What are the pros and cons of skydiving?",
+        "a": "For example: pro - an amazing view; con - it is frightening."
+      },
+      "vocab": [
+        [
+          "facility",
+          "a place for a particular activity"
+        ],
+        [
+          "to conquer",
+          "to overcome, to beat"
+        ],
+        [
+          "rapids",
+          "fast, rough parts of a river"
+        ],
+        [
+          "soaked",
+          "completely wet"
+        ],
+        [
+          "accomplishment",
+          "a feeling of success"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Skydiving in the Rockies, USA",
+          "b": [
+            "SKYHI is top ranked and the largest and most reliable skydiving facility in Colorado; people take more than 35,000 jumps a year there.",
+            "Conquer your fear and get an awesome view of the snowy peaks from about 3,000 feet (900 meters) above the Rockies.",
+            "A camera operator can film your personal jump video. Location: 1 hour from Denver."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Biking in the Alps, Germany",
+          "b": [
+            "Pedal through the Bavarian countryside: green valleys and rivers, including the Danube, while experiencing life in German villages.",
+            "The trail crosses the Alps to Garmisch-Partenkirchen, Germany's most famous winter sports center, close to Zugspitze, Germany's highest mountain.",
+            "A mountain railway and cable car can take you to the peak."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "White-Water Rafting, Chile",
+          "b": [
+            "Explore Patagonia, where glacial lakes are connected by hundreds of kilometers of rivers.",
+            "The Futaleufu River offers 40 miles (64 kilometers) of top white-water rafting, with turquoise-colored rapids rushing through the Andean mountain range.",
+            "It is the safest ride there is, even for beginners; the company has provided trips for more than 30 years."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The customers' senses",
+          "b": [
+            "Mitch Taylor (skydiving): saw the ground getting closer, heard the wind rushing by, pulled the ripcord, and floated peacefully down.",
+            "Daniel Garcia (biking): smelled the fresh scent of plants, heard the birds and the water in the streams; going uphill was tiring but the views were worth the effort.",
+            "Neil Davenport (rafting): heard the boat hitting the water, got completely soaked, and felt a great sense of accomplishment."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "SKYHI's facility is in:",
+          "o": [
+            "Colorado, USA",
+            "Bavaria",
+            "Chile",
+            "Patagonia"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "1 hour from Denver."
+        },
+        {
+          "t": "fill",
+          "q": "The Futaleufu River offers 40 miles of white-water ____.",
+          "a": "rafting",
+          "acc": [
+            "Rafting"
+          ],
+          "lvl": "سهل",
+          "hint": "In Chile."
+        },
+        {
+          "t": "mc",
+          "q": "Germany's highest mountain is:",
+          "o": [
+            "Zugspitze",
+            "The Alps",
+            "Danube",
+            "Garmisch"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Near Garmisch-Partenkirchen."
+        },
+        {
+          "t": "mc",
+          "q": "Who smelled the fresh scent of plants?",
+          "o": [
+            "Daniel Garcia",
+            "Mitch Taylor",
+            "Neil Davenport",
+            "The instructor"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The biker."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Mitch checked his ____ and pulled the ripcord.",
+          "o": [
+            "altimeter",
+            "watch",
+            "phone",
+            "camera"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It shows height."
+        },
+        {
+          "t": "tf",
+          "q": "Neil got completely soaked on his trip.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The water splashed inside the boat."
+        },
+        {
+          "t": "fill",
+          "q": "Patagonia's glacial lakes are connected by hundreds of kilometers of ____.",
+          "a": "rivers",
+          "acc": [
+            "Rivers"
+          ],
+          "lvl": "متوسط",
+          "hint": "The best-kept secret."
+        },
+        {
+          "t": "mc",
+          "q": "The rafting company says its ride is safe even for:",
+          "o": [
+            "beginners",
+            "experts only",
+            "children only",
+            "no one"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The safest ride there is."
+        },
+        {
+          "t": "tf",
+          "q": "In the writing task, you write a brochure with a partner.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Then present it."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Conquer your ____ and enjoy the view.",
+          "a": "fear",
+          "acc": [
+            "Fear"
+          ],
+          "lvl": "متوسط",
+          "hint": "Overcome it."
+        },
+        {
+          "t": "mc",
+          "q": "A brochure should include:",
+          "o": [
+            "location and information",
+            "only prices",
+            "only photos",
+            "nothing about the trip"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like the three examples."
+        },
+        {
+          "t": "tf",
+          "q": "More than 35,000 jumps happen at SKYHI every year.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the brochure."
+        }
+      ],
+      "summary": "Three adventure brochures: skydiving with SKYHI in Colorado (35,000 jumps a year, views from 3,000 feet over the Rockies, a personal jump video); biking through Bavaria to Garmisch-Partenkirchen near Zugspitze, Germany's highest mountain; and white-water rafting on Chile's Futaleufu River in Patagonia (40 miles of turquoise rapids, safe for beginners). Customers describe their senses: Mitch saw the ground approach and heard the wind, Daniel smelled wildflowers and heard the streams, Neil got soaked and felt accomplishment. Then write a brochure for an adventure trip in your country.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 70-71",
+          "Brochure paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: pros and cons of adventure sports",
+          "Read the three brochures",
+          "Read the customers' comments and fill the sense chart",
+          "Discussion: adventures in your country",
+          "Write and present brochures"
+        ],
+        "misconceptions": [
+          "Mixing up the three writers and their trips",
+          "Thinking the rafting is only for experts"
+        ],
+        "diff": "Stronger students add a customer comment to their own brochure"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_exp2_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "EXPANSION Units 4-6",
+      "title": "Chant: I've Missed You! + Long-Distance Project",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 4-6, pages 72-73, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a chant between a student and his family",
+        "Choose meanings of words from the chant",
+        "Write an email to my family as the student",
+        "Survey the class about long-distance communication"
+      ],
+      "hook": {
+        "q": "Have you ever called someone you hadn't seen for a long time? What did you talk about?",
+        "a": "For example: I called my cousin; we talked about school and family news."
+      },
+      "vocab": [
+        [
+          "constantly",
+          "all the time"
+        ],
+        [
+          "proud",
+          "pleased with someone"
+        ],
+        [
+          "to wonder",
+          "to ask oneself"
+        ],
+        [
+          "terribly",
+          "very much"
+        ],
+        [
+          "distant",
+          "far away"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The chant: the student",
+          "b": [
+            "Hello, Mom! Hello, Dad! It's been a long, long time since I've made a call. It's been a long, long time since I've seen you all.",
+            "You have always been in my heart.",
+            "Been so busy. Had exams. Have I missed you? Yes, I have. Have I studied? Yes, night and day.",
+            "I have worked hard to make you proud. I can't wait to come home."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The chant: the family",
+          "b": [
+            "Listen, son! We've thought about you all this time. You've been constantly on our mind.",
+            "We've been so far, far apart.",
+            "Little brother, is that you? You have grown an inch or two!",
+            "Little sister, how are you? I have wondered what is new. I've missed you all so terribly."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Explaining the lines",
+          "b": [
+            "'You have always been in my heart' = I have always loved and remembered you.",
+            "'You've been constantly on our mind' = we have thought about you all the time."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Project: long-distance survey",
+          "steps": [
+            "Do a survey in your class to find out who communicates long-distance.",
+            "Find out what methods of long-distance communication are the most popular.",
+            "Report the results to the class."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The student hasn't ____ his family for a long time.",
+          "o": [
+            "seen",
+            "called only",
+            "written to",
+            "missed"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It's been a long, long time."
+        },
+        {
+          "t": "fill",
+          "q": "You've been constantly on our ____.",
+          "a": "mind",
+          "acc": [
+            "Mind"
+          ],
+          "lvl": "متوسط",
+          "hint": "All this time."
+        },
+        {
+          "t": "mc",
+          "q": "'Terribly' in the chant means:",
+          "o": [
+            "very much",
+            "not well",
+            "just a little",
+            "badly"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "I've missed you so terribly."
+        },
+        {
+          "t": "mc",
+          "q": "Has the student studied?",
+          "o": [
+            "Yes, night and day",
+            "No, not at all",
+            "Only in the mornings",
+            "He quit"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "To make his parents proud."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'You have grown an inch or two!' is said to:",
+          "o": [
+            "the little brother",
+            "the mother",
+            "the father",
+            "the teacher"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Children grow."
+        },
+        {
+          "t": "tf",
+          "q": "The student doesn't want to come home.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He can't wait to come home."
+        },
+        {
+          "t": "fill",
+          "q": "I have worked hard to make you ____.",
+          "a": "proud",
+          "acc": [
+            "Proud"
+          ],
+          "lvl": "متوسط",
+          "hint": "Pleased with me."
+        },
+        {
+          "t": "mc",
+          "q": "'Constantly' means:",
+          "o": [
+            "all the time",
+            "forever only",
+            "occasionally",
+            "never"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary A."
+        },
+        {
+          "t": "tf",
+          "q": "The family has been far apart.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "So far, far apart."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I have ____ what is new.",
+          "a": "wondered",
+          "acc": [
+            "Wondered"
+          ],
+          "lvl": "متوسط",
+          "hint": "Asked myself."
+        },
+        {
+          "t": "mc",
+          "q": "The project asks about methods of:",
+          "o": [
+            "long-distance communication",
+            "cooking",
+            "travel",
+            "sports"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Calls, messages, video."
+        },
+        {
+          "t": "tf",
+          "q": "In the writing task, you write an email as the student.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Say what you have been doing."
+        }
+      ],
+      "summary": "The chant is a call between a student far away and his family: it has been a long time since he called, he has been busy with exams, he has studied night and day to make them proud, and he can't wait to come home. The parents have thought about him constantly; his little brother has grown an inch or two; he has missed them all terribly. Writing: as the student, write an email to your family. Project: survey the class about who communicates long-distance and which methods are most popular.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 72-73",
+          "Audio of the chant",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Listen to the chant",
+          "Vocabulary from context",
+          "Explain the two key lines",
+          "Comprehension true/false, then the email task",
+          "Survey project"
+        ],
+        "misconceptions": [
+          "Reading 'terribly' as 'badly'",
+          "Thinking the student failed his exams"
+        ],
+        "diff": "Stronger students write two more lines for the chant in the same style"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
