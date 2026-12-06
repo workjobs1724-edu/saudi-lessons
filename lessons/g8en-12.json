@@ -1,0 +1,1728 @@
+{
+ "8": [
+  {
+   "id": "g8en_12_01",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Vacation Favorites: The Brochure",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, pages 102-103, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Describe vacations: peaceful, exciting, exotic, luxurious, adventurous",
+    "Read a travel brochure with six vacations",
+    "Say what you're going to do on your vacation",
+    "Ask and answer about a trip: where, how long, with whom, how"
+   ],
+   "hook": {
+    "q": "What are you going to do on your vacation?",
+    "a": "I'm going to scuba dive in the Red Sea and see the coral reefs."
+   },
+   "vocab": [
+    [
+     "coral reef",
+     "colorful rock-like life under the sea"
+    ],
+    [
+     "safari",
+     "a trip to watch wild animals"
+    ],
+    [
+     "trekking",
+     "long walking in mountains"
+    ],
+    [
+     "ecotourism",
+     "travel that protects nature"
+    ],
+    [
+     "archaeological site",
+     "a place with ancient remains"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Adjectives for vacations",
+     "b": [
+      "peaceful, safe, inexpensive, unusual",
+      "popular, exciting/thrilling, adventurous, luxurious",
+      "quiet, exotic, noisy, relaxing"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Global Tours",
+     "b": [
+      "We take you anywhere in the world. What are you going to do on your vacation?",
+      "Are you going to travel around or just relax in one place?",
+      "You're going to have the time of your life!"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Three vacations",
+     "b": [
+      "Scuba diving in the Red Sea, Saudi Arabia: dive in the peaceful coral reefs. You're going to see some of the most awesome and colorful marine life: sea turtles, lionfish, manta rays, and dolphins.",
+      "Cultural trip to Dubai: experience the old and the new: traditional markets, modern architecture, and malls. Visit museums, art galleries, and theme parks. Taste Arabian cuisine and ethnic dishes.",
+      "Trekking in Oman: follow the Frankincense Trail from Muscat to Salalah and learn the secrets of the ancient perfume. Visit a desert oasis and see mountains, coastal villages, and archaeological sites."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Three more vacations",
+     "b": [
+      "Safari in Africa: have an exciting adventure on Tanzania's Serengeti Plain. See herds of wildebeest, bucks and gazelles, zebra, and other wildlife in their natural habitat in the N'gorongoro Crater. You're going to see them really up close!",
+      "Desert tour, Jordan: visit the spectacular ancient city of Petra. Explore this magnificent archaeological site and see the wonderful buildings and tombs carved out in the rock.",
+      "Ecotourism in the Malaysian rainforest: hike through the rainforest at Kinabalu Park and learn about one of the world's unique ecosystems. Come into contact with thousands of different species of plants and animals, including an amazing variety of orchids."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What does Global Tours offer?",
+     "o": [
+      "Vacations anywhere in the world",
+      "Cars for rent",
+      "Cooking classes",
+      "Jobs"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the ad."
+    },
+    {
+     "t": "mc",
+     "q": "What can you do in the Red Sea?",
+     "o": [
+      "Scuba dive in the coral reefs",
+      "Ski",
+      "Climb mountains",
+      "Visit tombs"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Under the sea."
+    },
+    {
+     "t": "mc",
+     "q": "What are visitors going to see in Petra?",
+     "o": [
+      "Buildings and tombs carved out in the rock",
+      "Coral reefs",
+      "Rainforests",
+      "Wildlife herds"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Jordan."
+    },
+    {
+     "t": "mc",
+     "q": "What kind of vacation are you going to have in Malaysia?",
+     "o": [
+      "Ecotourism in the rainforest",
+      "A safari",
+      "A desert tour",
+      "A cultural trip"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Kinabalu Park."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "On the Serengeti Plain you can see ____.",
+     "o": [
+      "wildebeest, gazelles, and zebra in their natural habitat",
+      "sea turtles",
+      "tombs",
+      "orchids"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The safari."
+    },
+    {
+     "t": "mc",
+     "q": "The Frankincense Trail goes from Muscat to ____.",
+     "o": [
+      "Salalah",
+      "Petra",
+      "Dubai",
+      "Madinah"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Oman."
+    },
+    {
+     "t": "mc",
+     "q": "In Dubai you experience ____.",
+     "o": [
+      "the old and the new",
+      "only malls",
+      "only beaches",
+      "snow"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Traditional and modern."
+    },
+    {
+     "t": "mc",
+     "q": "What's the Serengeti like? It's exciting. You can see ____.",
+     "o": [
+      "wildlife in their natural habitat",
+      "coral reefs",
+      "museums",
+      "theme parks"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Pair work."
+    },
+    {
+     "t": "fill",
+     "q": "You're going to have the ____ of your life!",
+     "a": "time",
+     "acc": [
+      "Time"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the ad."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Ecotourism is travel that protects ____.",
+     "a": "nature",
+     "acc": [
+      "Nature",
+      "the environment"
+     ],
+     "lvl": "متوسط",
+     "hint": "Eco."
+    },
+    {
+     "t": "mc",
+     "q": "Orchids grow in the Malaysian ____.",
+     "o": [
+      "rainforest",
+      "desert",
+      "mountains only",
+      "cities"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "tf",
+     "q": "Petra is in Saudi Arabia.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Jordan."
+    }
+   ],
+   "summary": [
+    "Adjectives: peaceful, exotic, adventurous, luxurious",
+    "Six vacations: Red Sea, Dubai, Oman, Serengeti, Petra, Malaysia",
+    "You're going to see marine life, wildlife, tombs, orchids",
+    "Ask about a trip: where, how long, with whom, how"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), adjectives check (8 min), read the brochure (15 min), Quick Check (8 min), pair work (9 min)",
+    "misconceptions": "going to vs will for plans",
+    "diff": "Support: the brochure. Challenge: describe your dream vacation with three adjectives"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_12_02",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Grammar: Future with Be Going To",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, pages 104-105, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Use be going to for future plans",
+    "Ask and answer information questions: what, when, where, how long",
+    "Place adjectives before nouns or after be",
+    "Describe a place with adjectives: coastal, fertile, ancient"
+   ],
+   "hook": {
+    "q": "Are you going to travel to Jordan? Yes, I am. / No, I'm not.",
+    "a": "Correct! Short answers with be going to use be, not do."
+   },
+   "vocab": [
+    [
+     "plan",
+     "something you decided to do"
+    ],
+    [
+     "suitcase",
+     "a case you pack clothes in for travel"
+    ],
+    [
+     "passport",
+     "your travel document"
+    ],
+    [
+     "visa",
+     "permission to enter a country"
+    ],
+    [
+     "humid",
+     "with wet air"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "h": "Be going to",
+     "head": [
+      "Form",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Affirmative",
+       "I'm going to travel to Jordan."
+      ],
+      [
+       "Negative",
+       "I'm not going to visit Petra."
+      ],
+      [
+       "Yes-No question",
+       "Are you going to travel to Jordan?"
+      ],
+      [
+       "Short answers",
+       "Yes, I am. / No, I'm not."
+      ]
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Information questions",
+     "b": [
+      "What are you going to do on your vacation? I'm going to travel to Africa.",
+      "When is he going to leave? He's going to leave next week.",
+      "Which countries is he going to visit? He's going to visit Tunisia and Morocco.",
+      "How are we going to go? We're going to go by plane.",
+      "Where am I going to stay? You're going to stay in a four-star hotel.",
+      "Who is going to travel with them? They're going to travel with friends.",
+      "How long are they going to stay? They're going to stay for a month."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Position of adjectives",
+     "b": [
+      "Antarctica is an exotic place. (before nouns)",
+      "Antarctica is exotic. (after the verb be)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Jazan",
+     "b": [
+      "Jazan, in southwestern Saudi Arabia, is a coastal city on the Red Sea, the capital of Jazan Province.",
+      "It has a dense population of about 1.4 million inhabitants. The terrain is varied: mountains, fertile plains, coasts, and islands.",
+      "Jazan is famous for its agricultural products, especially its tropical fruits like mango, figs, and papaya. The climate is very hot and humid in the summer.",
+      "Jazan is one of the oldest regions in the country, dating back some 8,000 years, rich in heritage and ancient monuments. The buildings make use of local materials such as stone, mud, bricks, wood, and plants.",
+      "One style that is unique to the Tihama coast is the Jazani hut. The region is also known for its traditional handicrafts and its generous and hospitable people."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "What are you going to do on your vacation? I'm going to ____ to Africa.",
+     "o": [
+      "travel",
+      "traveled",
+      "traveling",
+      "travels"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Base verb."
+    },
+    {
+     "t": "mc",
+     "q": "____ are they going to stay? In a beautiful hotel.",
+     "o": [
+      "Where",
+      "When",
+      "Who",
+      "How"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A place."
+    },
+    {
+     "t": "mc",
+     "q": "____ are we going to get there? By plane.",
+     "o": [
+      "How",
+      "Where",
+      "When",
+      "Who"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Transport."
+    },
+    {
+     "t": "mc",
+     "q": "____ are they going to write to? To their parents.",
+     "o": [
+      "Who",
+      "What",
+      "Where",
+      "How"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "People."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "They're going to Bali. They're going to need ____.",
+     "o": [
+      "hats and sunglasses",
+      "coats and boots",
+      "suits",
+      "umbrellas"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Hot island."
+    },
+    {
+     "t": "mc",
+     "q": "Antarctica is an exotic place. The adjective comes ____.",
+     "o": [
+      "before the noun",
+      "after the noun",
+      "after be",
+      "at the end"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Position."
+    },
+    {
+     "t": "mc",
+     "q": "Jazan is famous for its tropical fruits like ____.",
+     "o": [
+      "mango, figs, and papaya",
+      "apples",
+      "grapes",
+      "oranges"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The Jazani hut is a style unique to ____.",
+     "o": [
+      "the Tihama coast",
+      "the mountains",
+      "Riyadh",
+      "the desert"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "Are you going to travel? Yes, I ____.",
+     "a": "am",
+     "acc": [
+      "Am"
+     ],
+     "lvl": "سهل",
+     "hint": "Short answer."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Jazan is one of the oldest regions, dating back some ____ years.",
+     "a": "8,000",
+     "acc": [
+      "8000",
+      "eight thousand"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Jazan is known for its generous and ____ people.",
+     "o": [
+      "hospitable",
+      "cold",
+      "quiet",
+      "rich"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Welcoming."
+    },
+    {
+     "t": "tf",
+     "q": "He's going to leave next week is a plan.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Be going to = plans."
+    }
+   ],
+   "summary": [
+    "Be going to for plans: I'm going to travel",
+    "Questions: what, when, which, how, where, who, how long",
+    "Adjectives: before nouns or after be",
+    "Jazan: coastal, tropical fruits, ancient monuments, hospitable people"
+   ],
+   "teacher": {
+    "materials": "Student book, whiteboard",
+    "flow": "Warm-up (5 min), be going to forms (10 min), information questions (10 min), adjective position (6 min), Jazan text (14 min)",
+    "misconceptions": "going to + -ing; short answers with do",
+    "diff": "Support: the table. Challenge: write six things you'll need for a trip"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_12_03",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Listening: Vacation Plans + About You",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, pages 105-106, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Listen to three people talk about their vacation plans",
+    "Practice the /æ/ and /ɒ/ sounds: travel, exotic",
+    "Talk about your favorite kind of vacation",
+    "Say what you are going to do on your next vacation"
+   ],
+   "hook": {
+    "q": "What's your favorite kind of vacation?",
+    "a": "I like adventurous vacations, like trekking in the mountains."
+   },
+   "vocab": [
+    [
+     "climb",
+     "go up a mountain"
+    ],
+    [
+     "farm",
+     "land where food is grown"
+    ],
+    [
+     "ski",
+     "move over snow on long boards"
+    ],
+    [
+     "wild animals",
+     "animals living free in nature"
+    ],
+    [
+     "abroad",
+     "in another country"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Listening: Andy, Rod, Sam",
+     "b": [
+      "Listen to three people talking about their vacation plans.",
+      "Who is going to travel to another country?",
+      "Who is going to climb a mountain? Who is going to fish?",
+      "Who is going to help on a farm? Who is going to ski?",
+      "Who is going to see wild animals?"
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Pronunciation: /æ/ and /ɒ/",
+     "b": [
+      "/æ/: travel, glasses, jacket.",
+      "/ɒ/: exotic, popular, modern."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "About you",
+     "b": [
+      "What's your favorite kind of vacation?",
+      "What do you like to do on a vacation?",
+      "How often do you take a vacation?",
+      "What are you going to do on your next vacation?"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word has the /æ/ sound?",
+     "o": [
+      "travel",
+      "exotic",
+      "popular",
+      "modern"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like jacket."
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the /ɒ/ sound?",
+     "o": [
+      "exotic",
+      "travel",
+      "glasses",
+      "jacket"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like modern."
+    },
+    {
+     "t": "mc",
+     "q": "To climb means to ____.",
+     "o": [
+      "go up a mountain",
+      "swim in the sea",
+      "fish",
+      "ski"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Up."
+    },
+    {
+     "t": "mc",
+     "q": "Wild animals live ____.",
+     "o": [
+      "free in nature",
+      "in houses",
+      "in shops",
+      "in schools"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Not pets."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Who is going to help on a farm? Listen and match: Andy, Rod or ____.",
+     "o": [
+      "Sam",
+      "Ali",
+      "Omar",
+      "Fahd"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Three speakers."
+    },
+    {
+     "t": "mc",
+     "q": "How often do you take a vacation? Once a ____.",
+     "o": [
+      "year",
+      "minute",
+      "second",
+      "day always"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Frequency."
+    },
+    {
+     "t": "mc",
+     "q": "What are you going to do on your next vacation? I'm going to ____.",
+     "o": [
+      "visit my grandmother",
+      "yesterday",
+      "last week",
+      "went swimming"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Future."
+    },
+    {
+     "t": "fill",
+     "q": "Skiing is moving over ____ on long boards.",
+     "a": "snow",
+     "acc": [
+      "Snow"
+     ],
+     "lvl": "سهل",
+     "hint": "Cold."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Abroad means in another ____.",
+     "a": "country",
+     "acc": [
+      "Country"
+     ],
+     "lvl": "متوسط",
+     "hint": "Not home."
+    },
+    {
+     "t": "mc",
+     "q": "Popular has the ____ sound.",
+     "o": [
+      "/ɒ/",
+      "/æ/",
+      "/e/",
+      "/i/"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Like exotic."
+    },
+    {
+     "t": "tf",
+     "q": "Glasses has the /ɒ/ sound.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "/æ/."
+    }
+   ],
+   "summary": [
+    "Listening: three people, six activities",
+    "Pronunciation: /æ/ travel, jacket; /ɒ/ exotic, popular",
+    "Talk about your favorite vacation and how often you travel",
+    "Say your next vacation plans"
+   ],
+   "teacher": {
+    "materials": "Student book, audio recording",
+    "flow": "Warm-up (5 min), listening and matching (15 min), pronunciation (8 min), About You discussion (17 min)",
+    "misconceptions": "Mixing /æ/ and /ɒ/",
+    "diff": "Support: the activity list. Challenge: interview three classmates about plans"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_12_04",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Conversation: The Travel Agent",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, page 106, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Practice the conversation at a travel agency",
+    "Make and reject suggestions with reasons",
+    "Use Real Talk: actually, off the beaten track",
+    "Suggest vacations for your partner's likes"
+   ],
+   "hook": {
+    "q": "What kind of place is Omar looking for?",
+    "a": "Somewhere off the beaten track: a place that isn't full of tourists."
+   },
+   "vocab": [
+    [
+     "travel agent",
+     "a person who arranges trips"
+    ],
+    [
+     "treetop",
+     "the top of a tree"
+    ],
+    [
+     "resort",
+     "a place for vacations"
+    ],
+    [
+     "allergic",
+     "getting sick from something like dust or bites"
+    ],
+    [
+     "mosquito",
+     "a small flying insect that bites"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The conversation",
+     "b": [
+      "Agent: What kind of vacation are you looking for?",
+      "Omar: I'm looking for a vacation in an exotic and exciting place. I love to meet people and learn about new cultures.",
+      "Agent: How about India? Omar: It's a bit too crowded, and Indian food is not my favorite food.",
+      "Agent: Do you like nature? We have ecological tours in the Costa Rican rainforest. You can stay in a treetop resort. It's a unique jungle experience. You're going to love it.",
+      "Omar: I'm allergic to mosquitoes.",
+      "Agent: Why don't you go to the Alps? You will experience French, Swiss, Italian, and German cultures.",
+      "Omar: Actually, I want a place that isn't full of tourists. Somewhere off the beaten track."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Real Talk",
+     "b": [
+      "Actually = used to introduce an opposing idea.",
+      "off the beaten track = not visited by many tourists."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your ending",
+     "b": [
+      "What does the travel agent say? Choose or make your own.",
+      "1. Why don't you go to New Zealand?",
+      "2. How about Antarctica? There are no mosquitoes there.",
+      "3. Why don't you go to the Arabian Desert?",
+      "4. Your idea."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Your turn",
+     "b": [
+      "Your partner tells you what he/she likes to do on a vacation.",
+      "You make suggestions for where he/she can go.",
+      "Your partner agrees or disagrees with your suggestion and says why."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Why doesn't Omar want to go to India?",
+     "o": [
+      "It's too crowded and the food is not his favorite",
+      "It's too cold",
+      "It's too expensive",
+      "It's too far"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "What's wrong with Costa Rica?",
+     "o": [
+      "He's allergic to mosquitoes",
+      "It's too crowded",
+      "There is no nature",
+      "It's too cold"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Mosquitoes."
+    },
+    {
+     "t": "mc",
+     "q": "In Costa Rica you can stay in a ____ resort.",
+     "o": [
+      "treetop",
+      "beach",
+      "snow",
+      "city"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "In the jungle."
+    },
+    {
+     "t": "mc",
+     "q": "In the Alps you experience French, Swiss, Italian and ____ cultures.",
+     "o": [
+      "German",
+      "Indian",
+      "Arabic",
+      "Japanese"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Four countries."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Actually is used to introduce ____.",
+     "o": [
+      "an opposing idea",
+      "a question",
+      "a greeting",
+      "good news"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Off the beaten track means ____.",
+     "o": [
+      "not visited by many tourists",
+      "a broken road",
+      "a busy place",
+      "a long trip"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Real Talk."
+    },
+    {
+     "t": "mc",
+     "q": "Omar loves to meet people and learn about ____.",
+     "o": [
+      "new cultures",
+      "cooking only",
+      "sports",
+      "games"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the conversation."
+    },
+    {
+     "t": "mc",
+     "q": "A travel agent ____.",
+     "o": [
+      "arranges trips",
+      "sells cars",
+      "teaches English",
+      "cooks food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Trips."
+    },
+    {
+     "t": "order",
+     "q": "Put the words in order.",
+     "items": [
+      "allergic",
+      "I'm",
+      "mosquitoes",
+      "to"
+     ],
+     "a": [
+      "I'm",
+      "allergic",
+      "to",
+      "mosquitoes"
+     ],
+     "lvl": "متوسط",
+     "hint": "I'm first."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "I want a place that isn't full of ____.",
+     "a": "tourists",
+     "acc": [
+      "Tourists"
+     ],
+     "lvl": "متوسط",
+     "hint": "Off the beaten track."
+    },
+    {
+     "t": "mc",
+     "q": "A unique jungle experience means ____.",
+     "o": [
+      "one of a kind",
+      "very common",
+      "boring",
+      "cheap"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Unique."
+    },
+    {
+     "t": "tf",
+     "q": "Omar agrees to go to India.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "He refuses."
+    }
+   ],
+   "summary": [
+    "Omar wants an exotic, exciting place with new cultures",
+    "India: too crowded; Costa Rica: mosquitoes; Alps: too touristy",
+    "Real Talk: actually, off the beaten track",
+    "Suggest vacations and give reasons"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), listen and read (10 min), Real Talk (5 min), About the Conversation (8 min), your ending and role-play (17 min)",
+    "misconceptions": "actually as a time word",
+    "diff": "Support: the conversation. Challenge: suggest three Saudi destinations with reasons"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_12_05",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Reading: The Stones of Al-Ula",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, page 107, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Read an email about a school trip to Al-Ula",
+    "Know the facts about Mada'in Saleh (Al-Hijr)",
+    "Learn about the old city of Al-Deerah",
+    "Mark what Adel is going to do on the trip"
+   ],
+   "hook": {
+    "q": "Why was Mada'in Saleh included in UNESCO's World Heritage List in 2008?",
+    "a": "Because of its cultural and architectural importance."
+   },
+   "vocab": [
+    [
+     "oasis",
+     "a green place with water in the desert"
+    ],
+    [
+     "abandoned",
+     "left empty"
+    ],
+    [
+     "rock formation",
+     "rocks shaped by nature"
+    ],
+    [
+     "inscription",
+     "words carved in stone"
+    ],
+    [
+     "sundial",
+     "a tool that tells time from the sun"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "The email",
+     "b": [
+      "Adel is writing from the hotel in Al-Ula. They arrived after a long bus journey from Madinah.",
+      "It's really too bad Qassim couldn't join the school trip. They're going to learn so much about the historical sites that you can't learn in books.",
+      "It's quite busy in town, with tourists from all over the world who have come to visit Mada'in Saleh.",
+      "Tomorrow a guide is going to show them around the site. They're also going to visit the museum, Al-Ula oasis, and the old abandoned city."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Mada'in Saleh (Al-Hijr)",
+     "b": [
+      "The archaeological site lies about 20 km north of the town. It's also known as Al-Hijr because of the spectacular rock formations in the area.",
+      "The site was settled by the Nabataeans in the first century.",
+      "There are over 100 rock-carved monuments spread over an area of 13.4 kilometers, and due to the dry climate, they are in an excellent state of preservation.",
+      "The site was included in UNESCO's World Heritage List in 2008 because of its cultural and architectural importance."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The old city of Al-Deerah",
+     "b": [
+      "The desert around the oasis is covered by natural rock formations. Hundreds of curious shapes were carved by the wind into the soft sandstone, one of which resembles a giant elephant!",
+      "The old city of Al-Deerah has over 500 houses from the 13th century, with stone foundations and mud-brick walls.",
+      "Some of the stones were taken from the ruins of a Lihyanite settlement and still carry the ancient inscriptions.",
+      "There is also a unique sundial that the inhabitants used to determine the start of Ramadan.",
+      "Lihyan was an ancient civilization in northwestern Arabia that existed about 2,500 years ago."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Adel arrived in Al-Ula after a long bus journey from ____.",
+     "o": [
+      "Madinah",
+      "Riyadh",
+      "Jeddah",
+      "Tabuk"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the email."
+    },
+    {
+     "t": "mc",
+     "q": "Tomorrow a guide is going to show them around ____.",
+     "o": [
+      "the site of Mada'in Saleh",
+      "a mall",
+      "a factory",
+      "a farm"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the email."
+    },
+    {
+     "t": "mc",
+     "q": "The site was settled by the Nabataeans in the ____.",
+     "o": [
+      "first century",
+      "13th century",
+      "19th century",
+      "1970s"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "There are over ____ rock-carved monuments.",
+     "o": [
+      "100",
+      "50",
+      "500",
+      "1,000"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "The monuments are well preserved because of ____.",
+     "o": [
+      "the dry climate",
+      "the rain",
+      "the tourists",
+      "the museum"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Dry."
+    },
+    {
+     "t": "mc",
+     "q": "One rock formation resembles a giant ____.",
+     "o": [
+      "elephant",
+      "camel",
+      "horse",
+      "bird"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Carved by wind."
+    },
+    {
+     "t": "mc",
+     "q": "Al-Deerah has over 500 houses from the ____.",
+     "o": [
+      "13th century",
+      "first century",
+      "18th century",
+      "20th century"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The inhabitants used the sundial to determine ____.",
+     "o": [
+      "the start of Ramadan",
+      "the weather",
+      "the time for school",
+      "the price of gold"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "fill",
+     "q": "Lihyan was an ancient civilization that existed about ____ years ago.",
+     "a": "2,500",
+     "acc": [
+      "2500",
+      "two thousand five hundred"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The stones still carry the ancient ____.",
+     "a": "inscriptions",
+     "acc": [
+      "Inscriptions"
+     ],
+     "lvl": "متوسط",
+     "hint": "Carved words."
+    },
+    {
+     "t": "mc",
+     "q": "Which is Adel going to do?",
+     "o": [
+      "Visit tombs",
+      "Ride an elephant",
+      "Go rock climbing",
+      "Carve sandstone"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From After Reading."
+    },
+    {
+     "t": "tf",
+     "q": "Al-Ula is quiet with no tourists.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": "Quite busy."
+    }
+   ],
+   "summary": [
+    "School trip to Al-Ula: Mada'in Saleh, the museum, the oasis, the old city",
+    "Al-Hijr: settled by the Nabataeans, over 100 rock-carved monuments",
+    "UNESCO World Heritage List 2008",
+    "Al-Deerah: 500 houses, ancient inscriptions, a unique sundial"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Before reading (5 min), read the email (12 min), the site facts (10 min), After Reading (10 min), discussion (8 min)",
+    "misconceptions": "Nabataeans vs Lihyanites; 20 km south vs north",
+    "diff": "Support: the fact cards. Challenge: write five facts about a Saudi site you know"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_12_06",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Writing: An Email from a Trip",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, page 108, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Find adjectives and adverbs in an email",
+    "Plan an email: greetings, journey, place, activities, closing",
+    "Use vivid adjectives: picturesque, scenic, crystal clear",
+    "Write an email to a friend from a place you know"
+   ],
+   "hook": {
+    "q": "What are the five parts of Khalid's email plan?",
+    "a": "Greetings, describe the journey, describe the place, activities you plan to do, closing."
+   },
+   "vocab": [
+    [
+     "ferry",
+     "a boat that carries people"
+    ],
+    [
+     "picturesque",
+     "pretty like a picture"
+    ],
+    [
+     "scenic",
+     "with beautiful views"
+    ],
+    [
+     "windsurfing",
+     "sailing on a board with a sail"
+    ],
+    [
+     "crystal clear",
+     "completely clear, like glass"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Khalid's email",
+     "b": [
+      "Khalid is writing from the Greek island of Paros. He always wanted to visit Greece. It's a dream come true!",
+      "First, they flew to Athens and spent a wonderful day visiting the Parthenon and the Acropolis Museum.",
+      "The next day, they went to the port of Piraeus and caught a high-speed ferry to the island. The voyage took less than 3 hours.",
+      "They're staying in a comfortable hotel in the capital, Parikia. It's a very picturesque town, with its narrow streets and traditional white houses that have blue doors and windows.",
+      "In the evening, the stores, cafes, and restaurants are crowded with tourists. It's so lively, and Greek food is absolutely delicious!",
+      "The island has many scenic beaches with crystal clear waters and soft sand. Tomorrow, they're going to Golden Beach. He's going to try windsurfing!",
+      "They also plan to visit the Archaeological Museum and the Valley of Butterflies."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Adjectives and adverbs",
+     "b": [
+      "Adjectives: wonderful, comfortable, picturesque, narrow, traditional, white, blue, lively, delicious, scenic, soft, crystal clear, high-speed, unique.",
+      "Adverbs: finally, really, absolutely."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Write your email",
+     "steps": [
+      "Complete the chart: greetings, describe the journey, describe the place, activities you plan to do, closing.",
+      "Choose a place you know or would like to visit.",
+      "Write the email to a friend. Use your notes from the chart.",
+      "Use vivid adjectives from the unit: picturesque, scenic, lively."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Khalid flew first to ____.",
+     "o": [
+      "Athens",
+      "Paros",
+      "Piraeus",
+      "Rome"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "The capital of Greece."
+    },
+    {
+     "t": "mc",
+     "q": "They caught a high-speed ____ to the island.",
+     "o": [
+      "ferry",
+      "plane",
+      "train",
+      "bus"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "A boat."
+    },
+    {
+     "t": "mc",
+     "q": "The voyage took less than ____ hours.",
+     "o": [
+      "3",
+      "5",
+      "8",
+      "12"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Parikia is a picturesque town with narrow streets and traditional ____ houses.",
+     "o": [
+      "white",
+      "red",
+      "green",
+      "black"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Blue doors."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Greek food is absolutely ____.",
+     "o": [
+      "delicious",
+      "terrible",
+      "cold",
+      "expensive"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "Tomorrow Khalid is going to try ____.",
+     "o": [
+      "windsurfing",
+      "skiing",
+      "climbing",
+      "diving"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "At Golden Beach."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an adjective?",
+     "o": [
+      "picturesque",
+      "finally",
+      "really",
+      "absolutely"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Describes a noun."
+    },
+    {
+     "t": "mc",
+     "q": "Which is an adverb?",
+     "o": [
+      "finally",
+      "wonderful",
+      "scenic",
+      "soft"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Describes a verb."
+    },
+    {
+     "t": "fill",
+     "q": "It's a dream come ____!",
+     "a": "true",
+     "acc": [
+      "True"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "The beaches have crystal clear waters and soft ____.",
+     "a": "sand",
+     "acc": [
+      "Sand"
+     ],
+     "lvl": "متوسط",
+     "hint": "From the text."
+    },
+    {
+     "t": "mc",
+     "q": "The first part of the email plan is ____.",
+     "o": [
+      "greetings",
+      "the journey",
+      "the place",
+      "closing"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Start."
+    },
+    {
+     "t": "tf",
+     "q": "Khalid is writing from Athens.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "Paros."
+    }
+   ],
+   "summary": [
+    "Email from Paros: Athens, the ferry, picturesque Parikia",
+    "Adjectives: picturesque, scenic, lively, crystal clear",
+    "Plan: greetings, journey, place, activities, closing",
+    "Write an email from a place you know"
+   ],
+   "teacher": {
+    "materials": "Student book, writing paper",
+    "flow": "Warm-up (5 min), read the email (10 min), adjectives and adverbs (10 min), chart notes (8 min), write the email (12 min)",
+    "misconceptions": "Adjective vs adverb; finally as adjective",
+    "diff": "Support: the chart. Challenge: use five vivid adjectives"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  },
+  {
+   "id": "g8en_12_07",
+   "grade": 8,
+   "subject": "English",
+   "lang": "en",
+   "unit": "Unit 12: It's Going to Be Fun!",
+   "title": "Project: Plan a Picnic + Adverbs of Manner",
+   "src": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, page 109, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "Form adverbs of manner: careful-carefully, easy-easily",
+    "Know same-form adverbs: fast, late, hard, high",
+    "Use well as the adverb of good",
+    "Plan a picnic and present it to the class"
+   ],
+   "hook": {
+    "q": "He's a good player. Say it with an adverb.",
+    "a": "He plays well."
+   },
+   "vocab": [
+    [
+     "adverb of manner",
+     "says how something is done"
+    ],
+    [
+     "double",
+     "write a letter twice: carefully"
+    ],
+    [
+     "form",
+     "the shape of a word"
+    ],
+    [
+     "wild",
+     "not controlled"
+    ],
+    [
+     "peaceful",
+     "calm and quiet"
+    ]
+   ],
+   "slides": [
+    {
+     "kind": "cards",
+     "h": "Forming adverbs",
+     "b": [
+      "Adverbs of manner are formed by adding -ly to an adjective. They express how something is done.",
+      "They usually go after the main verb or after the object of the main verb.",
+      "He drives slowly. He is reading the map carefully.",
+      "Adjectives that end in -l, double the l: careful-carefully.",
+      "Adjectives that end in consonant -y, change y to i: easy-easily."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "Same form and well",
+     "b": [
+      "Some adjectives and adverbs have the same form.",
+      "He's a fast driver. He drives fast.",
+      "We ate a late dinner. We ate dinner late.",
+      "He's a hard worker. He works hard. The mountain is high. They climbed high.",
+      "The adverb form of good is well and the comparative form is better.",
+      "He's a good player. He plays well. He plays better than he did last year."
+     ]
+    },
+    {
+     "kind": "cards",
+     "h": "The Norway conversation",
+     "b": [
+      "How was your vacation in Norway? It didn't start well because my flight left late.",
+      "The plane shook wildly, so I was happy when it landed safely at the airport.",
+      "Wasn't it cold there? Yes, but I dressed warmly.",
+      "I took skiing lessons on the first day. I learned quickly and easily. Then I spent the week skiing fast down the hills.",
+      "In the evenings, I sat comfortably by the fire and watched the snow fall peacefully outside."
+     ]
+    },
+    {
+     "kind": "worked",
+     "h": "Project: plan a picnic",
+     "steps": [
+      "In a group, plan a picnic: place, time, food, games.",
+      "Use pictures and brochures for ideas.",
+      "Write the plan: where you're going to go and what you're going to do.",
+      "Present your picnic plan to the class."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Adel is a careful driver. Adel drives ____.",
+     "o": [
+      "carefully",
+      "careful",
+      "carefull",
+      "care"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": "Double the l."
+    },
+    {
+     "t": "mc",
+     "q": "Hameed has a loud laugh. Hameed laughs ____.",
+     "o": [
+      "loudly",
+      "loud",
+      "loudlyy",
+      "louder"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Add -ly."
+    },
+    {
+     "t": "mc",
+     "q": "Saeed is a good tennis player. Saeed plays ____.",
+     "o": [
+      "well",
+      "good",
+      "goodly",
+      "best"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "good-well."
+    },
+    {
+     "t": "mc",
+     "q": "Learning English is easy for him. He learns English ____.",
+     "o": [
+      "easily",
+      "easy",
+      "easyly",
+      "easely"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "y to i."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Majid and Ali are fast runners. They run ____.",
+     "o": [
+      "fast",
+      "fastly",
+      "fasterly",
+      "quick"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Same form."
+    },
+    {
+     "t": "mc",
+     "q": "The plane shook ____. (wild)",
+     "o": [
+      "wildly",
+      "wild",
+      "wildlyy",
+      "wilder"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Add -ly."
+    },
+    {
+     "t": "mc",
+     "q": "I was happy when it landed ____. (safe)",
+     "o": [
+      "safely",
+      "safe",
+      "safer",
+      "safety"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "e + ly."
+    },
+    {
+     "t": "mc",
+     "q": "I sat ____ by the fire. (comfortable)",
+     "o": [
+      "comfortably",
+      "comfortable",
+      "comfort",
+      "comforting"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "-ably."
+    },
+    {
+     "t": "fill",
+     "q": "He watched the snow fall ____ outside. (peaceful)",
+     "a": "peacefully",
+     "acc": [
+      "Peacefully"
+     ],
+     "lvl": "متوسط",
+     "hint": "-fully."
+    }
+   ],
+   "exit": [
+    {
+     "t": "fill",
+     "q": "Is my writing ____ now? (good, comparative)",
+     "a": "better",
+     "acc": [
+      "Better"
+     ],
+     "lvl": "متوسط",
+     "hint": "well-better."
+    },
+    {
+     "t": "mc",
+     "q": "We ate a late dinner. We ate dinner ____.",
+     "o": [
+      "late",
+      "lately",
+      "latter",
+      "lateness"
+     ],
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": "Same form."
+    },
+    {
+     "t": "tf",
+     "q": "He works hardly means he works a lot.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": "He works hard."
+    }
+   ],
+   "summary": [
+    "Adjective + -ly: slow-slowly; careful-carefully; easy-easily",
+    "Same form: fast, late, hard, high",
+    "good-well-better",
+    "Project: plan a picnic with pictures and brochures"
+   ],
+   "teacher": {
+    "materials": "Student book",
+    "flow": "Warm-up (5 min), adverb formation (10 min), same-form adverbs and well (10 min), rewrite exercise (8 min), picnic project (12 min)",
+    "misconceptions": "fastly, goodly; hardly = hard",
+    "diff": "Support: the cards. Challenge: rewrite five sentences with adverbs"
+   },
+   "accent": "#7c3aed",
+   "pptx": ""
+  }
+ ]
+}
