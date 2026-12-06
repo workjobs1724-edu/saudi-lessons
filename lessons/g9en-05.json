@@ -1,0 +1,1654 @@
+{
+  "9": [
+    {
+      "id": "g9en_05_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Listen and Discuss: Inventions",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 48-49, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about how long inventions have been around",
+        "Read the history of everyday inventions",
+        "Find technology words in the article",
+        "Ask and answer with How long and since"
+      ],
+      "hook": {
+        "q": "Which of these inventions can't you live without?",
+        "a": "For example: my cell phone, because I use it for everything."
+      },
+      "vocab": [
+        [
+          "invention",
+          "a new thing that someone creates"
+        ],
+        [
+          "movable type",
+          "separate letters used for printing"
+        ],
+        [
+          "widespread",
+          "used by many people"
+        ],
+        [
+          "by accident",
+          "by chance, not planned"
+        ],
+        [
+          "consumers",
+          "people who buy things"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Printers and computers",
+          "b": [
+            "Mass printing has been around since Johannes Gutenberg invented movable type and the printing press in 1440 in Germany.",
+            "The IBM 701 computer, produced in 1953, was huge, slow, and took up an entire room; it was the first computer successfully sold to businesses.",
+            "Smaller PCs came into widespread use in the 1980s; laptops have become smaller, faster, and lighter."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Cameras and televisions",
+          "b": [
+            "In 1975, Steven Sasson, an engineer at Eastman Kodak, captured a black-and-white image on a digital cassette tape at a resolution of .01 megapixels.",
+            "Before that, cameras used rolls of film; George Eastman introduced rolls of film in 1888 for his box camera.",
+            "Television first became commercially available in the late 1930s, and black-and-white TVs became widespread in homes in the 1960s; nowadays we have digital color TVs."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Stoves, ovens, and cell phones",
+          "b": [
+            "The first successful gas stove appeared in 1826, and the first electric stove in 1891.",
+            "The microwave oven was invented by accident in 1946 when engineer Percy Spencer realized that microwaves could heat food faster; the first home microwave was produced in 1967.",
+            "Portable cellular phones first appeared in the 1970s; the early model was called 'the brick' - it weighed 2 pounds, offered half an hour of talk time, and sold for $3,995.",
+            "Since then, phones have gotten smaller and much lighter and have become a necessary part of everyday life."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Mass printing has been around since:",
+          "o": [
+            "1440",
+            "1888",
+            "1975",
+            "1953"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Gutenberg in Germany."
+        },
+        {
+          "t": "fill",
+          "q": "The first digital image was captured by Steven ____ in 1975.",
+          "a": "Sasson",
+          "acc": [
+            "sasson"
+          ],
+          "lvl": "متوسط",
+          "hint": "An engineer at Kodak."
+        },
+        {
+          "t": "mc",
+          "q": "The early cell phone was called:",
+          "o": [
+            "the brick",
+            "the block",
+            "the stone",
+            "the box"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It weighed 2 pounds."
+        },
+        {
+          "t": "mc",
+          "q": "The microwave oven was invented:",
+          "o": [
+            "by accident",
+            "for the army",
+            "in a restaurant",
+            "by Gutenberg"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Percy Spencer, 1946."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "When did TVs become widespread in homes?",
+          "o": [
+            "In the 1960s",
+            "In the 1930s",
+            "In the 1980s",
+            "In 1826"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Black-and-white TVs."
+        },
+        {
+          "t": "tf",
+          "q": "The IBM 701 was small and fast.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It was huge, slow, and took up an entire room."
+        },
+        {
+          "t": "fill",
+          "q": "People have used cell phones since the ____.",
+          "a": "seventies",
+          "acc": [
+            "Seventies",
+            "1970s"
+          ],
+          "lvl": "سهل",
+          "hint": "The 1970s."
+        },
+        {
+          "t": "mc",
+          "q": "How long have people had cameras with rolls of film?",
+          "o": [
+            "Since 1888",
+            "Since 1946",
+            "Since 1967",
+            "Since 1440"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "George Eastman."
+        },
+        {
+          "t": "tf",
+          "q": "Consumers lined up by the hundreds to buy the first cellular phones.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "As soon as they hit the market."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The first home microwave oven was produced in ____.",
+          "a": "1967",
+          "acc": [
+            "nineteen sixty-seven"
+          ],
+          "lvl": "متوسط",
+          "hint": "21 years after the invention."
+        },
+        {
+          "t": "mc",
+          "q": "A technology word from the article:",
+          "o": [
+            "high-tech",
+            "couch",
+            "garden",
+            "blanket"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Like portable and digital."
+        },
+        {
+          "t": "tf",
+          "q": "The first gas stove appeared before the first electric stove.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "1826 vs. 1891."
+        }
+      ],
+      "summary": "Inventions aren't always as old as we think: mass printing since Gutenberg's press in 1440; the IBM 701 computer in 1953 (huge, slow, a whole room); Eastman's rolls of film in 1888 and Sasson's first digital image in 1975; TVs commercially available in the late 1930s and widespread in the 1960s; the first gas stove in 1826 and the accidental microwave in 1946; and 'the brick' cell phone in the 1970s - 2 pounds, $3,995.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 48-49",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: inventions you can't live without",
+          "Read about each invention",
+          "Quick Check: technology words and comprehension",
+          "Pair Work with How long/since",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Believing all inventions are ancient",
+          "Confusing invention dates with widespread-use dates"
+        ],
+        "diff": "Stronger students add one more invention with its date and a How long question"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_05_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Grammar: Present Perfect with For and Since",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 50-51, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Contrast the present perfect with the simple past",
+        "Use for with periods of time and since with starting points",
+        "Ask and answer with How long",
+        "Use the present perfect in a paragraph about keeping cool"
+      ],
+      "hook": {
+        "q": "How long have you studied English?",
+        "a": "For example: I've studied English for five years. / since third grade."
+      },
+      "vocab": [
+        [
+          "present perfect",
+          "have/has + past participle"
+        ],
+        [
+          "period of time",
+          "a length: two months, a year"
+        ],
+        [
+          "starting point",
+          "when the action began: 2018, last June"
+        ],
+        [
+          "graduation",
+          "finishing school or university"
+        ],
+        [
+          "to preserve",
+          "to keep something good or safe"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Present perfect vs. simple past",
+          "head": [
+            "Tense",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Present perfect",
+              "past action, exact time unknown or unimportant",
+              "Have you ever been to France? Yes, I've been there."
+            ],
+            [
+              "Simple past",
+              "exact time given",
+              "When were you there? I was there two years ago."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "For and since",
+          "b": [
+            "Use the present perfect with for and since for actions that began in the past and continue into the present.",
+            "For indicates the period of time: for two months, for a year, for a long time.",
+            "Since indicates when the action began: since yesterday, since last June.",
+            "I've lived here for several years. I've lived here since 2018."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "How long questions",
+          "b": [
+            "How long have you played football? I've played football for three years. / since I was 12.",
+            "Negative: I haven't received an email for two days / since Tuesday."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Keep Cool (exercise D answers)",
+          "steps": [
+            "People have tried to keep cool for ages. The Chinese invented ice cream 4,000 years ago and kept it in snow in underground chambers.",
+            "In Baghdad in the eighth century, a king imported snow and put it in the walls of his summer home.",
+            "In 1834, Jacob Perkins built a machine to make ice in London. The first home refrigerators appeared in the early 1920s.",
+            "Since then, people have preserved their food in refrigerators and have cooled themselves with air conditioners."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "I've lived here ____ 2018.",
+          "o": [
+            "since",
+            "for",
+            "ago",
+            "last"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A starting point."
+        },
+        {
+          "t": "fill",
+          "q": "Hameed has had the same TV ____ 15 years.",
+          "a": "for",
+          "acc": [
+            "For"
+          ],
+          "lvl": "سهل",
+          "hint": "A period of time."
+        },
+        {
+          "t": "mc",
+          "q": "Which question uses the present perfect?",
+          "o": [
+            "Have you ever been to France?",
+            "When were you there?",
+            "Where did you go?",
+            "What did you eat?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "No exact time."
+        },
+        {
+          "t": "mc",
+          "q": "She ____ received an email since Tuesday.",
+          "o": [
+            "hasn't",
+            "haven't",
+            "didn't",
+            "don't"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "She + has."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The Chinese ____ ice cream 4,000 years ago.",
+          "o": [
+            "invented",
+            "have invented",
+            "invent",
+            "are inventing"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Exact past time."
+        },
+        {
+          "t": "tf",
+          "q": "'For a long time' names a period; 'since last June' names a starting point.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "For + period, since + point."
+        },
+        {
+          "t": "fill",
+          "q": "People have had credit cards ____ 1950.",
+          "a": "since",
+          "acc": [
+            "Since"
+          ],
+          "lvl": "متوسط",
+          "hint": "The invention date."
+        },
+        {
+          "t": "mc",
+          "q": "Since then, people ____ their food in refrigerators.",
+          "o": [
+            "have preserved",
+            "preserved",
+            "preserve",
+            "are preserving"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From then until now."
+        },
+        {
+          "t": "tf",
+          "q": "We use the simple past when the exact time is given.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "I was there two years ago."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "How ____ have you played football?",
+          "a": "long",
+          "acc": [
+            "Long"
+          ],
+          "lvl": "سهل",
+          "hint": "The question word."
+        },
+        {
+          "t": "mc",
+          "q": "Tariq has worn glasses ____ the age of seven.",
+          "o": [
+            "since",
+            "for",
+            "at",
+            "from"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A starting point."
+        },
+        {
+          "t": "tf",
+          "q": "The ballpoint pen dates from 1888.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From the inventions table."
+        }
+      ],
+      "summary": "Use the present perfect for past actions with unknown or unimportant times (Have you ever been to France?) and the simple past when the exact time is given (I was there two years ago). With for + period (for two months) and since + starting point (since 2018), the present perfect shows actions continuing into the present: I've lived here since 2018. Ask with How long: I've played football since I was 12.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 50-51",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the inventions' How long answers",
+          "Present present perfect vs. past and for/since",
+          "Exercises A-C: for/since, invention sentences, personal questions",
+          "Exercise D: Keep Cool paragraph",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using for with a starting point",
+          "Using the present perfect with 'two years ago'"
+        ],
+        "diff": "Stronger students write five true sentences about themselves with for and since"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_05_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Listening: Fahad and Saeed + Contractions of Have",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 52, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about things I have and haven't done for months or years",
+        "Answer questions from a conversation with How long/Since when",
+        "Pronounce the contractions of have",
+        "Talk about how long I've had my things"
+      ],
+      "hook": {
+        "q": "What have you never done?",
+        "a": "For example: I've never been rock climbing."
+      },
+      "vocab": [
+        [
+          "to hesitate",
+          "to pause while thinking"
+        ],
+        [
+          "exercise",
+          "physical activity for health"
+        ],
+        [
+          "married",
+          "having a husband or wife"
+        ],
+        [
+          "contraction",
+          "a short form: I've, how've"
+        ],
+        [
+          "hobby",
+          "a free-time activity you enjoy"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Language in Context: discuss",
+          "b": [
+            "Things you've done/haven't done for months, years, ages.",
+            "Things you've done/haven't done since you were small, last year, the age of 10.",
+            "Things you've never done.",
+            "I haven't been rock climbing in a long time. OR I've never been rock climbing."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Listening: answer the questions",
+          "b": [
+            "Since when has Fahad walked for exercise?",
+            "How long has Fahad had his new job?",
+            "How long has Saeed been married?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: contractions of have",
+          "b": [
+            "How've you been?",
+            "Where've you been?",
+            "What've you done?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About You",
+          "b": [
+            "How long have you studied English? played a sport? had a hobby?",
+            "How long have you had your computer, laptop, digital camera, scooter, or cell phone?",
+            "How long have you lived in your house? known your best friends?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'I've never been rock climbing' means:",
+          "o": [
+            "not even one time",
+            "I go often",
+            "I went yesterday",
+            "I will go"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Never = 0 times."
+        },
+        {
+          "t": "fill",
+          "q": "How ____ you been?",
+          "a": "'ve",
+          "acc": [
+            "ve",
+            "have"
+          ],
+          "lvl": "متوسط",
+          "hint": "The contraction of have."
+        },
+        {
+          "t": "mc",
+          "q": "The listening asks 'Since when has Fahad walked for ____?'",
+          "o": [
+            "exercise",
+            "work",
+            "school",
+            "fun"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His sport habit."
+        },
+        {
+          "t": "mc",
+          "q": "'For ages' means:",
+          "o": [
+            "for a very long time",
+            "for one day",
+            "for a minute",
+            "never"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A long period."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "tf",
+          "q": "'How long have you known your best friend?' uses the present perfect.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "How long + have."
+        },
+        {
+          "t": "fill",
+          "q": "I haven't been rock climbing in a long ____.",
+          "a": "time",
+          "acc": [
+            "Time"
+          ],
+          "lvl": "سهل",
+          "hint": "Another way to say it."
+        },
+        {
+          "t": "mc",
+          "q": "Which contraction is correct?",
+          "o": [
+            "How've you been?",
+            "How'fe you been?",
+            "How've been you?",
+            "How you've been?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "have → 've."
+        },
+        {
+          "t": "tf",
+          "q": "The listening asks how long Saeed has been married.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Question 3."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I've had my bike ____ two years.",
+          "a": "for",
+          "acc": [
+            "For"
+          ],
+          "lvl": "سهل",
+          "hint": "A period."
+        },
+        {
+          "t": "mc",
+          "q": "A good How long question for a friend:",
+          "o": [
+            "How long have you lived in your house?",
+            "How long is your house?",
+            "How long will you left?",
+            "How long did you left?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Present perfect."
+        },
+        {
+          "t": "tf",
+          "q": "'Since you were small' names a starting point.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Since + point in time."
+        }
+      ],
+      "summary": "Discuss things you've done or haven't done for months, years, or ages, since you were small, or never: I haven't been rock climbing in a long time / I've never been rock climbing. Listening: since when has Fahad walked for exercise, how long has he had his new job, and how long has Saeed been married. Pronunciation: the contractions How've you been? Where've you been? What've you done? Then talk about how long you've had your things and known your friends.",
+      "teacher": {
+        "materials": [
+          "Student Book page 52",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Language in Context: discussion starters",
+          "Listening: answer the three questions",
+          "Pronunciation: contractions",
+          "About You questions",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Answering How long with a clock time",
+          "Writing 'how of you been'"
+        ],
+        "diff": "Stronger students interview a partner with three How long questions and report the answers"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_05_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Conversation: Long Time No See",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 53, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation between two old friends",
+        "Talk about jobs, marriage, and changes over time",
+        "Use Real Talk: Long time no see, What have you been up to, settle down",
+        "Role-play meeting an old friend"
+      ],
+      "hook": {
+        "q": "Who is an old friend you haven't seen for a long time?",
+        "a": "For example: my friend from elementary school - I haven't seen him for five years."
+      },
+      "vocab": [
+        [
+          "accounting",
+          "working with money and numbers"
+        ],
+        [
+          "department",
+          "a part of a company"
+        ],
+        [
+          "to take over",
+          "to take control of something"
+        ],
+        [
+          "career",
+          "your working life"
+        ],
+        [
+          "to congratulate",
+          "to say you are happy about someone's good news"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Fadi and Adnan haven't seen each other for five years - since high school.",
+            "Fadi is working in a bank; he's been in the accounting department for a year now.",
+            "Adnan has taken over his father's restaurant. And he got married last year.",
+            "Fadi is getting married next month; he wanted to finish college and start a career before he settled down."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "Long time no see. = I haven't seen you for a long time.",
+            "...er = a sound of hesitation, to show that the speaker is thinking.",
+            "What have you been up to? = What are you doing these days?",
+            "Congratulations! = a response to good news about an achievement.",
+            "settle down = get married."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Turn: role-play topics",
+          "steps": [
+            "1. Say how long you haven't seen each other.",
+            "2. Say where and when you last met.",
+            "3. Say what you're doing now."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How long has it been since Fadi and Adnan last met?",
+          "o": [
+            "Five years",
+            "One year",
+            "A month",
+            "Ten days"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Since high school."
+        },
+        {
+          "t": "fill",
+          "q": "Fadi has been in the accounting ____ for a year.",
+          "a": "department",
+          "acc": [
+            "Department"
+          ],
+          "lvl": "متوسط",
+          "hint": "In a bank."
+        },
+        {
+          "t": "mc",
+          "q": "What has Adnan taken over?",
+          "o": [
+            "His father's restaurant",
+            "A bank",
+            "A school",
+            "A shop"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He's the boss now."
+        },
+        {
+          "t": "mc",
+          "q": "Why did Fadi wait before settling down?",
+          "o": [
+            "He wanted to finish college and start a career",
+            "He was traveling",
+            "He was sick",
+            "He was poor"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His plan."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'What have you been up to?' means:",
+          "o": [
+            "What are you doing these days?",
+            "Where do you live?",
+            "How old are you?",
+            "What did you break?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Adnan got married last year.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "And Fadi is getting married next month."
+        },
+        {
+          "t": "fill",
+          "q": "Long time no ____.",
+          "a": "see",
+          "acc": [
+            "See"
+          ],
+          "lvl": "سهل",
+          "hint": "The greeting."
+        },
+        {
+          "t": "mc",
+          "q": "'Settle down' in the conversation means:",
+          "o": [
+            "get married",
+            "sit down",
+            "sleep",
+            "move house"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Fadi says Adnan hasn't changed at all.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "But Adnan thinks Fadi looks more serious."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "____! That's great news about your job.",
+          "a": "Congratulations",
+          "acc": [
+            "congratulations"
+          ],
+          "lvl": "سهل",
+          "hint": "A response to good news."
+        },
+        {
+          "t": "mc",
+          "q": "In the role-play, the second topic is:",
+          "o": [
+            "where and when you last met",
+            "your favorite food",
+            "the weather",
+            "the news"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Topic 2."
+        },
+        {
+          "t": "tf",
+          "q": "The sound 'er' shows the speaker is thinking.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "A hesitation."
+        }
+      ],
+      "summary": "Fadi and Adnan meet after five years, since high school. Fadi works in a bank and has been in the accounting department for a year; he's getting married next month after finishing college and starting a career. Adnan has taken over his father's restaurant and got married last year. Real Talk: Long time no see, What have you been up to?, Congratulations!, settle down. Students role-play meeting an old friend.",
+      "teacher": {
+        "materials": [
+          "Student Book page 53",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: old friends",
+          "Read and listen to the conversation",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn role-play"
+        ],
+        "misconceptions": [
+          "Thinking 'settle down' means 'relax'",
+          "Confusing who works at the bank"
+        ],
+        "diff": "Stronger students add a question about family to the role-play"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_05_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Reading: A History of Special Effects",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 54-55, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read about the history of special effects in films",
+        "Match vocabulary with meanings",
+        "Answer questions about film techniques",
+        "Discuss special effects in films I've seen"
+      ],
+      "hook": {
+        "q": "What do you know about special effects in films?",
+        "a": "For example: they create visual illusions like monsters and space battles."
+      },
+      "vocab": [
+        [
+          "technique",
+          "a way of doing things"
+        ],
+        [
+          "sequence",
+          "actions or events in a particular order"
+        ],
+        [
+          "to interrupt",
+          "to stop in the middle"
+        ],
+        [
+          "miniature",
+          "a small model"
+        ],
+        [
+          "innovation",
+          "a new way of doing things"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The beginning",
+          "b": [
+            "Audiences have been fascinated by moving images ever since the Lumière brothers first showed short films in a café in Paris on December 28, 1895; the audience screamed when a train on the film came straight toward them.",
+            "Since then, filmmakers have used various techniques to amaze viewers - the art of special effects."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The stop trick",
+          "b": [
+            "One of the first special effects was discovered by accident.",
+            "While filming in the streets of Paris in 1896, Georges Méliès's camera stopped and started again.",
+            "The 'stop trick' made a bus turn into a carriage and pedestrians disappear or change into different people."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "King Kong and Star Wars",
+          "b": [
+            "Filmmakers still use miniatures and the animation of small-scale models.",
+            "The huge gorilla in King Kong (1933) was actually only 18 inches (45 centimeters) high; the film contained many revolutionary technical innovations.",
+            "For Star Wars (1977), George Lucas's ideas were so fantastic that the crew had to invent new techniques; they developed a computer-controlled camera for more realistic motion."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Digital technology",
+          "b": [
+            "Nowadays, digital technology has given special effects a totally new dimension.",
+            "Jurassic Park, Transformers, and Pirates of the Caribbean have become references in the art of visual effects.",
+            "Characters from books and comic books, such as Spiderman, have been made to look realistic thanks to computer-generated images."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "When did the Lumière brothers first show films?",
+          "o": [
+            "December 28, 1895",
+            "In 1933",
+            "In 1977",
+            "In 1896"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In a café in Paris."
+        },
+        {
+          "t": "fill",
+          "q": "The 'stop trick' was discovered by ____.",
+          "a": "accident",
+          "acc": [
+            "Accident"
+          ],
+          "lvl": "متوسط",
+          "hint": "The camera stopped."
+        },
+        {
+          "t": "mc",
+          "q": "How high was the King Kong gorilla really?",
+          "o": [
+            "18 inches (45 cm)",
+            "18 feet",
+            "45 meters",
+            "2 meters"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A miniature."
+        },
+        {
+          "t": "mc",
+          "q": "The Star Wars crew developed a ____ camera.",
+          "o": [
+            "computer-controlled",
+            "gold",
+            "broken",
+            "black-and-white"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "For realistic motion."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "A 'miniature' is:",
+          "o": [
+            "a small model",
+            "a big screen",
+            "a camera",
+            "a film star"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Vocabulary match."
+        },
+        {
+          "t": "tf",
+          "q": "Audiences screamed when a film train came toward them.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "In 1895."
+        },
+        {
+          "t": "fill",
+          "q": "Films like Jurassic Park have become ____ in the art of visual effects.",
+          "a": "references",
+          "acc": [
+            "References"
+          ],
+          "lvl": "متوسط",
+          "hint": "Models to follow."
+        },
+        {
+          "t": "mc",
+          "q": "'To accomplish' means:",
+          "o": [
+            "to succeed in doing something",
+            "to stop",
+            "to buy",
+            "to watch"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Vocabulary match."
+        },
+        {
+          "t": "tf",
+          "q": "Méliès planned the stop trick before filming.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It was by accident."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Characters like Spiderman look realistic thanks to computer-generated ____.",
+          "a": "images",
+          "acc": [
+            "Images"
+          ],
+          "lvl": "متوسط",
+          "hint": "CGI."
+        },
+        {
+          "t": "mc",
+          "q": "Which film is from 1977?",
+          "o": [
+            "Star Wars",
+            "King Kong",
+            "Jurassic Park",
+            "Transformers"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "George Lucas."
+        },
+        {
+          "t": "tf",
+          "q": "The article asks what effects filmmakers will use in the future.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "You'll see them soon."
+        }
+      ],
+      "summary": "A History of Special Effects: since the Lumière brothers' 1895 Paris screening, filmmakers have used techniques to amaze viewers. Méliès discovered the stop trick by accident in 1896; King Kong (1933) used an 18-inch miniature; the Star Wars (1977) crew invented new techniques and a computer-controlled camera; and digital technology made Jurassic Park, Transformers, and Pirates of the Caribbean references in visual effects, bringing comic characters like Spiderman to life.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 54-55",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: early film and special effects",
+          "Read the article in sections",
+          "After Reading: vocabulary match and questions",
+          "Discussion: effects in films you've seen",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking King Kong was a real animal",
+          "Believing the stop trick was planned"
+        ],
+        "diff": "Stronger students describe a favorite film's best effect in three sentences"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_05_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Writing: My Important Possessions + Cohesion with Pronouns",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 56, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Find what words refer to in the Reading",
+        "Use pronouns, demonstratives, and relative pronouns for cohesion",
+        "Circle pronouns in a model text and say what they refer to",
+        "Write about my most important possessions"
+      ],
+      "hook": {
+        "q": "What is one possession that is really important to you?",
+        "a": "For example: my bike, because I ride it everywhere."
+      },
+      "vocab": [
+        [
+          "possession",
+          "something you own"
+        ],
+        [
+          "demonstrative",
+          "this, that, these, those"
+        ],
+        [
+          "relative pronoun",
+          "who, that, which"
+        ],
+        [
+          "condition",
+          "the state of something: good or bad"
+        ],
+        [
+          "accessories",
+          "extra things you add, like a pump for a bike"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Writing Corner: cohesion tools",
+          "steps": [
+            "Use subject, object, and possessive pronouns: I collect stamps. I keep them in albums according to their country and date.",
+            "Use demonstratives and adverbs: this, that, these, those, then, there. Since then, I've collected over 2,000 of them.",
+            "Use relative pronouns: who, that, which. The man who gave me this stamp said it is very old."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Model text: my bike",
+          "b": [
+            "I've had my bike for about two years; I knew I had to have it when I saw it in the shop window.",
+            "My parents agreed I could buy it, but I had to pay for it myself - that's one reason it's so special.",
+            "Since then, my bike and I go everywhere together: school, the park, football practice.",
+            "I've learned to repair a flat tire and fix the chain, and I've bought reflectors, handle bar grips, a pump, and a water bottle.",
+            "Riding helps me clear my head and forget my worries; I always wear a helmet."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "'I keep them in albums' - 'them' refers to:",
+          "o": [
+            "stamps",
+            "albums",
+            "countries",
+            "dates"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "I collect stamps."
+        },
+        {
+          "t": "fill",
+          "q": "The man ____ gave me this stamp said it is very old.",
+          "a": "who",
+          "acc": [
+            "Who"
+          ],
+          "lvl": "سهل",
+          "hint": "A relative pronoun for people."
+        },
+        {
+          "t": "mc",
+          "q": "'Since then, I've collected 2,000' - 'then' refers to:",
+          "o": [
+            "five years ago",
+            "tomorrow",
+            "next year",
+            "last night"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "When he started collecting."
+        },
+        {
+          "t": "mc",
+          "q": "In the model text, why is the bike special?",
+          "o": [
+            "The writer paid for it himself",
+            "It was a gift",
+            "It was cheap",
+            "It is new"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "One reason it's so special."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Which is a demonstrative?",
+          "o": [
+            "those",
+            "who",
+            "which",
+            "them"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "this, that, these, those."
+        },
+        {
+          "t": "tf",
+          "q": "The writer always wears a helmet.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "He's careful in traffic."
+        },
+        {
+          "t": "fill",
+          "q": "I've learned to repair a flat ____.",
+          "a": "tire",
+          "acc": [
+            "tyre",
+            "Tire"
+          ],
+          "lvl": "متوسط",
+          "hint": "When it loses air."
+        },
+        {
+          "t": "mc",
+          "q": "In your writing, you should say how long you've had your possessions and:",
+          "o": [
+            "why they are special",
+            "their price only",
+            "their color only",
+            "nothing else"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        },
+        {
+          "t": "tf",
+          "q": "'Which' is a relative pronoun.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "who, that, which."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Riding helps me clear my ____ and forget my worries.",
+          "a": "head",
+          "acc": [
+            "Head"
+          ],
+          "lvl": "متوسط",
+          "hint": "Relax the mind."
+        },
+        {
+          "t": "mc",
+          "q": "In the Reading, 'These techniques' (line 6) refers to:",
+          "o": [
+            "techniques to amaze viewers",
+            "cafés in Paris",
+            "trains",
+            "audiences"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From line 5."
+        },
+        {
+          "t": "tf",
+          "q": "Pronouns help link sentences together.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Cohesion."
+        }
+      ],
+      "summary": "Find what That, then, These, this, its, They, and them refer to in the Reading. Writing Corner: for cohesion, use subject/object/possessive pronouns (I keep them in albums), demonstratives and adverbs (this, that, these, those, then, there), and relative pronouns (who, that, which). Model text: a writer's special bike - he's had it for two years, paid for it himself, rides it everywhere, and repairs it himself. Write about your most important possessions, saying how long you've had them and why they are special.",
+      "teacher": {
+        "materials": [
+          "Student Book page 56",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Exercise A: reference words in the Reading",
+          "Present the three cohesion tools",
+          "Exercise B: circle pronouns in the bike text",
+          "Exercise C: write about your possessions",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using which for people",
+          "Repeating the noun instead of using a pronoun"
+        ],
+        "diff": "Stronger students use all three cohesion tools in their paragraph"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_05_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 5: Since When?",
+      "title": "Project: Most Important Invention + The Passive",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 55-57, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Argue for the most important invention of the last century",
+        "Form the passive with be + past participle",
+        "Use the passive in present, present perfect, and past",
+        "Use by + agent, or leave the agent out"
+      ],
+      "hook": {
+        "q": "What do you think is the most important invention of the last century?",
+        "a": "For example: the Internet, because it changed how we learn and communicate."
+      },
+      "vocab": [
+        [
+          "passive",
+          "the form that emphasizes the action, not the doer"
+        ],
+        [
+          "agent",
+          "the person or thing that does the action"
+        ],
+        [
+          "past participle",
+          "the third verb form: invented, used, broken"
+        ],
+        [
+          "to emphasize",
+          "to give importance to"
+        ],
+        [
+          "to replace",
+          "to take the place of something"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: present your arguments",
+          "steps": [
+            "Work in groups. What do you think is the most important invention of the last century?",
+            "How has it changed people's lives?",
+            "Present your arguments to the class about why you think it is so important."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Active and passive",
+          "head": [
+            "Tense",
+            "Active",
+            "Passive"
+          ],
+          "rows": [
+            [
+              "Simple present",
+              "Millions of people use the Internet.",
+              "The Internet is used by millions of people."
+            ],
+            [
+              "Present perfect",
+              "Technology has changed our lives.",
+              "Our lives have been changed by technology."
+            ],
+            [
+              "Simple past",
+              "Alexander Graham Bell invented the telephone.",
+              "The telephone was invented by Alexander Graham Bell."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "The agent with by",
+          "b": [
+            "Use by + agent to show who does the action: The window was broken by the boys.",
+            "When the agent is not necessary, leave it out: My bike was stolen. (by a thief is not necessary)",
+            "The window has been broken. (by someone is not necessary)"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Passive facts from the exercise",
+          "b": [
+            "The first car was made by Karl Benz in 1886.",
+            "The digital camera was invented by Steven Sasson in 1975.",
+            "Typewriters have been replaced by word processors.",
+            "Roughly thirteen percent of the world's oil is produced by Saudi Arabia.",
+            "An encyclopedia of medical practices was written by Al-Zahrawi in 1000."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The telephone was invented ____ Alexander Graham Bell.",
+          "o": [
+            "by",
+            "from",
+            "with",
+            "at"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "by + agent."
+        },
+        {
+          "t": "fill",
+          "q": "The Internet is ____ by millions of people.",
+          "a": "used",
+          "acc": [
+            "Used"
+          ],
+          "lvl": "متوسط",
+          "hint": "be + past participle."
+        },
+        {
+          "t": "mc",
+          "q": "Which sentence is passive?",
+          "o": [
+            "Our lives have been changed by technology.",
+            "Technology changed our lives.",
+            "Technology changes.",
+            "People use technology."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "have been + participle."
+        },
+        {
+          "t": "mc",
+          "q": "When do we leave out the agent?",
+          "o": [
+            "When it is not necessary",
+            "Always",
+            "Never",
+            "In questions only"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "My bike was stolen."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The first car was made by Karl Benz in ____.",
+          "o": [
+            "1886",
+            "1975",
+            "1895",
+            "1000"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From the exercise."
+        },
+        {
+          "t": "tf",
+          "q": "'Typewriters have been replaced by word processors' is passive.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "have been + replaced."
+        },
+        {
+          "t": "fill",
+          "q": "An encyclopedia of medical practices was written by Al-____ in 1000.",
+          "a": "Zahrawi",
+          "acc": [
+            "zahrawi"
+          ],
+          "lvl": "متوسط",
+          "hint": "A famous doctor."
+        },
+        {
+          "t": "mc",
+          "q": "Active of 'Was the first airplane flown by the Wright brothers?':",
+          "o": [
+            "Did the Wright brothers fly the first airplane?",
+            "The airplane flew.",
+            "The brothers were flown.",
+            "Did the airplane fly the brothers?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Move the agent to subject."
+        },
+        {
+          "t": "tf",
+          "q": "The passive uses be + past participle.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "is used, was invented."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Roughly thirteen percent of the world's oil is ____ by Saudi Arabia.",
+          "a": "produced",
+          "acc": [
+            "Produced"
+          ],
+          "lvl": "متوسط",
+          "hint": "A passive fact."
+        },
+        {
+          "t": "mc",
+          "q": "In the project, groups present:",
+          "o": [
+            "arguments for the most important invention",
+            "a recipe",
+            "a song",
+            "a news report"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Why it is so important."
+        },
+        {
+          "t": "tf",
+          "q": "We use the passive to emphasize the doer of the action.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "To emphasize the action."
+        }
+      ],
+      "summary": "Project: in groups, choose the most important invention of the last century and present arguments for it. Form, Meaning and Function: the passive emphasizes the action, not the doer, formed with be + past participle - The Internet is used by millions; Our lives have been changed by technology; The telephone was invented by Bell. Use by + agent when it matters, and leave it out when it doesn't: My bike was stolen.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 55-57",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Discuss the project question in groups",
+          "Present the passive table",
+          "Exercise A: active to passive",
+          "Exercise B: passive to active",
+          "Groups prepare and present arguments"
+        ],
+        "misconceptions": [
+          "Forgetting the verb be in the passive",
+          "Keeping an unnecessary agent"
+        ],
+        "diff": "Stronger students write three passive sentences about inventions in their lives"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
