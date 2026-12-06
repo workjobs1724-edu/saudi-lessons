@@ -1,0 +1,1670 @@
+{
+  "9": [
+    {
+      "id": "g9en_01_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Listen and Discuss: Check Your Lifestyle",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 2-3, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Talk about daily activities and how often people do them",
+        "Describe lifestyles using adverbs and expressions of frequency",
+        "Compare my lifestyle with the people in the article",
+        "Answer questions about my own habits and routines"
+      ],
+      "hook": {
+        "q": "What activities do you do every day? Twice a day?",
+        "a": "For example: I brush my teeth twice a day and I check my messages every day."
+      },
+      "vocab": [
+        [
+          "lifestyle",
+          "the way a person lives: habits, routines, activities"
+        ],
+        [
+          "fitness",
+          "being strong and healthy through exercise"
+        ],
+        [
+          "fanatic",
+          "a person who likes something very much"
+        ],
+        [
+          "addict",
+          "a person who cannot stop doing something"
+        ],
+        [
+          "devoted",
+          "giving a lot of time and love to something"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The people in the article",
+          "b": [
+            "Arthur is really into fitness. He works out at the gym regularly, runs frequently, and plays tennis twice a week. From time to time, he goes rock climbing.",
+            "Refaa is a health food fanatic. She normally eats vegetarian meals. She hardly ever eats meat. She never drinks coffee, but she loves herbal tea.",
+            "John hates any type of physical exercise. He spends most of his free time playing video games or solving puzzles.",
+            "Josh is an Internet addict. He seldom spends less than three hours a day on the computer.",
+            "Noura wants to be an artist. She always does her homework and helps with the chores. Then she paints for at least two hours every evening.",
+            "Martin works very hard. He always takes work home from the office, and he rarely takes a vacation."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Frequency expressions in the text",
+          "b": [
+            "regularly, frequently, twice a week, from time to time",
+            "normally, hardly ever, never",
+            "seldom, often",
+            "always, every evening, rarely"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Your Profile",
+          "b": [
+            "How many hours a day do you watch TV?",
+            "How often do you exercise?",
+            "How much time do you spend on the Internet?",
+            "What two activities do you do very often? What two do you hardly ever do?",
+            "What activities do you think you overdo?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How often does Arthur go rock climbing?",
+          "o": [
+            "From time to time",
+            "Twice a week",
+            "Every day",
+            "Never"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He plays tennis twice a week, but climbing is less often."
+        },
+        {
+          "t": "fill",
+          "q": "Refaa hardly ever eats ____.",
+          "a": "meat",
+          "acc": [
+            "Meat"
+          ],
+          "lvl": "سهل",
+          "hint": "She is a health food fanatic."
+        },
+        {
+          "t": "mc",
+          "q": "Who seldom spends less than three hours a day on the computer?",
+          "o": [
+            "Josh",
+            "John",
+            "Martin",
+            "Arthur"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The Internet addict."
+        },
+        {
+          "t": "mc",
+          "q": "What does Noura do for at least two hours every evening?",
+          "o": [
+            "She paints",
+            "She works out",
+            "She chats online",
+            "She watches TV"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "She wants to be an artist."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Martin rarely takes a ____.",
+          "o": [
+            "vacation",
+            "taxi",
+            "walk",
+            "breakfast"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He is devoted to his job."
+        },
+        {
+          "t": "tf",
+          "q": "John enjoys physical exercise.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He hates any type of physical exercise."
+        },
+        {
+          "t": "mc",
+          "q": "Refaa sometimes drinks six cups a day of ____.",
+          "o": [
+            "herbal tea",
+            "coffee",
+            "cola",
+            "juice"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "She never drinks coffee."
+        },
+        {
+          "t": "fill",
+          "q": "Josh often checks his cell phone for text ____ while chatting online.",
+          "a": "messages",
+          "acc": [
+            "Messages"
+          ],
+          "lvl": "سهل",
+          "hint": "Short written notes on the phone."
+        },
+        {
+          "t": "tf",
+          "q": "Arthur works out at the gym regularly.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "He is really into fitness."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A person who cannot stop using the Internet is an Internet ____.",
+          "a": "addict",
+          "acc": [
+            "Addict"
+          ],
+          "lvl": "سهل",
+          "hint": "Like Josh."
+        },
+        {
+          "t": "mc",
+          "q": "Hardly ever means:",
+          "o": [
+            "almost never",
+            "every day",
+            "twice a week",
+            "all the time"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Close to 0 percent."
+        },
+        {
+          "t": "tf",
+          "q": "Noura helps with the chores after school.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Then she paints."
+        }
+      ],
+      "summary": "The article presents six lifestyles: Arthur the fitness lover, Refaa the health food fanatic, John the puzzle fan who hates exercise, Josh the Internet addict, Noura the hardworking young artist, and Martin the devoted worker. Frequency words tell how often: always, usually, normally, frequently, often, sometimes, from time to time, hardly ever, seldom, rarely, never.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 2-3",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: What activities do you do every day?",
+          "Read about the six people and match habits to names",
+          "Students answer the Your Profile questions and compare with a partner",
+          "Quick Check: vocabulary and comprehension",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking 'hardly ever' means 'often'",
+          "Mixing up seldom and always"
+        ],
+        "diff": "Stronger students write two extra sentences comparing two people in the article"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_01_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Grammar: Simple Present and Adverbs of Frequency",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 4-6, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use the simple present for habitual activities",
+        "Order adverbs and expressions of frequency from always to never",
+        "Place adverbs of frequency correctly in sentences",
+        "Ask and answer questions with How often, How much, and How long"
+      ],
+      "hook": {
+        "q": "Do you usually drink coffee?",
+        "a": "Model answer: I rarely drink coffee. I'm usually a tea person."
+      },
+      "vocab": [
+        [
+          "habitual",
+          "done regularly, as a habit"
+        ],
+        [
+          "frequency",
+          "how often something happens"
+        ],
+        [
+          "adverb",
+          "a word that describes a verb, like usually"
+        ],
+        [
+          "rarely",
+          "almost never"
+        ],
+        [
+          "constantly",
+          "all the time, very often"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Simple present: habitual activities",
+          "b": [
+            "Do you usually drink coffee? I rarely drink coffee.",
+            "Does he/she usually drink coffee? He/She drinks coffee now and then."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Adverbs and expressions of frequency",
+          "head": [
+            "Percent of time",
+            "Words"
+          ],
+          "rows": [
+            [
+              "100%",
+              "always, all the time"
+            ],
+            [
+              "50%-99%",
+              "usually, generally, normally, frequently, often, regularly"
+            ],
+            [
+              "20%-49%",
+              "sometimes, occasionally, from time to time"
+            ],
+            [
+              "1%-19%",
+              "once in a while, now and then, hardly ever, seldom, rarely"
+            ],
+            [
+              "0%",
+              "never"
+            ]
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Where do the adverbs go?",
+          "steps": [
+            "Adverbs of frequency usually come before the verb: I rarely eat junk food.",
+            "They come after the verb be: He is always on time.",
+            "Expressions like all the time, now and then, once in a while, twice a week usually come at the end: I play tennis twice a week.",
+            "Some adverbs and expressions can come at the beginning: Sometimes Hameed works late."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Questions with How often / How much / How long",
+          "b": [
+            "How often do you use your cell phone? I use it 20 times a day.",
+            "How much time do you spend in the shower? I spend about 5 minutes.",
+            "How long do you spend on your homework? I spend about 2 hours every night."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ do you use your cell phone? Twenty times a day.",
+          "o": [
+            "How often",
+            "How long",
+            "How much",
+            "How far"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It asks about frequency."
+        },
+        {
+          "t": "fill",
+          "q": "He ____ arrives late. (100% of the time = always)",
+          "a": "always",
+          "acc": [
+            "Always"
+          ],
+          "lvl": "سهل",
+          "hint": "100 percent."
+        },
+        {
+          "t": "mc",
+          "q": "Adverbs of frequency come after the verb ____.",
+          "o": [
+            "be",
+            "go",
+            "play",
+            "eat"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He is always on time."
+        },
+        {
+          "t": "mc",
+          "q": "Choose the correct sentence:",
+          "o": [
+            "Jamal seldom exercises.",
+            "Jamal exercises seldom always.",
+            "Seldom exercises Jamal.",
+            "Jamal does seldom exercises."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The opposite of frequently exercises."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Hardly ever is closest in meaning to:",
+          "o": [
+            "rarely",
+            "usually",
+            "always",
+            "often"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "1%-19% of the time."
+        },
+        {
+          "t": "fill",
+          "q": "I play tennis twice a ____.",
+          "a": "week",
+          "acc": [
+            "Week"
+          ],
+          "lvl": "سهل",
+          "hint": "Seven days."
+        },
+        {
+          "t": "tf",
+          "q": "'Once in a while' goes at the end of a sentence.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Expressions of frequency usually come at the end."
+        },
+        {
+          "t": "mc",
+          "q": "How ____ time do you spend in the shower?",
+          "o": [
+            "much",
+            "often",
+            "long",
+            "many"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Time is uncountable here."
+        },
+        {
+          "t": "tf",
+          "q": "'Never' means 0% of the time.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "0 percent."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "She drinks coffee now and ____.",
+          "a": "then",
+          "acc": [
+            "Then"
+          ],
+          "lvl": "متوسط",
+          "hint": "It means occasionally."
+        },
+        {
+          "t": "mc",
+          "q": "Which is correct?",
+          "o": [
+            "He is always late.",
+            "He always is late never.",
+            "Always he late is.",
+            "He late always is."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "After the verb be."
+        },
+        {
+          "t": "tf",
+          "q": "'From time to time' can start a sentence.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "From time to time, he brings work home."
+        }
+      ],
+      "summary": "Use the simple present for habits: Do you usually drink coffee? Adverbs of frequency run from always (100%) to never (0%). They come before the verb but after be; expressions like twice a week and once in a while usually come at the end, and some can begin the sentence. Ask with How often, How much time, and How long.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 4-6",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review frequency words from the reading",
+          "Present the frequency table and word order rules",
+          "Exercise A: rewrite with the opposite adverb",
+          "Exercises C-E: ask and answer about habits",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Putting the adverb after the main verb instead of before",
+          "Using How often for amounts of time"
+        ],
+        "diff": "Stronger students write five true/false habit sentences for a partner to guess"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_01_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Listening, Pronunciation and About You",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 6, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a talk about a professional football player's lifestyle",
+        "Decide if statements about the talk are true or false",
+        "Say do you as one word in natural speech",
+        "Talk about my own pastimes and routines"
+      ],
+      "hook": {
+        "q": "What do you know about the lifestyle of professional football players?",
+        "a": "For example: they train hard, travel a lot, and have little free time."
+      },
+      "vocab": [
+        [
+          "professional",
+          "doing a sport or job for money"
+        ],
+        [
+          "background",
+          "a person's family and past"
+        ],
+        [
+          "fashionable",
+          "following the latest style"
+        ],
+        [
+          "media",
+          "TV, newspapers, and the Internet"
+        ],
+        [
+          "in need",
+          "poor or needing help"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Listening: true or false",
+          "b": [
+            "Listen to Musa, a professional football player, talking about his career and lifestyle.",
+            "Musa comes from a poor background.",
+            "He spends a lot of time with his family.",
+            "Musa is proud of playing for his country.",
+            "He likes to wear fashionable clothes.",
+            "He gives money to help those in need.",
+            "Musa doesn't like the media following him."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Pronunciation: do you = one word",
+          "steps": [
+            "Listen. Notice how do and you are said together as one word.",
+            "Do you have a cell phone?",
+            "Where do you live?",
+            "How often do you get a haircut?",
+            "How much time do you spend on the Internet?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About You: talk in a group",
+          "b": [
+            "How much time do you spend on your homework? on the phone? on the Internet? in the shower?",
+            "How much time do you spend shopping? exercising? with your family? with your friends?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Musa is a professional ____ player.",
+          "o": [
+            "football",
+            "tennis",
+            "basketball",
+            "volleyball"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The most popular sport in Saudi Arabia."
+        },
+        {
+          "t": "tf",
+          "q": "In natural speech, 'do you' is often said as two separate slow words.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They are said together as one word."
+        },
+        {
+          "t": "fill",
+          "q": "Musa gives money to help those in ____.",
+          "a": "need",
+          "acc": [
+            "Need"
+          ],
+          "lvl": "متوسط",
+          "hint": "Poor people."
+        },
+        {
+          "t": "mc",
+          "q": "'How much time do you spend on the Internet?' is a question about:",
+          "o": [
+            "duration",
+            "place",
+            "price",
+            "name"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "How much time = duration."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The listening is about Musa's career and ____.",
+          "o": [
+            "lifestyle",
+            "family tree",
+            "school",
+            "house"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The unit topic."
+        },
+        {
+          "t": "tf",
+          "q": "Musa is proud of playing for his country.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Listen carefully to the talk."
+        },
+        {
+          "t": "fill",
+          "q": "How ____ time do you spend on the phone?",
+          "a": "much",
+          "acc": [
+            "Much"
+          ],
+          "lvl": "سهل",
+          "hint": "Not 'often' here."
+        },
+        {
+          "t": "mc",
+          "q": "Fashionable clothes are clothes that are:",
+          "o": [
+            "in the latest style",
+            "very old",
+            "very cheap",
+            "only for sports"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Fashion = style."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The media include TV, newspapers, and the ____.",
+          "a": "Internet",
+          "acc": [
+            "internet"
+          ],
+          "lvl": "سهل",
+          "hint": "Where people follow news."
+        },
+        {
+          "t": "tf",
+          "q": "'How often do you get a haircut?' asks about frequency.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "How often = frequency."
+        },
+        {
+          "t": "mc",
+          "q": "A person with a poor background comes from a family with ____ money.",
+          "o": [
+            "little",
+            "a lot of",
+            "enough",
+            "old"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Poor = little money."
+        }
+      ],
+      "summary": "Listen to Musa, a professional football player, talk about his career and lifestyle and mark statements true or false. Practice saying do you as one word in questions, then talk in a group about how much time you spend on homework, the phone, the Internet, shopping, exercising, and time with family and friends.",
+      "teacher": {
+        "materials": [
+          "Student Book page 6",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: lifestyles of football players",
+          "Play the audio; students mark true or false",
+          "Pronunciation practice with do you",
+          "About You group discussion",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Answering from opinion instead of the audio",
+          "Separating do and you when speaking fast"
+        ],
+        "diff": "Stronger students write three more How much time questions for a partner"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_01_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Conversation: Exercise Freak and Best Friend",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 7, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand a conversation about exercise and Internet habits",
+        "Use expressions: exercise freak, turn me off, wherever I go",
+        "Complete the conversation with my own ending",
+        "Role-play the conversation with a partner"
+      ],
+      "hook": {
+        "q": "How often do you go to the gym?",
+        "a": "For example: I work out every day, except weekends."
+      },
+      "vocab": [
+        [
+          "freak",
+          "a person who loves something very much (informal)"
+        ],
+        [
+          "to turn off",
+          "to make someone lose interest"
+        ],
+        [
+          "wherever",
+          "in any place"
+        ],
+        [
+          "to access",
+          "to get into or use"
+        ],
+        [
+          "ending",
+          "the last part of a conversation or story"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The conversation",
+          "b": [
+            "Majid: How often do you go to the gym?",
+            "Omar: I work out every day, except weekends. I'm a bit of an exercise freak.",
+            "Majid: Exercise turns me off. Anyway, what are you doing now?",
+            "Omar: I'm checking my email.",
+            "Majid: How much time do you spend on the Internet?",
+            "Omar: A lot. I take my smartphone with me wherever I go. My friends say that my smartphone is really my best friend. You see, I can access the Internet almost everywhere."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: what does Omar answer?",
+          "steps": [
+            "1 I prefer to exercise my body, not my thumb.",
+            "2 I only use my computer to send and receive email.",
+            "3 I don't have a cell phone. I don't want one.",
+            "4 Your idea: write your own ending."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Useful expressions",
+          "b": [
+            "I'm a bit of an exercise freak = I love exercise very much.",
+            "Exercise turns me off = I don't like exercise at all.",
+            "I take my smartphone with me wherever I go = in every place.",
+            "I can access the Internet almost everywhere."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Omar works out every day except ____.",
+          "o": [
+            "weekends",
+            "Mondays",
+            "Fridays",
+            "mornings"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Two days at the end of the week."
+        },
+        {
+          "t": "fill",
+          "q": "Exercise turns me ____.",
+          "a": "off",
+          "acc": [
+            "Off"
+          ],
+          "lvl": "متوسط",
+          "hint": "Majid doesn't like it."
+        },
+        {
+          "t": "mc",
+          "q": "'I'm a bit of an exercise freak' means Omar:",
+          "o": [
+            "loves exercise",
+            "hates exercise",
+            "never exercises",
+            "is afraid of exercise"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Freak = loves something very much."
+        },
+        {
+          "t": "mc",
+          "q": "Omar takes his smartphone with him ____ he goes.",
+          "o": [
+            "wherever",
+            "whatever",
+            "whenever",
+            "however"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In any place."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What is Omar doing now?",
+          "o": [
+            "Checking his email",
+            "Working out",
+            "Sleeping",
+            "Shopping"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "His answer to Majid."
+        },
+        {
+          "t": "tf",
+          "q": "Omar's friends say his smartphone is his best friend.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "He takes it everywhere."
+        },
+        {
+          "t": "fill",
+          "q": "I can access the Internet almost ____.",
+          "a": "everywhere",
+          "acc": [
+            "Everywhere"
+          ],
+          "lvl": "سهل",
+          "hint": "In every place."
+        },
+        {
+          "t": "mc",
+          "q": "'Anyway' in the conversation is used to:",
+          "o": [
+            "change the topic",
+            "say goodbye",
+            "agree",
+            "ask a name"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Majid moves to a new question."
+        },
+        {
+          "t": "tf",
+          "q": "Majid loves exercise.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Exercise turns him off."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I only use my computer to send and receive ____.",
+          "a": "email",
+          "acc": [
+            "Email",
+            "e-mail"
+          ],
+          "lvl": "سهل",
+          "hint": "Messages on the computer."
+        },
+        {
+          "t": "mc",
+          "q": "A good title for the conversation:",
+          "o": [
+            "Different habits",
+            "At the mall",
+            "A football match",
+            "School subjects"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Exercise vs. Internet."
+        },
+        {
+          "t": "tf",
+          "q": "Omar can access the Internet only at home.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Almost everywhere."
+        }
+      ],
+      "summary": "Majid asks Omar how often he goes to the gym. Omar works out every day except weekends and calls himself an exercise freak; Majid says exercise turns him off. Omar checks his email and spends a lot of time on the Internet, taking his smartphone wherever he goes. Students choose or write an ending and role-play the conversation.",
+      "teacher": {
+        "materials": [
+          "Student Book page 7",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: gym habits",
+          "Read and listen to the conversation",
+          "Explain the expressions",
+          "Students choose or write an ending",
+          "Role-play in pairs and wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking 'turns me off' means 'makes me sleepy'",
+          "Reading 'freak' as a negative word only"
+        ],
+        "diff": "Stronger students write a fourth original ending and act it out"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_01_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Reading: Do College Students Have a Healthy Lifestyle?",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 8-9, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Predict article content from graphs",
+        "Read a research article about students' eating, sleeping, and exercise habits",
+        "Answer true or false questions about the article",
+        "Discuss healthy habits and foods that boost brain power"
+      ],
+      "hook": {
+        "q": "Look at the graphs. What do you think the article will say about college students?",
+        "a": "For example: that many students don't eat well or sleep enough."
+      },
+      "vocab": [
+        [
+          "majority",
+          "most of a group"
+        ],
+        [
+          "research",
+          "a careful study to find facts"
+        ],
+        [
+          "diet",
+          "the food a person usually eats"
+        ],
+        [
+          "factor",
+          "one thing that affects a result"
+        ],
+        [
+          "to boost",
+          "to improve or increase"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The research",
+          "b": [
+            "The majority of college students seem to be quite healthy, but that doesn't mean they shouldn't try to improve their lifestyle.",
+            "Research at a local college looked at students' eating, sleeping, and exercise habits."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Findings: diet",
+          "b": [
+            "The Average Student Diet differs greatly from a Healthy Diet.",
+            "A healthy diet contains plenty of fresh produce and moderate amounts of protein and grains.",
+            "The diet of most students consists mainly of rice and noodles and a lot of fried food.",
+            "Students need to add more fresh fruit and vegetables to their diet."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Findings: sleep and exercise",
+          "b": [
+            "Getting the required amount of sleep has a positive effect on memory and concentration.",
+            "The Sleep and Test Scores graph: when students got enough sleep, their exam scores were much higher; on average most get only about six hours a night.",
+            "The Student Exercise graph: the majority work out for at least 30 minutes a day.",
+            "Students who get enough exercise are usually happier, more energetic, and find it easier to pay attention."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Conclusion and discussion",
+          "b": [
+            "Many college students are so busy focusing on their studies that they don't take time to look after themselves.",
+            "Good time management helps: get enough sleep, eat well, and exercise.",
+            "Foods that boost brain power and memory: oily fish (tuna, salmon, sardines), green vegetables (spinach, kale, broccoli), berries, and dark chocolate."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "The research was carried out at a ____.",
+          "o": [
+            "local college",
+            "hospital",
+            "shopping mall",
+            "sports club"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Where students study."
+        },
+        {
+          "t": "fill",
+          "q": "The diet of most students consists mainly of rice and ____.",
+          "a": "noodles",
+          "acc": [
+            "Noodles"
+          ],
+          "lvl": "متوسط",
+          "hint": "A fast food made of pasta."
+        },
+        {
+          "t": "mc",
+          "q": "When students got enough sleep, their exam scores were ____.",
+          "o": [
+            "much higher",
+            "much lower",
+            "the same",
+            "zero"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The Sleep and Test Scores graph."
+        },
+        {
+          "t": "mc",
+          "q": "Most students get about ____ hours of sleep a night.",
+          "o": [
+            "six",
+            "eight",
+            "ten",
+            "four"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Less than they need."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "The majority of students work out for at least ____ minutes a day.",
+          "o": [
+            "30",
+            "10",
+            "60",
+            "5"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The Student Exercise graph."
+        },
+        {
+          "t": "tf",
+          "q": "The writer thinks that most college students have healthy habits.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They need better time management."
+        },
+        {
+          "t": "fill",
+          "q": "Oily fish like tuna, salmon, and ____ can boost brain power.",
+          "a": "sardines",
+          "acc": [
+            "Sardines"
+          ],
+          "lvl": "متوسط",
+          "hint": "Small fish."
+        },
+        {
+          "t": "mc",
+          "q": "Which food is on the brain-power list?",
+          "o": [
+            "Dark chocolate",
+            "White bread",
+            "Fried potatoes",
+            "Candy"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A sweet that helps memory."
+        },
+        {
+          "t": "tf",
+          "q": "A healthy diet contains plenty of fresh produce.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Fruit and vegetables."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "Getting enough sleep has a positive effect on memory and ____.",
+          "a": "concentration",
+          "acc": [
+            "Concentration"
+          ],
+          "lvl": "متوسط",
+          "hint": "Paying attention."
+        },
+        {
+          "t": "mc",
+          "q": "'Time management' means:",
+          "o": [
+            "organizing your time well",
+            "buying a clock",
+            "sleeping late",
+            "working all night"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "All it takes is some good time management."
+        },
+        {
+          "t": "tf",
+          "q": "Berries like blueberries and strawberries are good for memory.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "They are on the list."
+        }
+      ],
+      "summary": "A research article asks: Do college students have a healthy lifestyle? Findings: students eat too much rice, noodles, and fried food instead of fresh produce; most sleep only about six hours, and the Sleep and Test Scores graph shows enough sleep raises exam scores; the majority exercise at least 30 minutes a day. The answer is good time management: sleep well, eat well, exercise. Brain foods include oily fish, green vegetables, berries, and dark chocolate.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 8-9",
+          "Graphs on the board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: predict from the graphs",
+          "Read the article in sections",
+          "After Reading: true or false",
+          "Discussion: diet, sleep, and brain foods",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Believing young people don't need healthy habits",
+          "Reading 'moderate amounts' as 'large amounts'"
+        ],
+        "diff": "Stronger students compare their own diet and sleep with the article's findings"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_01_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Writing: A Report on Habits + Writing Corner",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 10, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Complete a chart with survey findings about habits",
+        "Use pronouns and possessive adjectives to make writing cohesive",
+        "Identify what pronouns refer to in the Reading",
+        "Write a report about common habits of young people using adverbs of frequency and pronouns"
+      ],
+      "hook": {
+        "q": "What did you learn about the habits of young people from your class survey?",
+        "a": "For example: most students spend two hours a day on the Internet."
+      },
+      "vocab": [
+        [
+          "cohesion",
+          "the way sentences link together"
+        ],
+        [
+          "pronoun",
+          "a word like he, they, it that replaces a noun"
+        ],
+        [
+          "possessive adjective",
+          "a word like my, their, its before a noun"
+        ],
+        [
+          "to refer to",
+          "to point back to a word or idea"
+        ],
+        [
+          "survey",
+          "questions asked to collect information"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Writing Corner: cohesion with pronouns",
+          "steps": [
+            "Pronouns and possessive adjectives link ideas: Teenagers who play a sport say they often become friends with their teammates.",
+            "Pronouns help avoid repeating the same word: Football is popular because it is fun. It has simple rules, so it is easy to learn.",
+            "Pronouns can refer to one word or a group of words: Playing a team sport is beneficial because it keeps young people in shape and teaches them about cooperation."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Complete the text with pronouns",
+          "b": [
+            "Teenagers in my country are obsessed with their computers.",
+            "The majority of them spend an average of two to three hours a day on the computer.",
+            "They regularly surf the Internet to learn about things that interest them.",
+            "They say that it is a great way to keep in touch with their friends.",
+            "For teenagers, the computer is a tool for learning and a means of communication. But most of all, it is simply entertaining."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Write your report",
+          "steps": [
+            "Write a report about one or more of the most common habits and pastimes among young people in your country.",
+            "Use information from your class survey.",
+            "Remember to use adverbs of frequency and pronouns."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Cohesion in writing means:",
+          "o": [
+            "the way sentences link together",
+            "using long words",
+            "writing fast",
+            "using capital letters"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Cohesion = linking."
+        },
+        {
+          "t": "fill",
+          "q": "Football is popular because ____ is fun.",
+          "a": "it",
+          "acc": [
+            "It"
+          ],
+          "lvl": "سهل",
+          "hint": "A pronoun for football."
+        },
+        {
+          "t": "mc",
+          "q": "Pronouns help avoid:",
+          "o": [
+            "repeating the same words",
+            "making mistakes",
+            "long sentences",
+            "difficult topics"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It replaces football."
+        },
+        {
+          "t": "mc",
+          "q": "'Their teammates' contains a:",
+          "o": [
+            "possessive adjective",
+            "verb",
+            "adverb",
+            "preposition"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Their = belonging to them."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "In the Reading, 'they' and 'their' usually refer to:",
+          "o": [
+            "college students",
+            "teachers",
+            "parents",
+            "doctors"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The article's subject."
+        },
+        {
+          "t": "tf",
+          "q": "A report about habits should use adverbs of frequency.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Always, usually, sometimes."
+        },
+        {
+          "t": "fill",
+          "q": "Teenagers say the Internet is a great way to keep in touch with ____ friends.",
+          "a": "their",
+          "acc": [
+            "Their"
+          ],
+          "lvl": "متوسط",
+          "hint": "Possessive adjective."
+        },
+        {
+          "t": "mc",
+          "q": "The majority of ____ spend two to three hours a day on the computer.",
+          "o": [
+            "them",
+            "they",
+            "their",
+            "theirs"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "After 'of' use the object pronoun."
+        },
+        {
+          "t": "tf",
+          "q": "'Who' can link ideas in a sentence.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Teenagers who play a sport."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The computer is a tool for learning and a means of ____.",
+          "a": "communication",
+          "acc": [
+            "Communication"
+          ],
+          "lvl": "متوسط",
+          "hint": "Talking and sharing with others."
+        },
+        {
+          "t": "mc",
+          "q": "Which sentence is most cohesive?",
+          "o": [
+            "Football is fun. It has simple rules.",
+            "Football is fun. Football has rules.",
+            "Fun football rules.",
+            "Rules are football."
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "It replaces football."
+        },
+        {
+          "t": "tf",
+          "q": "A survey collects information by asking questions.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The class survey about habits."
+        }
+      ],
+      "summary": "Complete a chart with the class survey findings (habit, how often, how long). Writing Corner: cohesion links sentences with pronouns and possessive adjectives; pronouns avoid repetition and can refer to one word or a group of words. Then write a report about common habits of young people in your country using the survey, adverbs of frequency, and pronouns.",
+      "teacher": {
+        "materials": [
+          "Student Book page 10",
+          "Survey results",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the class survey results and complete the chart",
+          "Present the Writing Corner rules",
+          "Exercise B: find what pronouns refer to in the Reading",
+          "Exercise C: complete the text, then D: write the report",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Repeating nouns instead of using pronouns",
+          "Using the wrong pronoun for singular and plural"
+        ],
+        "diff": "Stronger students add a recommendation paragraph to their report"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_01_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 1: Lifestyles",
+      "title": "Project: Class Survey + All, Both, Neither, None",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 1: Lifestyles, pages 9-11, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Do a group survey on how often and how long members spend on activities",
+        "Compare survey results as a class",
+        "Use all, both, neither, and none correctly",
+        "Place all and both after auxiliary verbs and before main verbs"
+      ],
+      "hook": {
+        "q": "What habits or pastimes are the most common in your class?",
+        "a": "For example: using a cell phone and watching TV."
+      },
+      "vocab": [
+        [
+          "both",
+          "the two together"
+        ],
+        [
+          "neither",
+          "not one and not the other of two"
+        ],
+        [
+          "none",
+          "not any of three or more"
+        ],
+        [
+          "auxiliary verb",
+          "a helping verb like be, can, do"
+        ],
+        [
+          "survey",
+          "questions asked to collect information"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: class survey",
+          "steps": [
+            "Work in groups. Do a survey to find out how often and how long group members spend on: chores, homework, a hobby or sport, watching TV, the Internet, shopping, using a cell phone, and other activities.",
+            "Discuss and compare results as a class.",
+            "What habits or pastimes are the most common? On average, how often and how much time do members of the class spend doing them?"
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "All, Both, Neither, None",
+          "head": [
+            "Word",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "both / neither",
+              "two people or things",
+              "Both of them are teachers. / Neither of them is a math teacher."
+            ],
+            [
+              "all / none",
+              "three or more",
+              "All of them teach science. / None of them teach math."
+            ],
+            [
+              "pattern",
+              "word + of + object pronoun + verb",
+              "Both of them teach science."
+            ]
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Where do all and both go?",
+          "steps": [
+            "All and both can go after the auxiliary verb (be, can, do) and before the main verb.",
+            "They are both teachers. They can all speak English. We both teach science.",
+            "Questions: Are they both science teachers? Can they all speak English? Are you all having fun?"
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Lifestyle Survey (from the book)",
+          "b": [
+            "Ask: Are you a vegetarian? Do you often eat junk food? Do you usually exercise? How many hours a day do you sleep?",
+            "Noura: no, no, yes, 8 hours. Maha: no, no... Compare with all, both, neither, none: None of them are vegetarians."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ refers to two people or things.",
+          "o": [
+            "Both",
+            "All",
+            "None",
+            "Every"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Two only."
+        },
+        {
+          "t": "fill",
+          "q": "Neither of them ____ a math teacher.",
+          "a": "is",
+          "acc": [
+            "Is"
+          ],
+          "lvl": "متوسط",
+          "hint": "Singular verb with neither."
+        },
+        {
+          "t": "mc",
+          "q": "All and none refer to ____ or more people.",
+          "o": [
+            "three",
+            "two",
+            "one",
+            "ten"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Three or more."
+        },
+        {
+          "t": "mc",
+          "q": "Choose the correct sentence:",
+          "o": [
+            "They are both teachers.",
+            "They both are teachers always.",
+            "Both they teachers are.",
+            "They teachers both are."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "After the verb be."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "None of them ____ math.",
+          "o": [
+            "teach",
+            "teaches",
+            "teaching",
+            "taught"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Plural verb after none of them."
+        },
+        {
+          "t": "tf",
+          "q": "Neither means not one of two.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Not one and not the other."
+        },
+        {
+          "t": "fill",
+          "q": "They can ____ speak English.",
+          "a": "all",
+          "acc": [
+            "All"
+          ],
+          "lvl": "سهل",
+          "hint": "After the auxiliary can."
+        },
+        {
+          "t": "mc",
+          "q": "The project survey asks how often and how ____ members spend on activities.",
+          "o": [
+            "long",
+            "much",
+            "many",
+            "far"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Duration."
+        },
+        {
+          "t": "tf",
+          "q": "Both of them teach science means the two people teach science.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Both = the two together."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "____ of them are vegetarians. (not any of the three)",
+          "a": "None",
+          "acc": [
+            "none"
+          ],
+          "lvl": "متوسط",
+          "hint": "Three people: Noura, Maha, Badria."
+        },
+        {
+          "t": "mc",
+          "q": "Which question is correct?",
+          "o": [
+            "Are you all having fun?",
+            "All are you having fun?",
+            "You all are fun having?",
+            "Having fun all you are?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "All after the auxiliary are."
+        },
+        {
+          "t": "tf",
+          "q": "In the project, groups compare results as a class.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Discuss and compare."
+        }
+      ],
+      "summary": "Project: in groups, survey how often and how long members spend on chores, homework, hobbies, TV, the Internet, shopping, and cell phones, then compare results as a class. Form, Meaning and Function: both and neither refer to two (Both of them are teachers / Neither of them is a math teacher); all and none refer to three or more; all and both go after the auxiliary verb and before the main verb.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 9-11",
+          "Survey chart",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Set up the group survey and collect answers",
+          "Compare results as a class",
+          "Present all, both, neither, none",
+          "Practice with the Lifestyle Survey table",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Using both for three or more people",
+          "Putting all before the auxiliary verb"
+        ],
+        "diff": "Stronger students write four sentences about the class survey using all, both, neither, none"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}

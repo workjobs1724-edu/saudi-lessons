@@ -1,0 +1,1706 @@
+{
+  "9": [
+    {
+      "id": "g9en_02_01",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Listen and Discuss: People in the News",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 12-13, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read short news stories about people's lives",
+        "Find words in the text from their meanings",
+        "Answer comprehension questions about the stories",
+        "Ask and answer about my own past"
+      ],
+      "hook": {
+        "q": "Do you have a 'People in the News' column in your local newspaper? What information does it include?",
+        "a": "For example: awards, donations, new babies, and community events."
+      },
+      "vocab": [
+        [
+          "to donate",
+          "to give to charity or a good cause"
+        ],
+        [
+          "appointment",
+          "an arrangement to meet"
+        ],
+        [
+          "outstanding",
+          "excellent"
+        ],
+        [
+          "to encourage",
+          "to support someone to succeed"
+        ],
+        [
+          "infant",
+          "a baby"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The Gift of Life",
+          "b": [
+            "Trent Olsen donated blood for the 100th time on Wednesday, June 23rd.",
+            "He made his first donation at the Red Crescent Mobile Blood Donor Clinic when he was in his 20s.",
+            "He continued regularly because he thought it was the right thing to do; he didn't have a lot of money for charity, so it was his way of helping others.",
+            "Every eight weeks, Trent makes his next appointment at the Fairview Clinic. One donation can save up to three lives."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Athlete of the Year",
+          "b": [
+            "Ahmed Jamal, 16, was awarded 'Athlete of the Year' for his outstanding leadership in sports; he received the award from the school principal at Al Marwah High School.",
+            "Ahmed was born with a crippling disease that made it difficult for him to walk, but that didn't stop him from playing football.",
+            "His older brother Ali taught him to play in the park when he was 12; his family encouraged him, and he formed a team with other kids like him.",
+            "Ahmed and his team compete in the Special Olympics Junior League. He is team captain and this year's highest scorer."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Blue Flag and Newborn",
+          "b": [
+            "Over one hundred employees from local hotels and restaurants gathered at Sunset Beach for a clean-up operation; they combed the beach for plastic bottles, bags, cans, and other litter.",
+            "Sunset Beach was awarded the Blue Flag by the Foundation for Environmental Education.",
+            "David and Mary Ann Taylor are the proud parents of twins; Linda and Jenny were born at Newton Maternity Hospital on Monday, June 21st."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Why did Trent continue to give blood?",
+          "o": [
+            "He thought it was the right thing to do",
+            "He was paid well",
+            "His boss told him to",
+            "It was a school project"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "It was his way of helping others."
+        },
+        {
+          "t": "fill",
+          "q": "Trent gives blood every eight ____.",
+          "a": "weeks",
+          "acc": [
+            "Weeks"
+          ],
+          "lvl": "سهل",
+          "hint": "About every two months."
+        },
+        {
+          "t": "mc",
+          "q": "Who taught Ahmed to play football?",
+          "o": [
+            "His older brother Ali",
+            "His father",
+            "His coach",
+            "His principal"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "In the park, when he was 12."
+        },
+        {
+          "t": "mc",
+          "q": "Why did the employees gather at Sunset Beach?",
+          "o": [
+            "For a clean-up operation",
+            "For a football match",
+            "For a concert",
+            "For a party"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "They combed the beach for litter."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "One blood donation can save up to ____ lives.",
+          "o": [
+            "three",
+            "one",
+            "ten",
+            "five"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "A small number."
+        },
+        {
+          "t": "tf",
+          "q": "Ahmed was born with a disease that made it difficult to walk.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "A crippling disease."
+        },
+        {
+          "t": "fill",
+          "q": "The twins Linda and Jenny were born on Monday, June ____.",
+          "a": "21st",
+          "acc": [
+            "21st",
+            "21"
+          ],
+          "lvl": "سهل",
+          "hint": "Two days before Trent's 100th donation."
+        },
+        {
+          "t": "mc",
+          "q": "Sunset Beach was awarded the Blue Flag by the Foundation for ____ Education.",
+          "o": [
+            "Environmental",
+            "Physical",
+            "Higher",
+            "Special"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "About the environment."
+        },
+        {
+          "t": "tf",
+          "q": "Ahmed is the team captain and this year's highest scorer.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "In the Special Olympics Junior League."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "An arrangement to meet is an ____.",
+          "a": "appointment",
+          "acc": [
+            "Appointment"
+          ],
+          "lvl": "متوسط",
+          "hint": "Trent makes his next one every eight weeks."
+        },
+        {
+          "t": "mc",
+          "q": "'Outstanding' means:",
+          "o": [
+            "excellent",
+            "late",
+            "outside",
+            "standing"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "His leadership was excellent."
+        },
+        {
+          "t": "tf",
+          "q": "Trent made his first blood donation in his 40s.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "He was in his 20s."
+        }
+      ],
+      "summary": "Four news stories: Trent Olsen donated blood for the 100th time and gives every eight weeks; Ahmed Jamal, born with a crippling disease, became Athlete of the Year and captains his Special Olympics Junior League team; hotel and restaurant employees cleaned Sunset Beach and won the Blue Flag; and the Taylor twins Linda and Jenny were born on June 21st.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 12-13",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: People in the News columns",
+          "Read the four stories",
+          "Quick Check: vocabulary and comprehension",
+          "Pair Work: ask and answer about the people and about your past",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Thinking the Blue Flag is a sports prize",
+          "Confusing the twins' birthday with Trent's donation day"
+        ],
+        "diff": "Stronger students write a fifth short news item about someone they know"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_02_02",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Grammar: Simple Past, Be + Born, Passive, Used to",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 14-15, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Use the simple past in questions and short answers",
+        "Use was/were born for birth facts",
+        "Use past passive expressions: was raised, was called, was educated",
+        "Use used to for past habits and states"
+      ],
+      "hook": {
+        "q": "Where were you born?",
+        "a": "For example: I was born in Madinah."
+      },
+      "vocab": [
+        [
+          "past participle",
+          "the third form of the verb, like raised, called"
+        ],
+        [
+          "passive",
+          "when the subject receives the action: was raised"
+        ],
+        [
+          "habit",
+          "something done regularly in the past"
+        ],
+        [
+          "formal clothing",
+          "clothes for special or official events"
+        ],
+        [
+          "to grow up",
+          "to change from a child to an adult"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "table",
+          "h": "Simple past: questions and answers",
+          "head": [
+            "Type",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Yes/No question",
+              "Did you live in Riyadh? Yes, I did. / No, I didn't."
+            ],
+            [
+              "Information question",
+              "Where did you live? I lived in Riyadh."
+            ],
+            [
+              "Negative",
+              "They didn't work in an office."
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Be + born and past passive",
+          "b": [
+            "I was born in Syria. The twins were born on June 21st.",
+            "For the passive in the past, use was/were + past participle.",
+            "Michael was raised in Montreal. The team was called The Lions.",
+            "His parents were married in Tabuk. He was educated in private schools."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Used to: past habits and states",
+          "head": [
+            "Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Affirmative",
+              "When I was little, I used to play with toys."
+            ],
+            [
+              "Negative",
+              "I didn't use to play video games."
+            ],
+            [
+              "Question",
+              "Did you use to play with dolls? Yes, I did. / No, I didn't."
+            ],
+            [
+              "Information question",
+              "What did you use to play with? I used to play with toy cars."
+            ]
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "How I met my best friend (exercise C)",
+          "steps": [
+            "Yousef and I went to the same elementary school.",
+            "He was a new 6th grade student, and the teacher asked me to show him around.",
+            "He grew up in Abha, and his family moved when his father got a new job in Jeddah.",
+            "At first he didn't play well, but he tried very hard. Now Yousef is the best player on the team!"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ you live in Riyadh? Yes, I did.",
+          "o": [
+            "Did",
+            "Was",
+            "Were",
+            "Do"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Past question with did."
+        },
+        {
+          "t": "fill",
+          "q": "The twins ____ born on June 21st.",
+          "a": "were",
+          "acc": [
+            "Were"
+          ],
+          "lvl": "سهل",
+          "hint": "Twins = plural."
+        },
+        {
+          "t": "mc",
+          "q": "Michael was ____ in Montreal.",
+          "o": [
+            "raised",
+            "raise",
+            "raising",
+            "raises"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "was + past participle."
+        },
+        {
+          "t": "mc",
+          "q": "'I didn't use to play video games' talks about:",
+          "o": [
+            "a past habit",
+            "a future plan",
+            "a present habit",
+            "an order"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Used to = past habit."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "What did you use to play ____?",
+          "o": [
+            "with",
+            "at",
+            "on",
+            "for"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Play with toys."
+        },
+        {
+          "t": "tf",
+          "q": "'He was educated in private schools' is a passive sentence.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "was + past participle."
+        },
+        {
+          "t": "fill",
+          "q": "When I was little, I used to ____ with toys.",
+          "a": "play",
+          "acc": [
+            "Play"
+          ],
+          "lvl": "سهل",
+          "hint": "Base form after used to."
+        },
+        {
+          "t": "mc",
+          "q": "In exercise C, Yousef grew up in ____.",
+          "o": [
+            "Abha",
+            "Jeddah",
+            "Riyadh",
+            "Tabuk"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "His family moved to Jeddah later."
+        },
+        {
+          "t": "tf",
+          "q": "With used to, the question is: Did you use to...?",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "No -d after did."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The team was ____ The Lions.",
+          "a": "called",
+          "acc": [
+            "Called"
+          ],
+          "lvl": "سهل",
+          "hint": "Its name."
+        },
+        {
+          "t": "mc",
+          "q": "Which is correct?",
+          "o": [
+            "Did you use to play with dolls?",
+            "Did you used to play?",
+            "You did used to play?",
+            "Use you did to play?"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "No -d after did."
+        },
+        {
+          "t": "tf",
+          "q": "Now Yousef is the worst player on the team.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He is the best player."
+        }
+      ],
+      "summary": "Simple past questions: Did you live in Riyadh? Yes, I did. Information questions: Where did you live? Be + born: I was born in Syria; the twins were born on June 21st. Past passive with was/were + past participle: was raised, was called, was married, was educated. Used to for past habits: I used to play with toys; I didn't use to play video games; Did you use to play with dolls?",
+      "teacher": {
+        "materials": [
+          "Student Book pages 14-15",
+          "Board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Review the news stories' past verbs",
+          "Present simple past questions, be + born, passive expressions, used to",
+          "Exercises A-D: sentences about yourself, used to lists, the Yousef paragraph, first/last time questions",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Writing 'did you used to' with -d",
+          "Using was with plural subjects"
+        ],
+        "diff": "Stronger students write a six-sentence paragraph about how they met their best friend"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_02_03",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Listening: Prince Sultan bin Salman + Pronunciation",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 16, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Guess what people used to do from an old photo",
+        "Order the events of a biography in chronological order",
+        "Pronounce used to naturally",
+        "Talk about where I was born and grew up"
+      ],
+      "hook": {
+        "q": "Look at the photo of Kano, Nigeria, 1860. What did people use to do then?",
+        "a": "People used to walk or ride donkeys and camels in the city."
+      },
+      "vocab": [
+        [
+          "biography",
+          "the story of a person's life"
+        ],
+        [
+          "chronological order",
+          "from the earliest event to the latest"
+        ],
+        [
+          "heritage",
+          "old buildings and traditions we keep"
+        ],
+        [
+          "disabled",
+          "having a physical difficulty"
+        ],
+        [
+          "space shuttle",
+          "a vehicle that travels into space"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Language in Context: the old photo",
+          "b": [
+            "People used to walk or ride donkeys and camels in the city.",
+            "People didn't use to drive cars and trucks in the city."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Listening: order the events (1-8)",
+          "steps": [
+            "1 He was born in 1956 in Riyadh.",
+            "He completed university and flight training in the U.S.",
+            "He started working for the Ministry of Information.",
+            "He was on the Saudi Media Committee during the 1984 Olympics.",
+            "He flew aboard the space shuttle Discovery.",
+            "He joined the Royal Saudi Air Force.",
+            "He became involved in preserving Saudi architectural heritage and began helping organizations for the disabled.",
+            "He became Secretary General of the Saudi Commission for Tourism and Antiquities."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Pronunciation: used to",
+          "b": [
+            "I used to play with dolls. Mona used to teach English.",
+            "He used to live next door to me. They used to work together."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "About You",
+          "b": [
+            "Where were you born? Where did you grow up? Where is your family from?",
+            "What games did you use to play?",
+            "Where did you meet your best friend?",
+            "Did you ever take part in an activity to help the community? What did you do?"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "His Royal Highness Prince Sultan bin Salman Al Saud was born in ____ in Riyadh.",
+          "o": [
+            "1956",
+            "1945",
+            "1965",
+            "1935"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "The first event."
+        },
+        {
+          "t": "fill",
+          "q": "He flew aboard the space shuttle ____.",
+          "a": "Discovery",
+          "acc": [
+            "discovery"
+          ],
+          "lvl": "متوسط",
+          "hint": "Famous shuttle name."
+        },
+        {
+          "t": "mc",
+          "q": "Chronological order means ordering events by:",
+          "o": [
+            "time",
+            "importance",
+            "place",
+            "name"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Time = chrono."
+        },
+        {
+          "t": "mc",
+          "q": "People in Kano in 1860 didn't use to ____ in the city.",
+          "o": [
+            "drive cars and trucks",
+            "walk",
+            "ride camels",
+            "ride donkeys"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "No cars then."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Prince Sultan became Secretary General of the Saudi Commission for ____ and Antiquities.",
+          "o": [
+            "Tourism",
+            "Education",
+            "Health",
+            "Sports"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "SCTA."
+        },
+        {
+          "t": "tf",
+          "q": "He completed university and flight training in the U.S.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "Listen to the biography."
+        },
+        {
+          "t": "fill",
+          "q": "He became involved in preserving Saudi architectural ____.",
+          "a": "heritage",
+          "acc": [
+            "Heritage"
+          ],
+          "lvl": "متوسط",
+          "hint": "Old buildings."
+        },
+        {
+          "t": "mc",
+          "q": "'Mona used to teach English' means she:",
+          "o": [
+            "taught English in the past but not now",
+            "teaches English now",
+            "will teach English",
+            "never taught"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Used to = past habit or state."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "He began helping organizations for the ____.",
+          "a": "disabled",
+          "acc": [
+            "Disabled"
+          ],
+          "lvl": "متوسط",
+          "hint": "People with physical difficulties."
+        },
+        {
+          "t": "tf",
+          "q": "Prince Sultan was on the Saudi Media Committee during the 1984 Olympics.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "One of the events."
+        },
+        {
+          "t": "mc",
+          "q": "A biography is:",
+          "o": [
+            "the story of a person's life",
+            "a book of maps",
+            "a kind of poem",
+            "a news ad"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Bio = life."
+        }
+      ],
+      "summary": "From an old photo, describe what people used to do (walk or ride donkeys and camels) and didn't use to do (drive cars). Listen to the biography of His Royal Highness Prince Sultan bin Salman Al Saud, born in Riyadh in 1956, and put eight events in chronological order, from university and flight training in the U.S. and the Ministry of Information to the space shuttle Discovery and the Saudi Commission for Tourism and Antiquities. Practice pronouncing used to and talk about your own past.",
+      "teacher": {
+        "materials": [
+          "Student Book page 16",
+          "Audio",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Language in Context: the 1860 photo",
+          "Listening: order the eight events",
+          "Pronunciation: used to",
+          "About You discussion",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Ordering events by importance instead of time",
+          "Pronouncing used to as two heavy words"
+        ],
+        "diff": "Stronger students retell the biography from memory using first, then, after that, finally"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_02_04",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Conversation: The Falcons Interview",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 17, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Understand an interview about how a basketball team started",
+        "Use Real Talk expressions: turn up, What about, be into, big break",
+        "Answer questions about the conversation",
+        "Role-play a fake interview with a famous athlete"
+      ],
+      "hook": {
+        "q": "How did your favorite team start?",
+        "a": "For example: a coach posted a note asking for players."
+      },
+      "vocab": [
+        [
+          "bulletin board",
+          "a board for notes and announcements"
+        ],
+        [
+          "hopeful",
+          "hoping to succeed"
+        ],
+        [
+          "forward, guard",
+          "basketball positions"
+        ],
+        [
+          "tournament",
+          "a sports competition"
+        ],
+        [
+          "facilities",
+          "equipment and spaces for an activity"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "The interview",
+          "b": [
+            "Reporter: Your basketball team, The Falcons, is now leading the Junior League. How did the team start?",
+            "Khalid: Our coach posted a note on the bulletin board at our high school asking for players. The team was formed from the group of hopeful athletes that turned up at the gym.",
+            "Charlie and Dave are forwards, Carlos plays shooting guard, and Khalid is the point guard.",
+            "Trevor came along a few months later. He used to play on another team, but he wasn't into the attitude of the players; he said they weren't serious enough, so he joined the Falcons.",
+            "They used to practice in the school gym, but now they use the sports center because it has better facilities. They started in B Division, and now they're in A Division."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "Your Ending: when did the first big break come?",
+          "steps": [
+            "1 When Trevor joined our team.",
+            "2 When we won an important tournament.",
+            "3 When we beat the best team in Division B by 20 points.",
+            "4 Your idea: write your own ending."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Real Talk",
+          "b": [
+            "to turn up = to appear unexpectedly",
+            "What about...? = used to introduce a new topic",
+            "to be into something = to be interested in, to like",
+            "big break = important opportunity"
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "How did the team start?",
+          "o": [
+            "The coach posted a note on the bulletin board",
+            "A reporter called them",
+            "They met at the mall",
+            "The principal formed it"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Asking for players."
+        },
+        {
+          "t": "fill",
+          "q": "Trevor used to play on ____ team.",
+          "a": "another",
+          "acc": [
+            "Another"
+          ],
+          "lvl": "سهل",
+          "hint": "Not the Falcons."
+        },
+        {
+          "t": "mc",
+          "q": "Why did Trevor leave the other team?",
+          "o": [
+            "He wasn't into the players' attitude",
+            "It was too far",
+            "The coach left",
+            "It lost every game"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They weren't serious enough."
+        },
+        {
+          "t": "mc",
+          "q": "Why did the team change gyms?",
+          "o": [
+            "The sports center has better facilities",
+            "The school gym burned",
+            "It was cheaper",
+            "It was nearer"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Better facilities."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Big break' means:",
+          "o": [
+            "important opportunity",
+            "a long rest",
+            "a broken leg",
+            "half-time"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "The Falcons started in A Division.",
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "They started in B Division."
+        },
+        {
+          "t": "fill",
+          "q": "Carlos plays shooting ____.",
+          "a": "guard",
+          "acc": [
+            "Guard"
+          ],
+          "lvl": "سهل",
+          "hint": "A basketball position."
+        },
+        {
+          "t": "mc",
+          "q": "'To turn up' means:",
+          "o": [
+            "to appear unexpectedly",
+            "to increase the volume",
+            "to arrive early",
+            "to refuse"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "Real Talk."
+        },
+        {
+          "t": "tf",
+          "q": "Khalid is the point guard.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "He says so himself."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "The team was formed from the group of hopeful ____ that turned up at the gym.",
+          "a": "athletes",
+          "acc": [
+            "Athletes"
+          ],
+          "lvl": "متوسط",
+          "hint": "Sports players."
+        },
+        {
+          "t": "mc",
+          "q": "A good question for the fake interview:",
+          "o": [
+            "How did your career start?",
+            "What is your favorite food?",
+            "Where is the bank?",
+            "What time is it?"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "About the athlete's career."
+        },
+        {
+          "t": "tf",
+          "q": "The Falcons are now leading the Junior League.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The reporter says so."
+        }
+      ],
+      "summary": "A reporter interviews Khalid about The Falcons basketball team: the coach posted a note on the bulletin board, hopeful athletes turned up, and the team was formed. Trevor joined later because he wasn't into the other team's attitude. They used to practice in the school gym but moved to the sports center for better facilities, and rose from B Division to A Division. Real Talk: turn up, What about, be into, big break. Students role-play a fake interview with a famous athlete.",
+      "teacher": {
+        "materials": [
+          "Student Book page 17",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Warm-up: favorite teams",
+          "Read and listen to the interview",
+          "Real Talk expressions",
+          "About the Conversation questions",
+          "Your Turn: fake interview role-play"
+        ],
+        "misconceptions": [
+          "Reading 'big break' as an injury",
+          "Thinking Trevor was an original member"
+        ],
+        "diff": "Stronger students add three more interview questions about training and wins"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_02_05",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Reading: The King of Saudi Arabia",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 18-19, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Read a biography of the Custodian of the Two Holy Mosques King Salman bin Abdulaziz Al Saud",
+        "Match vocabulary with meanings",
+        "List important events and accomplishments from his life",
+        "Discuss famous people as role models and philanthropists"
+      ],
+      "hook": {
+        "q": "What do you know about the Custodian of the Two Holy Mosques King Salman bin Abdulaziz Al Saud?",
+        "a": "For example: he became King of Saudi Arabia on January 23, 2015."
+      },
+      "vocab": [
+        [
+          "abroad",
+          "in other countries"
+        ],
+        [
+          "humanitarian",
+          "a person who helps others"
+        ],
+        [
+          "relief",
+          "taking away stress and pain"
+        ],
+        [
+          "to appoint",
+          "to name someone for an important position"
+        ],
+        [
+          "metropolis",
+          "a big city"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "cards",
+          "h": "Early life",
+          "b": [
+            "King Salman bin Abdulaziz Al Saud was born in Riyadh on December 31, 1935.",
+            "He was educated at the Princes' School in Riyadh where he studied sciences, religion, and the Holy Qur'an.",
+            "King Abdulaziz appointed young Prince Salman as the Emir of Riyadh in March 1954, when he was just 19 years old."
+          ]
+        },
+        {
+          "kind": "worked",
+          "h": "His career",
+          "steps": [
+            "He served as Deputy Governor of Riyadh for just over a year, then became Governor of Riyadh until 1960 and again from 1963 to 2011.",
+            "In 2011 he became the Minister of Defense.",
+            "He was appointed Crown Prince and Deputy Prime Minister on June 18, 2012.",
+            "Crown Prince Salman became the King of Saudi Arabia and the Custodian of the Two Holy Mosques on January 23, 2015."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "His accomplishments",
+          "b": [
+            "He helped Riyadh develop from a mid-sized town into a major urban metropolis and attracted tourism, business, and investment.",
+            "For over 50 years he worked with humanitarian groups offering relief from natural and human disasters in the Kingdom and abroad, and founded the King Salman Humanitarian Aid and Relief Centre.",
+            "He was Chairman of the Riyadh Charity for Sciences and President of the Prince's Prize for the Memorization of the Holy Qur'an.",
+            "With his support, Al-Ahsa Oasis and the Hima Cultural Area were named UNESCO World Heritage Sites during his reign.",
+            "He holds an honorary doctorate from the Islamic University of Madinah, the Kant Medal, and an Honorary Doctorate in Literature from Umm Al-Qura University."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "Where did King Salman go to school?",
+          "o": [
+            "The Princes' School in Riyadh",
+            "A school in Jeddah",
+            "A university in the U.S.",
+            "A school in Madinah"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "He studied sciences, religion, and the Holy Qur'an there."
+        },
+        {
+          "t": "fill",
+          "q": "He became Governor of Riyadh at the age of ____.",
+          "a": "19",
+          "acc": [
+            "19",
+            "nineteen"
+          ],
+          "lvl": "متوسط",
+          "hint": "In March 1954."
+        },
+        {
+          "t": "mc",
+          "q": "When was he appointed Crown Prince?",
+          "o": [
+            "June 18, 2012",
+            "January 23, 2015",
+            "March 1954",
+            "December 31, 1935"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "By King Abdullah."
+        },
+        {
+          "t": "mc",
+          "q": "How did he help change Riyadh?",
+          "o": [
+            "He helped it develop into a major metropolis",
+            "He built a beach",
+            "He moved the capital",
+            "He made it smaller"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From a mid-sized town."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "'Abroad' means:",
+          "o": [
+            "in other countries",
+            "on a boat",
+            "at home",
+            "on the road"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Relief work in the Kingdom and abroad."
+        },
+        {
+          "t": "tf",
+          "q": "He became King on January 23, 2015.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "The reading says so."
+        },
+        {
+          "t": "fill",
+          "q": "He founded the King Salman Humanitarian Aid and ____ Centre.",
+          "a": "Relief",
+          "acc": [
+            "relief"
+          ],
+          "lvl": "متوسط",
+          "hint": "For global aid."
+        },
+        {
+          "t": "mc",
+          "q": "Which sites were named UNESCO World Heritage Sites during his reign?",
+          "o": [
+            "Al-Ahsa Oasis and the Hima Cultural Area",
+            "Mada'in Salih only",
+            "The Two Holy Mosques",
+            "Sunset Beach"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "With support from His Royal Highness."
+        },
+        {
+          "t": "tf",
+          "q": "A philanthropist is a person who raises money to help others.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "From the Discussion."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "A big city is a ____.",
+          "a": "metropolis",
+          "acc": [
+            "Metropolis"
+          ],
+          "lvl": "سهل",
+          "hint": "Riyadh today."
+        },
+        {
+          "t": "mc",
+          "q": "He was Minister of ____ in 2011.",
+          "o": [
+            "Defense",
+            "Education",
+            "Health",
+            "Information"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "After being Governor."
+        },
+        {
+          "t": "tf",
+          "q": "King Salman holds an honorary doctorate from the Islamic University of Madinah.",
+          "a": 1,
+          "lvl": "متوسط",
+          "hint": "And the Kant Medal."
+        }
+      ],
+      "summary": "A biography of the Custodian of the Two Holy Mosques King Salman bin Abdulaziz Al Saud: born in Riyadh on December 31, 1935, educated at the Princes' School, appointed Emir of Riyadh at 19, Governor of Riyadh until 1960 and again 1963-2011, Minister of Defense in 2011, Crown Prince on June 18, 2012, and King on January 23, 2015. He developed Riyadh into a metropolis, worked with humanitarian groups for over 50 years, founded the King Salman Humanitarian Aid and Relief Centre, and supported UNESCO World Heritage listings for Al-Ahsa Oasis and the Hima Cultural Area.",
+      "teacher": {
+        "materials": [
+          "Student Book pages 18-19",
+          "Timeline on the board",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Before Reading: royalty and King Salman",
+          "Read the biography in sections",
+          "After Reading: vocabulary match and questions",
+          "List important events and accomplishments",
+          "Discussion: role models and philanthropists"
+        ],
+        "misconceptions": [
+          "Mixing up the dates of Crown Prince and King",
+          "Thinking he was Governor only once"
+        ],
+        "diff": "Stronger students write a five-line summary of his accomplishments without looking at the text"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_02_06",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Writing: A Life Story + Prepositions and Time Words",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 20, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Complete a summary with prepositions and time words",
+        "Use prepositions of place (in, on, at) and time (on, at, in, from...to)",
+        "Use time words: since, ago, then, when, before, after",
+        "Write my own life story with a timeline"
+      ],
+      "hook": {
+        "q": "What are the most important events in your life so far?",
+        "a": "For example: where I was born, when I started school, and my accomplishments."
+      },
+      "vocab": [
+        [
+          "timeline",
+          "a line showing events in time order"
+        ],
+        [
+          "researcher",
+          "a person who studies to find facts"
+        ],
+        [
+          "aviation",
+          "flying and airplanes"
+        ],
+        [
+          "astronaut",
+          "a person who travels into space"
+        ],
+        [
+          "to retire",
+          "to stop working at the end of a career"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Prince Sultan bin Salman timeline summary",
+          "steps": [
+            "He was born in Riyadh on June 27, 1956, and was educated in Riyadh.",
+            "After high school, he went to study communications and aviation at the University of Denver in the U.S. While he was there, he also became a pilot.",
+            "He started his career in 1982 as a researcher at the Ministry of Information in Saudi Arabia.",
+            "In 1985 he made history when he became the first Saudi astronaut to travel into space. He flew aboard the space shuttle STS-51-G Discovery from June 17 to June 24.",
+            "Then he joined the Royal Saudi Air Force as a pilot, and retired in 1996.",
+            "From 2000 to 2008, he was Secretary General of the Saudi Commission for Tourism and Antiquities, and since 2008 he has served as its President."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Writing Corner: prepositions",
+          "head": [
+            "Use",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Place: in",
+              "in Jeddah, in Saudi Arabia, in the world"
+            ],
+            [
+              "Place: on / at",
+              "on Earth, on an island / at school"
+            ],
+            [
+              "Time: on",
+              "on Monday, on June 3rd"
+            ],
+            [
+              "Time: at",
+              "at 8:00 a.m., at noon"
+            ],
+            [
+              "Time: in",
+              "in 2001, in May, in the winter"
+            ],
+            [
+              "Time: from...to",
+              "from 2007 to 2010"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "Time words",
+          "b": [
+            "I was raised in Abha. Then my family moved to Riyadh when I was twelve.",
+            "I have lived here since I was twelve. We moved here two years ago.",
+            "I learned to read before I went to school."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "He was born ____ Riyadh ____ June 27, 1956.",
+          "o": [
+            "in / on",
+            "on / in",
+            "at / in",
+            "in / at"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "in + city, on + date."
+        },
+        {
+          "t": "fill",
+          "q": "He flew aboard Discovery from June 17 ____ June 24.",
+          "a": "to",
+          "acc": [
+            "To"
+          ],
+          "lvl": "سهل",
+          "hint": "from...to"
+        },
+        {
+          "t": "mc",
+          "q": "____ high school, he went to study in the U.S.",
+          "o": [
+            "After",
+            "Before",
+            "During",
+            "Since"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "First school, then the U.S."
+        },
+        {
+          "t": "mc",
+          "q": "____ 2008 he has served as President.",
+          "o": [
+            "Since",
+            "Ago",
+            "From",
+            "At"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "From 2008 until now."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "Use ____ with a year like 2001.",
+          "o": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "in 2001."
+        },
+        {
+          "t": "tf",
+          "q": "We say 'at noon' and 'on Monday'.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Writing Corner."
+        },
+        {
+          "t": "fill",
+          "q": "We moved here two years ____.",
+          "a": "ago",
+          "acc": [
+            "Ago"
+          ],
+          "lvl": "سهل",
+          "hint": "In the past."
+        },
+        {
+          "t": "mc",
+          "q": "He retired ____ 1996.",
+          "o": [
+            "in",
+            "on",
+            "at",
+            "since"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "in + year."
+        },
+        {
+          "t": "tf",
+          "q": "Prince Sultan was the first Saudi astronaut to travel into space.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "In 1985."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I learned to read ____ I went to school.",
+          "a": "before",
+          "acc": [
+            "Before"
+          ],
+          "lvl": "متوسط",
+          "hint": "First reading, then school."
+        },
+        {
+          "t": "mc",
+          "q": "Which sentence is correct?",
+          "o": [
+            "I have lived here since I was twelve.",
+            "I live here since twelve ago.",
+            "I lived since ago.",
+            "Since ago I live here."
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "since + starting point."
+        },
+        {
+          "t": "tf",
+          "q": "In your life story you should say where you were born, raised, and educated.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "Exercise C."
+        }
+      ],
+      "summary": "Complete a summary of Prince Sultan bin Salman's life with prepositions and time words: born in Riyadh on June 27, 1956, studied at the University of Denver, researcher at the Ministry of Information in 1982, first Saudi astronaut aboard Discovery from June 17 to 24, 1985, Air Force pilot until 1996, Secretary General of the SCTA from 2000 to 2008, and its President since 2008. Writing Corner: prepositions of place and time (in, on, at, from...to) and time words (since, ago, then, when, before, after). Then make a timeline and write your life story.",
+      "teacher": {
+        "materials": [
+          "Student Book page 20",
+          "Timeline paper",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Read the timeline and complete the summary",
+          "Present the Writing Corner tables",
+          "Exercise B: personal timeline",
+          "Exercise C: write your life story",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Confusing in/on/at for dates and years",
+          "Using since with a finished past time"
+        ],
+        "diff": "Stronger students add two sentences with before and after to their life story"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    },
+    {
+      "id": "g9en_02_07",
+      "grade": 9,
+      "subject": "English",
+      "lang": "en",
+      "unit": "Unit 2: Life Stories",
+      "title": "Project: Biography + Past Time Expressions",
+      "src": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 20-21, as read from a PDF copy on a free unofficial mirror of the Ministry books and not from the official portal; Academic supervisor / Mohamed mesbah; needs a teacher check",
+      "time": 45,
+      "outcomes": [
+        "Research a famous person's life and write a biography",
+        "Use past time expressions: last, yesterday, ago",
+        "Use when clauses for the past",
+        "Use past dates and times: in 1998, on May 25th, at 6 a.m."
+      ],
+      "hook": {
+        "q": "Which famous person would you write a biography about?",
+        "a": "For example: a famous athlete, scientist, or leader."
+      },
+      "vocab": [
+        [
+          "last",
+          "the most recent past one: last week"
+        ],
+        [
+          "the day before yesterday",
+          "two days ago"
+        ],
+        [
+          "century",
+          "one hundred years"
+        ],
+        [
+          "to found",
+          "to start or establish something"
+        ],
+        [
+          "accomplishment",
+          "something done successfully"
+        ]
+      ],
+      "slides": [
+        {
+          "kind": "worked",
+          "h": "Project: biography",
+          "steps": [
+            "Choose a famous person.",
+            "Research the events and accomplishments in his/her life.",
+            "Write a biography of the person.",
+            "Present the biography to the class."
+          ]
+        },
+        {
+          "kind": "table",
+          "h": "Time expressions for the past",
+          "head": [
+            "Word",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "last",
+              "last night, last Tuesday, last week, last month, last year, last summer"
+            ],
+            [
+              "yesterday",
+              "yesterday, yesterday morning, the day before yesterday"
+            ],
+            [
+              "ago",
+              "six years ago, two days ago, a week ago, five hours ago"
+            ]
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "When clauses and past dates",
+          "b": [
+            "They didn't go to school when they were four years old.",
+            "When I was a child, I used to play with my toys all day.",
+            "in 1998, in the 20th century, on May 25th 2000, on Monday, this morning, at 6 a.m."
+          ]
+        },
+        {
+          "kind": "cards",
+          "h": "From the exercise",
+          "b": [
+            "I'm in grade 9. Last year I was in grade 8, and two years ago I was in grade 7.",
+            "King Abdulaziz Ibn Saud founded the Kingdom of Saudi Arabia in the 20th century."
+          ]
+        }
+      ],
+      "guided": [
+        {
+          "t": "mc",
+          "q": "____ year I was in grade 8.",
+          "o": [
+            "Last",
+            "Yesterday",
+            "Ago",
+            "This"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "last + year."
+        },
+        {
+          "t": "fill",
+          "q": "We moved here six years ____.",
+          "a": "ago",
+          "acc": [
+            "Ago"
+          ],
+          "lvl": "سهل",
+          "hint": "In the past."
+        },
+        {
+          "t": "mc",
+          "q": "'The day before yesterday' means:",
+          "o": [
+            "two days ago",
+            "tomorrow",
+            "last week",
+            "today"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Yesterday minus one day."
+        },
+        {
+          "t": "mc",
+          "q": "____ I was a child, I used to play with my toys all day.",
+          "o": [
+            "When",
+            "Where",
+            "Which",
+            "Who"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "A when clause."
+        }
+      ],
+      "quiz": [
+        {
+          "t": "mc",
+          "q": "King Abdulaziz founded the Kingdom in the ____ century.",
+          "o": [
+            "20th",
+            "19th",
+            "21st",
+            "18th"
+          ],
+          "a": 0,
+          "lvl": "متوسط",
+          "hint": "In 1932."
+        },
+        {
+          "t": "tf",
+          "q": "We say 'in 1998' and 'on May 25th'.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "in + year, on + date."
+        },
+        {
+          "t": "fill",
+          "q": "I went to bed ____ 10 p.m. last night.",
+          "a": "at",
+          "acc": [
+            "At"
+          ],
+          "lvl": "سهل",
+          "hint": "at + clock time."
+        },
+        {
+          "t": "mc",
+          "q": "The biography project ends with:",
+          "o": [
+            "presenting it to the class",
+            "a quiz",
+            "a drawing",
+            "a song"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "The last step."
+        },
+        {
+          "t": "tf",
+          "q": "'When they were four' is a when clause about the past.",
+          "a": 1,
+          "lvl": "سهل",
+          "hint": "They didn't go to school then."
+        }
+      ],
+      "exit": [
+        {
+          "t": "fill",
+          "q": "I started learning English ____ I was seven.",
+          "a": "when",
+          "acc": [
+            "When"
+          ],
+          "lvl": "متوسط",
+          "hint": "A when clause."
+        },
+        {
+          "t": "mc",
+          "q": "Which is correct?",
+          "o": [
+            "two days ago",
+            "ago two days",
+            "two ago days",
+            "days two ago"
+          ],
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "Time + ago."
+        },
+        {
+          "t": "tf",
+          "q": "A century is fifty years.",
+          "a": 0,
+          "lvl": "سهل",
+          "hint": "One hundred years."
+        }
+      ],
+      "summary": "Project: choose a famous person, research the events and accomplishments of his or her life, write a biography, and present it to the class. Form, Meaning and Function: past time expressions with last (last night, last year), yesterday (the day before yesterday), and ago (six years ago); when clauses (When I was a child, I used to play with my toys); and past dates and times (in 1998, in the 20th century, on May 25th, at 6 a.m.).",
+      "teacher": {
+        "materials": [
+          "Student Book pages 20-21",
+          "Research sources",
+          "Lesson presentation"
+        ],
+        "flow": [
+          "Explain the biography project and choose people",
+          "Present past time expressions",
+          "Exercise A: complete with time phrases",
+          "Draft biographies",
+          "Wrap-up"
+        ],
+        "misconceptions": [
+          "Putting ago before the time phrase",
+          "Using in with full dates instead of on"
+        ],
+        "diff": "Stronger students add a when clause and an ago phrase to their biography introduction"
+      },
+      "accent": "#7c3aed",
+      "pptx": ""
+    }
+  ]
+}
