@@ -57,6 +57,19 @@ for f in files:
                         it=q.get('items')
                         if not isinstance(it,list) or len(it)<2: E(t,'order needs items')
                     else: E(t,f'unknown item type {ty!r}')
+
+def _walk(x,p,f):
+    if isinstance(x,dict):
+        if isinstance(x.get('o'),list) and 'a' in x:
+            a=x['a']
+            if not isinstance(a,int) or isinstance(a,bool) or not 0<=a<len(x['o']): E(f'{f}{p}','answer index out of range (any nested item)')
+        for k,v in x.items(): _walk(v,p+'/'+k,f)
+    elif isinstance(x,list):
+        for i,v in enumerate(x): _walk(v,p+f'[{i}]',f)
+import glob as _g
+for _f in sorted(_g.glob('lessons/*.json')):
+    try: _walk(json.load(open(_f,encoding='utf-8')),'',_f)
+    except Exception: pass
 for i,n in ids.items():
     if n>1: E(i,f'duplicate id x{n}')
 print(f'files {len(files)} lessons {sum(ids.values())} errors {len(err)} warnings {len(warn)}')
