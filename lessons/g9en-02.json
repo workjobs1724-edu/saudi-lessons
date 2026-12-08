@@ -78,12 +78,12 @@
           "t": "mc",
           "q": "Why did Trent continue to give blood?",
           "o": [
-            "He thought it was the right thing to do",
             "He was paid well",
+            "He thought it was the right thing to do",
             "His boss told him to",
             "It was a school project"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "It was his way of helping others."
         },
@@ -114,12 +114,12 @@
           "t": "mc",
           "q": "Why did the employees gather at Sunset Beach?",
           "o": [
-            "For a clean-up operation",
             "For a football match",
             "For a concert",
-            "For a party"
+            "For a party",
+            "For a clean-up operation"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "They combed the beach for litter."
         }
@@ -160,12 +160,12 @@
           "t": "mc",
           "q": "Sunset Beach was awarded the Blue Flag by the Foundation for ____ Education.",
           "o": [
-            "Environmental",
             "Physical",
+            "Environmental",
             "Higher",
             "Special"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "About the environment."
         },
@@ -192,12 +192,12 @@
           "t": "mc",
           "q": "'Outstanding' means:",
           "o": [
-            "excellent",
             "late",
             "outside",
-            "standing"
+            "standing",
+            "excellent"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "His leadership was excellent."
         },
@@ -372,12 +372,12 @@
           "t": "mc",
           "q": "Michael was ____ in Montreal.",
           "o": [
-            "raised",
             "raise",
+            "raised",
             "raising",
             "raises"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "was + past participle."
         },
@@ -385,12 +385,12 @@
           "t": "mc",
           "q": "'I didn't use to play video games' talks about:",
           "o": [
-            "a past habit",
             "a future plan",
+            "a past habit",
             "a present habit",
             "an order"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Used to = past habit."
         }
@@ -400,12 +400,12 @@
           "t": "mc",
           "q": "What did you use to play ____?",
           "o": [
-            "with",
             "at",
+            "with",
             "on",
             "for"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Play with toys."
         },
@@ -430,12 +430,12 @@
           "t": "mc",
           "q": "In exercise C, Yousef grew up in ____.",
           "o": [
-            "Abha",
             "Jeddah",
             "Riyadh",
+            "Abha",
             "Tabuk"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "His family moved to Jeddah later."
         },
@@ -462,12 +462,12 @@
           "t": "mc",
           "q": "Which is correct?",
           "o": [
-            "Did you use to play with dolls?",
             "Did you used to play?",
+            "Did you use to play with dolls?",
             "You did used to play?",
             "Use you did to play?"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "No -d after did."
         },
@@ -613,12 +613,12 @@
           "t": "mc",
           "q": "Chronological order means ordering events by:",
           "o": [
-            "time",
             "importance",
             "place",
+            "time",
             "name"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Time = chrono."
         },
@@ -641,12 +641,12 @@
           "t": "mc",
           "q": "Prince Sultan became Secretary General of the Saudi Commission for ____ and Antiquities.",
           "o": [
-            "Tourism",
             "Education",
+            "Tourism",
             "Health",
             "Sports"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "SCTA."
         },
@@ -703,12 +703,12 @@
           "t": "mc",
           "q": "A biography is:",
           "o": [
-            "the story of a person's life",
             "a book of maps",
             "a kind of poem",
+            "the story of a person's life",
             "a news ad"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Bio = life."
         }
@@ -816,12 +816,12 @@
           "t": "mc",
           "q": "How did the team start?",
           "o": [
-            "The coach posted a note on the bulletin board",
             "A reporter called them",
+            "The coach posted a note on the bulletin board",
             "They met at the mall",
             "The principal formed it"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Asking for players."
         },
@@ -839,12 +839,12 @@
           "t": "mc",
           "q": "Why did Trevor leave the other team?",
           "o": [
-            "He wasn't into the players' attitude",
             "It was too far",
+            "He wasn't into the players' attitude",
             "The coach left",
             "It lost every game"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "They weren't serious enough."
         },
@@ -852,12 +852,12 @@
           "t": "mc",
           "q": "Why did the team change gyms?",
           "o": [
-            "The sports center has better facilities",
             "The school gym burned",
+            "The sports center has better facilities",
             "It was cheaper",
             "It was nearer"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Better facilities."
         }
@@ -867,12 +867,12 @@
           "t": "mc",
           "q": "'Big break' means:",
           "o": [
-            "important opportunity",
             "a long rest",
             "a broken leg",
+            "important opportunity",
             "half-time"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -929,12 +929,12 @@
           "t": "mc",
           "q": "A good question for the fake interview:",
           "o": [
-            "How did your career start?",
             "What is your favorite food?",
+            "How did your career start?",
             "Where is the bank?",
             "What time is it?"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "About the athlete's career."
         },
@@ -1071,12 +1071,12 @@
           "t": "mc",
           "q": "When was he appointed Crown Prince?",
           "o": [
-            "June 18, 2012",
             "January 23, 2015",
             "March 1954",
+            "June 18, 2012",
             "December 31, 1935"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "By King Abdullah."
         },
@@ -1084,12 +1084,12 @@
           "t": "mc",
           "q": "How did he help change Riyadh?",
           "o": [
-            "He helped it develop into a major metropolis",
             "He built a beach",
             "He moved the capital",
-            "He made it smaller"
+            "He made it smaller",
+            "He helped it develop into a major metropolis"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From a mid-sized town."
         }
@@ -1099,12 +1099,12 @@
           "t": "mc",
           "q": "'Abroad' means:",
           "o": [
-            "in other countries",
             "on a boat",
             "at home",
+            "in other countries",
             "on the road"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Relief work in the Kingdom and abroad."
         },
@@ -1129,12 +1129,12 @@
           "t": "mc",
           "q": "Which sites were named UNESCO World Heritage Sites during his reign?",
           "o": [
-            "Al-Ahsa Oasis and the Hima Cultural Area",
             "Mada'in Salih only",
+            "Al-Ahsa Oasis and the Hima Cultural Area",
             "The Two Holy Mosques",
             "Sunset Beach"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "With support from His Royal Highness."
         },
@@ -1161,12 +1161,12 @@
           "t": "mc",
           "q": "He was Minister of ____ in 2011.",
           "o": [
-            "Defense",
             "Education",
             "Health",
+            "Defense",
             "Information"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "After being Governor."
         },
@@ -1328,12 +1328,12 @@
           "t": "mc",
           "q": "____ high school, he went to study in the U.S.",
           "o": [
-            "After",
             "Before",
             "During",
-            "Since"
+            "Since",
+            "After"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "First school, then the U.S."
         },
@@ -1341,12 +1341,12 @@
           "t": "mc",
           "q": "____ 2008 he has served as President.",
           "o": [
-            "Since",
             "Ago",
             "From",
-            "At"
+            "At",
+            "Since"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From 2008 until now."
         }
@@ -1386,12 +1386,12 @@
           "t": "mc",
           "q": "He retired ____ 1996.",
           "o": [
-            "in",
             "on",
             "at",
-            "since"
+            "since",
+            "in"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "in + year."
         },
@@ -1556,12 +1556,12 @@
           "t": "mc",
           "q": "____ year I was in grade 8.",
           "o": [
-            "Last",
             "Yesterday",
             "Ago",
+            "Last",
             "This"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "last + year."
         },
@@ -1579,12 +1579,12 @@
           "t": "mc",
           "q": "'The day before yesterday' means:",
           "o": [
-            "two days ago",
             "tomorrow",
             "last week",
+            "two days ago",
             "today"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Yesterday minus one day."
         },
@@ -1592,12 +1592,12 @@
           "t": "mc",
           "q": "____ I was a child, I used to play with my toys all day.",
           "o": [
-            "When",
             "Where",
             "Which",
-            "Who"
+            "Who",
+            "When"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "A when clause."
         }
@@ -1637,12 +1637,12 @@
           "t": "mc",
           "q": "The biography project ends with:",
           "o": [
-            "presenting it to the class",
             "a quiz",
             "a drawing",
-            "a song"
+            "a song",
+            "presenting it to the class"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "The last step."
         },
@@ -1669,12 +1669,12 @@
           "t": "mc",
           "q": "Which is correct?",
           "o": [
-            "two days ago",
             "ago two days",
             "two ago days",
+            "two days ago",
             "days two ago"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Time + ago."
         },

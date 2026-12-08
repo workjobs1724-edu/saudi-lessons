@@ -90,11 +90,11 @@
      "q": "The community fair is at:",
      "o": [
       "the airport",
-      "City Park",
       "the school",
-      "the mall"
+      "the mall",
+      "City Park"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -109,12 +109,12 @@
      "t": "mc",
      "q": "A fashion designer designs:",
      "o": [
-      "clothes",
       "food",
+      "clothes",
       "news",
       "buildings"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -160,12 +160,12 @@
      "t": "mc",
      "q": "In the chant, the businesswoman has a:",
      "o": [
-      "meeting",
       "plane",
       "concert",
+      "meeting",
       "photo"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -198,11 +198,11 @@
      "q": "The fair is on Saturday from:",
      "o": [
       "8 to 10 a.m.",
+      "10 a.m. to 5 p.m.",
       "all night",
-      "5 to 9 p.m.",
-      "10 a.m. to 5 p.m."
+      "5 to 9 p.m."
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -230,12 +230,12 @@
      "t": "mc",
      "q": "A manager practices:",
      "o": [
-      "painting",
       "teamwork",
+      "painting",
       "driving",
       "singing"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -367,10 +367,10 @@
      "o": [
       "might",
       "will not",
-      "may",
-      "going to"
+      "going to",
+      "may"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -385,12 +385,12 @@
      "t": "mc",
      "q": "Julian might not be a pilot because he:",
      "o": [
-      "likes cars",
       "is scared of planes",
+      "likes cars",
       "is too young",
       "can't fly a kite"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -412,11 +412,11 @@
      "q": "Maya is sure she will not work:",
      "o": [
       "at school",
-      "in an office",
       "on TV",
-      "as a journalist"
+      "as a journalist",
+      "in an office"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -424,12 +424,12 @@
      "t": "mc",
      "q": "He isn't going to act on TV means the plan is:",
      "o": [
+      "impossible",
       "possible",
       "definite",
-      "unlikely",
-      "impossible"
+      "unlikely"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -438,11 +438,11 @@
      "q": "Zoe thinks she may be a:",
      "o": [
       "doctor",
-      "pilot",
       "singer",
-      "teacher"
+      "teacher",
+      "pilot"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -637,12 +637,12 @@
      "t": "mc",
      "q": "Emilia looks doubtful and:",
      "o": [
-      "hungry",
       "sad",
+      "hungry",
       "happy",
       "angry"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -658,11 +658,11 @@
      "q": "Harper says Emilia may become a great:",
      "o": [
       "singer",
+      "artist",
       "doctor",
-      "pilot",
-      "artist"
+      "pilot"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -695,12 +695,12 @@
      "t": "mc",
      "q": "Harper thinks what matters most is being:",
      "o": [
-      "rich",
       "happy",
+      "rich",
       "famous",
       "busy"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -938,12 +938,12 @@
      "t": "mc",
      "q": "A journalist works in a:",
      "o": [
-      "news studio",
       "shop",
       "factory",
+      "news studio",
       "stage"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -958,12 +958,12 @@
      "t": "mc",
      "q": "In 2040, robot therapists will give advice to:",
      "o": [
+      "robots",
       "children",
       "doctors",
-      "robots",
       "pilots"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -985,11 +985,11 @@
      "q": "Food engineers are going to design:",
      "o": [
       "cars",
-      "the food we might eat",
       "clothes",
-      "houses"
+      "houses",
+      "the food we might eat"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -998,11 +998,11 @@
      "q": "A psychologist studies people's:",
      "o": [
       "cars",
-      "minds and behaviors",
       "food",
-      "clothes"
+      "clothes",
+      "minds and behaviors"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -1010,12 +1010,12 @@
      "t": "mc",
      "q": "The workforce means everyone who:",
      "o": [
+      "has a job or is looking for work",
       "is retired",
       "travels",
-      "has a job or is looking for work",
       "is at school"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -1047,12 +1047,12 @@
      "t": "mc",
      "q": "Cycle becomes:",
      "o": [
-      "cyclist",
       "cyclistt",
+      "cyclist",
       "cyclar",
       "cycleist"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": ""
     },

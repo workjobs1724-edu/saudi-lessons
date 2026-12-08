@@ -128,12 +128,12 @@
      "t": "mc",
      "q": "In the UAE, people decorate the streets, buildings, and homes with bright ____.",
      "o": [
-      "lights",
       "flags",
       "cards",
+      "lights",
       "food"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "December 2nd."
     },
@@ -153,12 +153,12 @@
      "t": "mc",
      "q": "Kuwait celebrates its National and ____ Days.",
      "o": [
-      "Liberation",
       "Union",
+      "Liberation",
       "Youth",
       "Sports"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "February 25th and 26th."
     },
@@ -183,12 +183,12 @@
      "t": "mc",
      "q": "Amal and Sabah want to get ____ for the National Day.",
      "o": [
-      "cards",
       "food",
+      "cards",
       "flags",
       "tickets"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Greeting cards."
     },
@@ -214,12 +214,12 @@
      "t": "mc",
      "q": "The UAE celebrates the Federation of the Emirates on ____.",
      "o": [
-      "December 2nd",
       "September 23rd",
       "February 26th",
-      "November 18th"
+      "November 18th",
+      "December 2nd"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Bright lights."
     },
@@ -238,12 +238,12 @@
      "t": "mc",
      "q": "People ____ their homes with bright lights.",
      "o": [
-      "decorate",
       "decoration",
+      "decorate",
       "decorating",
       "decorates"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Verb form."
     }
@@ -376,12 +376,12 @@
      "t": "mc",
      "q": "He wants to invite Jack. He's going to call ____.",
      "o": [
-      "him",
       "he",
       "his",
+      "him",
       "they"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Object after call."
     },
@@ -389,12 +389,12 @@
      "t": "mc",
      "q": "Sandra is her best friend. She's going to visit ____.",
      "o": [
-      "her",
       "she",
       "hers",
-      "them"
+      "them",
+      "her"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Object pronoun."
     },
@@ -402,12 +402,12 @@
      "t": "mc",
      "q": "____ send greeting cards.",
      "o": [
-      "Let's",
       "Let",
       "Lets us",
+      "Let's",
       "We let's"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Suggestion!"
     },
@@ -427,12 +427,12 @@
      "t": "mc",
      "q": "We want to come to your graduation. Don't forget ____.",
      "o": [
-      "us",
       "we",
+      "us",
       "our",
       "they"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Object after forget."
     },
@@ -490,12 +490,12 @@
      "t": "mc",
      "q": "I'm going to be at home tonight. Please call ____.",
      "o": [
-      "me",
       "I",
       "my",
+      "me",
       "mine"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Object after call."
     },
@@ -513,12 +513,12 @@
      "t": "mc",
      "q": "Do you want to come to a graduation party?",
      "o": [
-      "Yes. I want to come.",
       "Yes. I want come.",
       "Yes. I wanting.",
-      "Yes. I wants."
+      "Yes. I wants.",
+      "Yes. I want to come."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "want + to + verb."
     }
@@ -633,12 +633,12 @@
      "t": "mc",
      "q": "In the listening, you complete the day, time, and ____.",
      "o": [
-      "place",
       "price",
       "color",
-      "food"
+      "food",
+      "place"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Where!"
     },
@@ -646,12 +646,12 @@
      "t": "mc",
      "q": "Object pronouns in normal speech are usually ____.",
      "o": [
-      "unstressed and quick",
       "loud and slow",
       "silent",
-      "very long"
+      "very long",
+      "unstressed and quick"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Said quickly."
     },
@@ -671,12 +671,12 @@
      "t": "mc",
      "q": "The three invitations are for Eid Al-Fitr, Eid Al-Adha, and a ____ party.",
      "o": [
-      "graduation",
       "birthday",
       "wedding",
+      "graduation",
       "welcome"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "After school!"
     },
@@ -701,12 +701,12 @@
      "t": "mc",
      "q": "Badr and his family want to spend time together during ____.",
      "o": [
-      "Eid Al-Fitr",
       "the test",
       "the match",
+      "Eid Al-Fitr",
       "the flight"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The holiday."
     }
@@ -716,12 +716,12 @@
      "t": "mc",
      "q": "Which sentence has an object pronoun?",
      "o": [
-      "I see them often.",
       "They see me.",
+      "I see them often.",
       "We are friends.",
       "He knows."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "them = object."
     },
@@ -739,12 +739,12 @@
      "t": "mc",
      "q": "Your family wants to travel during the ____.",
      "o": [
-      "vacation",
       "homework",
+      "vacation",
       "test",
       "meeting"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Holiday time."
     }
@@ -860,12 +860,12 @@
      "t": "mc",
      "q": "The party is going to be at Adnan's ____.",
      "o": [
-      "home",
       "school",
       "restaurant",
+      "home",
       "park"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "His house."
     },
@@ -873,12 +873,12 @@
      "t": "mc",
      "q": "They are going to have two game consoles so they can play in ____.",
      "o": [
-      "teams",
       "games",
       "groups of one",
-      "classes"
+      "classes",
+      "teams"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Team play."
     },
@@ -898,12 +898,12 @@
      "t": "mc",
      "q": "There's also going to be lots of ____.",
      "o": [
-      "pizza",
       "homework",
       "tests",
+      "pizza",
       "books"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Party food."
     },
@@ -911,12 +911,12 @@
      "t": "mc",
      "q": "Which is a good ending for Saeed?",
      "o": [
-      "Sounds great! Can we go together?",
       "I hate parties.",
       "No way! I never go out.",
+      "Sounds great! Can we go together?",
       "Too bad. Bye."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Happy answer."
     },
@@ -949,12 +949,12 @@
      "t": "mc",
      "q": "In Your Turn, B asks: When ____ it? And where ____ it?",
      "o": [
-      "is / is",
       "are / are",
       "does / does",
-      "is / are"
+      "is / are",
+      "is / is"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "it is singular."
     },
@@ -1070,12 +1070,12 @@
      "t": "mc",
      "q": "Eid Al-Fitr marks the end of ____.",
      "o": [
-      "Ramadan",
       "the year",
       "school",
+      "Ramadan",
       "Hajj"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The month of fasting."
     },
@@ -1083,12 +1083,12 @@
      "t": "mc",
      "q": "The Eid Al-Fitr day begins with a light snack, usually ____, and the Eid prayer.",
      "o": [
-      "dates",
       "pizza",
+      "dates",
       "rice",
       "cake"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Sweet fruit."
     },
@@ -1096,12 +1096,12 @@
      "t": "mc",
      "q": "Older members of the family offer ____ to children.",
      "o": [
-      "money",
       "homework",
       "books",
-      "clothes only"
+      "clothes only",
+      "money"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Eid gift!"
     },
@@ -1152,12 +1152,12 @@
      "t": "mc",
      "q": "Store owners offer a special Eid gift to customers to show their ____.",
      "o": [
-      "generosity",
       "sadness",
+      "generosity",
       "anger",
       "prices"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Giving freely."
     }
@@ -1167,12 +1167,12 @@
      "t": "mc",
      "q": "On Eid Al-Adha, the family shares the meal with friends and donates some to the ____.",
      "o": [
-      "poor",
       "stores",
+      "poor",
       "schools",
       "hotels"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "People in need."
     },
@@ -1309,12 +1309,12 @@
      "t": "mc",
      "q": "The graduation party is for ____.",
      "o": [
-      "Ahmed Al-Faisal",
       "Adnan",
       "Qassim",
-      "Amr"
+      "Amr",
+      "Ahmed Al-Faisal"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "In the invitation."
     },
@@ -1348,12 +1348,12 @@
      "t": "mc",
      "q": "Ask and answer with who, what, where, when, and ____.",
      "o": [
-      "why",
       "how much",
       "which one",
-      "whose"
+      "whose",
+      "why"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Five question words."
     },
@@ -1393,12 +1393,12 @@
      "t": "mc",
      "q": "Which word is related to celebrations?",
      "o": [
-      "parade",
       "homework",
+      "parade",
       "dentist",
       "traffic"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "In the street!"
     },
@@ -1416,12 +1416,12 @@
      "t": "mc",
      "q": "In your writing, traditional ____ are things people do every year.",
      "o": [
-      "practices",
       "mistakes",
       "tests",
-      "prices"
+      "prices",
+      "practices"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Customs."
     }
@@ -1523,12 +1523,12 @@
      "t": "mc",
      "q": "Use ____ for obligations and rules.",
      "o": [
-      "must / mustn't",
       "should / shouldn't",
       "can / can't",
-      "like / dislike"
+      "like / dislike",
+      "must / mustn't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Strong!"
     },
@@ -1536,12 +1536,12 @@
      "t": "mc",
      "q": "Don't be late for class. = You ____ be late for class.",
      "o": [
-      "mustn't",
       "must",
       "should",
+      "mustn't",
       "shouldn't"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Negative rule."
     },
@@ -1549,12 +1549,12 @@
      "t": "mc",
      "q": "Yahya's tooth hurts. He should ____ a dentist.",
      "o": [
-      "see",
       "sees",
       "seeing",
-      "saw"
+      "saw",
+      "see"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "should + base verb."
     },
@@ -1574,12 +1574,12 @@
      "t": "mc",
      "q": "Fatimah wants to lose weight. She shouldn't eat ____.",
      "o": [
-      "ice cream",
       "vegetables",
       "fruit",
-      "rice"
+      "rice",
+      "ice cream"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Sweet and fatty."
     },
@@ -1587,12 +1587,12 @@
      "t": "mc",
      "q": "Which is correct?",
      "o": [
-      "He must stop at the traffic lights.",
       "He must stops at the traffic lights.",
       "He must to stop at the traffic lights.",
-      "He must stopping at the traffic lights."
+      "He must stopping at the traffic lights.",
+      "He must stop at the traffic lights."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "must + base verb."
     },
@@ -1639,12 +1639,12 @@
      "t": "mc",
      "q": "In the group plan, you think about the date, the place, the food, the invitations, the guests, the decorations, and the ____.",
      "o": [
-      "activities",
       "prices only",
+      "activities",
       "tests",
       "homework"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "What will you do?"
     },
@@ -1662,12 +1662,12 @@
      "t": "mc",
      "q": "The project asks you to research a celebration in ____.",
      "o": [
-      "another country",
       "your school only",
+      "another country",
       "the past only",
       "a book only"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Compare cultures."
     }

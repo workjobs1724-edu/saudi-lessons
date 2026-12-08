@@ -104,12 +104,12 @@
      "t": "mc",
      "q": "Which expresses approval?",
      "o": [
-      "That's great.",
       "That's wrong.",
       "Come back!",
+      "That's great.",
       "Help!"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Saying something is good."
     },
@@ -117,12 +117,12 @@
      "t": "mc",
      "q": "Which expresses disapproval?",
      "o": [
-      "No, that's wrong.",
       "It's excellent.",
+      "No, that's wrong.",
       "You're doing fine.",
       "That's great."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Saying something is bad."
     },
@@ -130,12 +130,12 @@
      "t": "mc",
      "q": "The man near the pond is ____.",
      "o": [
-      "feeding the fish",
       "making soup",
       "running away",
+      "feeding the fish",
       "breaking a ladder"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the matching."
     },
@@ -143,12 +143,12 @@
      "t": "mc",
      "q": "What is the cook doing? He's making ____.",
      "o": [
-      "soup",
       "pizza",
+      "soup",
       "coffee",
       "bread"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the dialogue."
     }
@@ -171,12 +171,12 @@
      "t": "mc",
      "q": "The old man is ____.",
      "o": [
-      "running away",
       "shouting for help",
+      "running away",
       "feeding the fish",
       "making soup"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the matching."
     },
@@ -184,12 +184,12 @@
      "t": "mc",
      "q": "What's wrong in the past picture? The old man is holding a ____.",
      "o": [
-      "cell phone",
       "ladder",
+      "cell phone",
       "fish",
       "soup"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "No cell phones in the past."
     },
@@ -237,12 +237,12 @@
      "t": "mc",
      "q": "A person who writes a film script is writing ____.",
      "o": [
-      "the story and words",
       "the music",
       "the tickets",
-      "the camera"
+      "the camera",
+      "the story and words"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Script."
     },
@@ -366,12 +366,12 @@
      "t": "mc",
      "q": "What ____ happening? They are making a TV series.",
      "o": [
-      "is",
       "are",
       "am",
-      "do"
+      "do",
+      "is"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "What is happening."
     },
@@ -379,12 +379,12 @@
      "t": "mc",
      "q": "They ____ a TV series.",
      "o": [
-      "are making",
       "is making",
+      "are making",
       "am making",
       "makes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "They + are."
     },
@@ -392,12 +392,12 @@
      "t": "mc",
      "q": "Oh, I ____ detective stories.",
      "o": [
-      "love",
       "am loving",
+      "love",
       "loves",
       "loving"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "No progressive with love."
     },
@@ -405,12 +405,12 @@
      "t": "mc",
      "q": "He ____ to Brad Novak, the actor. (talk)",
      "o": [
-      "is talking",
       "are talking",
       "am talking",
-      "talks"
+      "talks",
+      "is talking"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "He + is."
     }
@@ -433,12 +433,12 @@
      "t": "mc",
      "q": "He usually ____ a smart detective. (play)",
      "o": [
-      "plays",
       "is playing",
       "playing",
-      "play"
+      "play",
+      "plays"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Usually = simple present."
     },
@@ -469,12 +469,12 @@
      "t": "mc",
      "q": "Which verb is NOT used in the progressive?",
      "o": [
-      "want",
       "run",
       "eat",
+      "want",
       "make"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A stative verb."
     }
@@ -494,12 +494,12 @@
      "t": "mc",
      "q": "The soup ____ good, but it tastes terrible. (smell)",
      "o": [
-      "smells",
       "is smelling",
       "smelling",
+      "smells",
       "smell"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "No progressive with smell."
     },
@@ -604,12 +604,12 @@
      "t": "mc",
      "q": "Which word has the /i/ sound?",
      "o": [
-      "sleep",
       "sit",
       "this",
-      "listen"
+      "listen",
+      "sleep"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Long sound."
     },
@@ -617,12 +617,12 @@
      "t": "mc",
      "q": "Which word has the /ɪ/ sound?",
      "o": [
-      "it",
       "he",
+      "it",
       "eat",
       "read"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Short sound."
     },
@@ -668,12 +668,12 @@
      "t": "mc",
      "q": "The cameraman works with ____.",
      "o": [
-      "the camera",
       "the food",
+      "the camera",
       "the fish",
       "the soup"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "His name."
     },
@@ -681,12 +681,12 @@
      "t": "mc",
      "q": "He likes to sleep on the beach. Sleep has the same sound as ____.",
      "o": [
-      "read",
       "sit",
       "this",
-      "it"
+      "it",
+      "read"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "/i/."
     },
@@ -713,12 +713,12 @@
      "t": "mc",
      "q": "Which is a martial art?",
      "o": [
-      "karate",
       "football",
       "swimming",
-      "running"
+      "running",
+      "karate"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the unit."
     },
@@ -819,12 +819,12 @@
      "t": "mc",
      "q": "What kind of project is Jet working on?",
      "o": [
-      "A documentary series about martial arts",
       "A funny film",
       "A cooking show",
-      "A music video"
+      "A music video",
+      "A documentary series about martial arts"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the interview."
     },
@@ -832,12 +832,12 @@
      "t": "mc",
      "q": "Where are they filming the studio scenes?",
      "o": [
-      "In Hong Kong",
       "In Riyadh",
+      "In Hong Kong",
       "In New York",
       "In Tokyo"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the interview."
     },
@@ -883,12 +883,12 @@
      "t": "mc",
      "q": "What does Jet say about karate today?",
      "o": [
-      "It's about physical strength and balance",
       "It's about fighting",
       "It's about films",
-      "It's easy"
+      "It's easy",
+      "It's about physical strength and balance"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Not fighting."
     },
@@ -896,12 +896,12 @@
      "t": "mc",
      "q": "Are they planning a lot of episodes?",
      "o": [
-      "Yes, if the first one is a success",
       "No, never",
+      "Yes, if the first one is a success",
       "Yes, ten already",
       "They don't know"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "If it's a success."
     },
@@ -909,12 +909,12 @@
      "t": "mc",
      "q": "People shouldn't try the stunts without proper ____.",
      "o": [
-      "training",
       "food",
       "clothes",
-      "cameras"
+      "cameras",
+      "training"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the interview."
     },
@@ -958,12 +958,12 @@
      "t": "mc",
      "q": "The rest of the series is filmed in locations all over ____.",
      "o": [
-      "Asia",
       "Europe",
       "Africa",
-      "America"
+      "America",
+      "Asia"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the interview."
     },
@@ -1077,12 +1077,12 @@
      "t": "mc",
      "q": "The Khan Academy lessons are ____.",
      "o": [
-      "free",
       "expensive",
+      "free",
       "only in English",
       "only math"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Absolutely free."
     },
@@ -1099,12 +1099,12 @@
      "t": "mc",
      "q": "The Khan Academy has lessons in math, science, economics, and ____.",
      "o": [
-      "history",
       "cooking",
       "sports",
+      "history",
       "music"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1112,12 +1112,12 @@
      "t": "mc",
      "q": "Some language students learn on their own from ____.",
      "o": [
-      "websites",
       "books only",
       "TV",
-      "radio"
+      "radio",
+      "websites"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1167,12 +1167,12 @@
      "t": "mc",
      "q": "A how-to video teaches you to ____.",
      "o": [
-      "do something",
       "read books",
+      "do something",
       "watch films",
       "sleep"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "How to."
     },
@@ -1297,12 +1297,12 @@
      "t": "mc",
      "q": "Which is a linking phrase for examples?",
      "o": [
-      "for example",
       "but",
       "or",
+      "for example",
       "so"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Gives an example."
     },
@@ -1323,12 +1323,12 @@
      "t": "mc",
      "q": "Students, ____ children, have fun learning through online games.",
      "o": [
-      "especially",
       "because",
       "but",
+      "especially",
       "so"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Above all."
     },
@@ -1362,12 +1362,12 @@
      "t": "mc",
      "q": "Online dictionaries and encyclopedias are ____.",
      "o": [
-      "references",
       "games",
+      "references",
       "videos only",
       "films"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "You look things up in them."
     },
@@ -1375,12 +1375,12 @@
      "t": "mc",
      "q": "Interactive means ____.",
      "o": [
-      "you do things with it",
       "you only watch",
       "it is old",
+      "you do things with it",
       "it is slow"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "You take part."
     },
@@ -1388,12 +1388,12 @@
      "t": "mc",
      "q": "Which linking word is like for example?",
      "o": [
-      "for instance",
       "because",
+      "for instance",
       "but",
       "and"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Same meaning."
     },
@@ -1431,12 +1431,12 @@
      "t": "mc",
      "q": "Entertaining means ____.",
      "o": [
-      "fun",
       "hard",
       "slow",
-      "sad"
+      "sad",
+      "fun"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1549,12 +1549,12 @@
      "t": "mc",
      "q": "Write the negative imperative of: Feed the fish.",
      "o": [
-      "Don't feed the fish.",
       "No feeding.",
       "You don't feed.",
-      "Not feed the fish."
+      "Not feed the fish.",
+      "Don't feed the fish."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Don't + verb."
     },
@@ -1562,12 +1562,12 @@
      "t": "mc",
      "q": "The cameraman is standing ____ the camera.",
      "o": [
-      "behind",
       "inside",
       "under",
+      "behind",
       "over"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He films with it."
     },
@@ -1575,12 +1575,12 @@
      "t": "mc",
      "q": "The thieves are getting away ____ a fast car.",
      "o": [
-      "in",
       "under",
+      "in",
       "over",
       "behind"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Inside the car."
     },
@@ -1588,12 +1588,12 @@
      "t": "mc",
      "q": "To be polite with an imperative, say ____.",
      "o": [
-      "please",
       "now",
       "fast",
-      "hey"
+      "hey",
+      "please"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "The polite word."
     }
@@ -1603,12 +1603,12 @@
      "t": "mc",
      "q": "The stuntman is jumping ____ a wall.",
      "o": [
-      "over",
       "under",
       "inside",
-      "away"
+      "away",
+      "over"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Above and across."
     },
@@ -1616,12 +1616,12 @@
      "t": "mc",
      "q": "They are filming the scenes ____ location in the desert.",
      "o": [
-      "on",
       "in",
       "at",
-      "under"
+      "under",
+      "on"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "On location."
     },
@@ -1629,12 +1629,12 @@
      "t": "mc",
      "q": "Which gives advice?",
      "o": [
-      "Try the pizza. It's excellent.",
       "I'm eating pizza.",
       "The pizza is hot.",
-      "Pizza is food."
+      "Pizza is food.",
+      "Try the pizza. It's excellent."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Try it."
     },

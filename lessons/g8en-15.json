@@ -78,12 +78,12 @@
      "t": "mc",
      "q": "Be fired means ____.",
      "o": [
-      "lose one's job",
       "get a job",
+      "lose one's job",
       "be burned",
       "be promoted"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the zoo story."
     },
@@ -91,12 +91,12 @@
      "t": "mc",
      "q": "Shriek means ____.",
      "o": [
-      "shout loudly",
       "whisper",
       "sing",
-      "cry quietly"
+      "cry quietly",
+      "shout loudly"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Percy."
     },
@@ -104,12 +104,12 @@
      "t": "mc",
      "q": "What was the grandson doing when the snake appeared?",
      "o": [
-      "Playing with friends near a river",
       "Swimming alone",
+      "Playing with friends near a river",
       "Fishing",
       "Sleeping"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the story."
     },
@@ -117,12 +117,12 @@
      "t": "mc",
      "q": "What was Ricardo doing when he was struck by lightning?",
      "o": [
-      "Listening to the football game on his smartphone",
       "Playing football",
+      "Listening to the football game on his smartphone",
       "Running home",
       "Watching TV"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the story."
     }
@@ -145,12 +145,12 @@
      "t": "mc",
      "q": "Get control means ____.",
      "o": [
-      "dominate",
       "run away",
       "hide",
+      "dominate",
       "shout"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Overpower."
     },
@@ -158,12 +158,12 @@
      "t": "mc",
      "q": "A wound is ____.",
      "o": [
-      "an injury",
       "a device",
+      "an injury",
       "a wire",
       "a storm"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Injury."
     },
@@ -171,12 +171,12 @@
      "t": "mc",
      "q": "A device is ____.",
      "o": [
-      "a piece of equipment",
       "a wound",
+      "a piece of equipment",
       "a storm",
       "a snake"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The smartphone."
     },
@@ -207,12 +207,12 @@
      "t": "mc",
      "q": "What was Ricardo doing when the lightning hit him? He ____ listening to the game.",
      "o": [
-      "was",
       "is",
       "were",
-      "did"
+      "did",
+      "was"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Past progressive."
     },
@@ -334,12 +334,12 @@
      "t": "mc",
      "q": "Asma ____ dinner when the electricity went out. (cook)",
      "o": [
-      "was cooking",
       "cooked",
       "were cooking",
+      "was cooking",
       "is cooking"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "She = was + -ing."
     },
@@ -347,12 +347,12 @@
      "t": "mc",
      "q": "The people ____ home when the fire started. (go)",
      "o": [
-      "were going",
       "was going",
       "gone",
-      "goes"
+      "goes",
+      "were going"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "People = were."
     },
@@ -360,12 +360,12 @@
      "t": "mc",
      "q": "Majid ____ at the trees when he saw the parrot. (look)",
      "o": [
-      "was looking",
       "were looking",
+      "was looking",
       "looked",
       "looks"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "He = was."
     },
@@ -373,12 +373,12 @@
      "t": "mc",
      "q": "The thief ____ the car when the police arrested him. (steal)",
      "o": [
-      "was stealing",
       "were stealing",
       "stealed",
+      "was stealing",
       "steals"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "One thief."
     }
@@ -388,12 +388,12 @@
      "t": "mc",
      "q": "The students ____ for the bus when the rain started. (wait)",
      "o": [
-      "were waiting",
       "was waiting",
+      "were waiting",
       "waited",
       "waits"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "They = were."
     },
@@ -401,12 +401,12 @@
      "t": "mc",
      "q": "What were you doing when I called? I ____ a shower. (take)",
      "o": [
-      "was taking",
       "were taking",
       "taked",
-      "took"
+      "took",
+      "was taking"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "I was."
     },
@@ -414,12 +414,12 @@
      "t": "mc",
      "q": "The long action uses the ____.",
      "o": [
-      "past progressive",
       "simple past",
       "present",
+      "past progressive",
       "future"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Continuous."
     },
@@ -427,12 +427,12 @@
      "t": "mc",
      "q": "The short interrupting action uses the ____.",
      "o": [
-      "simple past",
       "past progressive",
       "present",
-      "will"
+      "will",
+      "simple past"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Rang, started."
     },
@@ -462,12 +462,12 @@
      "t": "mc",
      "q": "Were they sleeping? No, they ____.",
      "o": [
-      "weren't",
       "wasn't",
       "didn't",
+      "weren't",
       "aren't"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Short answer."
     },
@@ -571,12 +571,12 @@
      "t": "mc",
      "q": "A blackout is ____.",
      "o": [
-      "a time with no electricity",
       "a dark room",
+      "a time with no electricity",
       "a storm",
       "night"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "No power."
     },
@@ -584,12 +584,12 @@
      "t": "mc",
      "q": "Which word has stress on the 1st syllable?",
      "o": [
-      "lightning",
       "performance",
+      "lightning",
       "electric",
       "attraction"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "LIGHT-ning."
     },
@@ -597,12 +597,12 @@
      "t": "mc",
      "q": "Which word has stress on the 2nd syllable?",
      "o": [
-      "performance",
       "lightning",
       "electricity",
-      "language"
+      "language",
+      "performance"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "per-FOR-mance."
     },
@@ -610,12 +610,12 @@
      "t": "mc",
      "q": "Which word has stress on the 3rd syllable?",
      "o": [
-      "electricity",
       "electric",
       "language",
+      "electricity",
       "lightning"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "e-lec-TRI-city."
     }
@@ -625,12 +625,12 @@
      "t": "mc",
      "q": "An incident is ____.",
      "o": [
-      "an event, often unusual",
       "a building",
       "a machine",
+      "an event, often unusual",
       "a person"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "An event."
     },
@@ -638,12 +638,12 @@
      "t": "mc",
      "q": "Communicate means ____.",
      "o": [
-      "talk or send messages",
       "sleep",
       "travel",
+      "talk or send messages",
       "eat"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Talk."
     },
@@ -651,12 +651,12 @@
      "t": "mc",
      "q": "What were you doing when the blackout happened? I ____ TV.",
      "o": [
-      "was watching",
       "watched",
+      "was watching",
       "am watching",
       "watch"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Past progressive."
     },
@@ -689,12 +689,12 @@
      "t": "mc",
      "q": "An unusual incident is ____.",
      "o": [
-      "something strange that happened",
       "a normal day",
+      "something strange that happened",
       "a lesson",
       "a meal"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Unusual."
     },
@@ -798,12 +798,12 @@
      "t": "mc",
      "q": "What was Robert doing in the building?",
      "o": [
-      "Delivering a pizza and a soda",
       "Visiting a friend",
+      "Delivering a pizza and a soda",
       "Fixing the elevator",
       "Working"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -811,12 +811,12 @@
      "t": "mc",
      "q": "How did he get stuck?",
      "o": [
-      "The elevator broke down",
       "He lost the key",
       "The door was locked",
+      "The elevator broke down",
       "The stairs were closed"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Broke down."
     },
@@ -824,12 +824,12 @@
      "t": "mc",
      "q": "Why didn't he use his cell phone?",
      "o": [
-      "He wasn't carrying it; he forgot it",
       "It was broken",
       "No signal",
+      "He wasn't carrying it; he forgot it",
       "The battery died"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Forgot it."
     },
@@ -837,12 +837,12 @@
      "t": "mc",
      "q": "How long was he in the elevator?",
      "o": [
-      "10 hours",
       "1 hour",
       "10 minutes",
-      "2 days"
+      "2 days",
+      "10 hours"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the conversation."
     }
@@ -852,12 +852,12 @@
      "t": "mc",
      "q": "How did he get out?",
      "o": [
-      "Residents called the building manager, who got the elevator started",
       "He climbed out",
       "The police came",
+      "Residents called the building manager, who got the elevator started",
       "He fixed it"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The manager."
     },
@@ -865,12 +865,12 @@
      "t": "mc",
      "q": "Kept my cool means ____.",
      "o": [
-      "didn't get stressed",
       "felt cold",
       "shouted",
+      "didn't get stressed",
       "cried"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -878,12 +878,12 @@
      "t": "mc",
      "q": "When they got the elevator started, Robert was ____.",
      "o": [
-      "sleeping on the floor with the empty pizza box",
       "shouting",
       "eating",
+      "sleeping on the floor with the empty pizza box",
       "crying"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -891,12 +891,12 @@
      "t": "mc",
      "q": "What kind of person is Robert?",
      "o": [
-      "Calm",
       "Nervous",
+      "Calm",
       "Angry",
       "Careless always"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "He kept his cool."
     },
@@ -936,12 +936,12 @@
      "t": "mc",
      "q": "A high-rise is ____.",
      "o": [
-      "a very tall building",
       "a small house",
       "a shop",
+      "a very tall building",
       "a school"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Tall."
     },
@@ -1045,12 +1045,12 @@
      "t": "mc",
      "q": "Marta was sitting in the backseat when ____.",
      "o": [
-      "a stranger appeared and pushed her father out of the way",
       "the car broke down",
+      "a stranger appeared and pushed her father out of the way",
       "it started to rain",
       "her mother called"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1071,12 +1071,12 @@
      "t": "mc",
      "q": "Marta hit the thief and pulled his hair until ____.",
      "o": [
-      "he got tired of it, stopped the car and ordered the children out",
       "he drove faster",
+      "he got tired of it, stopped the car and ordered the children out",
       "he cried",
       "the police arrived"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1099,12 +1099,12 @@
      "t": "mc",
      "q": "A stranger is ____.",
      "o": [
-      "a person you don't know",
       "a friend",
       "a relative",
+      "a person you don't know",
       "a policeman"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Unknown."
     },
@@ -1112,12 +1112,12 @@
      "t": "mc",
      "q": "Lost his grip means he ____.",
      "o": [
-      "couldn't hold on anymore",
       "held tighter",
       "fell asleep",
-      "let the car go on purpose"
+      "let the car go on purpose",
+      "couldn't hold on anymore"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Grip."
     },
@@ -1125,12 +1125,12 @@
      "t": "mc",
      "q": "Marta was holding her brother's ____.",
      "o": [
-      "hand",
       "bag",
       "toy",
-      "coat"
+      "coat",
+      "hand"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1138,12 +1138,12 @@
      "t": "mc",
      "q": "The police officer called Marta ____.",
      "o": [
-      "a brave little girl",
       "foolish",
+      "a brave little girl",
       "unlucky",
       "fast"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Brave."
     },
@@ -1294,12 +1294,12 @@
      "t": "mc",
      "q": "The first step in writing a summary is ____.",
      "o": [
-      "skim the text for the main idea",
       "write the headline",
       "add your opinion",
+      "skim the text for the main idea",
       "copy the text"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Step 1."
     },
@@ -1320,12 +1320,12 @@
      "t": "mc",
      "q": "In the model summary, Robert didn't ____.",
      "o": [
-      "panic",
       "eat",
       "sleep",
+      "panic",
       "deliver"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He stayed calm."
     },
@@ -1348,12 +1348,12 @@
      "t": "mc",
      "q": "Skim means ____.",
      "o": [
-      "read quickly for the main idea",
       "read every word slowly",
+      "read quickly for the main idea",
       "translate",
       "memorize"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Quick read."
     },
@@ -1374,12 +1374,12 @@
      "t": "mc",
      "q": "An event chain shows events ____.",
      "o": [
-      "in order",
       "in any order",
+      "in order",
       "only the end",
       "only the start"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "One by one."
     },
@@ -1427,12 +1427,12 @@
      "t": "mc",
      "q": "Use your ____ words to write the summary.",
      "o": [
-      "own",
       "friend's",
+      "own",
       "book's",
       "teacher's"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Not copied."
     },
@@ -1618,12 +1618,12 @@
      "t": "mc",
      "q": "Adverbs of degree go ____.",
      "o": [
-      "before the main verb and before the adjective",
       "at the end always",
       "after the noun",
+      "before the main verb and before the adjective",
       "before the subject"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Position."
     },
@@ -1631,12 +1631,12 @@
      "t": "mc",
      "q": "The man was very strong and ____ overpower Mr. Garcia.",
      "o": [
-      "was able to",
       "could to",
       "able to",
-      "is able to"
+      "is able to",
+      "was able to"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "One specific action."
     },
@@ -1657,12 +1657,12 @@
      "t": "mc",
      "q": "I could run fast when I was young. Could here shows ____.",
      "o": [
-      "general past ability",
       "one specific action",
       "future",
+      "general past ability",
       "permission"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "General."
     },

@@ -129,12 +129,12 @@
      "t": "mc",
      "q": "Ali plays basketball ____ a week.",
      "o": [
-      "three times",
       "once",
       "twice",
-      "every day"
+      "every day",
+      "three times"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the dialogue."
     },
@@ -155,12 +155,12 @@
      "t": "mc",
      "q": "Most Saudi youth use the Internet for ____.",
      "o": [
-      "social media",
       "emails",
+      "social media",
       "buying things",
       "health information"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "94.5%."
     },
@@ -177,12 +177,12 @@
      "t": "mc",
      "q": "Most U.S. teens use the Internet to ____.",
      "o": [
-      "send and receive emails",
       "buy things",
       "look at health information",
-      "download apps"
+      "download apps",
+      "send and receive emails"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "89%."
     },
@@ -190,12 +190,12 @@
      "t": "mc",
      "q": "Teens seldom buy things online. Seldom means ____.",
      "o": [
-      "not often",
       "always",
       "every day",
-      "usually"
+      "usually",
+      "not often"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Rarely."
     },
@@ -367,12 +367,12 @@
      "t": "mc",
      "q": "How often do you work out? I work out ____.",
      "o": [
-      "three times a week",
       "very good",
       "at school",
+      "three times a week",
       "with friends"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A frequency."
     },
@@ -380,12 +380,12 @@
      "t": "mc",
      "q": "Sabah always takes a shower in the morning. Always means ____.",
      "o": [
-      "every day",
       "sometimes",
       "never",
-      "once a week"
+      "once a week",
+      "every day"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "100%."
     },
@@ -418,12 +418,12 @@
      "t": "mc",
      "q": "Adverbs of frequency usually come ____ other verbs.",
      "o": [
-      "before",
       "after",
+      "before",
       "inside",
       "without"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "She usually goes."
     },
@@ -431,12 +431,12 @@
      "t": "mc",
      "q": "Which is correct?",
      "o": [
-      "Sometimes I go out.",
       "I go sometimes out.",
       "I sometimes out go.",
+      "Sometimes I go out.",
       "Go I sometimes out."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Both Sometimes I and I sometimes are OK."
     },
@@ -444,12 +444,12 @@
      "t": "mc",
      "q": "Seldom means ____.",
      "o": [
-      "not often",
       "always",
       "every day",
-      "twice a week"
+      "twice a week",
+      "not often"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Rarely."
     },
@@ -502,12 +502,12 @@
      "t": "mc",
      "q": "Once a week means ____.",
      "o": [
-      "one time a week",
       "two times",
       "every day",
-      "never"
+      "never",
+      "one time a week"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Once."
     },
@@ -622,12 +622,12 @@
      "t": "mc",
      "q": "Indoor climbing happens ____.",
      "o": [
-      "inside a building",
       "on mountains",
+      "inside a building",
       "in the sea",
       "in the air"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Indoor."
     },
@@ -635,12 +635,12 @@
      "t": "mc",
      "q": "A creative hobby makes ____.",
      "o": [
-      "new things",
       "money",
       "noise",
-      "problems"
+      "problems",
+      "new things"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Create."
     },
@@ -661,12 +661,12 @@
      "t": "mc",
      "q": "I know how to use a computer. This means I ____ use a computer.",
      "o": [
-      "can",
       "can't",
       "don't",
-      "never"
+      "never",
+      "can"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Know how to = can."
     },
@@ -687,12 +687,12 @@
      "t": "mc",
      "q": "Where do you do your hobby? I do it ____.",
      "o": [
-      "at the club",
       "twice a week",
       "very well",
-      "with paint"
+      "with paint",
+      "at the club"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A place."
     },
@@ -841,12 +841,12 @@
      "t": "mc",
      "q": "How often does he do it?",
      "o": [
-      "On the weekend",
       "Every day",
       "Once a month",
+      "On the weekend",
       "Never"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Normally on the weekend."
     },
@@ -854,12 +854,12 @@
      "t": "mc",
      "q": "Does he perform stunts?",
      "o": [
-      "Yes, he does aerobatics",
       "No, never",
       "Only on Mondays",
-      "Only in films"
+      "Only in films",
+      "Yes, he does aerobatics"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "He likes aerobatics."
     },
@@ -867,12 +867,12 @@
      "t": "mc",
      "q": "I see means ____.",
      "o": [
-      "I understand",
       "I watch TV",
+      "I understand",
       "I agree",
       "I go"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Real Talk."
     }
@@ -882,12 +882,12 @@
      "t": "mc",
      "q": "What does Rick invite Jason to do?",
      "o": [
-      "Come along to the flying club",
       "Buy a plane",
       "Watch TV",
+      "Come along to the flying club",
       "Play basketball"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "You should come along."
     },
@@ -895,12 +895,12 @@
      "t": "mc",
      "q": "You mean, you perform stunts? You mean is used to ____.",
      "o": [
-      "confirm you understand correctly",
       "ask a new question",
       "say goodbye",
-      "invite someone"
+      "invite someone",
+      "confirm you understand correctly"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -908,12 +908,12 @@
      "t": "mc",
      "q": "Stuff like that means ____.",
      "o": [
-      "that kind of thing",
       "nothing",
       "everything",
-      "new things"
+      "new things",
+      "that kind of thing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -921,12 +921,12 @@
      "t": "mc",
      "q": "Is it dangerous? Rick says ____.",
      "o": [
-      "No, not at all. It's really very safe.",
       "Yes, very.",
       "Maybe.",
-      "Always."
+      "Always.",
+      "No, not at all. It's really very safe."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -966,12 +966,12 @@
      "t": "mc",
      "q": "Aerobatics are ____.",
      "o": [
-      "stunts in the air",
       "games on the ground",
       "water sports",
-      "board games"
+      "board games",
+      "stunts in the air"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "In the sky."
     },
@@ -1059,12 +1059,12 @@
      "t": "mc",
      "q": "Nowadays, the big thing in aeromodelling is ____.",
      "o": [
-      "radio-controlled airplanes",
       "elastic-propelled planes",
       "cable planes",
+      "radio-controlled airplanes",
       "paper planes"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "New technology."
     },
@@ -1072,12 +1072,12 @@
      "t": "mc",
      "q": "The Mini Flyer-plane has a wingspan of ____.",
      "o": [
-      "9 inches (23 cm)",
       "9 meters",
+      "9 inches (23 cm)",
       "29 feet",
       "236 miles"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The smallest."
     },
@@ -1085,12 +1085,12 @@
      "t": "mc",
      "q": "Prices vary from $30 to ____.",
      "o": [
-      "several thousand dollars",
       "$100",
       "$500",
+      "several thousand dollars",
       "a million"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1098,12 +1098,12 @@
      "t": "mc",
      "q": "People control the planes through ____.",
      "o": [
-      "radio signals",
       "cables",
       "wires",
-      "hands"
+      "hands",
+      "radio signals"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Radio-controlled."
     }
@@ -1126,12 +1126,12 @@
      "t": "mc",
      "q": "That's more than the top speed of a ____ race car.",
      "o": [
-      "Formula 1",
       "school bus",
+      "Formula 1",
       "taxi",
       "bicycle"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Fast cars."
     },
@@ -1139,12 +1139,12 @@
      "t": "mc",
      "q": "At competitions, fliers do launchings, landings, and ____ in the air.",
      "o": [
-      "maneuvers",
       "swimming",
+      "maneuvers",
       "running",
       "dancing"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Controlled movements."
     },
@@ -1187,12 +1187,12 @@
      "t": "mc",
      "q": "The Academy of Model Aeronautics is in ____.",
      "o": [
-      "the United States",
       "Saudi Arabia",
       "France",
+      "the United States",
       "Japan"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1313,12 +1313,12 @@
      "t": "mc",
      "q": "I enjoy ____ pictures in my free time.",
      "o": [
-      "drawing",
       "to draw",
       "draw",
+      "drawing",
       "draws"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "enjoy + gerund."
     },
@@ -1326,12 +1326,12 @@
      "t": "mc",
      "q": "She likes ____ in her free time.",
      "o": [
-      "to cook",
       "cook",
       "cooks",
+      "to cook",
       "cooked"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "like can take the infinitive."
     },
@@ -1339,12 +1339,12 @@
      "t": "mc",
      "q": "He spends his free time ____ at the gym.",
      "o": [
-      "working out",
       "to work out",
+      "working out",
       "work out",
       "works out"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "spend time + gerund."
     }
@@ -1354,12 +1354,12 @@
      "t": "mc",
      "q": "In Noura's text, she usually paints on ____.",
      "o": [
-      "weekends",
       "Mondays",
       "mornings",
-      "Fridays only"
+      "Fridays only",
+      "weekends"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1390,12 +1390,12 @@
      "t": "mc",
      "q": "Which verb takes a gerund?",
      "o": [
-      "enjoy",
       "must",
       "will",
+      "enjoy",
       "can"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "enjoy + -ing."
     },
@@ -1555,12 +1555,12 @@
      "t": "mc",
      "q": "I'd like ____ a professional football player one day. (be)",
      "o": [
-      "to be",
       "being",
+      "to be",
       "be",
       "been"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "would like + infinitive."
     },
@@ -1568,12 +1568,12 @@
      "t": "mc",
      "q": "Our coach recommends ____ at the gym. (work out)",
      "o": [
-      "working out",
       "to work out",
       "work out",
+      "working out",
       "works out"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "recommend + gerund."
     },
@@ -1581,12 +1581,12 @@
      "t": "mc",
      "q": "We can't stand ____. (lose)",
      "o": [
-      "losing",
       "to lose",
+      "losing",
       "lose",
       "lost"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "can't stand + gerund."
     }
@@ -1596,12 +1596,12 @@
      "t": "mc",
      "q": "We hope ____ the cup this year. (win)",
      "o": [
-      "to win",
       "winning",
       "win",
+      "to win",
       "won"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "hope + infinitive."
     },
@@ -1609,12 +1609,12 @@
      "t": "mc",
      "q": "In my free time, I enjoy ____ with my friends. (hang out)",
      "o": [
-      "hanging out",
       "to hang out",
       "hang out",
+      "hanging out",
       "hanged out"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "enjoy + gerund."
     },
@@ -1622,12 +1622,12 @@
      "t": "mc",
      "q": "When it's raining, we prefer ____ to the mall. (go)",
      "o": [
-      "to go",
       "going",
       "go",
+      "to go",
       "went"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "prefer + either; here infinitive."
     },
@@ -1635,12 +1635,12 @@
      "t": "mc",
      "q": "Sometimes we want ____ things like magazines. (buy)",
      "o": [
-      "to buy",
       "buying",
+      "to buy",
       "buy",
       "bought"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "want + infinitive."
     },

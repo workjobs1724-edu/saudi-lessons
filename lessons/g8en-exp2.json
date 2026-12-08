@@ -85,12 +85,12 @@
      "t": "mc",
      "q": "Mona is tired. She should ____.",
      "o": [
-      "rest",
       "run",
+      "rest",
       "go swimming",
       "eat candy"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Tired."
     },
@@ -98,12 +98,12 @@
      "t": "mc",
      "q": "Ahmed has a cold. He ____ go swimming.",
      "o": [
-      "shouldn't",
       "should",
       "must",
-      "can"
+      "can",
+      "shouldn't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A cold."
     },
@@ -111,12 +111,12 @@
      "t": "mc",
      "q": "Farah has a sore throat. She should drink ____.",
      "o": [
-      "hot tea",
       "cold soda",
       "ice water",
-      "nothing"
+      "nothing",
+      "hot tea"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Warm liquids."
     },
@@ -124,12 +124,12 @@
      "t": "mc",
      "q": "The children eat too much junk food. They ____ eat so much junk food.",
      "o": [
-      "shouldn't",
       "should",
       "must",
+      "shouldn't",
       "will"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Bad habit."
     }
@@ -139,12 +139,12 @@
      "t": "mc",
      "q": "The junior class ____ on a field trip to Camp Sunshine. (go)",
      "o": [
-      "went",
       "goed",
+      "went",
       "goes",
       "gone"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "go-went."
     },
@@ -152,12 +152,12 @@
      "t": "mc",
      "q": "First, the bus ____ down. (break)",
      "o": [
-      "broke",
       "breaked",
       "breaks",
+      "broke",
       "broken"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "break-broke."
     },
@@ -165,12 +165,12 @@
      "t": "mc",
      "q": "The cabins ____ any heating. (not have)",
      "o": [
-      "didn't have",
       "don't have",
       "not had",
-      "doesn't have"
+      "doesn't have",
+      "didn't have"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Negative past."
     },
@@ -214,12 +214,12 @@
      "t": "mc",
      "q": "They packed their bags and ____ back home. (come)",
      "o": [
-      "came",
       "comed",
+      "came",
       "comes",
       "coming"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "come-came."
     },
@@ -337,12 +337,12 @@
      "t": "mc",
      "q": "What was the problem with margarine?",
      "o": [
-      "It contained trans fats, worse than the fat in butter",
       "It was too expensive",
       "It had no taste",
+      "It contained trans fats, worse than the fat in butter",
       "It was only for children"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Trans fats."
     },
@@ -350,12 +350,12 @@
      "t": "mc",
      "q": "Why are eggs good for healthy people?",
      "o": [
-      "They are a good source of protein and good for the heart and brain",
       "They cure colds",
       "They have no calories",
+      "They are a good source of protein and good for the heart and brain",
       "They make you tall"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Protein."
     },
@@ -376,12 +376,12 @@
      "t": "mc",
      "q": "How much chocolate do some nutritionists recommend a day?",
      "o": [
-      "One square from a bar",
       "A whole bar",
       "None ever",
+      "One square from a bar",
       "Ten squares"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "One square."
     }
@@ -391,12 +391,12 @@
      "t": "mc",
      "q": "Why is olive oil good for you?",
      "o": [
-      "It increases the good cholesterol and helps eliminate the bad",
       "It is cheap",
+      "It increases the good cholesterol and helps eliminate the bad",
       "It has no fat",
       "It tastes sweet"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Good cholesterol."
     },
@@ -404,12 +404,12 @@
      "t": "mc",
      "q": "Why can't many people drink milk?",
      "o": [
-      "They cannot tolerate the lactose in cow's milk",
       "It is too cold",
       "It has sugar",
+      "They cannot tolerate the lactose in cow's milk",
       "It is expensive"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Lactose."
     },
@@ -417,12 +417,12 @@
      "t": "mc",
      "q": "Milk provides the body with ____.",
      "o": [
-      "calcium",
       "vitamin C",
       "sugar",
+      "calcium",
       "fat only"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "For bones."
     },
@@ -430,12 +430,12 @@
      "t": "mc",
      "q": "In ancient times, people used olive oil as ____.",
      "o": [
-      "medicine",
       "money",
       "paint",
+      "medicine",
       "fuel"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -465,12 +465,12 @@
      "t": "mc",
      "q": "A healthy sandwich can have turkey, cheese, tomato, avocado and lettuce on ____ bread.",
      "o": [
-      "whole wheat",
       "white",
       "sweet",
+      "whole wheat",
       "fried"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -619,12 +619,12 @@
      "t": "mc",
      "q": "Which is a negative word?",
      "o": [
-      "lonely",
       "fun",
       "hope",
-      "friendly"
+      "friendly",
+      "lonely"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Sad feeling."
     },
@@ -660,12 +660,12 @@
      "t": "mc",
      "q": "Why don't you bring me all your worries? I'm sure that things ____.",
      "o": [
-      "can't be so bad",
       "are terrible",
       "never change",
+      "can't be so bad",
       "are over"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -673,12 +673,12 @@
      "t": "mc",
      "q": "Blue in the chant means ____.",
      "o": [
-      "sad",
       "angry",
+      "sad",
       "hungry",
       "the color only"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A feeling."
     },
@@ -699,12 +699,12 @@
      "t": "mc",
      "q": "Two sentences that show the friend is helping: I've got the right answers for you and ____.",
      "o": [
-      "Why don't you bring me all your worries?",
       "Go away.",
+      "Why don't you bring me all your worries?",
       "I don't care.",
       "Ask someone else."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Offers help."
     },
@@ -847,12 +847,12 @@
      "t": "mc",
      "q": "Healthful means ____.",
      "o": [
-      "good for your health",
       "tasty only",
       "expensive",
+      "good for your health",
       "fast"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Health."
     },
@@ -860,12 +860,12 @@
      "t": "mc",
      "q": "A diet is ____.",
      "o": [
-      "the food you usually eat",
       "a kind of exercise",
       "a medicine",
+      "the food you usually eat",
       "a restaurant"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Your food."
     },
@@ -873,12 +873,12 @@
      "t": "mc",
      "q": "Which is usually unhealthful for young people?",
      "o": [
-      "Fast food with a lot of fat and salt",
       "Fruit",
       "Milk",
+      "Fast food with a lot of fat and salt",
       "Fish"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Fat and salt."
     },
@@ -886,12 +886,12 @@
      "t": "mc",
      "q": "Which is healthful?",
      "o": [
-      "Fresh orange juice",
       "Candy",
       "Chips",
-      "Soda"
+      "Soda",
+      "Fresh orange juice"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Fresh."
     }
@@ -901,12 +901,12 @@
      "t": "mc",
      "q": "Who can you ask for advice?",
      "o": [
-      "A parent, teacher or friend you trust",
       "A stranger",
+      "A parent, teacher or friend you trust",
       "Nobody ever",
       "Only the internet"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Someone you trust."
     },
@@ -914,12 +914,12 @@
      "t": "mc",
      "q": "Good advice for a friend who feels sad: ____.",
      "o": [
-      "Talk about it with someone you trust",
       "Stay alone forever",
       "Eat a lot of candy",
+      "Talk about it with someone you trust",
       "Sleep all day"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -964,12 +964,12 @@
      "t": "mc",
      "q": "The project asks you to research ____.",
      "o": [
-      "healthful diets",
       "video games",
+      "healthful diets",
       "cars",
       "music"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Food."
     },

@@ -85,12 +85,12 @@
           "t": "mc",
           "q": "A red circle with a white bar means:",
           "o": [
-            "No Entry",
             "Stop",
             "Parking Area",
+            "No Entry",
             "Danger"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "You cannot go in."
         },
@@ -108,12 +108,12 @@
           "t": "mc",
           "q": "The rearview mirror helps the driver see:",
           "o": [
-            "behind the car",
             "the engine",
             "the tires",
-            "the map"
+            "the map",
+            "behind the car"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Rear = back."
         },
@@ -121,12 +121,12 @@
           "t": "mc",
           "q": "'Dashboard' matches:",
           "o": [
-            "board",
             "belt",
+            "board",
             "wheel",
             "sign"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "dash + board."
         }
@@ -166,12 +166,12 @@
           "t": "mc",
           "q": "What is the first thing a driver should do?",
           "o": [
-            "Put on the seat belt",
             "Turn on the radio",
             "Open the windows",
+            "Put on the seat belt",
             "Call a friend"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Drivers should put on their seat belts."
         },
@@ -198,12 +198,12 @@
           "t": "mc",
           "q": "Drivers shouldn't drive too ____.",
           "o": [
-            "quickly",
             "slowly",
+            "quickly",
             "carefully",
             "well"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Advice about driving."
         },
@@ -337,12 +337,12 @@
           "t": "mc",
           "q": "You ____ stop at the traffic lights. (a law)",
           "o": [
-            "must",
             "should",
             "could",
+            "must",
             "might"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Laws take must."
         },
@@ -360,12 +360,12 @@
           "t": "mc",
           "q": "The adverb of 'good' is:",
           "o": [
-            "well",
             "goodly",
             "good",
-            "best"
+            "best",
+            "well"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "He plays well."
         },
@@ -373,12 +373,12 @@
           "t": "mc",
           "q": "You ____ eat when you're driving. (advice against)",
           "o": [
-            "shouldn't",
             "must",
             "can",
-            "will"
+            "will",
+            "shouldn't"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Advice."
         }
@@ -388,12 +388,12 @@
           "t": "mc",
           "q": "Which adverb has the same form as its adjective?",
           "o": [
-            "fast",
             "slow",
             "careful",
-            "quick"
+            "quick",
+            "fast"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "He drives fast."
         },
@@ -418,12 +418,12 @@
           "t": "mc",
           "q": "Khalid is a hard worker. He works ____.",
           "o": [
-            "hard",
             "hardly",
             "hardly ever",
+            "hard",
             "hardly work"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Same form."
         },
@@ -450,12 +450,12 @@
           "t": "mc",
           "q": "A sign says 80 and you are doing 90. You must:",
           "o": [
-            "slow down",
             "speed up",
             "park",
-            "turn around"
+            "turn around",
+            "slow down"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Exercise C."
         },
@@ -615,12 +615,12 @@
           "t": "mc",
           "q": "Which is NOT aggressive driving?",
           "o": [
-            "Being courteous to other motorists",
             "Running red lights",
+            "Being courteous to other motorists",
             "Tailgating",
             "Flashing lights"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The opposite."
         }
@@ -630,12 +630,12 @@
           "t": "mc",
           "q": "In the listening, Brandon is having:",
           "o": [
-            "a driving lesson",
             "a race",
             "a flight",
-            "a test at school"
+            "a test at school",
+            "a driving lesson"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Mark right and wrong."
         },
@@ -811,12 +811,12 @@
           "t": "mc",
           "q": "How does the father want George to drive?",
           "o": [
-            "Slowly and carefully",
             "Fast",
+            "Slowly and carefully",
             "On the highway only",
             "Without a belt"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "And put on your seat belt."
         },
@@ -834,12 +834,12 @@
           "t": "mc",
           "q": "Why does the father prefer the highway?",
           "o": [
-            "It's faster because it's more direct",
             "It's prettier",
             "It's empty",
+            "It's faster because it's more direct",
             "It's cheaper"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "His reason."
         },
@@ -847,12 +847,12 @@
           "t": "mc",
           "q": "What is George's speed?",
           "o": [
-            "60 in a 70 zone",
             "90 in a 70 zone",
             "70 in a 60 zone",
-            "50 in a 50 zone"
+            "50 in a 50 zone",
+            "60 in a 70 zone"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "I'm doing 60."
         }
@@ -892,12 +892,12 @@
           "t": "mc",
           "q": "What must George watch out for?",
           "o": [
-            "traffic",
             "the radio",
+            "traffic",
             "the map",
             "the clock"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Be careful!"
         },
@@ -925,12 +925,12 @@
           "t": "mc",
           "q": "A funny ending from the book:",
           "o": [
-            "Dad, why don't you get a cab?",
             "Dad, drive faster.",
             "Let's fly instead.",
+            "Dad, why don't you get a cab?",
             "Sell the car."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Option 3."
         },
@@ -1040,12 +1040,12 @@
           "t": "mc",
           "q": "About ____ of the world drives on the left.",
           "o": [
-            "a quarter",
             "half",
+            "a quarter",
             "three quarters",
             "ten percent"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Mostly former British colonies."
         },
@@ -1063,12 +1063,12 @@
           "t": "mc",
           "q": "Why did horsemen ride on the left?",
           "o": [
-            "Their sword was ready between them and others",
             "The horses liked it",
             "The roads were better",
+            "Their sword was ready between them and others",
             "The law said so"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "To defend with the right arm."
         },
@@ -1076,12 +1076,12 @@
           "t": "mc",
           "q": "Who ordered driving on the right in the early 1800s?",
           "o": [
-            "Napoleon",
             "The Romans",
             "The British king",
+            "Napoleon",
             "Sweden"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "A ruler of France."
         }
@@ -1091,12 +1091,12 @@
           "t": "mc",
           "q": "Why did countries conquered by France drive on the right?",
           "o": [
-            "France made them follow its custom",
             "They liked it",
             "Their cars were American",
-            "No reason"
+            "No reason",
+            "France made them follow its custom"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "France conquered many countries."
         },
@@ -1153,12 +1153,12 @@
           "t": "mc",
           "q": "Many countries use left or right because of:",
           "o": [
-            "England and France",
             "America and Japan",
             "Sweden",
+            "England and France",
             "Rome only"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From After Reading."
         },
@@ -1293,12 +1293,12 @@
           "t": "mc",
           "q": "'Due to' expresses:",
           "o": [
-            "a cause or reason",
             "a result",
             "a question",
-            "a suggestion"
+            "a suggestion",
+            "a cause or reason"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Writing Corner."
         },
@@ -1306,12 +1306,12 @@
           "t": "mc",
           "q": "Teenagers are easily distracted by:",
           "o": [
-            "their cell phone",
             "the weather",
             "the radio only",
+            "their cell phone",
             "nothing"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From exercise B."
         }
@@ -1321,12 +1321,12 @@
           "t": "mc",
           "q": "How long must a novice drive safely before the full license test?",
           "o": [
-            "Two years",
             "One year",
             "Six months",
+            "Two years",
             "Five years"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "The N stage."
         },
@@ -1351,12 +1351,12 @@
           "t": "mc",
           "q": "'Road rage' happens when drivers cannot control their:",
           "o": [
-            "emotions and impulses",
             "cars",
             "maps",
-            "radios"
+            "radios",
+            "emotions and impulses"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From the sentences."
         },
@@ -1383,12 +1383,12 @@
           "t": "mc",
           "q": "The essay should argue that the driving age should be:",
           "o": [
-            "raised to 18 or older",
             "lowered to 14",
             "removed",
+            "raised to 18 or older",
             "kept secret"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Exercise D."
         },
@@ -1524,12 +1524,12 @@
           "t": "mc",
           "q": "____ you help me? (a polite request)",
           "o": [
-            "Could",
             "Must",
             "Should",
+            "Could",
             "Shall not"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Can, could, will, would."
         },
@@ -1560,12 +1560,12 @@
           "t": "mc",
           "q": "To agree to a request, say:",
           "o": [
-            "Sure. No problem.",
             "Sorry, I can't.",
             "Not now.",
-            "Never."
+            "Never.",
+            "Sure. No problem."
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Agreeing."
         }
@@ -1575,12 +1575,12 @@
           "t": "mc",
           "q": "Which is a command?",
           "o": [
-            "Turn right at the intersection.",
             "I turn right.",
             "He turned right.",
+            "Turn right at the intersection.",
             "Right is turning."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "The imperative."
         },
@@ -1605,12 +1605,12 @@
           "t": "mc",
           "q": "In exercise B, the instructor asked the student to pull over because:",
           "o": [
-            "he was driving dangerously",
             "the car broke",
+            "he was driving dangerously",
             "it rained",
             "class ended"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The last instruction."
         },

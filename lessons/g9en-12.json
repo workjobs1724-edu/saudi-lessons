@@ -79,12 +79,12 @@
           "t": "mc",
           "q": "In England, a favorite topic of conversation is:",
           "o": [
-            "the weather",
             "football scores",
+            "the weather",
             "food",
             "politics"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Talk about the weather."
         },
@@ -102,12 +102,12 @@
           "t": "mc",
           "q": "In Japan, when you receive a business card:",
           "o": [
-            "read it and comment on it",
             "pocket it at once",
             "fold it",
+            "read it and comment on it",
             "sign it"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "It is impolite not to."
         },
@@ -115,12 +115,12 @@
           "t": "mc",
           "q": "Waiters in the U.S. expect a tip of:",
           "o": [
-            "15 percent of the meal",
             "half the meal",
             "nothing",
+            "15 percent of the meal",
             "one dollar"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Tipping."
         }
@@ -130,12 +130,12 @@
           "t": "mc",
           "q": "In Mediterranean countries, dinner is:",
           "o": [
-            "late - after 9 p.m.",
             "at 5 p.m.",
+            "late - after 9 p.m.",
             "at noon",
             "never"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Restaurants open past midnight."
         },
@@ -160,12 +160,12 @@
           "t": "mc",
           "q": "In Mexico, call a university graduate:",
           "o": [
-            "Licenciado",
             "Senor only",
             "Doctor",
-            "Professor"
+            "Professor",
+            "Licenciado"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "They expect the title."
         },
@@ -192,12 +192,12 @@
           "t": "mc",
           "q": "'It's advisable to' is an expression of:",
           "o": [
-            "advice",
             "anger",
+            "advice",
             "thanks",
             "apology"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Quick Check A."
         },
@@ -330,12 +330,12 @@
           "t": "mc",
           "q": "They managed ____ an earlier flight.",
           "o": [
-            "to get",
             "getting",
             "get",
-            "got"
+            "got",
+            "to get"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "manage + infinitive."
         },
@@ -353,12 +353,12 @@
           "t": "mc",
           "q": "It's polite ____ in line.",
           "o": [
-            "to stand",
             "standing",
+            "to stand",
             "stand",
             "stood"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "It's... + infinitive."
         },
@@ -366,12 +366,12 @@
           "t": "mc",
           "q": "Families in Latin America allow children ____ up late.",
           "o": [
-            "to stay",
             "staying",
             "stay",
+            "to stay",
             "stayed"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "verb + object + infinitive."
         }
@@ -381,12 +381,12 @@
           "t": "mc",
           "q": "Which verb takes an infinitive?",
           "o": [
-            "refuse",
             "enjoy",
             "can't stand",
+            "refuse",
             "finish"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "refuse to; the others take gerunds."
         },
@@ -411,12 +411,12 @@
           "t": "mc",
           "q": "We enjoyed ____ along the scenic route.",
           "o": [
-            "driving",
             "to drive",
             "drive",
-            "drove"
+            "drove",
+            "driving"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "enjoy + gerund."
         },
@@ -443,12 +443,12 @@
           "t": "mc",
           "q": "It's not advisable ____ a lot of money.",
           "o": [
-            "to carry",
             "carrying",
             "carry",
-            "carried"
+            "carried",
+            "to carry"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Advice + infinitive."
         },
@@ -560,12 +560,12 @@
           "t": "mc",
           "q": "In the U.S., people are expected to arrive:",
           "o": [
-            "on time at all events",
             "late",
+            "on time at all events",
             "whenever",
             "never"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From the listening."
         },
@@ -583,12 +583,12 @@
           "t": "mc",
           "q": "Gestures around the world are:",
           "o": [
-            "different",
             "identical",
             "unimportant",
-            "illegal"
+            "illegal",
+            "different"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Not similar everywhere."
         },
@@ -596,12 +596,12 @@
           "t": "mc",
           "q": "Which is discussed in Language in Context?",
           "o": [
-            "tipping",
             "flying",
+            "tipping",
             "driving",
             "cooking"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "One of the topics."
         }
@@ -611,12 +611,12 @@
           "t": "mc",
           "q": "Americans usually introduce themselves with:",
           "o": [
-            "their first names",
             "titles",
             "last names only",
-            "nicknames only"
+            "nicknames only",
+            "their first names"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Not last names."
         },
@@ -641,12 +641,12 @@
           "t": "mc",
           "q": "Reduced 'to' sounds like:",
           "o": [
-            "tuh",
             "too",
+            "tuh",
             "toe",
             "tea"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Pronunciation."
         },
@@ -673,12 +673,12 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "Have you ever lived or traveled abroad?",
             "What is 2+2?",
             "How old is your school?",
-            "Where is the mall?"
+            "Where is the mall?",
+            "Have you ever lived or traveled abroad?"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the list."
         },
@@ -815,12 +815,12 @@
           "t": "mc",
           "q": "'To get the hang of' means:",
           "o": [
-            "to get used to doing something right",
             "to hang clothes",
             "to stop trying",
+            "to get used to doing something right",
             "to give up"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -828,12 +828,12 @@
           "t": "mc",
           "q": "In China, the family name comes:",
           "o": [
-            "before the first name",
             "after the first name",
             "in the middle",
+            "before the first name",
             "nowhere"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "The weird thing."
         }
@@ -843,12 +843,12 @@
           "t": "mc",
           "q": "When Edgar called out 'Zhou', how many answered?",
           "o": [
-            "three",
             "one",
             "ten",
-            "none"
+            "none",
+            "three"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Millions share surnames."
         },
@@ -873,12 +873,12 @@
           "t": "mc",
           "q": "What is Edgar still learning?",
           "o": [
-            "Chinese for everyday situations",
             "French",
             "cooking",
-            "driving"
+            "driving",
+            "Chinese for everyday situations"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "To handle daily life."
         },
@@ -1047,12 +1047,12 @@
           "t": "mc",
           "q": "How many stages of culture shock did Oberg identify?",
           "o": [
-            "five",
             "three",
+            "five",
             "seven",
             "two"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From the reading."
         },
@@ -1060,12 +1060,12 @@
           "t": "mc",
           "q": "In the adjustment phase, the newcomer feels:",
           "o": [
-            "excited and welcome",
             "angry",
+            "excited and welcome",
             "rejected",
             "bored"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The novelty."
         }
@@ -1075,12 +1075,12 @@
           "t": "mc",
           "q": "In the rejection phase, the newcomer:",
           "o": [
-            "complains about the new country",
             "is always happy",
+            "complains about the new country",
             "goes home",
             "speaks fluently"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Emptiness or rejection."
         },
@@ -1105,12 +1105,12 @@
           "t": "mc",
           "q": "'A fish out of water' means:",
           "o": [
-            "feeling uncomfortable in a new place",
             "swimming well",
             "catching fish",
+            "feeling uncomfortable in a new place",
             "being thirsty"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Explain in your own words."
         },
@@ -1137,12 +1137,12 @@
           "t": "mc",
           "q": "The conformist phase brings:",
           "o": [
-            "a new feeling of pleasure",
             "rejection",
             "illness",
-            "departure"
+            "departure",
+            "a new feeling of pleasure"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Understanding the culture."
         },
@@ -1273,12 +1273,12 @@
           "t": "mc",
           "q": "I am not used to ____ with chopsticks.",
           "o": [
-            "eating",
             "eat",
             "ate",
+            "eating",
             "eaten"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "be used to + gerund."
         },
@@ -1296,12 +1296,12 @@
           "t": "mc",
           "q": "'Get used to' means:",
           "o": [
-            "become familiar with",
             "stop doing",
             "hate",
-            "forget"
+            "forget",
+            "become familiar with"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Writing Corner."
         },
@@ -1309,12 +1309,12 @@
           "t": "mc",
           "q": "She used to drink coffee, but now she drinks:",
           "o": [
-            "tea",
             "water",
             "juice",
-            "milk"
+            "milk",
+            "tea"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From exercise B."
         }
@@ -1324,12 +1324,12 @@
           "t": "mc",
           "q": "Which refers to a past habit that stopped?",
           "o": [
-            "used to + infinitive",
             "be used to",
+            "used to + infinitive",
             "get used to",
             "be familiar"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Pattern 3."
         },
@@ -1354,12 +1354,12 @@
           "t": "mc",
           "q": "Marcus Garvey compares people without history to:",
           "o": [
-            "a tree without roots",
             "a fish without water",
+            "a tree without roots",
             "a bird without wings",
             "a house without doors"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The quote."
         },
@@ -1516,12 +1516,12 @@
           "t": "mc",
           "q": "By the time we got to the airport, our flight ____ already left.",
           "o": [
-            "had",
             "has",
             "was",
+            "had",
             "did"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "had + past participle."
         },
@@ -1539,12 +1539,12 @@
           "t": "mc",
           "q": "The past perfect shows:",
           "o": [
-            "an action before another past action",
             "a future action",
+            "an action before another past action",
             "a habit",
             "a wish"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The rule."
         },
@@ -1552,12 +1552,12 @@
           "t": "mc",
           "q": "The contraction of had is:",
           "o": [
-            "'d",
             "'s",
+            "'d",
             "'ll",
             "'re"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "I'd, he'd, they'd."
         }
@@ -1567,12 +1567,12 @@
           "t": "mc",
           "q": "Sabah couldn't use chopsticks because she ____ never eaten in a Chinese restaurant.",
           "o": [
-            "had",
             "has",
+            "had",
             "was",
             "did"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Earlier past."
         },

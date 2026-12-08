@@ -82,12 +82,12 @@
           "t": "mc",
           "q": "Why hasn't the boy done the dishes yet?",
           "o": [
-            "He was doing homework",
             "He was sleeping",
             "He was out",
-            "He did them"
+            "He did them",
+            "He was doing homework"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "And no dishwashing liquid."
         },
@@ -105,12 +105,12 @@
           "t": "mc",
           "q": "What can't the father stand?",
           "o": [
-            "Listening to the game",
             "Doing dishes",
+            "Listening to the game",
             "Feeding fish",
             "Homework"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Please stop playing that game."
         },
@@ -118,12 +118,12 @@
           "t": "mc",
           "q": "What should the sister do after using the hair dryer?",
           "o": [
-            "Put it away",
             "Throw it away",
             "Sell it",
-            "Hide it"
+            "Hide it",
+            "Put it away"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the pictures."
         }
@@ -163,12 +163,12 @@
           "t": "mc",
           "q": "The boy wants to borrow his sister's:",
           "o": [
-            "shampoo",
             "scissors",
             "hair dryer",
+            "shampoo",
             "toothbrush"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Can I borrow your shampoo?"
         },
@@ -195,12 +195,12 @@
           "t": "mc",
           "q": "'Sharing is Caring' means:",
           "o": [
-            "sharing things with family is good",
             "never share",
+            "sharing things with family is good",
             "buy your own",
             "hide your things"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "The unit theme."
         },
@@ -326,12 +326,12 @@
           "t": "mc",
           "q": "Have you done the dishes ____?",
           "o": [
-            "yet",
             "already",
             "just",
-            "ever since"
+            "ever since",
+            "yet"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Questions take yet."
         },
@@ -349,12 +349,12 @@
           "t": "mc",
           "q": "He can't stand ____ in line.",
           "o": [
-            "waiting",
             "wait",
             "to wait",
-            "waited"
+            "waited",
+            "waiting"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "can't stand + gerund."
         },
@@ -362,12 +362,12 @@
           "t": "mc",
           "q": "Turn it down. The pronoun goes:",
           "o": [
-            "between verb and particle",
             "at the end",
+            "between verb and particle",
             "at the start",
             "nowhere"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Never 'turn down it'."
         }
@@ -377,12 +377,12 @@
           "t": "mc",
           "q": "Which verb takes a gerund?",
           "o": [
-            "enjoy",
             "want",
             "must",
-            "will"
+            "will",
+            "enjoy"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "enjoy + -ing."
         },
@@ -407,12 +407,12 @@
           "t": "mc",
           "q": "I don't enjoy sitting in the sun. 'Sitting' is a:",
           "o": [
-            "gerund",
             "noun only",
             "adjective",
-            "particle"
+            "particle",
+            "gerund"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "The -ing form."
         },
@@ -559,12 +559,12 @@
           "t": "mc",
           "q": "Ken and Jake are away at:",
           "o": [
-            "college",
             "work",
             "a hotel",
+            "college",
             "a camp"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "They miss home."
         },
@@ -582,12 +582,12 @@
           "t": "mc",
           "q": "Which do the students miss from home?",
           "o": [
-            "homemade food",
             "exams",
             "traffic",
+            "homemade food",
             "noise"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From the listening."
         },
@@ -595,12 +595,12 @@
           "t": "mc",
           "q": "Annoying: people who don't give back:",
           "o": [
-            "what they borrowed",
             "money they earned",
+            "what they borrowed",
             "gifts",
             "homework"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From the list."
         }
@@ -610,12 +610,12 @@
           "t": "mc",
           "q": "'Homemade' means:",
           "o": [
-            "made at home",
             "expensive",
             "bought",
-            "foreign"
+            "foreign",
+            "made at home"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Like mother's cooking."
         },
@@ -640,12 +640,12 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "Do you share a room?",
             "What is your height?",
+            "Do you share a room?",
             "Where is France?",
             "How old is your school?"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From the list."
         },
@@ -790,12 +790,12 @@
           "t": "mc",
           "q": "How long did Kareem stay?",
           "o": [
-            "Almost three months",
             "One week",
             "A year",
+            "Almost three months",
             "Two days"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "For a research project."
         },
@@ -813,12 +813,12 @@
           "t": "mc",
           "q": "Was Kareem welcome at first?",
           "o": [
-            "Yes, Sarah was happy to help",
             "No, never",
             "He was refused",
+            "Yes, Sarah was happy to help",
             "Unknown"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Make yourself at home."
         },
@@ -826,12 +826,12 @@
           "t": "mc",
           "q": "What did Kareem do with his feet?",
           "o": [
-            "Put them on the furniture",
             "Washed them",
             "Hid them",
+            "Put them on the furniture",
             "Hurt them"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "In the living room."
         }
@@ -841,12 +841,12 @@
           "t": "mc",
           "q": "'That's a bit too much' means:",
           "o": [
-            "This has gone too far",
             "That's a lot of food",
+            "This has gone too far",
             "That's cheap",
             "That's kind"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -871,12 +871,12 @@
           "t": "mc",
           "q": "A complaint Sarah had:",
           "o": [
-            "He used their things and never put them back",
             "He cooked too well",
             "He slept early",
-            "He read books"
+            "He read books",
+            "He used their things and never put them back"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the conversation."
         },
@@ -1024,12 +1024,12 @@
           "t": "mc",
           "q": "'Let out' means:",
           "o": [
-            "express yourself freely",
             "go outside",
             "open a door",
-            "shout loudly"
+            "shout loudly",
+            "express yourself freely"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Two-word verbs."
         },
@@ -1047,12 +1047,12 @@
           "t": "mc",
           "q": "A complaint from the forum:",
           "o": [
-            "people who chew with their mouths open",
             "people who cook",
             "people who read",
-            "people who walk"
+            "people who walk",
+            "people who chew with their mouths open"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the list."
         },
@@ -1060,12 +1060,12 @@
           "t": "mc",
           "q": "'Call up' means:",
           "o": [
-            "phone",
             "shout",
             "stand up",
+            "phone",
             "wake up"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Two-word verbs."
         }
@@ -1075,12 +1075,12 @@
           "t": "mc",
           "q": "'Press 1 for A, 2 for B' complaints are about:",
           "o": [
-            "company phone menus and being put on hold",
             "elevators",
             "TV channels",
-            "bus stops"
+            "bus stops",
+            "company phone menus and being put on hold"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "It drives me insane."
         },
@@ -1105,12 +1105,12 @@
           "t": "mc",
           "q": "People should give up their seats to:",
           "o": [
-            "seniors and people with disabilities",
             "friends",
+            "seniors and people with disabilities",
             "children only",
             "nobody"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Good manners."
         },
@@ -1137,12 +1137,12 @@
           "t": "mc",
           "q": "In general, the forum disapproves of:",
           "o": [
-            "people who don't wait their turn",
             "people who do dishes right after a meal",
             "polite people",
+            "people who don't wait their turn",
             "quiet people"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "True or false."
         },
@@ -1258,12 +1258,12 @@
           "t": "mc",
           "q": "I can't stand people ____ throw litter in the street.",
           "o": [
-            "who",
             "whose",
             "where",
-            "which"
+            "which",
+            "who"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "People: who or that."
         },
@@ -1281,12 +1281,12 @@
           "t": "mc",
           "q": "People park on sidewalks ____ pedestrians walk.",
           "o": [
-            "where",
             "who",
             "whose",
-            "which"
+            "which",
+            "where"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Places: where."
         },
@@ -1294,12 +1294,12 @@
           "t": "mc",
           "q": "Advertisements ____ pop up on my screen are annoying.",
           "o": [
-            "that",
             "whose",
             "where",
-            "who"
+            "who",
+            "that"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Things: which or that."
         }
@@ -1309,12 +1309,12 @@
           "t": "mc",
           "q": "'Inconsiderate' means:",
           "o": [
-            "not thinking of others",
             "very kind",
+            "not thinking of others",
             "careful",
             "polite"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From sentence 1."
         },
@@ -1371,12 +1371,12 @@
           "t": "mc",
           "q": "The chart asks for impolite behavior and its:",
           "o": [
-            "effects",
             "colors",
             "prices",
+            "effects",
             "dates"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Two columns."
         },
@@ -1516,12 +1516,12 @@
           "t": "mc",
           "q": "She couldn't sleep. She ____ be tired.",
           "o": [
-            "must",
             "can't",
             "won't",
-            "may not"
+            "may not",
+            "must"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Sure: must."
         },
@@ -1553,12 +1553,12 @@
           "t": "mc",
           "q": "It was ____ a difficult test that nobody did well.",
           "o": [
-            "such",
             "so",
+            "such",
             "too",
             "enough"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "such + adjective + noun."
         }
@@ -1568,12 +1568,12 @@
           "t": "mc",
           "q": "I have so ____ homework that I can't go out.",
           "o": [
-            "much",
             "many",
             "a lot",
-            "big"
+            "big",
+            "much"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Homework is uncountable."
         },
@@ -1630,12 +1630,12 @@
           "t": "mc",
           "q": "He has so many books that he can hardly ____ them.",
           "o": [
-            "carry",
             "read",
             "buy",
+            "carry",
             "sell"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From the example."
         },

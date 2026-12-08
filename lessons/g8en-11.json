@@ -89,12 +89,12 @@
           "t": "mc",
           "q": "The most popular international team sport is ____.",
           "o": [
-            "football",
             "basketball",
+            "football",
             "baseball",
             "tennis"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "FIFA."
         },
@@ -128,12 +128,12 @@
           "t": "mc",
           "q": "The fastest moving creature on Earth is ____.",
           "o": [
-            "the Peregrine Falcon",
             "the cheetah",
             "the shark",
-            "the horse"
+            "the horse",
+            "the Peregrine Falcon"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "It can dive at 320 km/h."
         }
@@ -143,12 +143,12 @@
           "t": "mc",
           "q": "The world's biggest city with the most people is ____.",
           "o": [
-            "Tokyo",
             "Mexico City",
             "Shanghai",
-            "Riyadh"
+            "Riyadh",
+            "Tokyo"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Did you know?"
         },
@@ -156,12 +156,12 @@
           "t": "mc",
           "q": "The most popular fruit in the world is ____.",
           "o": [
-            "the banana",
             "the apple",
             "the mango",
-            "the orange"
+            "the orange",
+            "the banana"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Did you know?"
         },
@@ -182,12 +182,12 @@
           "t": "mc",
           "q": "Is Mexico City bigger than Tokyo?",
           "o": [
-            "No, it's smaller",
             "Yes, it is",
             "They are the same",
-            "No one knows"
+            "No one knows",
+            "No, it's smaller"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Tokyo is biggest."
         },
@@ -218,12 +218,12 @@
           "t": "mc",
           "q": "Sharks can hear their prey many ____ away.",
           "o": [
-            "miles",
             "meters",
             "inches",
+            "miles",
             "days"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Sensitive hearing."
         },
@@ -330,12 +330,12 @@
           "t": "mc",
           "q": "Gold is ____ and ____ than mercury. (heavy, expensive)",
           "o": [
-            "heavier, more expensive",
             "more heavy, expensiver",
             "heaviest, most expensive",
+            "heavier, more expensive",
             "heavy, expensive"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Comparative + than."
         },
@@ -343,12 +343,12 @@
           "t": "mc",
           "q": "I think that blue jacket looks ____ on you than the red one. (good)",
           "o": [
-            "better",
             "gooder",
             "best",
-            "more good"
+            "more good",
+            "better"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Irregular."
         },
@@ -369,12 +369,12 @@
           "t": "mc",
           "q": "My room is ____ room in the house. (quiet)",
           "o": [
-            "the quietest",
             "quieter",
+            "the quietest",
             "quiet",
             "most quiet"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "In the house."
         }
@@ -384,12 +384,12 @@
           "t": "mc",
           "q": "The Taj Mahal in India is one of ____ buildings in the world. (beautiful)",
           "o": [
-            "the most beautiful",
             "most beautiful",
+            "the most beautiful",
             "beautifuler",
             "the beautifulest"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Long adjective."
         },
@@ -397,12 +397,12 @@
           "t": "mc",
           "q": "The Sahara Desert is much ____ than the Arabian Desert. (big)",
           "o": [
-            "bigger",
             "biger",
             "biggest",
+            "bigger",
             "more big"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Double the g."
         },
@@ -423,12 +423,12 @@
           "t": "mc",
           "q": "Disagree: Steel is much harder than diamonds. No, it isn't. It's ____.",
           "o": [
-            "softer",
             "softest",
             "soft",
-            "more soft"
+            "more soft",
+            "softer"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Opposite."
         },
@@ -584,12 +584,12 @@
           "t": "mc",
           "q": "Which word has the -er ending sound?",
           "o": [
-            "better",
             "good",
             "best",
-            "well"
+            "well",
+            "better"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Comparative."
         },
@@ -597,12 +597,12 @@
           "t": "mc",
           "q": "Summer is better ____ winter.",
           "o": [
-            "than",
             "then",
             "that",
+            "than",
             "from"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Comparison."
         },
@@ -622,12 +622,12 @@
           "t": "mc",
           "q": "A mine is ____.",
           "o": [
-            "a deep hole where minerals are dug",
             "a kind of jewel",
             "a tool",
+            "a deep hole where minerals are dug",
             "a museum"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Digging."
         },
@@ -635,12 +635,12 @@
           "t": "mc",
           "q": "A karat measures the weight of ____.",
           "o": [
-            "precious stones",
             "fruit",
             "gold rings' size",
+            "precious stones",
             "water"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Diamonds."
         },
@@ -682,12 +682,12 @@
           "t": "mc",
           "q": "The most famous city in my country is ____.",
           "o": [
-            "Riyadh",
             "Tokyo",
             "London",
-            "Paris"
+            "Paris",
+            "Riyadh"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Your country."
         },
@@ -830,12 +830,12 @@
           "t": "mc",
           "q": "Why does Badr think laptops are the best?",
           "o": [
-            "You can surf the Net, send emails and study anywhere",
             "They never break",
             "They are free",
+            "You can surf the Net, send emails and study anywhere",
             "They print fast"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Anywhere."
         }
@@ -845,12 +845,12 @@
           "t": "mc",
           "q": "What's new? means ____.",
           "o": [
-            "tell me what happened to you recently",
             "what is the news on TV",
             "what did you buy",
+            "tell me what happened to you recently",
             "how are you"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -858,12 +858,12 @@
           "t": "mc",
           "q": "I don't agree is a way to ____.",
           "o": [
-            "disagree",
             "agree",
             "ask",
-            "suggest"
+            "suggest",
+            "disagree"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Opposite opinion."
         },
@@ -871,12 +871,12 @@
           "t": "mc",
           "q": "Ali still thinks desktops are more ____ than laptops.",
           "o": [
-            "convenient",
             "expensive",
+            "convenient",
             "portable",
             "difficult"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "From the conversation."
         },
@@ -884,12 +884,12 @@
           "t": "mc",
           "q": "But you can't take one with you is Badr's point about ____.",
           "o": [
-            "desktops",
             "laptops",
             "tablets",
+            "desktops",
             "phones"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Not portable."
         },
@@ -930,12 +930,12 @@
           "t": "mc",
           "q": "Install means to ____.",
           "o": [
-            "set up a program or service",
             "break a computer",
+            "set up a program or service",
             "buy a computer",
             "turn off"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Set up."
         },
@@ -1048,12 +1048,12 @@
           "t": "mc",
           "q": "Which is a natural resource of Saudi Arabia?",
           "o": [
-            "Gold",
             "Rice",
             "Wood",
+            "Gold",
             "Coffee"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From the text."
         },
@@ -1061,12 +1061,12 @@
           "t": "mc",
           "q": "More important than resources is the ____, potential and ambition of the people.",
           "o": [
-            "strength",
             "money",
             "land",
-            "weather"
+            "weather",
+            "strength"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From the text."
         },
@@ -1087,12 +1087,12 @@
           "t": "mc",
           "q": "Health care and education will be available to ____.",
           "o": [
-            "all citizens",
             "only cities",
             "only adults",
+            "all citizens",
             "visitors"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Everyone."
         }
@@ -1102,12 +1102,12 @@
           "t": "mc",
           "q": "What will attract investors from different countries?",
           "o": [
-            "Quality services and facilities",
             "Cheap oil only",
             "Camels",
+            "Quality services and facilities",
             "Deserts"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From the text."
         },
@@ -1115,12 +1115,12 @@
           "t": "mc",
           "q": "The educational system will meet the needs of ____.",
           "o": [
-            "the job market",
             "other countries",
+            "the job market",
             "tourism",
             "sports"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Jobs."
         },
@@ -1128,12 +1128,12 @@
           "t": "mc",
           "q": "The Kingdom will become a hub connecting Africa, Asia and ____.",
           "o": [
-            "Europe",
             "America",
             "Australia",
-            "the poles"
+            "the poles",
+            "Europe"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Three continents."
         },
@@ -1288,12 +1288,12 @@
           "t": "mc",
           "q": "Diamonds ____ entirely of carbon. (make)",
           "o": [
-            "are made",
             "made",
             "is made",
+            "are made",
             "are making"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Plural, present."
         },
@@ -1301,12 +1301,12 @@
           "t": "mc",
           "q": "Graphite, which ____ to make pencils, is very soft. (use)",
           "o": [
-            "is used",
             "used",
             "are used",
+            "is used",
             "is using"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Singular."
         },
@@ -1314,12 +1314,12 @@
           "t": "mc",
           "q": "The Cullinan ____ in South Africa in 1905. (find)",
           "o": [
-            "was found",
             "found",
+            "was found",
             "is found",
             "were found"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Past, singular."
         },
@@ -1327,12 +1327,12 @@
           "t": "mc",
           "q": "It ____ into 9 large gemstones. (cut)",
           "o": [
-            "was cut",
             "cut",
             "is cut",
+            "was cut",
             "were cut"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Past."
         }
@@ -1342,12 +1342,12 @@
           "t": "mc",
           "q": "The largest of the cut diamonds ____ the Great Star of Africa. (call)",
           "o": [
-            "is called",
             "called",
             "was calling",
-            "calls"
+            "calls",
+            "is called"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Present passive."
         },
@@ -1355,12 +1355,12 @@
           "t": "mc",
           "q": "The nanodiamond ____ by the compression of graphite. (produce)",
           "o": [
-            "is produced",
             "produced",
             "was producing",
-            "produces"
+            "produces",
+            "is produced"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Passive + by."
         },
@@ -1527,12 +1527,12 @@
           "t": "mc",
           "q": "Diamonds are ____ hard that you can't break them with a hammer.",
           "o": [
-            "so",
             "such",
+            "so",
             "too",
             "very"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "so + adjective."
         },
@@ -1553,12 +1553,12 @@
           "t": "mc",
           "q": "It is ____ a luxurious hotel that the cheapest suite is $1,000 per night.",
           "o": [
-            "such",
             "so",
             "too",
+            "such",
             "very"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "such + a + adjective + noun."
         },
@@ -1566,12 +1566,12 @@
           "t": "mc",
           "q": "He came into the room ____ quietly that no one heard him.",
           "o": [
-            "so",
             "such",
+            "so",
             "too",
             "very"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "so + adverb."
         }
@@ -1581,12 +1581,12 @@
           "t": "mc",
           "q": "Our neighbors made ____ noise that I couldn't sleep.",
           "o": [
-            "so much",
             "so many",
             "such",
+            "so much",
             "so"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Noise = noncount."
         },
@@ -1594,12 +1594,12 @@
           "t": "mc",
           "q": "There are ____ species of animals that it's impossible to count them all.",
           "o": [
-            "so many",
             "so much",
+            "so many",
             "such",
             "so"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Species = plural."
         },
@@ -1607,12 +1607,12 @@
           "t": "mc",
           "q": "The leather shoes were ____ a bargain that she bought three pairs.",
           "o": [
-            "such",
             "so",
             "too",
-            "very"
+            "very",
+            "such"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "such + a + noun."
         },
@@ -1620,12 +1620,12 @@
           "t": "mc",
           "q": "Combine: The children were tired after their school trip. They fell asleep on the bus.",
           "o": [
-            "The children were so tired after their school trip that they fell asleep on the bus.",
             "The children were such tired that they fell asleep.",
             "So tired children fell asleep.",
+            "The children were so tired after their school trip that they fell asleep on the bus.",
             "The children slept so that they were tired."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "so + adjective + that."
         },
@@ -1657,12 +1657,12 @@
           "t": "mc",
           "q": "Ahmed was so hungry that he ate ____.",
           "o": [
-            "three burgers and two sides of fries",
             "an apple",
             "nothing",
-            "soup only"
+            "soup only",
+            "three burgers and two sides of fries"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From the exercise."
         },

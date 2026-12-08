@@ -83,12 +83,12 @@
      "t": "mc",
      "q": "Where ____ you yesterday?",
      "o": [
-      "were",
       "was",
+      "were",
       "did",
       "are"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "you = were."
     },
@@ -96,12 +96,12 @@
      "t": "mc",
      "q": "The food was delicious, but the service ____ very slow.",
      "o": [
-      "was",
       "were",
+      "was",
       "did",
       "are"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "service = it."
     },
@@ -164,12 +164,12 @@
      "t": "mc",
      "q": "Who was the first person you talked to on the phone today?",
      "o": [
-      "A memory question about today.",
       "A question about next week.",
       "A grammar rule.",
+      "A memory question about today.",
       "A chant."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Remember!"
     }
@@ -179,12 +179,12 @@
      "t": "mc",
      "q": "How long was the trip to the zoo? It was ____ hours.",
      "o": [
-      "two",
       "twenty",
       "twelve",
+      "two",
       "four"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "In the conversation."
     },
@@ -349,12 +349,12 @@
      "t": "mc",
      "q": "Walter wanted to try ____ food.",
      "o": [
-      "vegetarian",
       "spicy",
+      "vegetarian",
       "fast",
       "sweet"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "No meat."
     },
@@ -379,12 +379,12 @@
      "t": "mc",
      "q": "In the end, everyone ate at the ____.",
      "o": [
-      "food court",
       "Italian restaurant",
       "Chinese restaurant",
-      "hotel"
+      "hotel",
+      "food court"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Sandwiches, noodles, salad."
     }
@@ -394,12 +394,12 @@
      "t": "mc",
      "q": "Walter's friends looked at him as if it was his ____.",
      "o": [
-      "fault",
       "idea",
+      "fault",
       "food",
       "game"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Two restaurants failed!"
     },
@@ -417,12 +417,12 @@
      "t": "mc",
      "q": "Walter got a ____ at the food court.",
      "o": [
-      "salad",
       "sandwich",
+      "salad",
       "noodles",
       "pizza"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Vegetarian choice."
     }
@@ -523,12 +523,12 @@
      "t": "mc",
      "q": "The writing task is a story about something funny or ____.",
      "o": [
-      "unexpected",
       "boring",
       "usual",
+      "unexpected",
       "slow"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Surprising!"
     },
@@ -536,12 +536,12 @@
      "t": "mc",
      "q": "A story uses the simple ____ for the events.",
      "o": [
-      "past",
       "present",
+      "past",
       "future",
       "progressive only"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "It happened!"
     },
@@ -549,12 +549,12 @@
      "t": "mc",
      "q": "Which helps the order of a story?",
      "o": [
-      "first, next, then, after that, finally",
       "and, and, and",
+      "first, next, then, after that, finally",
       "very, very, very",
       "if, if, if"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Sequence words."
     },
@@ -574,12 +574,12 @@
      "t": "mc",
      "q": "Before writing, you write ____ about the place, people, problem, and ending.",
      "o": [
-      "notes",
       "poems",
       "songs",
-      "tests"
+      "tests",
+      "notes"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Plan first."
     },
@@ -604,12 +604,12 @@
      "t": "mc",
      "q": "Which is a good story question to plan?",
      "o": [
-      "What happened next?",
       "What is 2+2?",
+      "What happened next?",
       "What color is the pen?",
       "What time is class?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Events in order."
     }
@@ -619,12 +619,12 @@
      "t": "mc",
      "q": "The last part of a story is the ____.",
      "o": [
-      "ending",
       "title",
       "list",
+      "ending",
       "question"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The finish."
     },
@@ -642,12 +642,12 @@
      "t": "mc",
      "q": "A good story for this task is ____.",
      "o": [
-      "funny or unexpected",
       "only sad",
       "only about food",
+      "funny or unexpected",
       "very long and boring"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Make the class smile!"
     }
@@ -788,12 +788,12 @@
      "t": "mc",
      "q": "breeze means ____.",
      "o": [
-      "light wind",
       "strong rain",
       "hot sun",
+      "light wind",
       "cold snow"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Feelin' the ocean breeze."
     },
@@ -871,12 +871,12 @@
      "t": "mc",
      "q": "free means ____.",
      "o": [
-      "with no problems or things to do",
       "very busy",
+      "with no problems or things to do",
       "very tired",
       "very cold"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "I feel so free."
     },

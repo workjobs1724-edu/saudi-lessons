@@ -115,12 +115,12 @@
      "t": "mc",
      "q": "Where is Dan?",
      "o": [
-      "New York",
       "London",
+      "New York",
       "Paris",
       "Cairo"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Times Square."
     },
@@ -128,12 +128,12 @@
      "t": "mc",
      "q": "The man from China is ____.",
      "o": [
-      "on business",
       "a tourist",
+      "on business",
       "on vacation",
       "a student"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Not a tourist."
     },
@@ -166,12 +166,12 @@
      "t": "mc",
      "q": "What is the capital of France?",
      "o": [
-      "Paris",
       "London",
+      "Paris",
       "Madrid",
       "Rome"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Look at the chart."
     },
@@ -179,12 +179,12 @@
      "t": "mc",
      "q": "A person from Canada is ____.",
      "o": [
-      "Canadian",
       "Chinese",
       "American",
+      "Canadian",
       "Mexican"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Look at the chart."
     },
@@ -413,12 +413,12 @@
      "t": "mc",
      "q": "Where ____ he from? He's from Vietnam.",
      "o": [
-      "is",
       "are",
       "am",
+      "is",
       "be"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "he + is."
     },
@@ -426,12 +426,12 @@
      "t": "mc",
      "q": "In an email address, @ is said as ____.",
      "o": [
-      "at",
       "dot",
       "underscore",
-      "oh"
+      "oh",
+      "at"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "at."
     }
@@ -514,12 +514,12 @@
      "t": "mc",
      "q": "Manchester and Liverpool are in ____.",
      "o": [
-      "England",
       "Spain",
       "France",
-      "Brazil"
+      "Brazil",
+      "England"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Disagree with the book's sentence."
     },
@@ -687,12 +687,12 @@
      "t": "mc",
      "q": "Which country has the code 91?",
      "o": [
-      "India",
       "China",
       "Spain",
+      "India",
       "Mexico"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Look at the chart."
     },
@@ -710,12 +710,12 @@
      "t": "mc",
      "q": "(604) 943-2805: the part (604) is the ____.",
      "o": [
-      "area code",
       "country code",
       "cell number",
-      "email"
+      "email",
+      "area code"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "First part of the number."
     },
@@ -864,12 +864,12 @@
      "t": "mc",
      "q": "Where is Mahmoud from?",
      "o": [
-      "Egypt",
       "Saudi Arabia",
       "China",
+      "Egypt",
       "France"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From About the Conversation."
     },
@@ -884,12 +884,12 @@
      "t": "mc",
      "q": "____ = an expression to get someone's attention.",
      "o": [
-      "Excuse me",
       "How about you",
       "Guess what",
-      "You're welcome"
+      "You're welcome",
+      "Excuse me"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Before a question to a stranger."
     },
@@ -909,12 +909,12 @@
      "t": "mc",
      "q": "Is Hussain on business?",
      "o": [
-      "No, he's on vacation.",
       "Yes, he is.",
+      "No, he's on vacation.",
       "No, he's a student.",
       "He's a guide."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Are you on vacation? Yes."
     },
@@ -922,12 +922,12 @@
      "t": "mc",
      "q": "What's Hussain's nationality?",
      "o": [
-      "Saudi",
       "Egyptian",
       "English",
+      "Saudi",
       "Chinese"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From Saudi Arabia."
     },
@@ -975,12 +975,12 @@
      "t": "mc",
      "q": "A shuttle is ____.",
      "o": [
-      "a bus between two places",
       "a plane",
+      "a bus between two places",
       "a taxi",
       "a train to space"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Airport to city."
     },
@@ -1102,12 +1102,12 @@
      "t": "mc",
      "q": "Hannun is from ____.",
      "o": [
-      "Lapland",
       "Norway",
       "Russia",
+      "Lapland",
       "Canada"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A region in Finland."
     },
@@ -1115,12 +1115,12 @@
      "t": "mc",
      "q": "Lapland is in ____.",
      "o": [
-      "Finland",
       "France",
+      "Finland",
       "Spain",
       "Egypt"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "The country."
     },
@@ -1190,12 +1190,12 @@
      "t": "mc",
      "q": "A reindeer is ____.",
      "o": [
-      "a northern deer",
       "a kind of dog",
       "a big fish",
-      "a bird"
+      "a bird",
+      "a northern deer"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A deer."
     }
@@ -1215,12 +1215,12 @@
      "t": "mc",
      "q": "In the Arctic summer there is ____.",
      "o": [
-      "light all day",
       "dark all day",
       "rain all day",
+      "light all day",
       "snow all day"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The midnight sun."
     },
@@ -1338,12 +1338,12 @@
      "t": "mc",
      "q": "Which address is written correctly?",
      "o": [
-      "194 Tower Road",
       "194 tower road",
       "194 Tower road",
+      "194 Tower Road",
       "194 tower Road"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Street names take capitals."
     },
@@ -1351,12 +1351,12 @@
      "t": "mc",
      "q": "In (321) 867-4950, the 0 is said as ____.",
      "o": [
-      "oh or zero",
       "at",
+      "oh or zero",
       "dot",
       "dash"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Two ways to say 0."
     },
@@ -1383,12 +1383,12 @@
      "t": "mc",
      "q": "a.friend@mail.sa is said: a ____ friend at mail dot sa.",
      "o": [
-      "dot",
       "at",
+      "dot",
       "dash",
       "underscore"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": ". = dot."
     },
@@ -1437,12 +1437,12 @@
      "t": "mc",
      "q": "A class directory is ____.",
      "o": [
-      "a list of names and contact details",
       "a map of the school",
+      "a list of names and contact details",
       "a museum book",
       "a phone book of countries"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Names and details."
     },
@@ -1623,12 +1623,12 @@
      "t": "mc",
      "q": "Will you be my partner? ____ (refuse politely)",
      "o": [
-      "Sorry. I can't.",
       "Of course.",
       "Sure.",
+      "Sorry. I can't.",
       "No problem."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A polite no."
     },
@@ -1713,12 +1713,12 @@
      "t": "mc",
      "q": "A country poster needs all EXCEPT ____.",
      "o": [
-      "your favorite food",
       "capital",
       "population",
-      "main cities"
+      "main cities",
+      "your favorite food"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Not on the list."
     },

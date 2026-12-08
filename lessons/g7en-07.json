@@ -78,12 +78,12 @@
      "t": "mc",
      "q": "A place to take a walk is a ____.",
      "o": [
-      "park",
       "mall",
+      "park",
       "bank",
       "pharmacy"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Green and open."
     },
@@ -104,12 +104,12 @@
      "t": "mc",
      "q": "A place to exercise is a ____.",
      "o": [
-      "health club",
       "bookstore",
+      "health club",
       "restaurant",
       "post office"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Sports."
     },
@@ -155,12 +155,12 @@
      "t": "mc",
      "q": "Where do you live? I live ____ Park Street.",
      "o": [
-      "on",
       "in",
       "at",
+      "on",
       "from"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Street preposition."
     },
@@ -168,12 +168,12 @@
      "t": "mc",
      "q": "Are there any restaurants near here? Yes, there's a restaurant ____ Maple Avenue.",
      "o": [
-      "on",
       "in",
       "at",
+      "on",
       "under"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Street preposition."
     },
@@ -213,12 +213,12 @@
      "t": "mc",
      "q": "This neighborhood is great! It has ____.",
      "o": [
-      "everything",
       "nothing",
       "one store",
-      "no parks"
+      "no parks",
+      "everything"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the dialogue."
     },
@@ -332,12 +332,12 @@
      "t": "mc",
      "q": "I live ____ Jeddah. (city)",
      "o": [
-      "in",
       "on",
+      "in",
       "at",
       "from"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "City preposition."
     },
@@ -345,12 +345,12 @@
      "t": "mc",
      "q": "I live ____ the third floor.",
      "o": [
-      "on",
       "in",
       "at",
-      "between"
+      "between",
+      "on"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Floor preposition."
     },
@@ -358,12 +358,12 @@
      "t": "mc",
      "q": "The park is ____ the school. (on the other side)",
      "o": [
-      "across from",
       "between",
       "next to",
-      "far from"
+      "far from",
+      "across from"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Across."
     },
@@ -371,12 +371,12 @@
      "t": "mc",
      "q": "The pharmacy is ____ the bookstore. (beside it)",
      "o": [
-      "next to",
       "between",
       "far from",
-      "under"
+      "under",
+      "next to"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Beside."
     }
@@ -386,12 +386,12 @@
      "t": "mc",
      "q": "The airport is ____ town. (not close)",
      "o": [
-      "far from",
       "near",
+      "far from",
       "next to",
       "between"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Not close."
     },
@@ -422,12 +422,12 @@
      "t": "mc",
      "q": "The museum is ____ the hotel. (close)",
      "o": [
-      "near",
       "far from",
       "across",
-      "under"
+      "under",
+      "near"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Close."
     },
@@ -435,12 +435,12 @@
      "t": "mc",
      "q": "Which word has the stress on the second syllable?",
      "o": [
-      "museum",
       "airport",
       "restaurant",
+      "museum",
       "convenience"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "mu-SE-um."
     }
@@ -460,12 +460,12 @@
      "t": "mc",
      "q": "Which is an imperative for directions?",
      "o": [
-      "Turn left.",
       "The bank is on the corner.",
       "I live on Park Street.",
-      "There is a park."
+      "There is a park.",
+      "Turn left."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A command."
     },
@@ -559,12 +559,12 @@
      "t": "mc",
      "q": "In the listening you write the names of the places on the ____.",
      "o": [
-      "map",
       "board",
       "book",
+      "map",
       "wall"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Streets and places."
     },
@@ -596,12 +596,12 @@
      "t": "mc",
      "q": "A place to sleep when you travel is a ____.",
      "o": [
-      "hotel",
       "bank",
       "pharmacy",
-      "supermarket"
+      "supermarket",
+      "hotel"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Rooms for travelers."
     }
@@ -611,12 +611,12 @@
      "t": "mc",
      "q": "Where do you live? I live ____ Airport Road.",
      "o": [
-      "on",
       "in",
+      "on",
       "at",
       "near"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Street preposition."
     },
@@ -637,12 +637,12 @@
      "t": "mc",
      "q": "You are here on a map shows ____.",
      "o": [
-      "your starting point",
       "the airport",
+      "your starting point",
       "the hotel",
       "the end"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Where you start."
     },
@@ -669,12 +669,12 @@
      "t": "mc",
      "q": "Which question asks for a description?",
      "o": [
-      "What's your neighborhood like?",
       "Where do you live?",
       "Is there a bank?",
-      "How far is it?"
+      "How far is it?",
+      "What's your neighborhood like?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Like = describe."
     },
@@ -780,12 +780,12 @@
      "t": "mc",
      "q": "Where is Tom going?",
      "o": [
-      "Bedford Park",
       "The pharmacy",
       "The station",
-      "Home"
+      "Home",
+      "Bedford Park"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -806,12 +806,12 @@
      "t": "mc",
      "q": "How far away is Bedford Park?",
      "o": [
-      "About 15 minutes",
       "About an hour",
+      "About 15 minutes",
       "Very far",
       "Two hours"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Not far."
     },
@@ -831,12 +831,12 @@
      "t": "mc",
      "q": "By bus, Tom gets off at ____.",
      "o": [
-      "Dixie's Pharmacy",
       "52nd Street Station",
+      "Dixie's Pharmacy",
       "Bedford Park",
       "The hotel"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The bus stop."
     },
@@ -844,12 +844,12 @@
      "t": "mc",
      "q": "By subway, the park is ____ the station.",
      "o": [
-      "right across from",
       "far from",
+      "right across from",
       "next block from",
       "behind"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Right across."
     },
@@ -857,12 +857,12 @@
      "t": "mc",
      "q": "Does Luis take the bus or the subway?",
      "o": [
-      "The subway",
       "The bus",
       "A car",
-      "A taxi"
+      "A taxi",
+      "The subway"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "He lives there."
     },
@@ -915,12 +915,12 @@
      "t": "mc",
      "q": "Luis says Trust me because ____.",
      "o": [
-      "he lives in that neighborhood",
       "he is a bus driver",
       "he has a map",
+      "he lives in that neighborhood",
       "he works at the park"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -1052,12 +1052,12 @@
      "t": "mc",
      "q": "The Blue House is the house of ____.",
      "o": [
-      "Frida Kahlo",
       "John",
       "Francisco",
-      "The mayor"
+      "The mayor",
+      "Frida Kahlo"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A famous painter."
     },
@@ -1087,12 +1087,12 @@
      "t": "mc",
      "q": "Coyoacan has a busy ____ life.",
      "o": [
-      "cultural",
       "noisy",
       "quiet",
-      "small"
+      "small",
+      "cultural"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Theaters and galleries."
     },
@@ -1110,12 +1110,12 @@
      "t": "mc",
      "q": "Brooklyn has the best ____ anywhere.",
      "o": [
-      "pizzerias",
       "bridges",
+      "pizzerias",
       "museums",
       "lakes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Food."
     },
@@ -1143,12 +1143,12 @@
      "t": "mc",
      "q": "Coyoacan has an Olympic ____ and a gym.",
      "o": [
-      "pool",
       "lake",
       "bridge",
-      "rink"
+      "rink",
+      "pool"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "For swimming."
     },
@@ -1255,12 +1255,12 @@
      "t": "mc",
      "q": "Robert's neighborhood is ____.",
      "o": [
-      "historic",
       "modern",
       "new",
+      "historic",
       "small"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Old and important."
     },
@@ -1319,12 +1319,12 @@
      "t": "mc",
      "q": "In the postcard, they have modern stores. They = ____",
      "o": [
-      "traditional buildings",
       "the cafés",
+      "traditional buildings",
       "the schools",
       "the gardens"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1332,12 +1332,12 @@
      "t": "mc",
      "q": "There's a bus, but we ____ everywhere.",
      "o": [
-      "walk",
       "ride",
       "drive",
-      "run"
+      "run",
+      "walk"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the postcard."
     },
@@ -1345,12 +1345,12 @@
      "t": "mc",
      "q": "Robert's high school isn't ____ from his house.",
      "o": [
-      "far",
       "near",
       "across",
-      "next"
+      "next",
+      "far"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Close."
     },
@@ -1507,12 +1507,12 @@
      "t": "mc",
      "q": "Gino's Restaurant has ____ pizza in town. (good)",
      "o": [
-      "the best",
       "better",
       "gooder",
-      "the goodest"
+      "the goodest",
+      "the best"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Irregular superlative."
     },
@@ -1533,12 +1533,12 @@
      "t": "mc",
      "q": "Summer is ____ and ____ time of the year. (hot, dry)",
      "o": [
-      "the hottest, driest",
       "hotter, drier",
       "the most hot",
-      "more hot"
+      "more hot",
+      "the hottest, driest"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Superlatives."
     },
@@ -1546,12 +1546,12 @@
      "t": "mc",
      "q": "The supermarket is much ____ than the convenience store. (big)",
      "o": [
-      "bigger",
       "biger",
       "biggest",
-      "more big"
+      "more big",
+      "bigger"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Double the g."
     }
@@ -1561,12 +1561,12 @@
      "t": "mc",
      "q": "The bookstore is ____ than the library. (popular)",
      "o": [
-      "more popular",
       "popularer",
+      "more popular",
       "the most popular",
       "popular"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Long adjective."
     },
@@ -1574,12 +1574,12 @@
      "t": "mc",
      "q": "Don't eat there. That restaurant has ____ food in town. (bad)",
      "o": [
-      "the worst",
       "worse",
       "the baddest",
-      "badder"
+      "badder",
+      "the worst"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Irregular."
     },
@@ -1610,12 +1610,12 @@
      "t": "mc",
      "q": "A: The health club is older than the school. B: No, it isn't. It's ____. (new)",
      "o": [
-      "newer",
       "newest",
+      "newer",
       "more new",
       "the new"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Disagree."
     }

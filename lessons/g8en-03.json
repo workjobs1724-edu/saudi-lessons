@@ -93,12 +93,12 @@
      "t": "mc",
      "q": "Judy is a nurse. She is studying to be a child ____.",
      "o": [
-      "psychologist",
       "doctor",
+      "psychologist",
       "teacher",
       "lawyer"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Helps children with problems."
     },
@@ -106,12 +106,12 @@
      "t": "mc",
      "q": "Oscar organizes tours. He is a ____.",
      "o": [
-      "travel agent",
       "pilot",
       "waiter",
+      "travel agent",
       "reporter"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Trips."
     },
@@ -134,12 +134,12 @@
      "t": "mc",
      "q": "Lee Jinho has a lot of deadlines. His job is very ____.",
      "o": [
-      "stressful",
       "easy",
+      "stressful",
       "boring",
       "fun"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -147,12 +147,12 @@
      "t": "mc",
      "q": "Yousef Qassim's company builds ____.",
      "o": [
-      "roads and bridges",
       "houses",
       "schools",
-      "cars"
+      "cars",
+      "roads and bridges"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Construction."
     },
@@ -160,12 +160,12 @@
      "t": "mc",
      "q": "Which people want to change their jobs?",
      "o": [
-      "Hussain, Judy, Oscar, Rajesh, and Yousef",
       "Only Lee",
       "Nobody",
-      "Only Judy"
+      "Only Judy",
+      "Hussain, Judy, Oscar, Rajesh, and Yousef"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "They all study or hope for more."
     },
@@ -213,12 +213,12 @@
      "t": "mc",
      "q": "Yousef hopes to be the ____ of the company one day.",
      "o": [
-      "president",
       "driver",
       "reporter",
+      "president",
       "waiter"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The top job."
     },
@@ -338,12 +338,12 @@
      "t": "mc",
      "q": "My uncle is a writer. He ____ history books.",
      "o": [
-      "writes",
       "write",
       "writing",
+      "writes",
       "wrote"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "He + -s."
     },
@@ -351,12 +351,12 @@
      "t": "mc",
      "q": "Omar and Ali are engineers. They ____ for a construction company.",
      "o": [
-      "work",
       "works",
       "working",
-      "worked"
+      "worked",
+      "work"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "They, no -s."
     },
@@ -377,12 +377,12 @@
      "t": "mc",
      "q": "Fadwa is a teacher. She ____ in an elementary school.",
      "o": [
-      "teaches",
       "teachs",
       "teach",
-      "teaching"
+      "teaching",
+      "teaches"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "ch takes -es."
     }
@@ -392,12 +392,12 @@
      "t": "mc",
      "q": "He's a translator. He ____ five languages.",
      "o": [
-      "speaks",
       "speak",
+      "speaks",
       "speaking",
       "spoke"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "He + -s."
     },
@@ -405,12 +405,12 @@
      "t": "mc",
      "q": "What does Fahad do? He's a ____.",
      "o": [
-      "waiter",
       "wait",
       "waiting",
-      "waits"
+      "waits",
+      "waiter"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "The profession noun."
     },
@@ -431,12 +431,12 @@
      "t": "mc",
      "q": "My brother works in a bank. He's a teller, but he ____ to be a manager.",
      "o": [
-      "wants",
       "want",
       "wanting",
-      "wanted"
+      "wanted",
+      "wants"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "He + -s."
     },
@@ -579,12 +579,12 @@
      "t": "mc",
      "q": "A lawyer works with ____.",
      "o": [
-      "the law",
       "food",
       "cars",
-      "animals"
+      "animals",
+      "the law"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Courts."
     },
@@ -592,12 +592,12 @@
      "t": "mc",
      "q": "I want to be a pilot. In fast speech want to sounds like ____.",
      "o": [
-      "wanna",
       "wanted",
       "wanting",
-      "wants"
+      "wants",
+      "wanna"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Reduction."
     },
@@ -605,12 +605,12 @@
      "t": "mc",
      "q": "Which job helps sick people?",
      "o": [
-      "doctor",
       "lawyer",
       "pilot",
+      "doctor",
       "waiter"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Hospital."
     },
@@ -630,12 +630,12 @@
      "t": "mc",
      "q": "A person who talks well in front of people is a good ____.",
      "o": [
-      "speaker",
       "listener",
+      "speaker",
       "writer",
       "reader"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Speaks."
     },
@@ -643,12 +643,12 @@
      "t": "mc",
      "q": "Which is an interesting job for a person who loves questions and stories?",
      "o": [
-      "journalist",
       "driver",
       "farmer",
+      "journalist",
       "cook"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "News stories."
     },
@@ -663,12 +663,12 @@
      "t": "mc",
      "q": "What do you want to be? I want to be an ____.",
      "o": [
-      "engineer",
       "engineering",
       "engines",
+      "engineer",
       "engine"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The job noun."
     }
@@ -688,12 +688,12 @@
      "t": "mc",
      "q": "Your parent's father is your ____.",
      "o": [
-      "grandfather",
       "uncle",
+      "grandfather",
       "cousin",
       "brother"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Grand."
     },
@@ -813,12 +813,12 @@
      "t": "mc",
      "q": "What does David want to be?",
      "o": [
-      "A pilot like his dad",
       "A writer",
+      "A pilot like his dad",
       "A teacher",
       "An engineer"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Just like my dad."
     },
@@ -826,12 +826,12 @@
      "t": "mc",
      "q": "What does Ross's dad do?",
      "o": [
-      "He's a writer for a sports magazine",
       "He's a pilot",
+      "He's a writer for a sports magazine",
       "He's a teacher",
       "He's a scientist"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -851,12 +851,12 @@
      "t": "mc",
      "q": "What does Ross want to be?",
      "o": [
-      "A chemistry teacher",
       "A pilot",
       "A writer",
+      "A chemistry teacher",
       "A doctor"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "He loves experiments."
     },
@@ -864,12 +864,12 @@
      "t": "mc",
      "q": "Yeah means ____.",
      "o": [
-      "yes",
       "no",
       "maybe",
-      "hello"
+      "hello",
+      "yes"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -877,12 +877,12 @@
      "t": "mc",
      "q": "You know is used to ____.",
      "o": [
-      "explain something you just said",
       "ask a question",
       "say goodbye",
+      "explain something you just said",
       "spell a name"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -890,12 +890,12 @@
      "t": "mc",
      "q": "Which is a good response to Ross's idea?",
      "o": [
-      "Yeah, teaching is an interesting job.",
       "That's a terrible idea.",
       "Teachers don't work.",
-      "Chemistry is bad."
+      "Chemistry is bad.",
+      "Yeah, teaching is an interesting job."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Positive."
     },
@@ -935,12 +935,12 @@
      "t": "mc",
      "q": "Ross loves doing experiments and teaching ____.",
      "o": [
-      "kids",
       "pilots",
+      "kids",
       "writers",
       "planes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Children."
     },
@@ -1035,12 +1035,12 @@
      "t": "mc",
      "q": "Saudi Arabia's vision has ____ themes.",
      "o": [
-      "three",
       "two",
+      "three",
       "four",
       "five"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Society, economy, nation."
     },
@@ -1048,12 +1048,12 @@
      "t": "mc",
      "q": "Which is NOT one of the three themes?",
      "o": [
-      "A big army",
       "A good society",
+      "A big army",
       "A strong economy",
       "A determined nation"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1061,12 +1061,12 @@
      "t": "mc",
      "q": "The country started a Job Creation Team to ____.",
      "o": [
-      "help people find jobs",
       "build roads",
       "make films",
-      "teach English"
+      "teach English",
+      "help people find jobs"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Jobs."
     },
@@ -1109,12 +1109,12 @@
      "t": "mc",
      "q": "The education system was improved to fit with ____.",
      "o": [
-      "the jobs the economy needs",
       "old traditions",
+      "the jobs the economy needs",
       "foreign books",
       "sports"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1269,12 +1269,12 @@
      "t": "mc",
      "q": "Writing for a newspaper is fun ____ exciting.",
      "o": [
-      "and",
       "but",
       "because",
+      "and",
       "or"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Similar ideas."
     },
@@ -1295,12 +1295,12 @@
      "t": "mc",
      "q": "Journalists travel a lot ____ they need to discover stories.",
      "o": [
-      "because",
       "but",
       "and",
-      "or"
+      "or",
+      "because"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A reason."
     },
@@ -1308,12 +1308,12 @@
      "t": "mc",
      "q": "When you make notes, write ____.",
      "o": [
-      "key words only",
       "full sentences",
       "long paragraphs",
-      "everything"
+      "everything",
+      "key words only"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From exercise A."
     }
@@ -1323,12 +1323,12 @@
      "t": "mc",
      "q": "In the model text, a bad thing about being a journalist is ____.",
      "o": [
-      "a lot of deadlines",
       "traveling",
       "meeting people",
-      "writing stories"
+      "writing stories",
+      "a lot of deadlines"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The bad side."
     },
@@ -1359,12 +1359,12 @@
      "t": "mc",
      "q": "A satisfying job makes you feel ____.",
      "o": [
-      "good about your work",
       "tired",
       "angry",
-      "bored"
+      "bored",
+      "good about your work"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Satisfied."
     },
@@ -1404,12 +1404,12 @@
      "t": "mc",
      "q": "The model person wants to be a newspaper ____.",
      "o": [
-      "journalist",
       "pilot",
       "engineer",
+      "journalist",
       "nurse"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Writing stories."
     },
@@ -1529,12 +1529,12 @@
      "t": "mc",
      "q": "Is English a language ____ is easy to learn?",
      "o": [
-      "which",
       "who",
       "whose",
-      "where"
+      "where",
+      "which"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A thing."
     },
@@ -1542,12 +1542,12 @@
      "t": "mc",
      "q": "Would you like a job ____ has a large salary?",
      "o": [
-      "which",
       "who",
+      "which",
       "whose",
       "where"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A thing."
     },
@@ -1570,12 +1570,12 @@
      "t": "mc",
      "q": "My brother works in a store ____ sells furniture.",
      "o": [
-      "which",
       "who",
+      "which",
       "whose",
       "where"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A thing."
     },
@@ -1583,12 +1583,12 @@
      "t": "mc",
      "q": "The actor ____ is playing the lead role is very funny.",
      "o": [
-      "who",
       "which",
       "what",
-      "whose"
+      "whose",
+      "who"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A person."
     },
@@ -1596,12 +1596,12 @@
      "t": "mc",
      "q": "He works for a construction company ____ builds roads and bridges.",
      "o": [
-      "which",
       "who",
       "whose",
-      "where"
+      "where",
+      "which"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A thing."
     },
@@ -1620,12 +1620,12 @@
      "t": "mc",
      "q": "I like people who are ____.",
      "o": [
-      "friendly",
       "furniture",
       "fast cars",
-      "money"
+      "money",
+      "friendly"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "People are friendly."
     }
@@ -1646,12 +1646,12 @@
      "t": "mc",
      "q": "I don't like books that are ____.",
      "o": [
-      "boring",
       "interesting",
       "funny",
+      "boring",
       "exciting"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Don't like."
     },

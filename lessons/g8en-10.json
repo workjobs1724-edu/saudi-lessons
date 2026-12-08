@@ -80,12 +80,12 @@
           "t": "mc",
           "q": "Where can you find a blender and a microwave?",
           "o": [
-            "Home Department",
             "Women's Department",
             "Men's Department",
-            "Accessories"
+            "Accessories",
+            "Home Department"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Appliances."
         },
@@ -93,12 +93,12 @@
           "t": "mc",
           "q": "Perfume is in ____.",
           "o": [
-            "accessories",
             "the Men's Department",
+            "accessories",
             "housewares",
             "furniture"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "With jewelry and makeup."
         },
@@ -119,12 +119,12 @@
           "t": "mc",
           "q": "Which pair of earrings does the girl prefer?",
           "o": [
-            "The gold ones",
             "The silver ones",
             "The cheap ones",
-            "The big ones"
+            "The big ones",
+            "The gold ones"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "I prefer the gold ones."
         }
@@ -134,12 +134,12 @@
           "t": "mc",
           "q": "What's wrong with the windbreaker?",
           "o": [
-            "It's too big",
             "It's too expensive",
             "It's too small",
-            "It's the wrong color"
+            "It's the wrong color",
+            "It's too big"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From the dialogue."
         },
@@ -147,12 +147,12 @@
           "t": "mc",
           "q": "A bargain is ____.",
           "o": [
-            "something good at a low price",
             "an expensive thing",
             "a broken thing",
-            "a gift"
+            "a gift",
+            "something good at a low price"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Cheap and good."
         },
@@ -160,12 +160,12 @@
           "t": "mc",
           "q": "Wallets are on sale now. On sale means ____.",
           "o": [
-            "at a lower price",
             "sold out",
             "new",
+            "at a lower price",
             "expensive"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Lower price."
         },
@@ -173,12 +173,12 @@
           "t": "mc",
           "q": "Take the escalator. It's on the second floor. An escalator is ____.",
           "o": [
-            "moving stairs",
             "an elevator door",
+            "moving stairs",
             "a store",
             "a sale"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Stairs."
         },
@@ -336,12 +336,12 @@
           "t": "mc",
           "q": "Is this Ali's windbreaker? Yes, it's ____.",
           "o": [
-            "his",
             "him",
+            "his",
             "he",
             "hers"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Ali is a boy."
         },
@@ -349,12 +349,12 @@
           "t": "mc",
           "q": "Whose windbreaker is this? It's ____.",
           "o": [
-            "Ali's",
             "Ali",
+            "Ali's",
             "he",
             "him"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Ali + 's."
         },
@@ -362,12 +362,12 @@
           "t": "mc",
           "q": "Are these your socks? They aren't ____.",
           "o": [
-            "mine",
             "my",
             "me",
+            "mine",
             "I"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "No noun after."
         },
@@ -375,12 +375,12 @@
           "t": "mc",
           "q": "I think they're Ali's. They're ____ size.",
           "o": [
-            "his",
             "him",
             "he",
-            "hers"
+            "hers",
+            "his"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Before a noun."
         }
@@ -390,12 +390,12 @@
           "t": "mc",
           "q": "My socks don't have holes. I think they're Fahd's. Are these yours? Yes, they smell like ____.",
           "o": [
-            "mine",
             "my",
             "me",
+            "mine",
             "I"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Like my socks."
         },
@@ -416,12 +416,12 @@
           "t": "mc",
           "q": "Which boots do you prefer? The leather ____.",
           "o": [
-            "ones",
             "one",
+            "ones",
             "it",
             "them"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Plural."
         },
@@ -429,12 +429,12 @@
           "t": "mc",
           "q": "The shoes are too big. Too means ____.",
           "o": [
-            "more than wanted",
             "a little",
             "not",
-            "very good"
+            "very good",
+            "more than wanted"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Too much."
         },
@@ -588,12 +588,12 @@
           "t": "mc",
           "q": "Linked sounds are pronounced ____.",
           "o": [
-            "together",
             "separately",
             "slowly",
-            "loudly"
+            "loudly",
+            "together"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Between words."
         },
@@ -601,12 +601,12 @@
           "t": "mc",
           "q": "A habit is ____.",
           "o": [
-            "something you do regularly",
             "a one-time event",
             "a store",
+            "something you do regularly",
             "a price"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Regular."
         },
@@ -639,12 +639,12 @@
           "t": "mc",
           "q": "The most expensive thing I ever bought was ____.",
           "o": [
-            "a phone",
             "free",
             "cheap",
+            "a phone",
             "on sale"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Your answer."
         },
@@ -652,12 +652,12 @@
           "t": "mc",
           "q": "Popular places for shopping are malls and ____.",
           "o": [
-            "souqs",
             "schools",
+            "souqs",
             "hospitals",
             "libraries"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Traditional markets."
         },
@@ -684,12 +684,12 @@
           "t": "mc",
           "q": "The hats are on sale has linked sounds between ____.",
           "o": [
-            "the words",
             "letters",
             "sentences",
+            "the words",
             "speakers"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Words join."
         },
@@ -798,12 +798,12 @@
           "t": "mc",
           "q": "What is the interviewer doing in the mall?",
           "o": [
-            "Doing a survey of teenage shopping habits",
             "Selling clothes",
+            "Doing a survey of teenage shopping habits",
             "Buying shoes",
             "Meeting friends"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From Teenage Express."
         },
@@ -811,12 +811,12 @@
           "t": "mc",
           "q": "Why doesn't Faisal shop online?",
           "o": [
-            "He doesn't trust the security features on the Internet",
             "He has no computer",
             "It is too expensive",
-            "He can't type"
+            "He can't type",
+            "He doesn't trust the security features on the Internet"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Trust."
         },
@@ -824,12 +824,12 @@
           "t": "mc",
           "q": "Faisal likes clothes that ____.",
           "o": [
-            "aren't too expensive and are comfortable",
             "are designer",
+            "aren't too expensive and are comfortable",
             "are very expensive",
             "are from the Internet"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "From the conversation."
         },
@@ -865,12 +865,12 @@
           "t": "mc",
           "q": "Not at all means ____.",
           "o": [
-            "yes, I agree to the request",
             "no, go away",
             "maybe later",
+            "yes, I agree to the request",
             "I don't know"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Agreeing."
         },
@@ -878,12 +878,12 @@
           "t": "mc",
           "q": "Not really is a polite way to say ____.",
           "o": [
-            "no",
             "yes",
             "maybe",
-            "always"
+            "always",
+            "no"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Real Talk."
         },
@@ -891,12 +891,12 @@
           "t": "mc",
           "q": "Stuff means ____.",
           "o": [
-            "things in general",
             "money only",
+            "things in general",
             "clothes only",
             "food only"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -1072,12 +1072,12 @@
           "t": "mc",
           "q": "Does Haraj only sell used items?",
           "o": [
-            "No, many so-called used items aren't used at all",
             "Yes, everything is old",
             "Only furniture",
+            "No, many so-called used items aren't used at all",
             "Only clothes"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From the text."
         },
@@ -1098,12 +1098,12 @@
           "t": "mc",
           "q": "Al-Thumairi is popular with ____.",
           "o": [
-            "tourists",
             "farmers",
             "children only",
+            "tourists",
             "pilots"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Souvenirs and antiques."
         }
@@ -1113,12 +1113,12 @@
           "t": "mc",
           "q": "Al-Deira market: everything is worth its weight in ____.",
           "o": [
-            "gold",
             "silver",
+            "gold",
             "water",
             "paper"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Literally."
         },
@@ -1126,12 +1126,12 @@
           "t": "mc",
           "q": "Where can you find a camel?",
           "o": [
-            "Souq Al-Jimal",
             "Al-Deira",
             "Haraj",
+            "Souq Al-Jimal",
             "the mall"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From the text."
         },
@@ -1139,12 +1139,12 @@
           "t": "mc",
           "q": "Al-Bat'ha sells electronics, watches, jewelry, perfume, furniture and ____.",
           "o": [
-            "food and bicycles",
             "camels",
             "gold only",
+            "food and bicycles",
             "books only"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "They sell it all."
         },
@@ -1152,12 +1152,12 @@
           "t": "mc",
           "q": "The main attraction of traditional markets for many visitors is ____.",
           "o": [
-            "the cultural experience",
             "the air conditioning",
             "the fast food",
-            "the parking"
+            "the parking",
+            "the cultural experience"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Meet people."
         },
@@ -1189,12 +1189,12 @@
           "t": "mc",
           "q": "A ridiculous price is ____.",
           "o": [
-            "very low, hard to believe",
             "very high",
+            "very low, hard to believe",
             "normal",
             "fixed"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "From the text."
         },
@@ -1308,12 +1308,12 @@
           "t": "mc",
           "q": "The writer can't stand malls because ____.",
           "o": [
-            "they're too crowded and it takes too long",
             "they are too cheap",
             "they are closed",
-            "they are small"
+            "they are small",
+            "they're too crowded and it takes too long"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Crowded."
         },
@@ -1321,12 +1321,12 @@
           "t": "mc",
           "q": "E-shopping is convenient, quick and ____.",
           "o": [
-            "easy",
             "slow",
             "dangerous",
-            "expensive"
+            "expensive",
+            "easy"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the text."
         },
@@ -1362,12 +1362,12 @@
           "t": "mc",
           "q": "The writer usually buys ____.",
           "o": [
-            "electronic stuff, bike accessories and sports clothes",
             "books",
+            "electronic stuff, bike accessories and sports clothes",
             "food",
             "toys"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "From the text."
         },
@@ -1388,12 +1388,12 @@
           "t": "mc",
           "q": "He saves money because he only buys ____.",
           "o": [
-            "what he wants",
             "expensive things",
+            "what he wants",
             "gifts",
             "sale items"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "No extra spending."
         },
@@ -1401,12 +1401,12 @@
           "t": "mc",
           "q": "In informal writing, you can refer to ____.",
           "o": [
-            "any person or people in general",
             "only the writer",
             "only the reader",
+            "any person or people in general",
             "children"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Writing Corner."
         },
@@ -1436,12 +1436,12 @@
           "t": "mc",
           "q": "In a store, you can try clothes ____ before you buy them.",
           "o": [
-            "on",
             "in",
             "at",
+            "on",
             "for"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "try on."
         },
@@ -1584,12 +1584,12 @@
           "t": "mc",
           "q": "Can I try these shoes on? Yes. What ____ do you take?",
           "o": [
-            "size",
             "color",
             "price",
+            "size",
             "brand"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Shoes."
         },
@@ -1597,12 +1597,12 @@
           "t": "mc",
           "q": "May I pay by check? Sorry, we only take ____.",
           "o": [
-            "cash and credit cards",
             "checks",
             "gifts",
+            "cash and credit cards",
             "coupons"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Not checks."
         },
@@ -1610,12 +1610,12 @@
           "t": "mc",
           "q": "Can you lend me some money? That depends. ____?",
           "o": [
-            "How much",
             "What color",
             "Where",
-            "When"
+            "When",
+            "How much"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Money."
         },
@@ -1664,12 +1664,12 @@
           "t": "mc",
           "q": "We may go shopping this evening. May shows ____.",
           "o": [
-            "possibility",
             "permission",
             "obligation",
+            "possibility",
             "ability"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Maybe."
         },
@@ -1677,12 +1677,12 @@
           "t": "mc",
           "q": "She might not come to class today. Might means she ____.",
           "o": [
-            "possibly won't come",
             "must come",
+            "possibly won't come",
             "always comes",
             "can't come ever"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Uncertain."
         },
@@ -1713,12 +1713,12 @@
           "t": "mc",
           "q": "Which is more formal?",
           "o": [
-            "May I use your computer?",
             "Can I use your computer?",
             "Gimme your computer",
+            "May I use your computer?",
             "I use your computer"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "May."
         },

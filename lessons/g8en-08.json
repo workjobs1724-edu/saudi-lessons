@@ -119,12 +119,12 @@
      "t": "mc",
      "q": "Sneezing and watery eyes are symptoms of a ____.",
      "o": [
-      "cold",
       "headache",
       "toothache",
-      "stomachache"
+      "stomachache",
+      "cold"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chart."
     },
@@ -132,12 +132,12 @@
      "t": "mc",
      "q": "A fever and a runny nose are symptoms of the ____.",
      "o": [
-      "flu",
       "cough",
+      "flu",
       "earache",
       "cold"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Sarah's illness."
     },
@@ -173,12 +173,12 @@
      "t": "mc",
      "q": "Sarah has a high temperature. What is her illness?",
      "o": [
-      "flu",
       "cold",
+      "flu",
       "headache",
       "cough"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Fever."
     },
@@ -199,12 +199,12 @@
      "t": "mc",
      "q": "A normal body temperature is ____.",
      "o": [
-      "37.0 degrees C",
       "40 degrees C",
       "30 degrees C",
-      "100 degrees C"
+      "100 degrees C",
+      "37.0 degrees C"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "98.6 F."
     },
@@ -212,12 +212,12 @@
      "t": "mc",
      "q": "You should drink a lot of ____.",
      "o": [
-      "liquids",
       "coffee",
       "soda",
+      "liquids",
       "milkshakes"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the doctor."
     },
@@ -247,12 +247,12 @@
      "t": "mc",
      "q": "What's the matter? means ____.",
      "o": [
-      "What's wrong?",
       "What time is it?",
+      "What's wrong?",
       "Where are you?",
       "How are you?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Same question."
     },
@@ -381,12 +381,12 @@
      "t": "mc",
      "q": "What should I do about my bad grades? You should ____.",
      "o": [
-      "study more",
       "sleep more",
       "play more",
-      "watch TV"
+      "watch TV",
+      "study more"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the grammar box."
     },
@@ -394,12 +394,12 @@
      "t": "mc",
      "q": "I have a headache. You should take some ____.",
      "o": [
-      "aspirin",
       "food",
       "water bottles",
-      "books"
+      "books",
+      "aspirin"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "For pain."
     },
@@ -407,12 +407,12 @@
      "t": "mc",
      "q": "Ahmed has a toothache. He should go to the ____.",
      "o": [
-      "dentist",
       "mall",
       "doctor for eyes",
-      "gym"
+      "gym",
+      "dentist"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Teeth."
     },
@@ -420,12 +420,12 @@
      "t": "mc",
      "q": "The children have sore throats. They should drink ____.",
      "o": [
-      "warm liquids",
       "cold soda",
       "nothing",
+      "warm liquids",
       "juice with ice"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Warm."
     }
@@ -448,12 +448,12 @@
      "t": "mc",
      "q": "Faisal is afraid of shots. He should take some ____ instead.",
      "o": [
-      "pills",
       "water",
       "food",
+      "pills",
       "candy"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Not a needle."
     },
@@ -461,12 +461,12 @@
      "t": "mc",
      "q": "Mariam has a stomachache. She ____ eat anything right now.",
      "o": [
-      "shouldn't",
       "should",
       "must",
+      "shouldn't",
       "can"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "No food."
     },
@@ -620,12 +620,12 @@
      "t": "mc",
      "q": "A backache is pain in the ____.",
      "o": [
-      "back",
       "head",
       "stomach",
+      "back",
       "ear"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Body part."
     },
@@ -633,12 +633,12 @@
      "t": "mc",
      "q": "Which word starts with the st- blend?",
      "o": [
-      "stomach",
       "sneeze",
       "sleepy",
+      "stomach",
       "swallow"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "s + t."
     },
@@ -674,12 +674,12 @@
      "t": "mc",
      "q": "Which word starts with the sl- blend?",
      "o": [
-      "sleepy",
       "swallow",
+      "sleepy",
       "stomach",
       "sneeze"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "s + l."
     },
@@ -687,12 +687,12 @@
      "t": "mc",
      "q": "Healthy means ____.",
      "o": [
-      "well, not sick",
       "very tired",
+      "well, not sick",
       "hungry",
       "angry"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Not ill."
     },
@@ -735,12 +735,12 @@
      "t": "mc",
      "q": "What was the matter with you? I had ____.",
      "o": [
-      "the flu",
       "a good time",
+      "the flu",
       "dinner",
       "a party"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "An illness."
     },
@@ -847,12 +847,12 @@
      "t": "mc",
      "q": "How does Bud feel?",
      "o": [
-      "Terrible",
       "Great",
       "Fine",
+      "Terrible",
       "Happy"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -860,12 +860,12 @@
      "t": "mc",
      "q": "What's wrong with him?",
      "o": [
-      "He has a stomachache and feels like vomiting",
       "He has a toothache",
+      "He has a stomachache and feels like vomiting",
       "He has a cold",
       "He broke his leg"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -873,12 +873,12 @@
      "t": "mc",
      "q": "The doctor gave him ____.",
      "o": [
-      "a prescription for some medicine",
       "an aspirin only",
+      "a prescription for some medicine",
       "a shot",
       "water"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the doctor."
     },
@@ -886,12 +886,12 @@
      "t": "mc",
      "q": "The doctor said he should have only ____.",
      "o": [
-      "tea, toast, rice, and things like that",
       "seafood and steak",
       "ice cream and cake",
-      "pizza"
+      "pizza",
+      "tea, toast, rice, and things like that"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Light food."
     }
@@ -914,12 +914,12 @@
      "t": "mc",
      "q": "What did Omar want to do?",
      "o": [
-      "Invite Bud to go out for dinner",
       "Go to the doctor",
       "Cook at home",
-      "Sleep"
+      "Sleep",
+      "Invite Bud to go out for dinner"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "That's a shame!"
     },
@@ -985,12 +985,12 @@
      "t": "mc",
      "q": "An all-you-can-eat buffet means ____.",
      "o": [
-      "pay once, eat as much as you like",
       "free food",
+      "pay once, eat as much as you like",
       "one small plate",
       "cooking at home"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Eat a lot."
     },
@@ -1104,12 +1104,12 @@
      "t": "mc",
      "q": "The symptoms of a cold and the flu are ____.",
      "o": [
-      "very similar",
       "completely different",
       "always the same",
-      "never confused"
+      "never confused",
+      "very similar"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1117,12 +1117,12 @@
      "t": "mc",
      "q": "A person sneezing transmits the infection through ____.",
      "o": [
-      "the air",
       "water",
       "food",
+      "the air",
       "letters"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "In the air."
     },
@@ -1130,12 +1130,12 @@
      "t": "mc",
      "q": "Colds usually last ____.",
      "o": [
-      "five to seven days",
       "one day",
       "two weeks",
+      "five to seven days",
       "a month"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1143,12 +1143,12 @@
      "t": "mc",
      "q": "Medicines cannot cure the cold. They provide ____.",
      "o": [
-      "temporary relief from symptoms",
       "a full cure",
       "a vaccine",
-      "nothing"
+      "nothing",
+      "temporary relief from symptoms"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Temporary."
     }
@@ -1197,12 +1197,12 @@
      "t": "mc",
      "q": "The 1919 flu affected younger people more because ____.",
      "o": [
-      "their bodies didn't have defenses against the virus",
       "they went out more",
+      "their bodies didn't have defenses against the virus",
       "they were weaker",
       "they ate badly"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "No defenses."
     },
@@ -1353,12 +1353,12 @@
      "t": "mc",
      "q": "Heat exhaustion comes from ____.",
      "o": [
-      "too many hours in the hot sun",
       "cold weather",
       "eating sugar",
-      "running"
+      "running",
+      "too many hours in the hot sun"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1366,12 +1366,12 @@
      "t": "mc",
      "q": "Which is a symptom of heat exhaustion?",
      "o": [
-      "Sweating a lot",
       "A sore throat",
+      "Sweating a lot",
       "A toothache",
       "A runny nose"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1379,12 +1379,12 @@
      "t": "mc",
      "q": "First, you should get out of the sun and find ____.",
      "o": [
-      "a cool or air-conditioned place",
       "a warm room",
       "the beach",
-      "a bus"
+      "a bus",
+      "a cool or air-conditioned place"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Cool."
     },
@@ -1407,12 +1407,12 @@
      "t": "mc",
      "q": "Lie down and put your feet up. This prevents ____.",
      "o": [
-      "shock or fainting",
       "sunburn",
       "sweating",
-      "thirst"
+      "thirst",
+      "shock or fainting"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1433,12 +1433,12 @@
      "t": "mc",
      "q": "Bullet points make a list ____.",
      "o": [
-      "clear and simple to read",
       "long and hard",
       "in order of time",
-      "numbered"
+      "numbered",
+      "clear and simple to read"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From Writing Corner."
     },
@@ -1482,12 +1482,12 @@
      "t": "mc",
      "q": "With short phrases, ____ punctuation after each bullet point.",
      "o": [
-      "do not use",
       "always use",
       "use two",
+      "do not use",
       "use a comma"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Writing Corner."
     },
@@ -1650,12 +1650,12 @@
      "t": "mc",
      "q": "Charles sat next to Sam on the bus. Replace Sam: Charles sat next to ____.",
      "o": [
-      "me",
       "I",
+      "me",
       "my",
       "mine"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "After next to."
     },
@@ -1663,12 +1663,12 @@
      "t": "mc",
      "q": "Mr. Parker told my classmates and I to put on our jackets. Replace my classmates and I: Mr. Parker told ____.",
      "o": [
-      "us",
       "we",
+      "us",
       "our",
       "ours"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Object."
     },
@@ -1676,12 +1676,12 @@
      "t": "mc",
      "q": "I didn't listen to Mr. Parker. Replace Mr. Parker: I didn't listen to ____.",
      "o": [
-      "him",
       "he",
+      "him",
       "his",
       "her"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Object, man."
     }
@@ -1691,12 +1691,12 @@
      "t": "mc",
      "q": "Tom likes football. Replace Tom: ____ likes football.",
      "o": [
-      "He",
       "Him",
       "His",
+      "He",
       "Her"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Subject."
     },
@@ -1704,12 +1704,12 @@
      "t": "mc",
      "q": "It's not Tom's football. It's mine. Mine is a ____.",
      "o": [
-      "possessive pronoun",
       "subject pronoun",
       "object pronoun",
+      "possessive pronoun",
       "verb"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Takes the place of a noun."
     },
@@ -1717,12 +1717,12 @@
      "t": "mc",
      "q": "The doctor gave Sam a prescription. Replace Sam: The doctor gave ____ a prescription.",
      "o": [
-      "him",
       "he",
       "his",
+      "him",
       "her"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Object."
     },
@@ -1730,12 +1730,12 @@
      "t": "mc",
      "q": "Everyone in my class caught the virus. Replace the virus: Everyone caught ____.",
      "o": [
-      "it",
       "its",
       "they",
-      "them"
+      "them",
+      "it"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "One thing."
     },
@@ -1765,12 +1765,12 @@
      "t": "mc",
      "q": "Which possessive pronoun belongs to she?",
      "o": [
-      "hers",
       "her",
       "she",
-      "its"
+      "its",
+      "hers"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "No noun after it."
     },

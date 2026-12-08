@@ -98,12 +98,12 @@
           "t": "mc",
           "q": "A quarter of the population cycles in:",
           "o": [
-            "Cambridge",
             "Hong Kong",
             "Mexico City",
-            "Tokyo"
+            "Tokyo",
+            "Cambridge"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "The university town."
         },
@@ -144,12 +144,12 @@
           "t": "mc",
           "q": "Which is NOT a quality-of-life indicator?",
           "o": [
-            "Fast food",
             "Clean air",
+            "Fast food",
             "Schools",
             "Green areas"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Check the chart."
         },
@@ -176,12 +176,12 @@
           "t": "mc",
           "q": "Hong Kong's crime rate is ____ than Tokyo's.",
           "o": [
-            "lower",
             "higher",
             "the same as",
+            "lower",
             "double"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "One of the safest cities."
         },
@@ -347,12 +347,12 @@
           "t": "mc",
           "q": "Planes are ____ means of transport.",
           "o": [
-            "the fastest",
             "faster",
             "fastest than",
-            "the fast"
+            "the fast",
+            "the fastest"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "The superlative."
         },
@@ -383,12 +383,12 @@
           "t": "mc",
           "q": "Do you know where the nearest bank ____?",
           "o": [
-            "is",
             "is it",
+            "is",
             "it is?",
             "be"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "No inversion in indirect questions."
         }
@@ -398,12 +398,12 @@
           "t": "mc",
           "q": "'Just as...as' means the two things are:",
           "o": [
-            "the same",
             "very different",
             "opposite",
+            "the same",
             "unrelated"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "The hostel is just as comfortable as the hotel."
         },
@@ -428,12 +428,12 @@
           "t": "mc",
           "q": "Many people say Sao Paulo has the ____ traffic in the world.",
           "o": [
-            "worst",
             "worse",
+            "worst",
             "baddest",
             "most bad"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "bad → worst."
         },
@@ -579,12 +579,12 @@
           "t": "mc",
           "q": "Yousef earns about ____ a month.",
           "o": [
-            "$1,500",
             "$450",
+            "$1,500",
             "$900",
             "$350"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From his part-time job."
         },
@@ -602,12 +602,12 @@
           "t": "mc",
           "q": "Which place has parking available?",
           "o": [
-            "The studio apartment",
             "The room near the university",
+            "The studio apartment",
             "The one-bedroom apartment",
             "None"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Below the building."
         },
@@ -615,12 +615,12 @@
           "t": "mc",
           "q": "In Curitiba, Brazil, people get ____ when they recycle.",
           "o": [
-            "bus coupons",
             "money only",
             "trees",
+            "bus coupons",
             "food"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From the listening."
         }
@@ -647,12 +647,12 @@
           "t": "mc",
           "q": "'Where is the museum?' has ____ intonation.",
           "o": [
-            "falling",
             "rising",
             "flat",
+            "falling",
             "no"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Information questions go down."
         },
@@ -679,12 +679,12 @@
           "t": "mc",
           "q": "The class vote is about:",
           "o": [
-            "which place is best for Yousef",
             "the best restaurant",
             "the best team",
-            "the best film"
+            "the best film",
+            "which place is best for Yousef"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Step 2 of the activity."
         },
@@ -808,12 +808,12 @@
           "t": "mc",
           "q": "How long has Adel lived in the suburbs?",
           "o": [
-            "About two years",
             "Six months",
+            "About two years",
             "Ten years",
             "All his life"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Since he started college."
         },
@@ -831,12 +831,12 @@
           "t": "mc",
           "q": "What doesn't Adel like about the suburbs?",
           "o": [
-            "Commuting to college",
             "The neighbors",
+            "Commuting to college",
             "The noise",
             "The mall"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The only thing is that..."
         },
@@ -844,12 +844,12 @@
           "t": "mc",
           "q": "Faris lives near:",
           "o": [
-            "the Rangers' stadium",
             "the airport",
+            "the Rangers' stadium",
             "the beach",
             "the university"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Two blocks away."
         }
@@ -889,12 +889,12 @@
           "t": "mc",
           "q": "'Run down' means:",
           "o": [
-            "in need of fixing",
             "very modern",
+            "in need of fixing",
             "very big",
             "very clean"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -1060,12 +1060,12 @@
           "t": "mc",
           "q": "Jeddah is the gateway to:",
           "o": [
-            "the Holy City of Makkah",
             "Riyadh",
             "Abha",
-            "Dammam"
+            "Dammam",
+            "the Holy City of Makkah"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Millions of pilgrims pass through."
         },
@@ -1073,12 +1073,12 @@
           "t": "mc",
           "q": "Bayt Naseef today houses:",
           "o": [
-            "a historic museum",
             "a mall",
             "a stadium",
-            "a university"
+            "a university",
+            "a historic museum"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "In Al-Balad."
         }
@@ -1088,12 +1088,12 @@
           "t": "mc",
           "q": "Which can a visitor NOT do yet according to the article?",
           "o": [
-            "Visit the finished Kingdom Tower",
             "See King Fahd's Fountain",
+            "Visit the finished Kingdom Tower",
             "Shop in Al-Balad",
             "Meet people from different cultures"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "It is only planned."
         },
@@ -1118,12 +1118,12 @@
           "t": "mc",
           "q": "'A leading destination' means:",
           "o": [
-            "most important",
             "winning",
+            "most important",
             "popular only",
             "far"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Context meaning."
         },
@@ -1268,12 +1268,12 @@
           "t": "mc",
           "q": "An asset is:",
           "o": [
-            "an advantage a place has",
             "a problem",
             "a plan",
-            "a person"
+            "a person",
+            "an advantage a place has"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Like natural resources."
         },
@@ -1291,12 +1291,12 @@
           "t": "mc",
           "q": "The first paragraph of an essay:",
           "o": [
-            "presents the main idea",
             "sums up",
+            "presents the main idea",
             "gives examples only",
             "asks questions"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The introduction."
         },
@@ -1304,12 +1304,12 @@
           "t": "mc",
           "q": "Which is an aim in the extract?",
           "o": [
-            "There will be more libraries and museums.",
             "Saudi Arabia has oil.",
             "Families are strong.",
-            "The location is good."
+            "The location is good.",
+            "There will be more libraries and museums."
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "A future goal."
         }
@@ -1319,12 +1319,12 @@
           "t": "mc",
           "q": "A paragraph in the body usually has:",
           "o": [
-            "a topic sentence",
             "a title",
             "a rhyme",
-            "a picture"
+            "a picture",
+            "a topic sentence"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "It develops a specific topic."
         },
@@ -1349,12 +1349,12 @@
           "t": "mc",
           "q": "In exercise A, your chart is organized around:",
           "o": [
-            "themes like Education and Tourism",
             "names",
+            "themes like Education and Tourism",
             "dates",
             "prices"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Family and Community, Environment, etc."
         },
@@ -1381,12 +1381,12 @@
           "t": "mc",
           "q": "Your essay should include:",
           "o": [
-            "how good citizens can help achieve the aims",
             "only problems",
             "only history",
+            "how good citizens can help achieve the aims",
             "nothing personal"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Exercise C."
         },
@@ -1591,12 +1591,12 @@
           "t": "mc",
           "q": "The Great Pyramid of Giza is one of the Seven Wonders of ____ Ancient World.",
           "o": [
-            "the",
             "a",
             "an",
-            "no article"
+            "no article",
+            "the"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "A known group."
         },
@@ -1623,12 +1623,12 @@
           "t": "mc",
           "q": "Which is correct?",
           "o": [
-            "The coral reefs in the Red Sea are popular.",
             "The coral reefs in Red Sea are popular.",
             "Coral reefs in the Red Sea the are popular.",
+            "The coral reefs in the Red Sea are popular.",
             "The Red Sea the coral reefs."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "the + sea name."
         },

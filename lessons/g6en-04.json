@@ -122,10 +122,10 @@
      "o": [
       "watch",
       "am watching",
-      "was watching",
-      "watched"
+      "watched",
+      "was watching"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Long action."
     },
@@ -133,12 +133,12 @@
      "t": "mc",
      "q": "A person who travels in space is an:",
      "o": [
-      "astronaut",
       "analyst",
       "farmer",
-      "engineer"
+      "engineer",
+      "astronaut"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -154,11 +154,11 @@
      "q": "What does a satellite do?",
      "o": [
       "sells tickets",
+      "sends signals from space",
       "cooks",
-      "grows food",
-      "sends signals from space"
+      "grows food"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Vocabulary."
     }
@@ -181,12 +181,12 @@
      "t": "mc",
      "q": "Choose: I ___ sleeping when the message arrived.",
      "o": [
+      "was",
       "did",
       "am",
-      "was",
       "were"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Singular."
     },
@@ -218,11 +218,11 @@
      "q": "Choose the correct sentence.",
      "o": [
       "The robot is work while tested.",
-      "The robot were work.",
       "The robot was working while the engineer tested it.",
+      "The robot were work.",
       "The robot working while the engineer test it."
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "صعب",
      "hint": "Both tenses."
     },
@@ -230,12 +230,12 @@
      "t": "mc",
      "q": "A robotics engineer designs:",
      "o": [
-      "robots",
       "clothes",
+      "robots",
       "boats",
       "houses"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -250,12 +250,12 @@
      "t": "mc",
      "q": "A cybersecurity analyst protects:",
      "o": [
+      "computer information",
       "farm animals",
       "books",
-      "cars",
-      "computer information"
+      "cars"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -295,12 +295,12 @@
      "t": "mc",
      "q": "When joins a long action with a:",
      "o": [
-      "number",
       "short action",
+      "number",
       "noun",
       "name"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Rule."
     },
@@ -438,11 +438,11 @@
      "q": "Choose: The firefighter ___ helped us was kind.",
      "o": [
       "whose",
-      "who",
       "which",
-      "where"
+      "where",
+      "who"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "People."
     },
@@ -450,12 +450,12 @@
      "t": "mc",
      "q": "Choose: The truck ___ was outside didn't move.",
      "o": [
-      "who",
       "which",
+      "who",
       "whom",
       "whose"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Things."
     },
@@ -471,11 +471,11 @@
      "q": "What does a police officer do?",
      "o": [
       "grows trees",
-      "writes poems",
       "keeps people safe",
+      "writes poems",
       "bakes bread"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Vocabulary."
     }
@@ -499,11 +499,11 @@
      "q": "What is Amal's mom?",
      "o": [
       "a doctor",
-      "an astronaut",
       "a cleaner",
+      "an astronaut",
       "a teacher"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -604,11 +604,11 @@
      "q": "Which word can we NOT use for people?",
      "o": [
       "that",
-      "which",
       "who",
-      "all can be used"
+      "all can be used",
+      "which"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Rule."
     },
@@ -787,12 +787,12 @@
      "t": "mc",
      "q": "What is phishing?",
      "o": [
-      "tricking people to give away information",
       "a kind of fishing",
       "a gift",
+      "tricking people to give away information",
       "a computer game"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Text."
     },
@@ -821,11 +821,11 @@
      "q": "The ratio 4:3 for firefighters means:",
      "o": [
       "3,000 then and 4,000 now",
-      "4 people",
       "4,000 then and 3,000 now",
+      "4 people",
       "equal"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "صعب",
      "hint": "Table."
     }
@@ -848,12 +848,12 @@
      "t": "mc",
      "q": "Why did the message seem strange?",
      "o": [
+      "Her name was spelled wrong",
       "It was too short",
       "It was in color",
-      "It was from her mom",
-      "Her name was spelled wrong"
+      "It was from her mom"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Text."
     },
@@ -861,12 +861,12 @@
      "t": "mc",
      "q": "What is Rana's mom?",
      "o": [
+      "a cybersecurity analyst",
       "a nurse",
       "a driver",
-      "a pilot",
-      "a cybersecurity analyst"
+      "a pilot"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Text."
     },
@@ -876,10 +876,10 @@
      "o": [
       "She was late",
       "She lost her phone",
-      "She did not send the message",
-      "She was angry at the weather"
+      "She was angry at the weather",
+      "She did not send the message"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Text."
     },
@@ -910,12 +910,12 @@
      "t": "mc",
      "q": "Which profession became more popular, by the table?",
      "o": [
+      "robotics engineer",
       "firefighter",
       "none",
-      "robotics engineer",
       "police officer"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Ratio."
     },
@@ -950,12 +950,12 @@
      "t": "mc",
      "q": "A secret word for an account is a:",
      "o": [
+      "password",
       "website",
       "ratio",
-      "password",
       "rocket"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },

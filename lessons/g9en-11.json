@@ -78,12 +78,12 @@
           "t": "mc",
           "q": "'To fit in' means:",
           "o": [
-            "to blend with others",
             "to exercise",
             "to wear tight clothes",
+            "to blend with others",
             "to leave"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Vocabulary."
         },
@@ -101,12 +101,12 @@
           "t": "mc",
           "q": "Sabah would rather save money for:",
           "o": [
-            "her daughter's college studies",
             "a car",
+            "her daughter's college studies",
             "a holiday",
             "jewelry"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Her choice."
         },
@@ -114,12 +114,12 @@
           "t": "mc",
           "q": "Conservationists are against the resort because:",
           "o": [
-            "it will interfere with the environment",
             "it is too small",
             "it is far away",
-            "it is expensive"
+            "it is expensive",
+            "it will interfere with the environment"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Their argument."
         }
@@ -159,12 +159,12 @@
           "t": "mc",
           "q": "A benefit of professional tennis for Fahd:",
           "o": [
-            "meeting interesting people",
             "no traveling",
             "no practice",
-            "free tickets"
+            "free tickets",
+            "meeting interesting people"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From quotation B."
         },
@@ -191,12 +191,12 @@
           "t": "mc",
           "q": "The Department of Roads says the highway will bring:",
           "o": [
-            "development",
             "pollution only",
             "silence",
-            "fewer jobs"
+            "fewer jobs",
+            "development"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Their argument."
         },
@@ -363,12 +363,12 @@
           "t": "mc",
           "q": "If Noura doesn't do the homework, she ____ fail. (possible)",
           "o": [
-            "may",
             "will",
             "is",
+            "may",
             "does"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "may/might for possible."
         },
@@ -376,12 +376,12 @@
           "t": "mc",
           "q": "I'd rather live in the country ____ live in the city.",
           "o": [
-            "than",
             "then",
             "that",
-            "to"
+            "to",
+            "than"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "rather... than."
         }
@@ -391,12 +391,12 @@
           "t": "mc",
           "q": "If you mix flour and water, you end up with:",
           "o": [
-            "batter",
             "bread",
             "cake",
+            "batter",
             "soup"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From exercise A."
         },
@@ -570,12 +570,12 @@
           "t": "mc",
           "q": "The Farmers' Association says people will lose:",
           "o": [
-            "a scenic route",
             "their cars",
+            "a scenic route",
             "jobs",
             "money"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Their first argument."
         },
@@ -593,12 +593,12 @@
           "t": "mc",
           "q": "The Highway Department says the river:",
           "o": [
-            "is polluted already",
             "is clean",
             "will be cleaned",
+            "is polluted already",
             "has no fish"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Their reply."
         },
@@ -606,12 +606,12 @@
           "t": "mc",
           "q": "A consonant cluster example:",
           "o": [
-            "sp - speed",
             "sh - shop",
+            "sp - speed",
             "th - think",
             "ch - chair"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Pronunciation."
         }
@@ -651,12 +651,12 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "Have you ever had to make a difficult choice?",
             "What is your address?",
             "How old is your car?",
+            "Have you ever had to make a difficult choice?",
             "Where is the mall?"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From the list."
         },
@@ -683,12 +683,12 @@
           "t": "mc",
           "q": "In the discussion, you give:",
           "o": [
-            "reasons for your position",
             "only yes or no",
             "a song",
+            "reasons for your position",
             "a list of names"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Support one side."
         },
@@ -793,12 +793,12 @@
           "t": "mc",
           "q": "Faisal's plans are 'up in the air', meaning:",
           "o": [
-            "undecided",
             "flying",
+            "undecided",
             "cancelled",
             "secret"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -816,12 +816,12 @@
           "t": "mc",
           "q": "How many choices does Faisal have?",
           "o": [
-            "three",
             "two",
             "four",
-            "one"
+            "one",
+            "three"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Dinner, beach, airshow."
         },
@@ -829,12 +829,12 @@
           "t": "mc",
           "q": "What will happen if Faisal doesn't go to Fahd's dinner?",
           "o": [
-            "Fahd will be very hurt",
             "Nothing",
             "Fahd will be happy",
+            "Fahd will be very hurt",
             "The dinner is cancelled"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "One of his closest friends."
         }
@@ -1023,12 +1023,12 @@
           "t": "mc",
           "q": "The father was a:",
           "o": [
-            "goldsmith",
             "tailor",
+            "goldsmith",
             "miner",
             "teacher"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "His profession."
         },
@@ -1136,12 +1136,12 @@
           "t": "mc",
           "q": "By graduation, Albrecht's works were:",
           "o": [
-            "already known and earning high fees",
             "unknown",
+            "already known and earning high fees",
             "lost",
             "cheap"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Better than his professors'."
         },
@@ -1244,12 +1244,12 @@
           "t": "mc",
           "q": "Your life is a result of:",
           "o": [
-            "the choices you make",
             "luck only",
             "other people",
+            "the choices you make",
             "money"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "The first line."
         },
@@ -1280,12 +1280,12 @@
           "t": "mc",
           "q": "Before an important decision, you should:",
           "o": [
-            "list the positive and negative aspects",
             "decide fast",
+            "list the positive and negative aspects",
             "ask nobody",
             "guess"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From the article."
         }
@@ -1295,12 +1295,12 @@
           "t": "mc",
           "q": "'Deciding what to wear is easy.' Here 'deciding' is the:",
           "o": [
-            "subject",
             "object",
             "verb",
+            "subject",
             "preposition"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Gerund as subject."
         },
@@ -1357,12 +1357,12 @@
           "t": "mc",
           "q": "Which sentence has a gerund as an object?",
           "o": [
-            "You will consider wearing a jacket.",
             "Running is fun.",
+            "You will consider wearing a jacket.",
             "Before leaving, call me.",
             "He runs fast."
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "consider + gerund."
         },
@@ -1488,12 +1488,12 @@
           "t": "mc",
           "q": "If I ____ rich, I wouldn't have to work.",
           "o": [
-            "were",
             "am",
+            "were",
             "will be",
             "be"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Simple past for imaginary."
         },
@@ -1511,12 +1511,12 @@
           "t": "mc",
           "q": "I wish I ____ speak French.",
           "o": [
-            "could",
             "can",
             "will",
-            "shall"
+            "shall",
+            "could"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "wish + past."
         },
@@ -1524,12 +1524,12 @@
           "t": "mc",
           "q": "If people took the bus more often, there'd be less:",
           "o": [
-            "traffic",
             "money",
+            "traffic",
             "rain",
             "food"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "From the matching."
         }
@@ -1539,12 +1539,12 @@
           "t": "mc",
           "q": "The contraction of would is:",
           "o": [
-            "'d",
             "'ll",
             "'s",
-            "'re"
+            "'re",
+            "'d"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "I'd, you'd, they'd."
         },
@@ -1569,12 +1569,12 @@
           "t": "mc",
           "q": "Which shows an imaginary situation?",
           "o": [
-            "If they built a highway, farmers would be affected.",
             "If it rains, we stay home.",
             "Water boils at 100 degrees.",
+            "If they built a highway, farmers would be affected.",
             "He comes daily."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Past + would."
         },
@@ -1601,12 +1601,12 @@
           "t": "mc",
           "q": "Trevor never gets enough sleep. He wishes:",
           "o": [
-            "he could sleep more",
             "he had a job",
             "he worked more",
-            "he was rich"
+            "he was rich",
+            "he could sleep more"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Exercise C."
         },

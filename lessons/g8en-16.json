@@ -76,12 +76,12 @@
      "t": "mc",
      "q": "John has flown in a small plane.",
      "o": [
-      "No, never. This is his first time.",
       "Yes, many times.",
       "Yes, last year.",
+      "No, never. This is his first time.",
       "He is a pilot."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -102,12 +102,12 @@
      "t": "mc",
      "q": "Adnan rode a camel in ____.",
      "o": [
-      "Egypt",
       "Malaysia",
+      "Egypt",
       "Riyadh",
       "Morocco"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -115,12 +115,12 @@
      "t": "mc",
      "q": "Qassim and his family ate durian fruit in ____.",
      "o": [
-      "Malaysia",
       "Egypt",
       "Indonesia",
+      "Malaysia",
       "Thailand"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -130,12 +130,12 @@
      "t": "mc",
      "q": "A zorse is ____.",
      "o": [
-      "half zebra, half horse",
       "a wild horse",
       "a big zebra",
-      "a camel"
+      "a camel",
+      "half zebra, half horse"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -143,12 +143,12 @@
      "t": "mc",
      "q": "Faisal went on a desert safari ____ near Riyadh.",
      "o": [
-      "two years ago",
       "last week",
       "yesterday",
-      "next year"
+      "next year",
+      "two years ago"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "When?"
     },
@@ -156,12 +156,12 @@
      "t": "mc",
      "q": "Don hasn't tried cliff hanging because ____.",
      "o": [
-      "no ropes, no harness - he's not crazy",
       "he is busy",
       "it is expensive",
+      "no ropes, no harness - he's not crazy",
       "he is sick"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -206,12 +206,12 @@
      "t": "mc",
      "q": "Which is an animal?",
      "o": [
-      "zorse",
       "durian",
+      "zorse",
       "safari",
       "hang gliding"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Categories."
     },
@@ -317,12 +317,12 @@
      "t": "mc",
      "q": "Have you ever ____ a snake? (see)",
      "o": [
-      "seen",
       "saw",
       "see",
-      "seeing"
+      "seeing",
+      "seen"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Participle."
     },
@@ -330,12 +330,12 @@
      "t": "mc",
      "q": "No, I haven't. Have you? Yes, I ____ one in the desert. (see, last year)",
      "o": [
-      "saw",
       "seen",
       "have seen",
-      "see"
+      "see",
+      "saw"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Specific time = simple past."
     },
@@ -343,12 +343,12 @@
      "t": "mc",
      "q": "I ate ants in Mexico years ago. What did they taste like? They ____ spicy.",
      "o": [
-      "were",
       "are",
       "have been",
+      "were",
       "been"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Years ago = simple past."
     },
@@ -356,12 +356,12 @@
      "t": "mc",
      "q": "Has Nasser ever gone snorkeling? Yes, he ____.",
      "o": [
-      "has",
       "have",
+      "has",
       "did",
       "gone"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "He = has."
     }
@@ -371,12 +371,12 @@
      "t": "mc",
      "q": "I've never ____ in a helicopter. (fly)",
      "o": [
-      "flown",
       "flew",
       "fly",
+      "flown",
       "flying"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "fly-flown."
     },
@@ -384,12 +384,12 @@
      "t": "mc",
      "q": "I have. I flew in one over the ____.",
      "o": [
-      "Red Sea",
       "desert",
       "mountains",
+      "Red Sea",
       "city"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the exercise."
     },
@@ -397,12 +397,12 @@
      "t": "mc",
      "q": "Which is the past participle of go?",
      "o": [
-      "gone",
       "went",
+      "gone",
       "goed",
       "going"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "go-gone."
     },
@@ -410,12 +410,12 @@
      "t": "mc",
      "q": "Which is the past participle of swim?",
      "o": [
-      "swum",
       "swam",
       "swimmed",
+      "swum",
       "swimming"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "swim-swum."
     },
@@ -445,12 +445,12 @@
      "t": "mc",
      "q": "Which sentence has a specific past time?",
      "o": [
-      "I was in Bahrain last year.",
       "I've been to Bahrain.",
+      "I was in Bahrain last year.",
       "Have you ever been?",
       "I've never been."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Last year."
     },
@@ -576,12 +576,12 @@
      "t": "mc",
      "q": "A volcano is ____.",
      "o": [
-      "a mountain that can erupt",
       "a river",
+      "a mountain that can erupt",
       "a forest",
       "a lake"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Erupt."
     },
@@ -589,12 +589,12 @@
      "t": "mc",
      "q": "A grasshopper is ____.",
      "o": [
-      "a jumping insect",
       "a bird",
       "a fish",
-      "a plant"
+      "a plant",
+      "a jumping insect"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Insect."
     },
@@ -602,12 +602,12 @@
      "t": "mc",
      "q": "The Panama Canal is a man-made ____.",
      "o": [
-      "waterway",
       "mountain",
       "road",
+      "waterway",
       "bridge"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "For ships."
     }
@@ -617,12 +617,12 @@
      "t": "mc",
      "q": "I've never flown in a plane. I've = ____.",
      "o": [
-      "I have",
       "I am",
       "I will",
-      "I had"
+      "I had",
+      "I have"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Contraction."
     },
@@ -630,12 +630,12 @@
      "t": "mc",
      "q": "Historic places are ____.",
      "o": [
-      "old and important",
       "new",
+      "old and important",
       "modern",
       "cheap"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Old."
     },
@@ -643,12 +643,12 @@
      "t": "mc",
      "q": "A relaxing experience makes you feel ____.",
      "o": [
-      "calm",
       "scared",
       "tired",
+      "calm",
       "angry"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Peaceful."
     },
@@ -678,12 +678,12 @@
      "t": "mc",
      "q": "Find someone who has eaten an unusual ____.",
      "o": [
-      "food item",
       "car",
+      "food item",
       "book",
       "shoe"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Food."
     },
@@ -781,12 +781,12 @@
      "t": "mc",
      "q": "Where did Andrew go on his vacation?",
      "o": [
-      "Gansbaai, South Africa",
       "Egypt",
+      "Gansbaai, South Africa",
       "Brazil",
       "Australia"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -794,12 +794,12 @@
      "t": "mc",
      "q": "What kind of experience was it?",
      "o": [
-      "Shark diving",
       "Cliff hanging",
+      "Shark diving",
       "Sky diving",
       "Surfing"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -807,12 +807,12 @@
      "t": "mc",
      "q": "Where do you go down to see the sharks?",
      "o": [
-      "Inside a cage",
       "In a submarine",
       "Free swimming",
+      "Inside a cage",
       "In a glass boat"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Safe."
     },
@@ -835,12 +835,12 @@
      "t": "mc",
      "q": "You're out of your mind! means ____.",
      "o": [
-      "You're crazy!",
       "You're smart!",
       "You're right!",
-      "You're funny!"
+      "You're funny!",
+      "You're crazy!"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -848,12 +848,12 @@
      "t": "mc",
      "q": "Scared to death means ____.",
      "o": [
-      "very frightened",
       "dead",
+      "very frightened",
       "brave",
       "calm"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -874,12 +874,12 @@
      "t": "mc",
      "q": "What does Michael think about shark diving?",
      "o": [
-      "It's crazy; he'll never do it",
       "He wants to try it",
+      "It's crazy; he'll never do it",
       "It's boring",
       "It's cheap"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "You'll never catch me."
     },
@@ -921,12 +921,12 @@
      "t": "mc",
      "q": "Definitely shows ____.",
      "o": [
-      "a high degree of certainty",
       "doubt",
+      "a high degree of certainty",
       "fear",
       "anger"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -1065,12 +1065,12 @@
      "t": "mc",
      "q": "A camel moves its legs ____.",
      "o": [
-      "two right together, then two left",
       "all four together",
+      "two right together, then two left",
       "one by one",
       "front first"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Different from a horse."
     },
@@ -1078,12 +1078,12 @@
      "t": "mc",
      "q": "This walking style makes the rider ____.",
      "o": [
-      "swing from side to side",
       "fall off",
       "sleep",
-      "go faster"
+      "go faster",
+      "swing from side to side"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Swing."
     }
@@ -1093,12 +1093,12 @@
      "t": "mc",
      "q": "Camels are emotional and respond better if ____ is nearby.",
      "o": [
-      "a familiar person",
       "food",
       "water",
+      "a familiar person",
       "another camel only"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The cameleer."
     },
@@ -1106,12 +1106,12 @@
      "t": "mc",
      "q": "Get on when the camel is ____.",
      "o": [
-      "in a sitting position",
       "standing",
       "running",
-      "eating"
+      "eating",
+      "in a sitting position"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Sitting."
     },
@@ -1119,12 +1119,12 @@
      "t": "mc",
      "q": "Camels are intelligent and can sense if you are ____.",
      "o": [
-      "nervous",
       "happy",
       "tall",
+      "nervous",
       "strong"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Hold the reins confidently."
     },
@@ -1167,12 +1167,12 @@
      "t": "mc",
      "q": "A cameleer is ____.",
      "o": [
-      "a person who knows and leads camels",
       "a camel's baby",
       "a saddle",
+      "a person who knows and leads camels",
       "a desert"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The guide."
     },
@@ -1277,12 +1277,12 @@
      "t": "mc",
      "q": "Which shows addition?",
      "o": [
-      "also",
       "but",
       "however",
+      "also",
       "before"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Adding."
     },
@@ -1290,12 +1290,12 @@
      "t": "mc",
      "q": "Which shows contrast?",
      "o": [
-      "however",
       "and",
       "also",
+      "however",
       "for example"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Opposite."
     },
@@ -1303,12 +1303,12 @@
      "t": "mc",
      "q": "Which gives an example?",
      "o": [
-      "such as",
       "but",
+      "such as",
       "when",
       "nor"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Examples."
     },
@@ -1316,12 +1316,12 @@
      "t": "mc",
      "q": "Which shows time?",
      "o": [
-      "then",
       "also",
       "however",
+      "then",
       "in fact"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Time."
     }
@@ -1344,12 +1344,12 @@
      "t": "mc",
      "q": "He climbed to the summit of ____ Mountain.",
      "o": [
-      "Shada",
       "Al Souda",
       "Everest",
-      "Tuwaiq"
+      "Tuwaiq",
+      "Shada"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1357,12 +1357,12 @@
      "t": "mc",
      "q": "Before scuba diving in the sea, he spent a week practicing ____.",
      "o": [
-      "in a pool",
       "in the desert",
       "in a river",
-      "at home"
+      "at home",
+      "in a pool"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Safety first."
     },
@@ -1370,12 +1370,12 @@
      "t": "mc",
      "q": "He has promised to take the writer mountain biking around ____ when he's 16.",
      "o": [
-      "Al Souda Mountain",
       "Shada Mountain",
       "the Red Sea",
-      "Al Baha"
+      "Al Baha",
+      "Al Souda Mountain"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1536,11 +1536,11 @@
      "t": "mc",
      "q": "He ____ his horse Smokey because of its gray color.",
      "o": [
-      "named",
       "is naming",
-      "names"
+      "names",
+      "named"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A past action."
     },
@@ -1560,11 +1560,11 @@
      "t": "mc",
      "q": "Hameed and Smokey ____ in two competitions so far.",
      "o": [
-      "have been",
       "are",
+      "have been",
       "were"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "So far = present perfect."
     }
@@ -1574,11 +1574,11 @@
      "t": "mc",
      "q": "They ____ the competitions, but they did quite well.",
      "o": [
-      "didn't win",
       "don't win",
-      "haven't won"
+      "haven't won",
+      "didn't win"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Past."
     },
@@ -1586,11 +1586,11 @@
      "t": "mc",
      "q": "We haven't been to Oman yet, but we ____ to UAE last year. (go)",
      "o": [
-      "went",
       "go",
+      "went",
       "have gone"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Last year = simple past."
     },
@@ -1610,11 +1610,11 @@
      "t": "mc",
      "q": "She has lost her keys, so now she ____ the house to find them. (search)",
      "o": [
-      "is searching",
       "searches",
+      "is searching",
       "searched"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Now."
     },
@@ -1645,12 +1645,12 @@
      "t": "mc",
      "q": "Which expression goes with the present perfect?",
      "o": [
-      "so far",
       "yesterday",
       "last week",
-      "in 2010"
+      "in 2010",
+      "so far"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Up to now."
     },

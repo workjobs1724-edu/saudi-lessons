@@ -78,12 +78,12 @@
      "t": "mc",
      "q": "He's from India. Who is he?",
      "o": [
-      "Ketan",
       "Bob",
       "Faris",
-      "Joe"
+      "Joe",
+      "Ketan"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Born in Mumbai."
     },
@@ -104,12 +104,12 @@
      "t": "mc",
      "q": "Robert Atkinson's nickname is ____.",
      "o": [
-      "Bob",
       "Pancho",
       "Rob",
-      "Lee"
+      "Lee",
+      "Bob"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Everyone calls me ..."
     },
@@ -129,12 +129,12 @@
      "t": "mc",
      "q": "Who is from Saudi Arabia?",
      "o": [
-      "Faris",
       "Ketan",
       "Pancho",
-      "Bob"
+      "Bob",
+      "Faris"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the dialogue."
     },
@@ -142,12 +142,12 @@
      "t": "mc",
      "q": "Ketan was born in Mumbai but was raised in ____.",
      "o": [
-      "New Delhi",
       "Mumbai",
       "Riyadh",
+      "New Delhi",
       "New York"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He still lives there."
     },
@@ -168,12 +168,12 @@
      "t": "mc",
      "q": "Which is a farewell?",
      "o": [
-      "Bye. Take care.",
       "How are you?",
       "Nice to meet you.",
+      "Bye. Take care.",
       "Where are you from?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Goodbye."
     },
@@ -211,12 +211,12 @@
      "t": "mc",
      "q": "He's checking into the hotel. Who is he?",
      "o": [
-      "Jean Fournier",
       "Ketan",
       "Faris",
+      "Jean Fournier",
       "Joe"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "How do you spell your last name?"
     },
@@ -370,12 +370,12 @@
      "t": "mc",
      "q": "I ____ a novelist, and my friend ____ a poet.",
      "o": [
-      "am, is",
       "is, am",
+      "am, is",
       "am, am",
       "is, is"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "I + am, friend + is."
     },
@@ -398,12 +398,12 @@
      "t": "mc",
      "q": "____'s the festival? It's in February.",
      "o": [
-      "When",
       "Where",
       "Who",
+      "When",
       "Why"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A time."
     },
@@ -437,12 +437,12 @@
      "t": "mc",
      "q": "Are you here for the festival, too? No, ____.",
      "o": [
-      "I'm not",
       "I don't",
+      "I'm not",
       "I am",
       "not"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Short answer."
     },
@@ -480,12 +480,12 @@
      "t": "mc",
      "q": "Which asks about nationality?",
      "o": [
-      "Where are you from?",
       "How are you?",
       "When is the festival?",
+      "Where are you from?",
       "What is your job?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Country."
     },
@@ -587,12 +587,12 @@
      "t": "mc",
      "q": "The purpose of a visit is ____.",
      "o": [
-      "the reason for the trip",
       "the hotel name",
+      "the reason for the trip",
       "the room number",
       "the price"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Why you came."
     },
@@ -651,12 +651,12 @@
      "t": "mc",
      "q": "In the listening you complete Mr. Wilson's nationality, room, days and ____.",
      "o": [
-      "purpose of visit",
       "favorite food",
       "age",
+      "purpose of visit",
       "job title"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Why he's here."
     },
@@ -664,12 +664,12 @@
      "t": "mc",
      "q": "A bellhop carries ____.",
      "o": [
-      "bags",
       "food",
       "books",
-      "cars"
+      "cars",
+      "bags"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Hotel worker."
     },
@@ -677,12 +677,12 @@
      "t": "mc",
      "q": "Do you have any family here? What's ____ address?",
      "o": [
-      "their",
       "his",
+      "their",
       "your",
       "its"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Family = they."
     }
@@ -702,12 +702,12 @@
      "t": "mc",
      "q": "Which question has rising intonation?",
      "o": [
-      "Is he on vacation?",
       "What is his name?",
       "Where is he from?",
-      "Who are they?"
+      "Who are they?",
+      "Is he on vacation?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Yes/no."
     },
@@ -810,12 +810,12 @@
      "t": "mc",
      "q": "What's Ibrahim's last name?",
      "o": [
-      "Ghazali",
       "Ibrahim",
+      "Ghazali",
       "Wilson",
       "Fournier"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "He spells it."
     },
@@ -823,12 +823,12 @@
      "t": "mc",
      "q": "Is Ibrahim at the hotel on business?",
      "o": [
-      "No, he's on vacation with his family",
       "Yes, for the conference",
+      "No, he's on vacation with his family",
       "Yes, for work",
       "No, he's at home"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -836,12 +836,12 @@
      "t": "mc",
      "q": "How long is he staying?",
      "o": [
-      "Four days",
       "Two days",
       "A week",
+      "Four days",
       "One night"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -849,12 +849,12 @@
      "t": "mc",
      "q": "What's his room number?",
      "o": [
-      "Seven-oh-five",
       "Five-oh-seven",
+      "Seven-oh-five",
       "Seven-five-oh",
       "Six-oh-five"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the clerk."
     }
@@ -864,12 +864,12 @@
      "t": "mc",
      "q": "Here you are means ____.",
      "o": [
-      "I'm giving this to you",
       "Come here",
+      "I'm giving this to you",
       "You are here",
       "Sit here"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -877,12 +877,12 @@
      "t": "mc",
      "q": "Where can Ibrahim find out about city tours?",
      "o": [
-      "With the concierge",
       "At the restaurant",
       "In his room",
-      "At the airport"
+      "At the airport",
+      "With the concierge"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "At the desk to the right."
     },
@@ -890,12 +890,12 @@
      "t": "mc",
      "q": "How is he paying for the hotel?",
      "o": [
-      "By credit card",
       "With cash",
       "By phone",
+      "By credit card",
       "He isn't paying"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "May I have your credit card?"
     },
@@ -1037,12 +1037,12 @@
      "t": "mc",
      "q": "Young tourists are usually ____.",
      "o": [
-      "on a low budget",
       "rich",
       "old",
-      "famous"
+      "famous",
+      "on a low budget"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Backpackers and students."
     },
@@ -1085,12 +1085,12 @@
      "t": "mc",
      "q": "Why are hostels inexpensive?",
      "o": [
-      "Guests usually share rooms and bathrooms",
       "They are far away",
       "They have no beds",
+      "Guests usually share rooms and bathrooms",
       "They are very old"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1098,12 +1098,12 @@
      "t": "mc",
      "q": "Some hostels are inside ____.",
      "o": [
-      "old historic buildings, castles, and on boats",
       "schools",
+      "old historic buildings, castles, and on boats",
       "hospitals",
       "airports"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1118,12 +1118,12 @@
      "t": "mc",
      "q": "Hostels are good places for meeting people because they are places for ____.",
      "o": [
-      "socializing",
       "sleeping only",
       "studying only",
-      "shopping"
+      "shopping",
+      "socializing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1131,12 +1131,12 @@
      "t": "mc",
      "q": "S.A.Y.H.A. holds sports and painting ____.",
      "o": [
-      "competitions",
       "classes",
       "films",
+      "competitions",
       "tours to Egypt"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "With prizes."
     }
@@ -1156,12 +1156,12 @@
      "t": "mc",
      "q": "Most hostels have a laundry room, telephones, Internet connection, and a ____.",
      "o": [
-      "restaurant",
       "swimming pool",
       "cinema",
+      "restaurant",
       "bank"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1286,12 +1286,12 @@
      "t": "mc",
      "q": "Which is more polite?",
      "o": [
-      "Can I help you, sir?",
       "What do you want?",
       "Tell me.",
+      "Can I help you, sir?",
       "Say that again."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From exercise A."
     },
@@ -1299,12 +1299,12 @@
      "t": "mc",
      "q": "Which is more polite?",
      "o": [
-      "Could you repeat that, please?",
       "Say that again.",
       "What?",
-      "Repeat!"
+      "Repeat!",
+      "Could you repeat that, please?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Could you."
     },
@@ -1312,12 +1312,12 @@
      "t": "mc",
      "q": "Would like is a polite form of ____.",
      "o": [
-      "want",
       "need",
+      "want",
       "have",
       "take"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the Writing Corner."
     },
@@ -1337,12 +1337,12 @@
      "t": "mc",
      "q": "What day are you arriving? asks for the ____.",
      "o": [
-      "arrival date",
       "name",
       "payment",
-      "room number"
+      "room number",
+      "arrival date"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Day of arrival."
     },
@@ -1350,12 +1350,12 @@
      "t": "mc",
      "q": "How long are you staying? asks for the ____.",
      "o": [
-      "length of stay",
       "arrival date",
       "address",
-      "nationality"
+      "nationality",
+      "length of stay"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Number of days."
     },
@@ -1363,12 +1363,12 @@
      "t": "mc",
      "q": "How are you paying for the room? asks about ____.",
      "o": [
-      "payment",
       "the price",
+      "payment",
       "the floor",
       "breakfast"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Card or cash."
     },
@@ -1376,12 +1376,12 @@
      "t": "mc",
      "q": "Which is a polite question?",
      "o": [
-      "May I have your credit card?",
       "Give me your credit card.",
+      "May I have your credit card?",
       "Your card!",
       "Card, now."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "May I."
     },
@@ -1531,12 +1531,12 @@
      "t": "mc",
      "q": "The bank is ____ the post office and the restaurant.",
      "o": [
-      "between",
       "across from",
+      "between",
       "far from",
       "under"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "In the middle."
     },
@@ -1544,12 +1544,12 @@
      "t": "mc",
      "q": "Is the airport near the city? No, it isn't. It's to the ____.",
      "o": [
-      "south",
       "hotel",
       "corner",
+      "south",
       "mall"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A direction."
     },
@@ -1582,12 +1582,12 @@
      "t": "mc",
      "q": "Is there a restaurant in the mall? Yes, there is. It's ____ the bookstore.",
      "o": [
-      "across from",
       "far from",
+      "across from",
       "behind",
       "under"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "On the other side."
     },
@@ -1621,12 +1621,12 @@
      "t": "mc",
      "q": "Which asks politely for a place?",
      "o": [
-      "Can you tell me where the nearest bank is?",
       "Bank! Where?",
       "Take me to the bank.",
+      "Can you tell me where the nearest bank is?",
       "Bank, now."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Polite."
     },
@@ -1668,12 +1668,12 @@
      "t": "mc",
      "q": "A hotel concierge gives ____.",
      "o": [
-      "directions",
       "food",
+      "directions",
       "rooms",
       "money"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Helps guests."
     },

@@ -89,12 +89,12 @@
      "t": "mc",
      "q": "The steak on the menu is grilled ____ style.",
      "o": [
-      "Argentine",
       "Japanese",
       "Italian",
-      "Mexican"
+      "Mexican",
+      "Argentine"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the menu."
     },
@@ -102,12 +102,12 @@
      "t": "mc",
      "q": "The fish is steamed ____ style.",
      "o": [
-      "Japanese",
       "Argentine",
       "American",
+      "Japanese",
       "French"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the menu."
     },
@@ -115,12 +115,12 @@
      "t": "mc",
      "q": "All main courses come with baked potato or ____.",
      "o": [
-      "rice",
       "fries",
       "bread",
+      "rice",
       "salad"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the menu."
     },
@@ -128,12 +128,12 @@
      "t": "mc",
      "q": "Which is an appetizer?",
      "o": [
-      "Shrimp",
       "Apple pie",
+      "Shrimp",
       "Ice cream",
       "Coffee"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A small first dish."
     }
@@ -143,12 +143,12 @@
      "t": "mc",
      "q": "For here or to go? means ____.",
      "o": [
-      "eat here or take it away",
       "now or later",
       "hot or cold",
-      "big or small"
+      "big or small",
+      "eat here or take it away"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Take-out."
     },
@@ -156,12 +156,12 @@
      "t": "mc",
      "q": "Is there any pie? Yes, there's some ____ pie.",
      "o": [
-      "apple",
       "cherry",
       "chocolate",
-      "lemon"
+      "lemon",
+      "apple"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the menu."
     },
@@ -169,12 +169,12 @@
      "t": "mc",
      "q": "Which is a beverage?",
      "o": [
-      "Fresh fruit juice",
       "Steak",
       "Cheesecake",
-      "Salad"
+      "Salad",
+      "Fresh fruit juice"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A drink."
     },
@@ -364,12 +364,12 @@
      "t": "mc",
      "q": "There isn't ____ juice.",
      "o": [
-      "any",
       "some",
       "a",
-      "an"
+      "an",
+      "any"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Negative."
     },
@@ -377,12 +377,12 @@
      "t": "mc",
      "q": "Do you want ____ pizza? (offer)",
      "o": [
-      "some",
       "any",
+      "some",
       "a",
       "an"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Offers use some."
     },
@@ -405,12 +405,12 @@
      "t": "mc",
      "q": "I'd like ____ piece of cheesecake for dessert.",
      "o": [
-      "a",
       "some",
+      "a",
       "an",
       "any"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Partitive."
     },
@@ -431,12 +431,12 @@
      "t": "mc",
      "q": "Is there ____ apple juice? Sorry, we don't have ____ juice.",
      "o": [
-      "any, any",
       "some, some",
       "any, some",
+      "any, any",
       "some, any"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Question then negative."
     },
@@ -454,12 +454,12 @@
      "t": "mc",
      "q": "Don't forget to include ____ garlic bread. It's so delicious!",
      "o": [
-      "some",
       "any",
       "a",
+      "some",
       "an"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Affirmative."
     }
@@ -590,12 +590,12 @@
      "t": "mc",
      "q": "Which plural ending is /s/?",
      "o": [
-      "cups",
       "eggs",
       "dishes",
+      "cups",
       "vegetables"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Like drinks."
     },
@@ -603,12 +603,12 @@
      "t": "mc",
      "q": "Which plural ending is /əz/?",
      "o": [
-      "sandwiches",
       "fries",
       "desserts",
+      "sandwiches",
       "drinks"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "An extra syllable."
     },
@@ -654,12 +654,12 @@
      "t": "mc",
      "q": "Which is a popular food question?",
      "o": [
-      "What are the most popular foods in your country?",
       "Where is the kitchen?",
+      "What are the most popular foods in your country?",
       "How old are you?",
       "What time is lunch?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Popular."
     },
@@ -667,12 +667,12 @@
      "t": "mc",
      "q": "Which word has the /z/ ending?",
      "o": [
-      "fries",
       "cups",
       "drinks",
+      "fries",
       "sandwiches"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Like eggs."
     },
@@ -699,12 +699,12 @@
      "t": "mc",
      "q": "Do you like to try different kinds of foods? Yes, I like ____.",
      "o": [
-      "trying new dishes",
       "only rice",
+      "trying new dishes",
       "nothing new",
       "no food"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Open answer."
     },
@@ -818,12 +818,12 @@
      "t": "mc",
      "q": "What does Brandon want as an appetizer?",
      "o": [
-      "Calamari",
       "Soup",
       "Salad",
+      "Calamari",
       "Bread"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Do you have any calamari?"
     },
@@ -844,12 +844,12 @@
      "t": "mc",
      "q": "What does he want with his steak?",
      "o": [
-      "The salad",
       "The baked potato",
+      "The salad",
       "Rice",
       "Fries"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The salad, please."
     },
@@ -872,12 +872,12 @@
      "t": "mc",
      "q": "Does he ask for any dessert?",
      "o": [
-      "No, he doesn't",
       "Yes, cheesecake",
       "Yes, ice cream",
-      "Yes, apple pie"
+      "Yes, apple pie",
+      "No, he doesn't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Check the conversation."
     },
@@ -885,12 +885,12 @@
      "t": "mc",
      "q": "Let me see means ____.",
      "o": [
-      "I want to think",
       "I want to see the menu",
       "Show me",
-      "I'm looking"
+      "I'm looking",
+      "I want to think"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -898,12 +898,12 @@
      "t": "mc",
      "q": "Medium rare steak is ____.",
      "o": [
-      "cooked a little, still red inside",
       "very cooked",
       "not cooked",
-      "burned"
+      "burned",
+      "cooked a little, still red inside"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -911,12 +911,12 @@
      "t": "mc",
      "q": "How does the server describe the shrimp?",
      "o": [
-      "They're giant",
       "They're small",
       "They're cold",
+      "They're giant",
       "They're old"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -1049,12 +1049,12 @@
      "t": "mc",
      "q": "Pizza in New York tastes ____ a pizza in Italy.",
      "o": [
-      "more or less like",
       "completely different from",
+      "more or less like",
       "much better than",
       "nothing like"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1062,12 +1062,12 @@
      "t": "mc",
      "q": "In Japan, you can get a ____ at McDonald's.",
      "o": [
-      "shrimp burger",
       "shawarma",
       "doner",
+      "shrimp burger",
       "taco"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1075,12 +1075,12 @@
      "t": "mc",
      "q": "The McArabia sandwich in KSA comes with chicken or ____.",
      "o": [
-      "beef",
       "fish",
       "shrimp",
+      "beef",
       "cheese"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1103,12 +1103,12 @@
      "t": "mc",
      "q": "What did Coca Cola do in Peru?",
      "o": [
-      "They bought the Inca Kola factory",
       "They left the country",
+      "They bought the Inca Kola factory",
       "They made tea",
       "They closed shops"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Couldn't compete."
     },
@@ -1116,12 +1116,12 @@
      "t": "mc",
      "q": "Is Starbucks successful in China?",
      "o": [
-      "Yes, there are about 4,800 coffee shops",
       "No, people only drink tea",
+      "Yes, there are about 4,800 coffee shops",
       "No, there are no shops",
       "It closed"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1153,12 +1153,12 @@
      "t": "mc",
      "q": "Pizza is originally from ____.",
      "o": [
-      "Italy",
       "the U.S.",
       "France",
-      "Spain"
+      "Spain",
+      "Italy"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the text."
     }
@@ -1292,12 +1292,12 @@
      "t": "mc",
      "q": "____ boil the water in a pot. (the first step)",
      "o": [
-      "First",
       "Finally",
+      "First",
       "Then",
       "After that"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "The start."
     },
@@ -1318,12 +1318,12 @@
      "t": "mc",
      "q": "____ the water boils, put the spaghetti in the pot.",
      "o": [
-      "When",
       "Until",
+      "When",
       "Finally",
       "Next"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "At that time."
     },
@@ -1331,12 +1331,12 @@
      "t": "mc",
      "q": "____, serve the egg. (the last step)",
      "o": [
-      "Finally",
       "First",
       "Next",
+      "Finally",
       "Then"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The end."
     }
@@ -1364,12 +1364,12 @@
      "t": "mc",
      "q": "When the eggs start to cook, ____ the cheese on top.",
      "o": [
-      "sprinkle",
       "pour",
+      "sprinkle",
       "melt",
       "boil"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Small pieces over."
     },
@@ -1412,12 +1412,12 @@
      "t": "mc",
      "q": "Which word shows order?",
      "o": [
-      "next",
       "very",
       "big",
+      "next",
       "slowly"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Sequence."
     },
@@ -1529,12 +1529,12 @@
      "t": "mc",
      "q": "I don't have ____ time to cook dinner.",
      "o": [
-      "enough",
       "too",
+      "enough",
       "too much",
       "too many"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Need more time."
     },
@@ -1555,12 +1555,12 @@
      "t": "mc",
      "q": "There were too ____ many sandwiches, but not enough ____.",
      "o": [
-      "salad",
       "salads",
       "sugar",
+      "salad",
       "salt"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A noncount food here."
     },
@@ -1583,12 +1583,12 @@
      "t": "mc",
      "q": "These shoes are too big, and those shoes aren't big ____.",
      "o": [
-      "enough",
       "too",
+      "enough",
       "much",
       "many"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "After the adjective."
     },
@@ -1609,12 +1609,12 @@
      "t": "mc",
      "q": "____ sugar and ____ sweets aren't good for you.",
      "o": [
-      "Too much, too many",
       "Too many, too much",
       "Enough, enough",
-      "Too, too"
+      "Too, too",
+      "Too much, too many"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Sugar noncount, sweets count."
     },
@@ -1632,12 +1632,12 @@
      "t": "mc",
      "q": "He's still hungry. There was ____ food.",
      "o": [
-      "not enough",
       "too much",
       "too many",
+      "not enough",
       "enough"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He wants more."
     }
@@ -1657,12 +1657,12 @@
      "t": "mc",
      "q": "I have enough vegetables ____ a salad.",
      "o": [
-      "to make",
       "make",
+      "to make",
       "making",
       "made"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Infinitive."
     },

@@ -105,12 +105,12 @@
      "t": "mc",
      "q": "Visitors can sleep there.",
      "o": [
-      "the hotel",
       "the bank",
+      "the hotel",
       "the bookstore",
       "the mall"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Sleep = stay the night."
     },
@@ -131,12 +131,12 @@
      "t": "mc",
      "q": "Can I buy a new smartphone at the mall?",
      "o": [
-      "Yes, you can.",
       "No, you can't.",
+      "Yes, you can.",
       "Yes, I do.",
       "No, it isn't."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Can I? Yes, you can."
     },
@@ -156,12 +156,12 @@
      "t": "mc",
      "q": "You can buy books at ____.",
      "o": [
-      "the bookstore",
       "the hotel",
+      "the bookstore",
       "the bank",
       "the bus station"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Books!"
     },
@@ -219,12 +219,12 @@
      "t": "mc",
      "q": "What can people do at the mall?",
      "o": [
-      "go shopping and meet friends",
       "open an account",
       "fly to places",
-      "sleep"
+      "sleep",
+      "go shopping and meet friends"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Shopping!"
     },
@@ -243,12 +243,12 @@
      "t": "mc",
      "q": "Which is a question about ability?",
      "o": [
-      "Can you play tennis?",
       "You can play tennis.",
       "Tennis is fun.",
+      "Can you play tennis?",
       "Play tennis!"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Can you ...?"
     }
@@ -370,12 +370,12 @@
      "t": "mc",
      "q": "Ahmed ____ come tonight. He's finishing an assignment.",
      "o": [
-      "can't",
       "can",
       "don't",
-      "doesn't"
+      "doesn't",
+      "can't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Busy!"
     },
@@ -383,12 +383,12 @@
      "t": "mc",
      "q": "____ Luke drive them to the mall in his car?",
      "o": [
-      "Can",
       "Does",
+      "Can",
       "Is",
       "Do"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Modal question."
     },
@@ -396,12 +396,12 @@
      "t": "mc",
      "q": "You ____ speak in the library, but you ____ read.",
      "o": [
-      "can't / can",
       "can / can't",
+      "can't / can",
       "don't / do",
       "doesn't / does"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Quiet in the library!"
     },
@@ -422,12 +422,12 @@
      "t": "mc",
      "q": "He ____ to read. (like + infinitive, he)",
      "o": [
-      "likes to read",
       "like to read",
       "likes read",
+      "likes to read",
       "liking to read"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He likes ..."
     },
@@ -485,12 +485,12 @@
      "t": "mc",
      "q": "Can she read?",
      "o": [
-      "Yes, she can.",
       "Yes, she does.",
+      "Yes, she can.",
       "Yes, she is.",
       "Yes, she do."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Can? can."
     },
@@ -619,12 +619,12 @@
      "t": "mc",
      "q": "Ask classmates what they ____ and ____ do.",
      "o": [
-      "can / can't",
       "do / don't",
       "are / aren't",
+      "can / can't",
       "like / likes"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Ability survey."
     },
@@ -632,12 +632,12 @@
      "t": "mc",
      "q": "In the ad, the mall is located near the ____.",
      "o": [
-      "hospital",
       "airport",
       "school",
-      "beach"
+      "beach",
+      "hospital"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Listen for the place."
     },
@@ -670,12 +670,12 @@
      "t": "mc",
      "q": "Tick the chart: drive, play basketball, cook, ride a motorcycle, use a laptop, swim, rollerblade. This is a survey about ____.",
      "o": [
-      "abilities",
       "food",
+      "abilities",
       "places",
       "times"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Can you?"
     },
@@ -700,12 +700,12 @@
      "t": "mc",
      "q": "Which activity is in exercise B?",
      "o": [
-      "ride a motorcycle",
       "play tennis",
       "do karate",
+      "ride a motorcycle",
       "fly a plane"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Fred's list."
     }
@@ -715,12 +715,12 @@
      "t": "mc",
      "q": "The strong form with a clear final sound is ____.",
      "o": [
-      "can't",
       "can",
       "can not be",
+      "can't",
       "canned"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Negative = strong."
     },
@@ -739,12 +739,12 @@
      "t": "mc",
      "q": "In the listening you write ____ for each sentence.",
      "o": [
-      "yes or no",
       "a or b",
       "true names",
-      "times"
+      "times",
+      "yes or no"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "1 to 5."
     }
@@ -849,12 +849,12 @@
      "t": "mc",
      "q": "Imad can play ____.",
      "o": [
-      "tennis",
       "football",
       "basketball",
+      "tennis",
       "golf"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Ali invites him."
     },
@@ -862,12 +862,12 @@
      "t": "mc",
      "q": "Ali prefers the ____ because he has more free time.",
      "o": [
-      "weekend",
       "weekdays",
       "mornings",
-      "evenings"
+      "evenings",
+      "weekend"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Saturday and Sunday."
     },
@@ -875,12 +875,12 @@
      "t": "mc",
      "q": "Imad can't play on Thursday afternoon because he is ____.",
      "o": [
-      "busy",
       "tired",
+      "busy",
       "sick",
       "late"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Not free."
     },
@@ -913,12 +913,12 @@
      "t": "mc",
      "q": "When can Imad play?",
      "o": [
-      "Saturday morning",
       "Thursday afternoon",
       "Friday evening",
-      "Sunday night"
+      "Sunday night",
+      "Saturday morning"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "His idea."
     },
@@ -974,12 +974,12 @@
      "t": "mc",
      "q": "About You asks: How often do you ____ them? (sports and games)",
      "o": [
-      "play",
       "played",
       "playing",
-      "plays"
+      "plays",
+      "play"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "How often + base verb."
     }
@@ -1109,12 +1109,12 @@
      "t": "mc",
      "q": "In Al-Baha we protect our forests, parks, and ____.",
      "o": [
-      "reserves",
       "hotels",
+      "reserves",
       "roads",
       "malls"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Nature places."
     },
@@ -1122,12 +1122,12 @@
      "t": "mc",
      "q": "Al-Uquair is being developed as a ____ resort.",
      "o": [
-      "beach",
       "mountain",
       "desert",
-      "city"
+      "city",
+      "beach"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Family beach holidays."
     },
@@ -1147,12 +1147,12 @@
      "t": "mc",
      "q": "An example of present progressive in the text:",
      "o": [
-      "we are building",
       "we build",
       "we built",
+      "we are building",
       "we will build"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "be + -ing."
     },
@@ -1212,12 +1212,12 @@
      "t": "mc",
      "q": "Visitors at Al-Ula can see important historical sites and ____.",
      "o": [
-      "traditional art",
       "water parks",
       "shopping malls",
-      "cable cars"
+      "cable cars",
+      "traditional art"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Cultural tourism."
     },
@@ -1360,12 +1360,12 @@
      "t": "mc",
      "q": "Badria is spending her vacation in ____.",
      "o": [
-      "Abha",
       "Jeddah",
+      "Abha",
       "Al-Ula",
       "Riyadh"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Winter vacation!"
     },
@@ -1386,12 +1386,12 @@
      "t": "mc",
      "q": "Today Badria is visiting the Shadda Palace Museum and the Abha Great ____.",
      "o": [
-      "Mosque",
       "Park",
+      "Mosque",
       "Mall",
       "Hotel"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A place of worship."
     },
@@ -1411,12 +1411,12 @@
      "t": "mc",
      "q": "Tomorrow Badria is going to the ____ National Park.",
      "o": [
-      "Asir",
       "Shadda",
       "Al-Baha",
-      "Abha Dam"
+      "Abha Dam",
+      "Asir"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Hiking in the forest."
     },
@@ -1441,12 +1441,12 @@
      "t": "mc",
      "q": "In the email, can shows ____.",
      "o": [
-      "possibility: things visitors can do",
       "ability to read",
+      "possibility: things visitors can do",
       "a question",
       "the past"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "You can go rock-climbing."
     }
@@ -1456,12 +1456,12 @@
      "t": "mc",
      "q": "Badria's plans use are visiting and are going because they are ____.",
      "o": [
-      "plans for now and the future",
       "habits every day",
+      "plans for now and the future",
       "things she can't do",
       "questions"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Today / tomorrow."
     },
@@ -1479,12 +1479,12 @@
      "t": "mc",
      "q": "The email ends with ____.",
      "o": [
-      "See you soon",
       "Goodbye forever",
       "No way",
+      "See you soon",
       "Are you crazy"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Friendly ending."
     }
@@ -1632,12 +1632,12 @@
      "t": "mc",
      "q": "He enjoys ____ in the park.",
      "o": [
-      "skateboarding",
       "to skateboard",
       "skateboard",
+      "skateboarding",
       "skateboards"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "enjoy + gerund."
     },
@@ -1645,12 +1645,12 @@
      "t": "mc",
      "q": "My parents want ____ on the balcony.",
      "o": [
-      "to relax",
       "relaxing",
       "relax",
+      "to relax",
       "relaxed"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "want + infinitive."
     },
@@ -1670,12 +1670,12 @@
      "t": "mc",
      "q": "Which verbs can go with either a gerund or an infinitive?",
      "o": [
-      "like, love, hate, prefer",
       "enjoy, can't stand",
+      "like, love, hate, prefer",
       "want, would like",
       "spend time, feel like"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The feeling verbs."
     },
@@ -1683,12 +1683,12 @@
      "t": "mc",
      "q": "My mom can't stand sailing because she gets ____.",
      "o": [
-      "seasick",
       "tired",
       "hungry",
+      "seasick",
       "bored"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "On the boat!"
     },
@@ -1735,12 +1735,12 @@
      "t": "mc",
      "q": "Gerunds and infinitives act like ____ and answer the question what.",
      "o": [
-      "nouns",
       "adjectives",
+      "nouns",
       "adverbs",
       "prepositions"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "What do they love? Eating fish."
     },
@@ -1758,12 +1758,12 @@
      "t": "mc",
      "q": "In the project, you design a ____ for a vacation resort.",
      "o": [
-      "brochure",
       "boat",
       "museum",
-      "dam"
+      "dam",
+      "brochure"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A small book."
     }

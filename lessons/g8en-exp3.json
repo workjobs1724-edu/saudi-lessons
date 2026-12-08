@@ -134,12 +134,12 @@
      "t": "mc",
      "q": "Which city is cooler in the winter, Najran or Tabuk?",
      "o": [
-      "Tabuk (4-17 C)",
       "Najran",
+      "Tabuk (4-17 C)",
       "They are the same",
       "Dammam"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Compare winter numbers."
     },
@@ -147,12 +147,12 @@
      "t": "mc",
      "q": "Which city has the most ancient history?",
      "o": [
-      "Najran (4,000 B.C.E.)",
       "Tabuk",
       "Dammam",
+      "Najran (4,000 B.C.E.)",
       "All the same"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Compare history."
     },
@@ -214,12 +214,12 @@
      "t": "mc",
      "q": "Yesterday Adnan went to ____.",
      "o": [
-      "the Statue of Liberty",
       "Times Square",
       "the Empire State Building",
-      "a museum"
+      "a museum",
+      "the Statue of Liberty"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Past."
     },
@@ -227,12 +227,12 @@
      "t": "mc",
      "q": "You can't climb the 1,860 steps anymore. You have to take ____.",
      "o": [
-      "the elevator",
       "the stairs",
+      "the elevator",
       "a bus",
       "a taxi"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the postcard."
     },
@@ -262,12 +262,12 @@
      "t": "mc",
      "q": "Is this your house? Yes, it's ____. My wife and I bought it last year.",
      "o": [
-      "ours",
       "our",
       "us",
+      "ours",
       "mine"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Two owners."
     },
@@ -393,12 +393,12 @@
      "t": "mc",
      "q": "The tower is named after its ____, Gustave Eiffel.",
      "o": [
-      "architect",
       "king",
       "painter",
-      "builder"
+      "builder",
+      "architect"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Designer."
     },
@@ -406,12 +406,12 @@
      "t": "mc",
      "q": "The Eiffel Tower welcomes around ____ visitors per year.",
      "o": [
-      "7 million",
       "1 million",
+      "7 million",
       "70 million",
       "700,000"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Most-visited."
     },
@@ -460,12 +460,12 @@
      "t": "mc",
      "q": "Napoleon I ordered the Arc de Triomphe in 1806 to celebrate his ____.",
      "o": [
-      "conquests",
       "birthday",
       "coronation",
+      "conquests",
       "wedding"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Victories."
     },
@@ -473,12 +473,12 @@
      "t": "mc",
      "q": "The Ile de la Cite is ____.",
      "o": [
-      "an island in the middle of the Seine",
       "a bridge",
       "a museum",
-      "a tower"
+      "a tower",
+      "an island in the middle of the Seine"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "In the river."
     },
@@ -508,12 +508,12 @@
      "t": "mc",
      "q": "The Louvre possesses the world's largest and richest collection of ____.",
      "o": [
-      "art and antiques",
       "books",
+      "art and antiques",
       "coins",
       "cars"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -650,12 +650,12 @@
      "t": "mc",
      "q": "The man is going to travel ____.",
      "o": [
-      "the world over",
       "only Europe",
       "to one country",
-      "to the moon"
+      "to the moon",
+      "the world over"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the chant."
     },
@@ -663,12 +663,12 @@
      "t": "mc",
      "q": "Which is travel on foot?",
      "o": [
-      "trek",
       "canoe",
       "cab",
-      "train"
+      "train",
+      "trek"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Walking."
     },
@@ -676,12 +676,12 @@
      "t": "mc",
      "q": "Which is transport on water?",
      "o": [
-      "canoe",
       "rickshaw",
       "4x4",
-      "hike"
+      "hike",
+      "canoe"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A boat."
     },
@@ -689,12 +689,12 @@
      "t": "mc",
      "q": "Which is transport on land?",
      "o": [
-      "rickshaw",
       "raft",
       "sail",
-      "cruise"
+      "cruise",
+      "rickshaw"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Not water."
     }
@@ -704,12 +704,12 @@
      "t": "mc",
      "q": "Which is related to the sense of smell?",
      "o": [
-      "Smell the cherry blossoms",
       "See the palace",
+      "Smell the cherry blossoms",
       "Listen to the roar",
       "Taste Italian cuisine"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Smell."
     },
@@ -717,12 +717,12 @@
      "t": "mc",
      "q": "Which is related to the sense of hearing?",
      "o": [
-      "Listen to the roar of Venezuelan Falls",
       "Taste Italian cuisine",
       "Smell the cherry blossoms",
-      "See the palace"
+      "See the palace",
+      "Listen to the roar of Venezuelan Falls"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Listen."
     },
@@ -778,12 +778,12 @@
      "t": "mc",
      "q": "A rickshaw is ridden in ____.",
      "o": [
-      "Shanghai",
       "London",
       "Paris",
-      "New York"
+      "New York",
+      "Shanghai"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -888,12 +888,12 @@
      "t": "mc",
      "q": "A presentation is ____.",
      "o": [
-      "talking to the class about your work",
       "a written test",
       "a picture only",
-      "a song"
+      "a song",
+      "talking to the class about your work"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Speaking."
     },
@@ -914,12 +914,12 @@
      "t": "mc",
      "q": "Which question helps your research?",
      "o": [
-      "What can visitors do there?",
       "What is my favorite food?",
       "How old am I?",
+      "What can visitors do there?",
       "What time is it?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "About the site."
     },
@@ -927,12 +927,12 @@
      "t": "mc",
      "q": "Tourists are attracted by ____.",
      "o": [
-      "interesting sites and good services",
       "nothing",
+      "interesting sites and good services",
       "homework",
       "exams"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Pull in."
     }
@@ -942,12 +942,12 @@
      "t": "mc",
      "q": "In the presentation, say: The site ____ by the Nabataeans. (settle)",
      "o": [
-      "was settled",
       "settled",
       "is settling",
+      "was settled",
       "settles"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Passive past."
     },
@@ -979,12 +979,12 @@
      "t": "mc",
      "q": "Which is a good order for a presentation?",
      "o": [
-      "Name, place, history, activities",
       "Activities, name, place, history",
       "History, activities, name, place",
+      "Name, place, history, activities",
       "Place, activities, history, name"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the project steps."
     }
@@ -1004,12 +1004,12 @@
      "t": "mc",
      "q": "Visitors from another country come from ____.",
      "o": [
-      "abroad",
       "home",
       "school",
-      "nearby"
+      "nearby",
+      "abroad"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Another country."
     },

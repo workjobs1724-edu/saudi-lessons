@@ -123,12 +123,12 @@
      "t": "mc",
      "q": "Jeff and Rick never drive to work because ____.",
      "o": [
-      "traffic is bad in the morning",
       "they don't have cars",
       "they work at home",
+      "traffic is bad in the morning",
       "the train is broken"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "New York, 9:30 A.M."
     },
@@ -136,12 +136,12 @@
      "t": "mc",
      "q": "It's 12:00 at night. It's ____.",
      "o": [
-      "midnight",
       "noon",
+      "midnight",
       "morning",
       "evening"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "12 at night."
     },
@@ -161,12 +161,12 @@
      "t": "mc",
      "q": "Takeshi is a lawyer in Tokyo. He usually works ____.",
      "o": [
-      "late",
       "early",
       "at school",
-      "on foot"
+      "on foot",
+      "late"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "11:30 P.M. going home."
     },
@@ -174,12 +174,12 @@
      "t": "mc",
      "q": "Bob usually goes to work ____.",
      "o": [
-      "by bike",
       "by train",
+      "by bike",
       "by bus",
       "by car"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "London."
     },
@@ -229,12 +229,12 @@
      "t": "mc",
      "q": "Celso sometimes plays football during ____.",
      "o": [
-      "PE",
       "lunch",
       "dinner",
-      "the night"
+      "the night",
+      "PE"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Rio, at school."
     },
@@ -397,12 +397,12 @@
      "t": "mc",
      "q": "0% of the time = ____.",
      "o": [
-      "never",
       "always",
       "usually",
-      "sometimes"
+      "sometimes",
+      "never"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Zero!"
     },
@@ -423,12 +423,12 @@
      "t": "mc",
      "q": "The supermarket never closes ____ Sundays.",
      "o": [
-      "on",
       "in",
       "at",
+      "on",
       "by"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Days: on."
     },
@@ -448,12 +448,12 @@
      "t": "mc",
      "q": "My brothers ____ drive to work. (100%)",
      "o": [
-      "always",
       "never",
       "sometimes",
-      "not"
+      "not",
+      "always"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "100%."
     },
@@ -499,12 +499,12 @@
      "t": "mc",
      "q": "The bank usually opens ____ nine.",
      "o": [
-      "at",
       "in",
       "on",
-      "by"
+      "by",
+      "at"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Clock time."
     }
@@ -514,12 +514,12 @@
      "t": "mc",
      "q": "The children in our family ____ go to bed late. (0%)",
      "o": [
-      "never",
       "always",
       "usually",
+      "never",
       "sometimes"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "0%."
     },
@@ -538,12 +538,12 @@
      "t": "mc",
      "q": "Which sentence is correct?",
      "o": [
-      "I always do my homework in the afternoon.",
       "I do always my homework in the afternoon.",
       "Always I do my homework in afternoon the.",
-      "I do my always homework in the afternoon."
+      "I do my always homework in the afternoon.",
+      "I always do my homework in the afternoon."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Adverb before the verb."
     }
@@ -647,12 +647,12 @@
      "t": "mc",
      "q": "Derek usually visits his grandfather ____.",
      "o": [
-      "on weekends",
       "on weeknights",
       "every morning",
+      "on weekends",
       "at noon"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Weekends!"
     },
@@ -660,12 +660,12 @@
      "t": "mc",
      "q": "Khalid always does the activity ____.",
      "o": [
-      "after school",
       "before school",
       "at midnight",
+      "after school",
       "on Sundays"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "always / after school."
     },
@@ -673,12 +673,12 @@
      "t": "mc",
      "q": "In natural speech, Does he sounds like ____.",
      "o": [
-      "one linked group of words",
       "two separate words slowly",
+      "one linked group of words",
       "a statement",
       "a name"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Linking."
     }
@@ -688,12 +688,12 @@
      "t": "mc",
      "q": "Write about yourself: I ____ watch TV in the evening. (some days)",
      "o": [
-      "sometimes",
       "always",
+      "sometimes",
       "never",
       "not"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Some days."
     },
@@ -718,12 +718,12 @@
      "t": "mc",
      "q": "Fatimah does the activity ____.",
      "o": [
-      "in the evening",
       "in the morning",
       "on weekends",
-      "after school"
+      "after school",
+      "in the evening"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "always / the evening."
     }
@@ -733,12 +733,12 @@
      "t": "mc",
      "q": "Which question uses linking?",
      "o": [
-      "Does he exercise every day?",
       "He exercises every day.",
       "They exercise.",
+      "Does he exercise every day?",
       "I like exercise."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Does he ..."
     },
@@ -865,12 +865,12 @@
      "t": "mc",
      "q": "Ryan usually works out for about ____ in the afternoon.",
      "o": [
-      "an hour",
       "ten minutes",
       "three hours",
+      "an hour",
       "all day"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "At the gym."
     },
@@ -878,12 +878,12 @@
      "t": "mc",
      "q": "Fahd is learning some difficult ____ moves.",
      "o": [
-      "karate",
       "football",
       "tennis",
+      "karate",
       "swimming"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Martial arts class."
     },
@@ -891,12 +891,12 @@
      "t": "mc",
      "q": "Where are you off to? means ____.",
      "o": [
-      "Where are you going?",
       "Where do you live?",
+      "Where are you going?",
       "How are you?",
       "What time is it?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -929,12 +929,12 @@
      "t": "mc",
      "q": "No way! means ____.",
      "o": [
-      "Absolutely not!",
       "Yes, of course!",
+      "Absolutely not!",
       "Maybe.",
       "See you!"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -969,12 +969,12 @@
      "t": "mc",
      "q": "Which is a possible ending for Ryan?",
      "o": [
-      "Do they teach taekwondo?",
       "Traffic is bad.",
+      "Do they teach taekwondo?",
       "He's a lawyer.",
       "It's midnight."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "About the martial arts class."
     },
@@ -992,12 +992,12 @@
      "t": "mc",
      "q": "About You asks: What do you ____ do on Saturdays?",
      "o": [
-      "usually",
       "yesterday",
       "tomorrow",
-      "now"
+      "now",
+      "usually"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Routine question."
     }
@@ -1117,12 +1117,12 @@
      "t": "mc",
      "q": "José goes to school ____.",
      "o": [
-      "by canoe",
       "by bus",
       "by bike",
-      "on the train"
+      "on the train",
+      "by canoe"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "On the river."
     },
@@ -1207,12 +1207,12 @@
      "t": "mc",
      "q": "Students at Ahmed's school leave their classroom only for subjects like ____.",
      "o": [
-      "computer, PE, and art",
       "math and science",
+      "computer, PE, and art",
       "history and English",
       "lunch and breaks"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Special rooms."
     },
@@ -1220,12 +1220,12 @@
      "t": "mc",
      "q": "The optional seventh period is for students who want ____.",
      "o": [
-      "extra tutoring",
       "more holidays",
       "less homework",
+      "extra tutoring",
       "a new club"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Extra help."
     },
@@ -1366,12 +1366,12 @@
      "t": "mc",
      "q": "Students in Japan eat lunch ____.",
      "o": [
-      "in their homeroom",
       "in a restaurant",
+      "in their homeroom",
       "at home",
       "on the bus"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Everyone brings lunch from home."
     },
@@ -1405,12 +1405,12 @@
      "t": "mc",
      "q": "Before going home, students in Japan ____.",
      "o": [
-      "all help to clean the school",
       "play football",
       "watch TV",
+      "all help to clean the school",
       "sleep"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "School ends at 3:30."
     },
@@ -1435,12 +1435,12 @@
      "t": "mc",
      "q": "Students meet ____ their homeroom.",
      "o": [
-      "in",
       "to",
+      "in",
       "by",
       "on"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Location: in."
     },
@@ -1468,12 +1468,12 @@
      "t": "mc",
      "q": "Kaito is in the English club. That is how he met ____.",
      "o": [
-      "his pen pal Saeed",
       "his teacher",
       "Ahmed",
-      "José"
+      "José",
+      "his pen pal Saeed"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "That's how I met you!"
     },
@@ -1492,12 +1492,12 @@
      "t": "mc",
      "q": "Which is correct?",
      "o": [
-      "Kaito goes to school by bus.",
       "Kaito goes to school by foot.",
       "Kaito goes at school by bus.",
+      "Kaito goes to school by bus.",
       "Kaito goes to school on bus."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "by bus / on foot."
     }
@@ -1617,12 +1617,12 @@
      "t": "mc",
      "q": "Nawal ____ her homework at the moment.",
      "o": [
-      "is doing",
       "does",
       "do",
-      "doing"
+      "doing",
+      "is doing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Now: progressive."
     },
@@ -1630,12 +1630,12 @@
      "t": "mc",
      "q": "The scientists ____ the cause of the problem.",
      "o": [
-      "don't know",
       "aren't knowing",
       "not know",
+      "don't know",
       "doesn't know"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "know: no progressive."
     },
@@ -1643,12 +1643,12 @@
      "t": "mc",
      "q": "Look! The children ____ in the lake.",
      "o": [
-      "are swimming",
       "swim",
+      "are swimming",
       "is swimming",
       "swims"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Look! = now."
     },
@@ -1668,12 +1668,12 @@
      "t": "mc",
      "q": "Abdullah sometimes ____ his bike to school.",
      "o": [
-      "rides",
       "is riding",
       "ride",
-      "riding"
+      "riding",
+      "rides"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "sometimes = routine."
     },
@@ -1681,12 +1681,12 @@
      "t": "mc",
      "q": "Please be quiet. The baby ____.",
      "o": [
-      "is sleeping",
       "sleeps",
       "sleep",
-      "is sleep"
+      "is sleep",
+      "is sleeping"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Right now."
     },
@@ -1733,12 +1733,12 @@
      "t": "mc",
      "q": "My father's car is at the mechanic's, so he ____ the bus to work this week.",
      "o": [
-      "is taking",
       "takes",
+      "is taking",
       "take",
       "taking"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Temporary situation."
     },
@@ -1756,12 +1756,12 @@
      "t": "mc",
      "q": "Which verb is NOT used in the progressive?",
      "o": [
-      "prefer",
       "swim",
+      "prefer",
       "run",
       "write"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A feeling verb."
     }

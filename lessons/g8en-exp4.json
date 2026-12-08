@@ -108,12 +108,12 @@
      "t": "mc",
      "q": "Will you help me? The polite answer is ____.",
      "o": [
-      "Certainly.",
       "Why should I?",
       "No way!",
+      "Certainly.",
       "I'm busy."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Polite."
     },
@@ -121,12 +121,12 @@
      "t": "mc",
      "q": "Could you turn off your cell phone? ____.",
      "o": [
-      "Of course.",
       "I'm talking.",
+      "Of course.",
       "Never.",
       "Why?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Polite."
     },
@@ -134,12 +134,12 @@
      "t": "mc",
      "q": "Can you pass me the bread, please? ____.",
      "o": [
-      "Here you are.",
       "Get up and get it.",
       "No bread.",
-      "I'm hungry."
+      "I'm hungry.",
+      "Here you are."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Giving."
     }
@@ -149,12 +149,12 @@
      "t": "mc",
      "q": "I'm sorry. I didn't see you. ____.",
      "o": [
-      "That's all right.",
       "Put on your glasses.",
+      "That's all right.",
       "Look!",
       "Be careful!"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Accepting an apology."
     },
@@ -175,12 +175,12 @@
      "t": "mc",
      "q": "I was taking a shower ____ the water stopped.",
      "o": [
-      "when",
       "while",
       "then",
+      "when",
       "and"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "when + simple past."
     },
@@ -188,12 +188,12 @@
      "t": "mc",
      "q": "Fahd ____ his motorcycle when the accident happened. (ride)",
      "o": [
-      "was riding",
       "rode",
+      "was riding",
       "rides",
       "is riding"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Past progressive."
     },
@@ -332,12 +332,12 @@
      "t": "mc",
      "q": "Al-Rajhi grew up in ____.",
      "o": [
-      "Al-Qassim",
       "Jeddah",
+      "Al-Qassim",
       "Riyadh",
       "Dammam"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -345,12 +345,12 @@
      "t": "mc",
      "q": "The brothers started by changing money for travelers going to ____.",
      "o": [
-      "Makkah and Madinah",
       "Egypt",
+      "Makkah and Madinah",
       "Europe",
       "Asia"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The holy cities."
     },
@@ -358,12 +358,12 @@
      "t": "mc",
      "q": "The business expanded when the ____ industry grew in the 1970s.",
      "o": [
-      "oil",
       "tourism",
+      "oil",
       "farming",
       "fishing"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -371,12 +371,12 @@
      "t": "mc",
      "q": "They helped foreign workers send money back home to their ____.",
      "o": [
-      "families",
       "banks",
+      "families",
       "schools",
       "friends"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -412,12 +412,12 @@
      "t": "mc",
      "q": "In 2011 he decided to give away his entire fortune of ____ dollars.",
      "o": [
-      "7.7 billion",
       "one million",
+      "7.7 billion",
       "7.7 million",
       "100 million"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -580,12 +580,12 @@
      "t": "mc",
      "q": "As a boy, Bill Gates was shy and not very ____.",
      "o": [
-      "sociable",
       "intelligent",
       "tall",
+      "sociable",
       "rich"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -634,12 +634,12 @@
      "t": "mc",
      "q": "The first computer language program for the PC was called ____.",
      "o": [
-      "BASIC",
       "MS-DOS",
       "Windows",
-      "Word"
+      "Word",
+      "BASIC"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -660,12 +660,12 @@
      "t": "mc",
      "q": "Their big opportunity came in 1980 with an agreement with ____.",
      "o": [
-      "IBM",
       "Apple",
+      "IBM",
       "Google",
       "Harvard"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -819,12 +819,12 @@
      "t": "mc",
      "q": "Which countries has the speaker been to?",
      "o": [
-      "Jamaica, Japan, France, Britain",
       "Spain and Italy",
       "Egypt and Oman",
-      "China and India"
+      "China and India",
+      "Jamaica, Japan, France, Britain"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Jamaica, Japan, Paris, London."
     },
@@ -832,12 +832,12 @@
      "t": "mc",
      "q": "He studied in Paris when he was a ____.",
      "o": [
-      "teen",
       "child",
       "old man",
+      "teen",
       "soldier"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -845,12 +845,12 @@
      "t": "mc",
      "q": "In London he saw the ____.",
      "o": [
-      "queen",
       "president",
+      "queen",
       "king",
       "mayor"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -858,12 +858,12 @@
      "t": "mc",
      "q": "When he finished school, he worked in a ____.",
      "o": [
-      "bank",
       "shop",
+      "bank",
       "school",
       "farm"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the chant."
     }
@@ -873,12 +873,12 @@
      "t": "mc",
      "q": "In the war he shot with a rifle and rode in a ____.",
      "o": [
-      "tank",
       "boat",
       "plane",
-      "train"
+      "train",
+      "tank"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -886,12 +886,12 @@
      "t": "mc",
      "q": "Which jobs has he had?",
      "o": [
-      "sailor, waiter, writer, teller, driver, fighter",
       "doctor and nurse",
       "teacher",
+      "sailor, waiter, writer, teller, driver, fighter",
       "farmer"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -899,12 +899,12 @@
      "t": "mc",
      "q": "Has he ever done anything wrong?",
      "o": [
-      "No, he's never broken the law.",
       "Yes, he stole gold.",
+      "No, he's never broken the law.",
       "Yes, he lied.",
       "He went to prison."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -912,12 +912,12 @@
      "t": "mc",
      "q": "What kind of life has he had?",
      "o": [
-      "Full of travel and many jobs",
       "Boring",
       "Easy",
-      "Sad"
+      "Sad",
+      "Full of travel and many jobs"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -957,12 +957,12 @@
      "t": "mc",
      "q": "A teller works in a ____.",
      "o": [
-      "bank",
       "ship",
       "shop",
-      "school"
+      "school",
+      "bank"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Money."
     },

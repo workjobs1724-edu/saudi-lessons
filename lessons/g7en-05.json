@@ -77,12 +77,12 @@
      "t": "mc",
      "q": "Who's your mother's father?",
      "o": [
-      "Your grandfather",
       "Your uncle",
       "Your cousin",
+      "Your grandfather",
       "Your brother"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A grandparent."
     },
@@ -90,12 +90,12 @@
      "t": "mc",
      "q": "Hussain is an only child. How many brothers does he have?",
      "o": [
-      "None",
       "One",
       "Two",
+      "None",
       "Three"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Only child."
     },
@@ -116,12 +116,12 @@
      "t": "mc",
      "q": "Do you have any brothers and sisters? Yes, I ____ one brother.",
      "o": [
-      "have",
       "has",
       "am",
+      "have",
       "do"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "With I."
     }
@@ -131,12 +131,12 @@
      "t": "mc",
      "q": "Who's your aunt's daughter?",
      "o": [
-      "Your cousin",
       "Your sister",
+      "Your cousin",
       "Your aunt",
       "Your grandmother"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "She's your cousin."
     },
@@ -144,12 +144,12 @@
      "t": "mc",
      "q": "Hameed and Sabah have ____ children.",
      "o": [
-      "three",
       "two",
+      "three",
       "four",
       "one"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Majid, Mariam, and Badria."
     },
@@ -167,12 +167,12 @@
      "t": "mc",
      "q": "Who is Adel's wife?",
      "o": [
-      "Asma",
       "Mona",
       "Sabah",
-      "Noura"
+      "Noura",
+      "Asma"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Ahmed's grandmother."
     },
@@ -202,12 +202,12 @@
      "t": "mc",
      "q": "Your uncle's wife is your ____.",
      "o": [
-      "aunt",
       "cousin",
       "grandmother",
-      "sister"
+      "sister",
+      "aunt"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Hook question."
     },
@@ -344,12 +344,12 @@
      "t": "mc",
      "q": "Brian has a sister. She is ____ sister.",
      "o": [
-      "Brian's",
       "Brians'",
+      "Brian's",
       "Brians",
       "Brian"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Possessive with 's."
     },
@@ -380,12 +380,12 @@
      "t": "mc",
      "q": "Maha: I come from a big family. I ____ two brothers and three sisters.",
      "o": [
-      "have",
       "has",
       "am",
+      "have",
       "do"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "With I."
     }
@@ -395,12 +395,12 @@
      "t": "mc",
      "q": "My father ____ three sisters.",
      "o": [
-      "has",
       "have",
+      "has",
       "do",
       "don't"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "He = has."
     },
@@ -421,12 +421,12 @@
      "t": "mc",
      "q": "____ you have many cousins? Yes, lots.",
      "o": [
-      "Do",
       "Does",
       "Are",
+      "Do",
       "Is"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "With you."
     },
@@ -434,12 +434,12 @@
      "t": "mc",
      "q": "My mother has a daughter. That's ____ baby.",
      "o": [
-      "my mother's",
       "my mothers'",
       "my mothers",
-      "mother"
+      "mother",
+      "my mother's"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "'s."
     },
@@ -482,12 +482,12 @@
      "t": "mc",
      "q": "Does he have a sister? No, he ____.",
      "o": [
-      "doesn't",
       "don't",
       "isn't",
-      "hasn't"
+      "hasn't",
+      "doesn't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Does question."
     }
@@ -668,12 +668,12 @@
      "t": "mc",
      "q": "How old are your brothers? My brother ____ twelve.",
      "o": [
-      "is",
       "are",
       "has",
+      "is",
       "have"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "One brother."
     }
@@ -806,12 +806,12 @@
      "t": "mc",
      "q": "How many brothers does Badria have?",
      "o": [
-      "None",
       "One",
+      "None",
       "Two",
       "Four"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "No brothers."
     },
@@ -832,12 +832,12 @@
      "t": "mc",
      "q": "I've got = ____",
      "o": [
-      "I have",
       "I am",
       "I do",
+      "I have",
       "I go"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -854,12 +854,12 @@
      "t": "mc",
      "q": "Is Badria an aunt? Yes, she has a little ____ and a little niece.",
      "o": [
-      "nephew",
       "son",
       "brother",
+      "nephew",
       "uncle"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A boy."
     },
@@ -880,12 +880,12 @@
      "t": "mc",
      "q": "Not really means ____.",
      "o": [
-      "No, not very much",
       "Yes, a lot",
       "Maybe",
-      "I don't know"
+      "I don't know",
+      "No, not very much"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -1062,12 +1062,12 @@
      "t": "mc",
      "q": "Families are very important in ____.",
      "o": [
-      "society",
       "school",
       "cities",
-      "sports"
+      "sports",
+      "society"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "All the people in a country."
     },
@@ -1088,12 +1088,12 @@
      "t": "mc",
      "q": "A word that means defend is ____.",
      "o": [
-      "protect",
       "provide",
+      "protect",
       "assist",
       "care"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Keep safe."
     },
@@ -1110,12 +1110,12 @@
      "t": "mc",
      "q": "What does Islam help families do?",
      "o": [
-      "Stay together",
       "Buy cars",
       "Travel",
+      "Stay together",
       "Work"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Stay together."
     },
@@ -1159,12 +1159,12 @@
      "t": "mc",
      "q": "A word that means topics is ____.",
      "o": [
-      "themes",
       "assets",
+      "themes",
       "homes",
       "values"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The vision has three."
     }
@@ -1184,12 +1184,12 @@
      "t": "mc",
      "q": "What does Saudi Arabia help families buy?",
      "o": [
-      "Homes",
       "Cars",
+      "Homes",
       "Phones",
       "Clothes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A place to live."
     },
@@ -1294,12 +1294,12 @@
      "t": "mc",
      "q": "Qassim's sister's name is ____.",
      "o": [
-      "Amina",
       "Sahar",
+      "Amina",
       "Farah",
       "Majida"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "One sister."
     },
@@ -1307,12 +1307,12 @@
      "t": "mc",
      "q": "Who is Qassim's aunt that isn't married?",
      "o": [
-      "Majida",
       "Maha",
       "Sahar",
+      "Majida",
       "Noura"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Adel's sister."
     },
@@ -1320,12 +1320,12 @@
      "t": "mc",
      "q": "This is Ahmed's book. The 's shows ____.",
      "o": [
-      "possession",
       "plural",
       "a question",
-      "short answer"
+      "short answer",
+      "possession"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Whose book?"
     },
@@ -1348,12 +1348,12 @@
      "t": "mc",
      "q": "Qassim's cousin's name is ____.",
      "o": [
-      "Faisal",
       "Ali",
       "Fahd",
-      "Adel"
+      "Adel",
+      "Faisal"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Uncle Ali's son."
     },
@@ -1361,12 +1361,12 @@
      "t": "mc",
      "q": "My brothers' names are Fahd and Ali. The apostrophe comes after brothers because brothers is ____.",
      "o": [
-      "plural ending in s",
       "singular",
       "a name",
-      "a verb"
+      "a verb",
+      "plural ending in s"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Two brothers."
     },
@@ -1419,12 +1419,12 @@
      "t": "mc",
      "q": "A family tree shows ____.",
      "o": [
-      "family members",
       "animals",
       "cities",
+      "family members",
       "jobs"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A family."
     },
@@ -1555,12 +1555,12 @@
      "t": "mc",
      "q": "Hameed and Omar are ____. (man)",
      "o": [
-      "men",
       "mans",
+      "men",
       "man",
       "mens"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Irregular."
     },
@@ -1568,12 +1568,12 @@
      "t": "mc",
      "q": "The plural of family is ____.",
      "o": [
-      "families",
       "familys",
+      "families",
       "familyes",
       "family"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Consonant + y."
     },
@@ -1581,12 +1581,12 @@
      "t": "mc",
      "q": "The plural of match is ____.",
      "o": [
-      "matches",
       "matchs",
       "matcheses",
-      "matche"
+      "matche",
+      "matches"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Ends in ch."
     },
@@ -1594,12 +1594,12 @@
      "t": "mc",
      "q": "The plural of boy is ____.",
      "o": [
-      "boys",
       "boies",
+      "boys",
       "boyes",
       "boy"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Vowel + y."
     }
@@ -1609,12 +1609,12 @@
      "t": "mc",
      "q": "Faisal is an only child. He doesn't have any brothers and ____.",
      "o": [
-      "sisters",
       "sister",
       "sisteres",
-      "sistres"
+      "sistres",
+      "sisters"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Add -s."
     },
@@ -1635,12 +1635,12 @@
      "t": "mc",
      "q": "Their family has five ____. (person)",
      "o": [
-      "people",
       "persons",
       "peoples",
+      "people",
       "person"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Irregular."
     },
@@ -1673,12 +1673,12 @@
      "t": "mc",
      "q": "The plural of knife is ____.",
      "o": [
-      "knives",
       "knifes",
       "knifs",
+      "knives",
       "knife"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "fe to -ves."
     },

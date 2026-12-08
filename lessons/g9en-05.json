@@ -100,12 +100,12 @@
           "t": "mc",
           "q": "The early cell phone was called:",
           "o": [
-            "the brick",
             "the block",
             "the stone",
+            "the brick",
             "the box"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "It weighed 2 pounds."
         },
@@ -113,12 +113,12 @@
           "t": "mc",
           "q": "The microwave oven was invented:",
           "o": [
-            "by accident",
             "for the army",
+            "by accident",
             "in a restaurant",
             "by Gutenberg"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Percy Spencer, 1946."
         }
@@ -128,12 +128,12 @@
           "t": "mc",
           "q": "When did TVs become widespread in homes?",
           "o": [
-            "In the 1960s",
             "In the 1930s",
             "In the 1980s",
+            "In the 1960s",
             "In 1826"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Black-and-white TVs."
         },
@@ -329,12 +329,12 @@
           "t": "mc",
           "q": "I've lived here ____ 2018.",
           "o": [
-            "since",
             "for",
             "ago",
+            "since",
             "last"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "A starting point."
         },
@@ -352,12 +352,12 @@
           "t": "mc",
           "q": "Which question uses the present perfect?",
           "o": [
-            "Have you ever been to France?",
             "When were you there?",
             "Where did you go?",
+            "Have you ever been to France?",
             "What did you eat?"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "No exact time."
         },
@@ -365,12 +365,12 @@
           "t": "mc",
           "q": "She ____ received an email since Tuesday.",
           "o": [
-            "hasn't",
             "haven't",
             "didn't",
-            "don't"
+            "don't",
+            "hasn't"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "She + has."
         }
@@ -380,12 +380,12 @@
           "t": "mc",
           "q": "The Chinese ____ ice cream 4,000 years ago.",
           "o": [
-            "invented",
             "have invented",
+            "invented",
             "invent",
             "are inventing"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Exact past time."
         },
@@ -410,12 +410,12 @@
           "t": "mc",
           "q": "Since then, people ____ their food in refrigerators.",
           "o": [
-            "have preserved",
             "preserved",
             "preserve",
-            "are preserving"
+            "are preserving",
+            "have preserved"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "From then until now."
         },
@@ -442,12 +442,12 @@
           "t": "mc",
           "q": "Tariq has worn glasses ____ the age of seven.",
           "o": [
-            "since",
             "for",
             "at",
-            "from"
+            "from",
+            "since"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "A starting point."
         },
@@ -568,12 +568,12 @@
           "t": "mc",
           "q": "'I've never been rock climbing' means:",
           "o": [
-            "not even one time",
             "I go often",
             "I went yesterday",
+            "not even one time",
             "I will go"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Never = 0 times."
         },
@@ -592,12 +592,12 @@
           "t": "mc",
           "q": "The listening asks 'Since when has Fahad walked for ____?'",
           "o": [
-            "exercise",
             "work",
             "school",
+            "exercise",
             "fun"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "His sport habit."
         },
@@ -637,12 +637,12 @@
           "t": "mc",
           "q": "Which contraction is correct?",
           "o": [
-            "How've you been?",
             "How'fe you been?",
             "How've been you?",
-            "How you've been?"
+            "How you've been?",
+            "How've you been?"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "have → 've."
         },
@@ -788,12 +788,12 @@
           "t": "mc",
           "q": "How long has it been since Fadi and Adnan last met?",
           "o": [
-            "Five years",
             "One year",
             "A month",
-            "Ten days"
+            "Ten days",
+            "Five years"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Since high school."
         },
@@ -811,12 +811,12 @@
           "t": "mc",
           "q": "What has Adnan taken over?",
           "o": [
-            "His father's restaurant",
             "A bank",
             "A school",
-            "A shop"
+            "A shop",
+            "His father's restaurant"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "He's the boss now."
         },
@@ -824,12 +824,12 @@
           "t": "mc",
           "q": "Why did Fadi wait before settling down?",
           "o": [
-            "He wanted to finish college and start a career",
             "He was traveling",
+            "He wanted to finish college and start a career",
             "He was sick",
             "He was poor"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "His plan."
         }
@@ -839,12 +839,12 @@
           "t": "mc",
           "q": "'What have you been up to?' means:",
           "o": [
-            "What are you doing these days?",
             "Where do you live?",
+            "What are you doing these days?",
             "How old are you?",
             "What did you break?"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -869,12 +869,12 @@
           "t": "mc",
           "q": "'Settle down' in the conversation means:",
           "o": [
-            "get married",
             "sit down",
             "sleep",
+            "get married",
             "move house"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -901,12 +901,12 @@
           "t": "mc",
           "q": "In the role-play, the second topic is:",
           "o": [
-            "where and when you last met",
             "your favorite food",
+            "where and when you last met",
             "the weather",
             "the news"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Topic 2."
         },
@@ -1024,12 +1024,12 @@
           "t": "mc",
           "q": "When did the Lumière brothers first show films?",
           "o": [
-            "December 28, 1895",
             "In 1933",
             "In 1977",
-            "In 1896"
+            "In 1896",
+            "December 28, 1895"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "In a café in Paris."
         },
@@ -1060,12 +1060,12 @@
           "t": "mc",
           "q": "The Star Wars crew developed a ____ camera.",
           "o": [
-            "computer-controlled",
             "gold",
             "broken",
+            "computer-controlled",
             "black-and-white"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "For realistic motion."
         }
@@ -1075,12 +1075,12 @@
           "t": "mc",
           "q": "A 'miniature' is:",
           "o": [
-            "a small model",
             "a big screen",
             "a camera",
-            "a film star"
+            "a film star",
+            "a small model"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Vocabulary match."
         },
@@ -1105,12 +1105,12 @@
           "t": "mc",
           "q": "'To accomplish' means:",
           "o": [
-            "to succeed in doing something",
             "to stop",
+            "to succeed in doing something",
             "to buy",
             "to watch"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Vocabulary match."
         },
@@ -1269,12 +1269,12 @@
           "t": "mc",
           "q": "'Since then, I've collected 2,000' - 'then' refers to:",
           "o": [
-            "five years ago",
             "tomorrow",
+            "five years ago",
             "next year",
             "last night"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "When he started collecting."
         },
@@ -1282,12 +1282,12 @@
           "t": "mc",
           "q": "In the model text, why is the bike special?",
           "o": [
-            "The writer paid for it himself",
             "It was a gift",
             "It was cheap",
+            "The writer paid for it himself",
             "It is new"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "One reason it's so special."
         }
@@ -1328,12 +1328,12 @@
           "t": "mc",
           "q": "In your writing, you should say how long you've had your possessions and:",
           "o": [
-            "why they are special",
             "their price only",
             "their color only",
+            "why they are special",
             "nothing else"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Exercise C."
         },
@@ -1504,12 +1504,12 @@
           "t": "mc",
           "q": "The telephone was invented ____ Alexander Graham Bell.",
           "o": [
-            "by",
             "from",
+            "by",
             "with",
             "at"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "by + agent."
         },
@@ -1527,12 +1527,12 @@
           "t": "mc",
           "q": "Which sentence is passive?",
           "o": [
-            "Our lives have been changed by technology.",
             "Technology changed our lives.",
             "Technology changes.",
+            "Our lives have been changed by technology.",
             "People use technology."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "have been + participle."
         },
@@ -1617,12 +1617,12 @@
           "t": "mc",
           "q": "In the project, groups present:",
           "o": [
-            "arguments for the most important invention",
             "a recipe",
             "a song",
+            "arguments for the most important invention",
             "a news report"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Why it is so important."
         },

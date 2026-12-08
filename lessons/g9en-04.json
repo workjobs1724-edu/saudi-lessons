@@ -77,12 +77,12 @@
           "t": "mc",
           "q": "Classify 'tuna' into a food group:",
           "o": [
-            "Seafood",
             "Meat",
+            "Seafood",
             "Fruit",
             "Dairy"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "A fish."
         },
@@ -100,12 +100,12 @@
           "t": "mc",
           "q": "What does the woman need for the appetizer?",
           "o": [
-            "Tomatoes, peppers, onions, and olive oil",
             "Chicken and rice",
             "Dates",
+            "Tomatoes, peppers, onions, and olive oil",
             "Chocolate"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "For the salad."
         },
@@ -113,12 +113,12 @@
           "t": "mc",
           "q": "Why does she need dates?",
           "o": [
-            "For the date cakes",
             "For the salad",
+            "For the date cakes",
             "For the chicken",
             "For breakfast"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The dessert."
         }
@@ -128,12 +128,12 @@
           "t": "mc",
           "q": "'Buy one and get the second for half price' means the second item costs:",
           "o": [
-            "50% of the price",
             "nothing",
             "double",
-            "the same"
+            "the same",
+            "50% of the price"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Half = 50%."
         },
@@ -158,12 +158,12 @@
           "t": "mc",
           "q": "Ketchup belongs with:",
           "o": [
-            "oils and condiments",
             "fruit",
             "meat",
-            "drinks"
+            "drinks",
+            "oils and condiments"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "A sauce."
         },
@@ -190,12 +190,12 @@
           "t": "mc",
           "q": "How much are mushrooms?",
           "o": [
-            "13.45 a box",
             "7.45 a kilogram",
+            "13.45 a box",
             "18.65 each",
             "8.40 a dozen"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Check the offers."
         },
@@ -329,12 +329,12 @@
           "t": "mc",
           "q": "How ____ milk do you drink?",
           "o": [
-            "much",
             "many",
             "few",
-            "a few"
+            "a few",
+            "much"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Milk is noncount."
         },
@@ -442,12 +442,12 @@
           "t": "mc",
           "q": "The last step word in a recipe is usually:",
           "o": [
-            "finally",
             "first",
             "then",
+            "finally",
             "next"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Sequence words."
         },
@@ -590,12 +590,12 @@
           "t": "mc",
           "q": "Which word has the sh sound?",
           "o": [
-            "shrimp",
             "cheese",
+            "shrimp",
             "jam",
             "juice"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Also fish and sugar."
         },
@@ -618,12 +618,12 @@
           "t": "mc",
           "q": "Burgers are best cooked on a:",
           "o": [
-            "grill",
             "cake pan",
             "bowl",
-            "plate"
+            "plate",
+            "grill"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Over fire."
         },
@@ -648,12 +648,12 @@
           "t": "mc",
           "q": "In the listening, you write down what is in Asma's:",
           "o": [
-            "shopping cart",
             "refrigerator",
             "kitchen",
+            "shopping cart",
             "restaurant"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "At the supermarket."
         }
@@ -801,12 +801,12 @@
           "t": "mc",
           "q": "The first dish on the menu is:",
           "o": [
-            "a Mexican dip with tortilla chips and guacamole",
             "chicken tagine",
             "coffee",
+            "a Mexican dip with tortilla chips and guacamole",
             "mousse"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "First..."
         },
@@ -824,12 +824,12 @@
           "t": "mc",
           "q": "Does the mother need help in the kitchen?",
           "o": [
-            "No, everything's under control",
             "Yes, with everything",
             "Yes, with the dessert",
-            "Only with coffee"
+            "Only with coffee",
+            "No, everything's under control"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Her answer to the daughter."
         },
@@ -852,12 +852,12 @@
           "t": "mc",
           "q": "Couscous resembles:",
           "o": [
-            "rice",
             "pasta",
+            "rice",
             "bread",
             "soup"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Grains of wheat dough."
         },
@@ -882,12 +882,12 @@
           "t": "mc",
           "q": "'I can't wait' means:",
           "o": [
-            "I am very eager",
             "I am late",
             "I am full",
-            "I am tired"
+            "I am tired",
+            "I am very eager"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -1040,12 +1040,12 @@
           "t": "mc",
           "q": "The Spanish introduced tomatoes to Europe in the ____ century.",
           "o": [
-            "sixteenth",
             "eighth",
             "nineteenth",
-            "twentieth"
+            "twentieth",
+            "sixteenth"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "After the Aztecs."
         },
@@ -1076,12 +1076,12 @@
           "t": "mc",
           "q": "The main ingredient of guacamole is:",
           "o": [
-            "avocado",
             "tomato",
+            "avocado",
             "chocolate",
             "cheese"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Two ripe ones."
         }
@@ -1140,12 +1140,12 @@
           "t": "mc",
           "q": "In the brownie recipe, you bake at 180 C for:",
           "o": [
-            "40 to 45 minutes",
             "10 minutes",
             "2 hours",
-            "20 minutes"
+            "20 minutes",
+            "40 to 45 minutes"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "In a hot oven."
         },
@@ -1261,12 +1261,12 @@
           "t": "mc",
           "q": "Sequence words show:",
           "o": [
-            "the order things happen",
             "prices",
             "tastes",
+            "the order things happen",
             "names"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "First, next, then..."
         },
@@ -1284,12 +1284,12 @@
           "t": "mc",
           "q": "In recipe directions we use the:",
           "o": [
-            "imperative",
             "passive only",
             "future with will",
-            "past perfect"
+            "past perfect",
+            "imperative"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Add, mix, boil."
         },
@@ -1297,12 +1297,12 @@
           "t": "mc",
           "q": "Maha asks her dad to buy all EXCEPT:",
           "o": [
-            "rice",
             "Parmesan cheese",
             "pasta",
-            "spinach"
+            "spinach",
+            "rice"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Check her list."
         }
@@ -1342,12 +1342,12 @@
           "t": "mc",
           "q": "Maha says to buy olive oil because:",
           "o": [
-            "there isn't much left",
             "it's on sale",
             "it's cheap",
-            "her dad likes it"
+            "her dad likes it",
+            "there isn't much left"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "since there isn't much left."
         },
@@ -1374,12 +1374,12 @@
           "t": "mc",
           "q": "'Stir in the cream cheese' means:",
           "o": [
-            "mix it in",
             "remove it",
             "eat it",
+            "mix it in",
             "buy it"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "With a spoon."
         },
@@ -1532,12 +1532,12 @@
           "t": "mc",
           "q": "He likes to look at ____ in the mirror.",
           "o": [
-            "himself",
             "hisself",
             "themselves",
+            "himself",
             "itself"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "he → himself."
         },
@@ -1555,12 +1555,12 @@
           "t": "mc",
           "q": "You should eat breakfast ____ it gives you energy.",
           "o": [
-            "because",
             "so",
             "but",
+            "because",
             "or"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "A reason."
         },
@@ -1568,12 +1568,12 @@
           "t": "mc",
           "q": "We had nothing to eat at home, ____ we went out for dinner.",
           "o": [
-            "so",
             "because",
+            "so",
             "but",
             "when"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "A result."
         }
@@ -1583,12 +1583,12 @@
           "t": "mc",
           "q": "The children are old enough to look after ____.",
           "o": [
-            "themselves",
             "theirself",
             "himself",
+            "themselves",
             "ourselves"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "they → themselves."
         },

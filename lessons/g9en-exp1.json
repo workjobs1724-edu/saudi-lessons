@@ -90,12 +90,12 @@
           "t": "mc",
           "q": "How many Siberian tigers are there in the wild?",
           "o": [
-            "About 400 to 500",
             "About 1,900",
+            "About 400 to 500",
             "About 5,000",
             "Millions"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Fewer than pandas."
         },
@@ -126,12 +126,12 @@
           "t": "mc",
           "q": "Siberian tigers sometimes hide their catch in ____.",
           "o": [
-            "trees",
             "water",
+            "trees",
             "caves",
             "sand"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "So other predators can't see it."
         }
@@ -141,12 +141,12 @@
           "t": "mc",
           "q": "Which question matches 'She's going to meet her sister at the mall'?",
           "o": [
-            "Where is she going to meet her sister?",
             "Who is her sister?",
             "When did she meet her?",
-            "Why is she at the mall?"
+            "Why is she at the mall?",
+            "Where is she going to meet her sister?"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "The underlined place."
         },
@@ -172,12 +172,12 @@
           "t": "mc",
           "q": "'Things you didn't use to do' needs:",
           "o": [
-            "used to for past habits",
             "the present perfect",
             "the future with will",
+            "used to for past habits",
             "a time clause"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Unit 2 grammar."
         },
@@ -204,12 +204,12 @@
           "t": "mc",
           "q": "Are there endangered species in your country? This question starts a:",
           "o": [
-            "discussion",
             "reading",
             "listening",
-            "chant"
+            "chant",
+            "discussion"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "The Discussion box."
         },
@@ -322,12 +322,12 @@
           "t": "mc",
           "q": "The organization in the task has funds to help ____ species.",
           "o": [
-            "one",
             "two",
+            "one",
             "ten",
             "all"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Only one."
         },
@@ -345,12 +345,12 @@
           "t": "mc",
           "q": "A report about an animal should include:",
           "o": [
-            "facts and reasons",
             "only opinions",
+            "facts and reasons",
             "a story",
             "a poem"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Factual writing."
         },
@@ -358,12 +358,12 @@
           "t": "mc",
           "q": "Which animal is endangered according to the review?",
           "o": [
-            "Siberian tiger",
             "Camel",
+            "Siberian tiger",
             "Horse",
             "Sheep"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "400 to 500 in the wild."
         }
@@ -390,12 +390,12 @@
           "t": "mc",
           "q": "The best closing for the report:",
           "o": [
-            "For these reasons, we should protect this species.",
             "The end. Bye!",
+            "For these reasons, we should protect this species.",
             "I don't know.",
             "Ask someone else."
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "A conclusion with reasons."
         },
@@ -422,12 +422,12 @@
           "t": "mc",
           "q": "Which is a good report title?",
           "o": [
-            "Save the Siberian Tiger",
             "My Summer",
             "A Funny Story",
+            "Save the Siberian Tiger",
             "Cats and Dogs"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Matches the task."
         },
@@ -550,12 +550,12 @@
           "t": "mc",
           "q": "Why do many people take water for granted?",
           "o": [
-            "It's easily available",
             "It's cheap",
             "It cools you down",
+            "It's easily available",
             "It's salty"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "They think there's plenty of it."
         },
@@ -587,12 +587,12 @@
           "t": "mc",
           "q": "What cleans the wastewater in Lima, Peru?",
           "o": [
-            "Algae and small organisms",
             "Fish",
             "The sun",
-            "Machines"
+            "Machines",
+            "Algae and small organisms"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "In ponds."
         }
@@ -651,12 +651,12 @@
           "t": "mc",
           "q": "A good campaign suggestion:",
           "o": [
-            "Turn off the faucet while brushing your teeth",
             "Take longer showers",
+            "Turn off the faucet while brushing your teeth",
             "Wash cars every day",
             "Water the street"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Everyday ways to save water."
         },
@@ -799,12 +799,12 @@
           "t": "mc",
           "q": "Why did they cut the trees down?",
           "o": [
-            "They said they needed them for ranches",
             "For paper only",
+            "They said they needed them for ranches",
             "To build a school",
             "For fun"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "A ranch is a kind of farm."
         },
@@ -827,12 +827,12 @@
           "t": "mc",
           "q": "A word in the song that means a kind of farm:",
           "o": [
-            "ranch",
             "river",
             "lily",
+            "ranch",
             "cage"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Vocabulary 1."
         },
@@ -857,12 +857,12 @@
           "t": "mc",
           "q": "'Do our share' means:",
           "o": [
-            "each person does their part",
             "share food",
             "give money",
+            "each person does their part",
             "divide the cake"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Everyone helps."
         },
@@ -889,12 +889,12 @@
           "t": "mc",
           "q": "How can people prevent forests from being cut down?",
           "o": [
-            "Plant trees and protect forests",
             "Cut more trees",
             "Build more ranches",
-            "Burn the wood"
+            "Burn the wood",
+            "Plant trees and protect forests"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Discussion question."
         },

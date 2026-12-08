@@ -93,12 +93,12 @@
      "t": "mc",
      "q": "What does Ben look like?",
      "o": [
-      "He's tall with blond hair and blue eyes.",
       "He wears glasses.",
       "He's thin with black hair.",
-      "He has short brown hair."
+      "He has short brown hair.",
+      "He's tall with blond hair and blue eyes."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Basketball team."
     },
@@ -106,12 +106,12 @@
      "t": "mc",
      "q": "Lee is an exchange student from ____.",
      "o": [
-      "China",
       "Japan",
+      "China",
       "Egypt",
       "Spain"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "He wears glasses."
     },
@@ -119,12 +119,12 @@
      "t": "mc",
      "q": "What's Saeed like? He ____ the library club.",
      "o": [
-      "runs",
       "plays",
       "teaches",
+      "runs",
       "designs"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "runs = manages."
     },
@@ -145,12 +145,12 @@
      "t": "mc",
      "q": "Which question asks about personality?",
      "o": [
-      "What's he like?",
       "What does he look like?",
       "What does he do?",
+      "What's he like?",
       "How old is he?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Personality, not appearance."
     },
@@ -158,12 +158,12 @@
      "t": "mc",
      "q": "History has too many ____ and dates for Carl.",
      "o": [
-      "names",
       "numbers",
+      "names",
       "experiments",
       "games"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "names and dates."
     },
@@ -210,12 +210,12 @@
      "t": "mc",
      "q": "Saeed is ____.",
      "o": [
-      "thin with black hair",
       "tall and blond",
       "short with brown hair",
-      "wearing glasses"
+      "wearing glasses",
+      "thin with black hair"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "The library club boy."
     },
@@ -223,12 +223,12 @@
      "t": "mc",
      "q": "Which adjective means athletic and full of energy?",
      "o": [
-      "active",
       "smart",
       "boring",
+      "active",
       "difficult"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "On the basketball team."
     },
@@ -381,12 +381,12 @@
      "t": "mc",
      "q": "Does Ahmed take Spanish? No, he ____.",
      "o": [
-      "doesn't",
       "don't",
       "isn't",
+      "doesn't",
       "not"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "he: does."
     },
@@ -394,12 +394,12 @@
      "t": "mc",
      "q": "Mr. Dobbs ____ math.",
      "o": [
-      "teaches",
       "teach",
+      "teaches",
       "teachs",
       "teaching"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "ch: + es."
     },
@@ -407,12 +407,12 @@
      "t": "mc",
      "q": "My sister ____ French every day.",
      "o": [
-      "studies",
       "studys",
       "study",
-      "studying"
+      "studying",
+      "studies"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "y: ies."
     },
@@ -432,12 +432,12 @@
      "t": "mc",
      "q": "____ they speak English? Yes, they do.",
      "o": [
-      "Do",
       "Does",
       "Is",
-      "Are"
+      "Are",
+      "Do"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "they: do."
     },
@@ -495,12 +495,12 @@
      "t": "mc",
      "q": "Mr. Al-Halawi teaches ____.",
      "o": [
-      "history",
       "math",
+      "history",
       "science",
       "French"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Check the schedule."
     },
@@ -518,12 +518,12 @@
      "t": "mc",
      "q": "Which sentence is correct?",
      "o": [
-      "He has a long beard.",
       "He has a beard long.",
+      "He has a long beard.",
       "He have a long beard.",
       "He having a long beard."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Adjective before noun."
     }
@@ -626,12 +626,12 @@
      "t": "mc",
      "q": "Ahmed has classes from ____.",
      "o": [
-      "Sunday to Thursday",
       "Monday to Friday",
+      "Sunday to Thursday",
       "Saturday to Wednesday",
       "Every day"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "The school week in KSA."
     },
@@ -639,12 +639,12 @@
      "t": "mc",
      "q": "Mr. Dobbs always wears ____.",
      "o": [
-      "a jacket and tie",
       "glasses",
+      "a jacket and tie",
       "a uniform",
       "a cap"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The math teacher."
     },
@@ -652,12 +652,12 @@
      "t": "mc",
      "q": "Which word has the -es ending in the pronunciation list?",
      "o": [
-      "teaches",
       "works",
+      "teaches",
       "plays",
       "writes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "ch + es."
     }
@@ -667,12 +667,12 @@
      "t": "mc",
      "q": "Ahmed's favorite subject is ____.",
      "o": [
-      "French",
       "English",
       "math",
+      "French",
       "science"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Mr. Morris is the teacher."
     },
@@ -697,12 +697,12 @@
      "t": "mc",
      "q": "In the listening, you answer ____.",
      "o": [
-      "yes or no",
       "with full sentences",
       "with numbers",
+      "yes or no",
       "with names"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Two choices."
     }
@@ -712,12 +712,12 @@
      "t": "mc",
      "q": "Ahmed has ____ teachers.",
      "o": [
-      "six",
       "five",
+      "six",
       "four",
       "seven"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Count them."
     },
@@ -735,12 +735,12 @@
      "t": "mc",
      "q": "Kerry ____ TV every night.",
      "o": [
-      "watches",
       "watchs",
       "watch",
+      "watches",
       "watching"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "ch + es."
     }
@@ -841,12 +841,12 @@
      "t": "mc",
      "q": "Faris's favorite subject is ____.",
      "o": [
-      "science",
       "history",
       "math",
-      "English"
+      "English",
+      "science"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Experiments!"
     },
@@ -854,12 +854,12 @@
      "t": "mc",
      "q": "Hashim prefers history because it's ____.",
      "o": [
-      "fascinating",
       "easy",
       "short",
-      "boring"
+      "boring",
+      "fascinating"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Very interesting."
     },
@@ -867,12 +867,12 @@
      "t": "mc",
      "q": "Real Talk: cool means ____.",
      "o": [
-      "great",
       "cold",
       "bad",
+      "great",
       "slow"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Informal word."
     },
@@ -942,12 +942,12 @@
      "t": "mc",
      "q": "Which is a good ending for Hashim?",
      "o": [
-      "His classes are interesting. He organizes great activities.",
       "I don't know what I want to be.",
+      "His classes are interesting. He organizes great activities.",
       "He makes the best sandwiches.",
       "Traffic is bad in the morning."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "About Mr. Huston."
     },
@@ -955,12 +955,12 @@
      "t": "mc",
      "q": "prefer means ____.",
      "o": [
-      "to like one thing more than another",
       "to hate something",
       "to study hard",
-      "to teach"
+      "to teach",
+      "to like one thing more than another"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Like more."
     },
@@ -1097,12 +1097,12 @@
      "t": "mc",
      "q": "In which club do students organize their own experiments?",
      "o": [
-      "Science Club",
       "Drama Club",
+      "Science Club",
       "Poetry Club",
       "Football Club"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Chemicals!"
     },
@@ -1123,12 +1123,12 @@
      "t": "mc",
      "q": "Acting in plays in front of student audiences is the ____.",
      "o": [
-      "Drama Club",
       "Poetry Club",
+      "Drama Club",
       "Computer Club",
       "Science Club"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "On stage."
     },
@@ -1161,12 +1161,12 @@
      "t": "mc",
      "q": "Some Computer Club members even design their own ____.",
      "o": [
-      "programs",
       "plays",
       "poems",
+      "programs",
       "teams"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Code!"
     },
@@ -1213,12 +1213,12 @@
      "t": "mc",
      "q": "Word processing is an activity of the ____.",
      "o": [
-      "Computer Club",
       "Poetry Club",
       "Science Club",
-      "Drama Club"
+      "Drama Club",
+      "Computer Club"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Programs."
     },
@@ -1360,12 +1360,12 @@
      "t": "mc",
      "q": "What does Ali look like?",
      "o": [
-      "He has brown eyes and curly black hair.",
       "He's a lot of fun.",
       "He's interested in languages.",
+      "He has brown eyes and curly black hair.",
       "He wants to be a writer."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Appearance."
     },
@@ -1373,12 +1373,12 @@
      "t": "mc",
      "q": "What is Ali like?",
      "o": [
-      "He's cheerful and friendly.",
       "He's quite tall.",
+      "He's cheerful and friendly.",
       "He studies English and French.",
       "He's a college student."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Character."
     },
@@ -1411,12 +1411,12 @@
      "t": "mc",
      "q": "Ali runs the ____ club at his college.",
      "o": [
-      "Young Writers",
       "Football",
       "Drama",
-      "Computer"
+      "Computer",
+      "Young Writers"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "He wants to be a writer."
     },
@@ -1441,12 +1441,12 @@
      "t": "mc",
      "q": "Which sentence is correct?",
      "o": [
-      "He is tall and has brown eyes.",
       "He tall and has brown eyes.",
       "He is tall and have brown eyes.",
-      "He being tall and has brown eyes."
+      "He being tall and has brown eyes.",
+      "He is tall and has brown eyes."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "subject + verb, no repeat."
     },
@@ -1474,12 +1474,12 @@
      "t": "mc",
      "q": "Ali is interested in languages, ____ he studies English and French.",
      "o": [
-      "so",
       "because",
       "but",
+      "so",
       "or"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A result."
     },
@@ -1497,12 +1497,12 @@
      "t": "mc",
      "q": "People like Ali because he is ____.",
      "o": [
-      "cheerful and friendly",
       "tall and thin",
+      "cheerful and friendly",
       "a writer",
       "an exchange student"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Character."
     }
@@ -1635,12 +1635,12 @@
      "t": "mc",
      "q": "We're really ____ because our team is winning the game.",
      "o": [
-      "excited",
       "exciting",
+      "excited",
       "excite",
       "excites"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A feeling: -ed."
     },
@@ -1648,12 +1648,12 @@
      "t": "mc",
      "q": "This math problem is quite ____. Can you help me?",
      "o": [
-      "confusing",
       "confused",
       "confuse",
-      "confuses"
+      "confuses",
+      "confusing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The problem causes the feeling."
     },
@@ -1661,12 +1661,12 @@
      "t": "mc",
      "q": "Intensifiers normally go ____ the adjective.",
      "o": [
-      "before",
       "after",
       "inside",
+      "before",
       "without"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "very tall."
     },
@@ -1686,12 +1686,12 @@
      "t": "mc",
      "q": "I'm never ____ in science class.",
      "o": [
-      "bored",
       "boring",
       "bore",
-      "bores"
+      "bores",
+      "bored"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A feeling."
     },
@@ -1699,12 +1699,12 @@
      "t": "mc",
      "q": "History isn't boring. It's quite a ____ subject.",
      "o": [
-      "fascinating",
       "fascinated",
       "fascinate",
-      "fascinates"
+      "fascinates",
+      "fascinating"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The subject causes it."
     },
@@ -1753,12 +1753,12 @@
      "t": "mc",
      "q": "Sabah feels extremely ____, so she wants to stay home and relax.",
      "o": [
-      "tired",
       "tiring",
       "tire",
+      "tired",
       "tires"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "She feels it."
     },
@@ -1766,12 +1766,12 @@
      "t": "mc",
      "q": "I don't like to watch ____ films. I prefer comedies.",
      "o": [
-      "frightening",
       "frightened",
       "frighten",
-      "frights"
+      "frights",
+      "frightening"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Films cause fear."
     },

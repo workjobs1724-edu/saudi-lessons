@@ -106,12 +106,12 @@
      "t": "mc",
      "q": "He works in a hospital. What is his job?",
      "o": [
-      "doctor",
       "teacher",
       "mechanic",
-      "designer"
+      "designer",
+      "doctor"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Sick people go there."
     },
@@ -119,12 +119,12 @@
      "t": "mc",
      "q": "Adnan wants to become a ____.",
      "o": [
-      "high-tech designer",
       "tennis player",
+      "high-tech designer",
       "doctor",
       "lawyer"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "His interests are technology and gadgets."
     },
@@ -142,12 +142,12 @@
      "t": "mc",
      "q": "People think Adnan's father is a lawyer because ____.",
      "o": [
-      "he always carries a briefcase",
       "he works in a hospital",
       "he likes to cook",
-      "he plays tennis"
+      "he plays tennis",
+      "he always carries a briefcase"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The briefcase!"
     }
@@ -157,12 +157,12 @@
      "t": "mc",
      "q": "Majid wants to become a famous ____.",
      "o": [
-      "tennis player",
       "designer",
       "doctor",
+      "tennis player",
       "teacher"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "His favorite sport."
     },
@@ -243,12 +243,12 @@
      "t": "mc",
      "q": "What do you want to be?",
      "o": [
-      "I want to be a designer.",
       "I'm 14.",
       "I like tennis.",
-      "Yes, I do."
+      "Yes, I do.",
+      "I want to be a designer."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A job answer."
     }
@@ -387,12 +387,12 @@
      "t": "mc",
      "q": "She ____ in a clinic.",
      "o": [
-      "works",
       "work",
+      "works",
       "working",
       "worker"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Third person -s."
     },
@@ -400,12 +400,12 @@
      "t": "mc",
      "q": "What ____ they do? They're football players.",
      "o": [
-      "do",
       "does",
       "is",
+      "do",
       "are"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "They: do."
     },
@@ -423,12 +423,12 @@
      "t": "mc",
      "q": "What do you do? usually means ____.",
      "o": [
-      "What's your job?",
       "How are you?",
+      "What's your job?",
       "Where do you live?",
       "What are you doing now?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "FYI in the book."
     }
@@ -438,12 +438,12 @@
      "t": "mc",
      "q": "He ____ shoes in a store.",
      "o": [
-      "sells",
       "sell",
       "selling",
-      "sale"
+      "sale",
+      "sells"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "He: sell + s."
     },
@@ -451,12 +451,12 @@
      "t": "mc",
      "q": "What ____ your father do? He's a doctor.",
      "o": [
-      "does",
       "do",
+      "does",
       "is",
       "are"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Father: he."
     },
@@ -501,12 +501,12 @@
      "t": "mc",
      "q": "They ____ for a famous football team.",
      "o": [
-      "play",
       "plays",
       "playing",
-      "played"
+      "played",
+      "play"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "They: no -s."
     },
@@ -524,12 +524,12 @@
      "t": "mc",
      "q": "____ do you want to be? A doctor.",
      "o": [
-      "What",
       "Who",
       "Where",
-      "When"
+      "When",
+      "What"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A job: what."
     }
@@ -661,12 +661,12 @@
      "t": "mc",
      "q": "What does Ali do?",
      "o": [
-      "He's a cyclist.",
       "He's a waiter.",
+      "He's a cyclist.",
       "He's a teacher.",
       "He's a carpenter."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "He cycles for the local team."
     },
@@ -674,12 +674,12 @@
      "t": "mc",
      "q": "Fahd makes furniture. He is a ____.",
      "o": [
-      "carpenter",
       "cameraman",
       "waiter",
-      "driver"
+      "driver",
+      "carpenter"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Wood work."
     },
@@ -725,12 +725,12 @@
      "t": "mc",
      "q": "Which verb has the /z/ ending?",
      "o": [
-      "plays",
       "writes",
       "works",
+      "plays",
       "cooks"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Say it aloud."
     },
@@ -747,12 +747,12 @@
      "t": "mc",
      "q": "Mike works in a restaurant. He is a ____.",
      "o": [
-      "waiter",
       "doctor",
       "teacher",
+      "waiter",
       "mechanic"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "He serves food."
     },
@@ -770,12 +770,12 @@
      "t": "mc",
      "q": "The ending of writes sounds like ____.",
      "o": [
-      "/s/",
       "/z/",
+      "/s/",
       "/iz/",
       "/t/"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "writes = /s/."
     }
@@ -888,12 +888,12 @@
      "t": "mc",
      "q": "What does Adel want to be?",
      "o": [
-      "A flight attendant.",
       "A website designer.",
+      "A flight attendant.",
       "A doctor.",
       "An architect."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "He likes to travel."
     },
@@ -901,12 +901,12 @@
      "t": "mc",
      "q": "Steve is good with ____.",
      "o": [
-      "computers",
       "cars",
       "food",
+      "computers",
       "sports"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "High-tech stuff."
     },
@@ -924,12 +924,12 @@
      "t": "mc",
      "q": "Which is a good ending for Adel to say to Steve?",
      "o": [
-      "Work as a website designer.",
       "I like sandwiches.",
       "He's a mechanic.",
-      "Traffic is bad."
+      "Traffic is bad.",
+      "Work as a website designer."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Steve likes computers and design."
     }
@@ -939,12 +939,12 @@
      "t": "mc",
      "q": "Adel wants to be a flight attendant because he likes to ____.",
      "o": [
-      "travel and meet different people",
       "cook food",
       "repair cars",
+      "travel and meet different people",
       "teach children"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Travel + people."
     },
@@ -994,12 +994,12 @@
      "t": "mc",
      "q": "Adel and Steve are ____.",
      "o": [
-      "students",
       "teachers",
       "doctors",
-      "designers"
+      "designers",
+      "students"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Still in school."
     },
@@ -1007,12 +1007,12 @@
      "t": "mc",
      "q": "Steve is interested in art and ____.",
      "o": [
-      "design",
       "sport",
+      "design",
       "cooking",
       "history"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "art and ____"
     },
@@ -1148,12 +1148,12 @@
      "t": "mc",
      "q": "Omar lives in ____.",
      "o": [
-      "Tabuk",
       "Jeddah",
       "Riyadh",
-      "Cairo"
+      "Cairo",
+      "Tabuk"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A city in the north."
     },
@@ -1161,12 +1161,12 @@
      "t": "mc",
      "q": "Omar is the team's top ____ this season.",
      "o": [
-      "striker",
       "goalkeeper",
       "coach",
-      "fan"
+      "fan",
+      "striker"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "He scores goals."
     },
@@ -1196,12 +1196,12 @@
      "t": "mc",
      "q": "Omar's dream is to play for ____ one day.",
      "o": [
-      "Al-Watani",
       "Al-Hilal",
+      "Al-Watani",
       "Barcelona",
       "the school team"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "He is their fan."
     },
@@ -1232,12 +1232,12 @@
      "t": "mc",
      "q": "Why do Omar's parents worry?",
      "o": [
-      "Not many people become professional players who make a lot of money.",
       "Football is dangerous.",
+      "Not many people become professional players who make a lot of money.",
       "He is too young.",
       "He doesn't like football."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Money + short career."
     },
@@ -1290,12 +1290,12 @@
      "t": "mc",
      "q": "Discussion: Omar wants to follow his dream. His parents ____.",
      "o": [
-      "support him but want him to go to university",
       "don't support him at all",
+      "support him but want him to go to university",
       "want him to stop school",
       "want him to be a doctor"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Both ideas are true."
     }
@@ -1419,12 +1419,12 @@
      "t": "mc",
      "q": "Khalid's father teaches ____ at a college.",
      "o": [
-      "math",
       "science",
       "English",
-      "history"
+      "history",
+      "math"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Numbers!"
     },
@@ -1432,12 +1432,12 @@
      "t": "mc",
      "q": "We use ____ to explain why.",
      "o": [
-      "because",
       "so",
       "and",
+      "because",
       "but"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A reason."
     },
@@ -1470,12 +1470,12 @@
      "t": "mc",
      "q": "Khalid thinks he can be a good teacher because ____.",
      "o": [
-      "he helps his younger brothers and they understand",
       "his parents are rich",
       "he likes football",
-      "he is sixteen"
+      "he is sixteen",
+      "he helps his younger brothers and they understand"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Explaining + understanding."
     },
@@ -1691,12 +1691,12 @@
      "t": "mc",
      "q": "We use ____ to ask for a reason.",
      "o": [
-      "why",
       "so",
+      "why",
       "and",
       "but"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A question word."
     },
@@ -1704,12 +1704,12 @@
      "t": "mc",
      "q": "He's interested in computers, ____ he wants to design software.",
      "o": [
-      "so",
       "because",
+      "so",
       "but",
       "or"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A result."
     },
@@ -1817,12 +1817,12 @@
      "t": "mc",
      "q": "In the project, your group decides on ____.",
      "o": [
-      "the best and worst jobs",
       "the school schedule",
       "a football team",
-      "a chant"
+      "a chant",
+      "the best and worst jobs"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Good and bad jobs."
     }

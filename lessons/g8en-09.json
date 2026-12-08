@@ -98,12 +98,12 @@
      "t": "mc",
      "q": "Josh can't go for a ride because he has to ____.",
      "o": [
-      "clean his room",
       "go shopping",
       "study English",
-      "wash the car"
+      "wash the car",
+      "clean his room"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the dialogue."
     },
@@ -111,12 +111,12 @@
      "t": "mc",
      "q": "Which is a chore?",
      "o": [
-      "do the laundry",
       "go bowling",
+      "do the laundry",
       "go swimming",
       "hang out"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Around the house."
     },
@@ -124,12 +124,12 @@
      "t": "mc",
      "q": "Which is a free-time activity?",
      "o": [
-      "go bowling",
       "wash the dishes",
       "dust",
-      "mow the lawn"
+      "mow the lawn",
+      "go bowling"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "For fun."
     }
@@ -165,12 +165,12 @@
      "t": "mc",
      "q": "What do you have to do today? I have to ____.",
      "o": [
-      "do the laundry",
       "go swimming",
       "watch TV",
-      "play"
+      "play",
+      "do the laundry"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "An obligation."
     },
@@ -213,12 +213,12 @@
      "t": "mc",
      "q": "To accept a suggestion you can say ____.",
      "o": [
-      "Good idea!",
       "Sorry, I can't",
+      "Good idea!",
       "Maybe another time",
       "I have to study"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Yes answer."
     },
@@ -333,12 +333,12 @@
      "t": "mc",
      "q": "She's tired. Why doesn't she ____?",
      "o": [
-      "take a rest",
       "go running",
       "work more",
-      "eat candy"
+      "eat candy",
+      "take a rest"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Tired."
     },
@@ -346,12 +346,12 @@
      "t": "mc",
      "q": "Why don't we order a pizza? No. Let's eat out ____.",
      "o": [
-      "instead",
       "also",
       "too",
-      "ago"
+      "ago",
+      "instead"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A different idea."
     },
@@ -359,12 +359,12 @@
      "t": "mc",
      "q": "To politely refuse a suggestion you say ____.",
      "o": [
-      "Sorry, I can't",
       "Good idea",
+      "Sorry, I can't",
       "Sure",
       "All right"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Refuse."
     },
@@ -372,12 +372,12 @@
      "t": "mc",
      "q": "Which activity uses go + -ing?",
      "o": [
-      "go hiking",
       "go homework",
+      "go hiking",
       "go dinner",
       "go tired"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Activities."
     }
@@ -387,12 +387,12 @@
      "t": "mc",
      "q": "He goes ____ three times a week.",
      "o": [
-      "swimming",
       "swim",
       "swam",
-      "swims"
+      "swims",
+      "swimming"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "go + -ing."
     },
@@ -400,12 +400,12 @@
      "t": "mc",
      "q": "I can't go out. I ____ do my homework.",
      "o": [
-      "have to",
       "had",
+      "have to",
       "having",
       "has to"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Obligation, I."
     },
@@ -413,12 +413,12 @@
      "t": "mc",
      "q": "Why didn't you do your homework? I ____ visit a relative in hospital.",
      "o": [
-      "had to",
       "have to",
       "has to",
+      "had to",
       "must to"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Past."
     },
@@ -426,12 +426,12 @@
      "t": "mc",
      "q": "Omar can't play tennis today because he has to ____.",
      "o": [
-      "study for a test",
       "go swimming",
       "watch TV",
-      "sleep"
+      "sleep",
+      "study for a test"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The excuse."
     },
@@ -572,12 +572,12 @@
      "t": "mc",
      "q": "An excuse is ____.",
      "o": [
-      "a reason you give for not doing something",
       "an invitation",
       "a chore",
-      "a plan"
+      "a plan",
+      "a reason you give for not doing something"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A reason."
     },
@@ -585,12 +585,12 @@
      "t": "mc",
      "q": "Has to visit his uncle in the ____ is one excuse.",
      "o": [
-      "hospital",
       "mall",
       "park",
-      "school"
+      "school",
+      "hospital"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the listening."
     },
@@ -598,12 +598,12 @@
      "t": "mc",
      "q": "Do you have to stay home tonight? Yes. We have to do a lot of ____.",
      "o": [
-      "homework",
       "shopping",
       "swimming",
+      "homework",
       "driving"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -623,12 +623,12 @@
      "t": "mc",
      "q": "Usually means ____.",
      "o": [
-      "most of the time",
       "never",
       "once",
-      "tomorrow"
+      "tomorrow",
+      "most of the time"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A habit."
     },
@@ -636,12 +636,12 @@
      "t": "mc",
      "q": "What things did you have to do yesterday? I had to ____.",
      "o": [
-      "wash the dishes",
       "will go out",
       "going to play",
+      "wash the dishes",
       "hang out"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Past obligation."
     },
@@ -649,12 +649,12 @@
      "t": "mc",
      "q": "In fast speech, have to sounds like ____.",
      "o": [
-      "hafta",
       "have two",
+      "hafta",
       "half",
       "haves"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The reduction."
     },
@@ -681,12 +681,12 @@
      "t": "mc",
      "q": "Babysit means to ____.",
      "o": [
-      "take care of a child",
       "clean the house",
       "cook dinner",
-      "wash clothes"
+      "wash clothes",
+      "take care of a child"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A child."
     },
@@ -802,12 +802,12 @@
      "t": "mc",
      "q": "What does Fahd want to do?",
      "o": [
-      "Go cycling to the beach",
       "Stay home",
       "Go shopping",
+      "Go cycling to the beach",
       "Study"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -815,12 +815,12 @@
      "t": "mc",
      "q": "Why doesn't Yahya want to go at first?",
      "o": [
-      "He has things to do at home",
       "He is sick",
       "He has no bike",
-      "It is raining"
+      "It is raining",
+      "He has things to do at home"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Kind of busy."
     },
@@ -828,12 +828,12 @@
      "t": "mc",
      "q": "Yahya has to take care of his ____.",
      "o": [
-      "little brother",
       "dog",
       "grandmother",
+      "little brother",
       "house"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -841,12 +841,12 @@
      "t": "mc",
      "q": "Fahd says he is good with ____.",
      "o": [
-      "kids",
       "bikes",
       "cooking",
-      "swimming"
+      "swimming",
+      "kids"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The brother can come."
     }
@@ -856,12 +856,12 @@
      "t": "mc",
      "q": "Come on is used to ____.",
      "o": [
-      "encourage someone to do something",
       "say goodbye",
+      "encourage someone to do something",
       "refuse",
       "apologize"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -869,12 +869,12 @@
      "t": "mc",
      "q": "Let down means to ____.",
      "o": [
-      "disappoint someone",
       "help someone",
       "call someone",
-      "meet someone"
+      "meet someone",
+      "disappoint someone"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -882,12 +882,12 @@
      "t": "mc",
      "q": "I don't want to get in trouble means he doesn't want ____.",
      "o": [
-      "to be punished",
       "to swim",
+      "to be punished",
       "to ride",
       "to eat"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Trouble."
     },
@@ -895,12 +895,12 @@
      "t": "mc",
      "q": "Yahya's real feeling: I really want to ____.",
      "o": [
-      "go to the beach",
       "stay home",
       "study",
+      "go to the beach",
       "babysit"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -1060,12 +1060,12 @@
      "t": "mc",
      "q": "Parents think their teenage kids are ____.",
      "o": [
-      "irresponsible",
       "hard-working",
+      "irresponsible",
       "always tired",
       "too old"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1073,12 +1073,12 @@
      "t": "mc",
      "q": "Teens feel their parents are always ____.",
      "o": [
-      "nagging and complaining",
       "helping them",
       "giving money",
-      "sleeping"
+      "sleeping",
+      "nagging and complaining"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1099,12 +1099,12 @@
      "t": "mc",
      "q": "One mother and her daughter make ____.",
      "o": [
-      "a list of chores each week",
       "dinner together",
       "a garden",
+      "a list of chores each week",
       "a schedule for TV"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -1114,12 +1114,12 @@
      "t": "mc",
      "q": "No chores, no money makes teens ____.",
      "o": [
-      "responsible for earning their money",
       "lazy",
+      "responsible for earning their money",
       "rich",
       "angry at friends"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Earning."
     },
@@ -1127,12 +1127,12 @@
      "t": "mc",
      "q": "An allowance is ____.",
      "o": [
-      "money parents give regularly",
       "a kind of chore",
       "a school subject",
+      "money parents give regularly",
       "a list"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Pocket money."
     },
@@ -1140,12 +1140,12 @@
      "t": "mc",
      "q": "Some teens complain: My friends don't have to do chores, so why ____?",
      "o": [
-      "should I",
       "do they",
       "can we",
+      "should I",
       "am I"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1153,12 +1153,12 @@
      "t": "mc",
      "q": "The solution is to reach a ____.",
      "o": [
-      "compromise",
       "fight",
+      "compromise",
       "new house",
       "punishment"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Agreement."
     },
@@ -1313,12 +1313,12 @@
      "t": "mc",
      "q": "They think that their children should do other activities. They refers to ____.",
      "o": [
-      "parents",
       "teenagers",
       "books",
+      "parents",
       "sports"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Who thinks?"
     },
@@ -1326,12 +1326,12 @@
      "t": "mc",
      "q": "Teenagers feel that their parents don't realize the importance of the Internet. Their refers to ____.",
      "o": [
-      "teenagers",
       "parents",
       "friends",
-      "teachers"
+      "teachers",
+      "teenagers"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Whose parents?"
     },
@@ -1339,12 +1339,12 @@
      "t": "mc",
      "q": "They also use it to do research. It refers to ____.",
      "o": [
-      "the Internet",
       "research",
+      "the Internet",
       "school",
       "homework"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "What do they use?"
     }
@@ -1354,12 +1354,12 @@
      "t": "mc",
      "q": "Pronouns help avoid ____.",
      "o": [
-      "repeating the same word",
       "writing sentences",
+      "repeating the same word",
       "using verbs",
       "making mistakes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "No repetition."
     },
@@ -1367,12 +1367,12 @@
      "t": "mc",
      "q": "This and that can refer to ____.",
      "o": [
-      "one word or a whole idea",
       "only people",
       "only places",
-      "only verbs"
+      "only verbs",
+      "one word or a whole idea"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Demonstratives."
     },
@@ -1380,12 +1380,12 @@
      "t": "mc",
      "q": "Things that interest them. Them refers to ____.",
      "o": [
-      "teenagers",
       "things",
       "parents",
+      "teenagers",
       "books"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Who is interested?"
     },
@@ -1393,12 +1393,12 @@
      "t": "mc",
      "q": "Socialize means to ____.",
      "o": [
-      "spend time with people",
       "study alone",
       "work online",
-      "sleep"
+      "sleep",
+      "spend time with people"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "With friends."
     },
@@ -1428,12 +1428,12 @@
      "t": "mc",
      "q": "Pronouns and possessive adjectives ____ sentences in writing.",
      "o": [
-      "link",
       "break",
+      "link",
       "end",
       "shorten"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Connect."
     },
@@ -1539,12 +1539,12 @@
      "t": "mc",
      "q": "Omar ____ do his chores.",
      "o": [
-      "has to",
       "have to",
+      "has to",
       "must to",
       "don't have to"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "He = has."
     },
@@ -1552,12 +1552,12 @@
      "t": "mc",
      "q": "You ____ talk during the test. It is forbidden.",
      "o": [
-      "mustn't",
       "must",
       "have to",
-      "don't have to"
+      "don't have to",
+      "mustn't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Not allowed."
     },
@@ -1565,12 +1565,12 @@
      "t": "mc",
      "q": "We ____ go to school yesterday. It was Saturday.",
      "o": [
-      "didn't have to",
       "mustn't",
       "had to",
-      "has to"
+      "has to",
+      "didn't have to"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "No obligation, past."
     },
@@ -1593,12 +1593,12 @@
      "t": "mc",
      "q": "Children ____ eat a healthy breakfast every morning.",
      "o": [
-      "have to",
       "has to",
+      "have to",
       "must to",
       "don't have to"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Obligation, plural."
     },
@@ -1606,12 +1606,12 @@
      "t": "mc",
      "q": "I ____ babysit, so I didn't hang out with my friends yesterday.",
      "o": [
-      "had to",
       "have to",
       "must",
+      "had to",
       "has to"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Past."
     },
@@ -1632,12 +1632,12 @@
      "t": "mc",
      "q": "What time do we have to leave for the airport? Our flight's at ____.",
      "o": [
-      "10 a.m.",
       "10 p.m.",
       "noon",
-      "8 a.m."
+      "8 a.m.",
+      "10 a.m."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the exercise."
     },
@@ -1667,12 +1667,12 @@
      "t": "mc",
      "q": "Don't have to means ____.",
      "o": [
-      "it isn't necessary",
       "it is forbidden",
       "you must",
-      "you can't"
+      "you can't",
+      "it isn't necessary"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "No obligation."
     },

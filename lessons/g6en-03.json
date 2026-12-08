@@ -137,12 +137,12 @@
      "t": "mc",
      "q": "Choose: I have played the drums ___ two years.",
      "o": [
+      "for",
       "when",
       "since",
-      "for",
       "ago"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Amount of time."
     },
@@ -151,11 +151,11 @@
      "q": "Choose: She has liked music ___ February.",
      "o": [
       "during",
-      "for",
       "since",
+      "for",
       "ago"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Starting point."
     },
@@ -171,11 +171,11 @@
      "q": "Which is a string instrument?",
      "o": [
       "drums",
-      "whistle",
       "violin",
+      "whistle",
       "bell"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Vocabulary."
     }
@@ -200,10 +200,10 @@
      "o": [
       "have",
       "does",
-      "is",
-      "has"
+      "has",
+      "is"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": "She takes has."
     },
@@ -211,12 +211,12 @@
      "t": "mc",
      "q": "Which is an amount of time?",
      "o": [
-      "six years",
       "last week",
       "March",
-      "2010"
+      "2010",
+      "six years"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Use for."
     },
@@ -457,10 +457,10 @@
      "o": [
       "three days",
       "one year",
-      "ten years",
-      "five months"
+      "five months",
+      "ten years"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -469,11 +469,11 @@
      "q": "What problem does Victor have?",
      "o": [
       "He cannot hear",
+      "The violin is not popular with his classmates",
       "He has no time",
-      "He lost his violin",
-      "The violin is not popular with his classmates"
+      "He lost his violin"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -488,12 +488,12 @@
      "t": "mc",
      "q": "Respecting someone means:",
      "o": [
+      "accepting their interests",
       "copying them",
       "laughing at them",
-      "accepting their interests",
       "ignoring them"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "SEL."
     }
@@ -503,12 +503,12 @@
      "t": "mc",
      "q": "Since when has Victor played?",
      "o": [
+      "Since he was three",
       "Since he was ten",
       "Since last year",
-      "Since this morning",
-      "Since he was three"
+      "Since this morning"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -518,10 +518,10 @@
      "o": [
       "one",
       "ten",
-      "four",
-      "two"
+      "two",
+      "four"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -536,12 +536,12 @@
      "t": "mc",
      "q": "What mixes with Victor's tune?",
      "o": [
-      "jazz music",
       "rain",
       "a song about food",
+      "jazz music",
       "a drum"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Story."
     },
@@ -551,10 +551,10 @@
      "o": [
       "They are sleepy",
       "They are angry",
-      "They are impressed",
-      "They want his violin"
+      "They want his violin",
+      "They are impressed"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Inference."
     },
@@ -583,12 +583,12 @@
      "t": "mc",
      "q": "In the listening, interests have:",
      "o": [
-      "changed over time",
       "been forbidden",
       "disappeared",
-      "stayed the same"
+      "stayed the same",
+      "changed over time"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Topic."
     },
@@ -616,12 +616,12 @@
      "t": "mc",
      "q": "Victor's passion is:",
      "o": [
+      "the violin",
       "painting",
       "chess",
-      "the violin",
       "football"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Story."
     },
@@ -784,12 +784,12 @@
      "t": "mc",
      "q": "Choose: I have ___ been there. (not started)",
      "o": [
-      "never",
       "for",
+      "never",
       "since",
       "just"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Never."
     },
@@ -799,10 +799,10 @@
      "o": [
       "never",
       "for",
-      "since",
-      "just"
+      "just",
+      "since"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Recent."
     },
@@ -818,11 +818,11 @@
      "q": "What kind of text is Mona's message?",
      "o": [
       "a menu",
+      "an email",
       "a poem",
-      "a map",
-      "an email"
+      "a map"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Genre."
     }
@@ -834,10 +834,10 @@
      "o": [
       "Victor",
       "Mona's mom",
-      "Nouf",
-      "Mona"
+      "Mona",
+      "Nouf"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Email."
     },
@@ -845,12 +845,12 @@
      "t": "mc",
      "q": "What does Nouf collect?",
      "o": [
-      "stamps",
       "books",
       "coins",
+      "stamps",
       "shells"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Email."
     },
@@ -871,12 +871,12 @@
      "t": "mc",
      "q": "Why does Mona want Nouf to learn chess?",
      "o": [
+      "So they can play together",
       "To sell the board",
       "To win prizes",
-      "So they can play together",
       "To teach her mom"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Email."
     },
@@ -884,12 +884,12 @@
      "t": "mc",
      "q": "What is attached to the message?",
      "o": [
-      "an invitation",
       "a recipe",
+      "an invitation",
       "a bill",
       "a map"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Email."
     },
@@ -948,12 +948,12 @@
      "t": "mc",
      "q": "Choose: Mona ___ taken chess classes.",
      "o": [
-      "has",
       "is",
       "does",
-      "have"
+      "have",
+      "has"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Present Perfect."
     },

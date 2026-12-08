@@ -90,12 +90,12 @@
      "t": "mc",
      "q": "What is your house like? It is very big. There ____ ten rooms.",
      "o": [
-      "are",
       "is",
+      "are",
       "am",
       "be"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Plural."
     },
@@ -144,12 +144,12 @@
      "t": "mc",
      "q": "In house B, there is a shower in the ____.",
      "o": [
-      "bathroom",
       "kitchen",
       "bedroom",
+      "bathroom",
       "garden"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "You wash there."
     },
@@ -167,12 +167,12 @@
      "t": "mc",
      "q": "In house A, they have a mirror in the bedroom. In house B, they have a ____ on the wall.",
      "o": [
-      "poster",
       "mirror",
       "shelf",
-      "shower"
+      "shower",
+      "poster"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A difference."
     },
@@ -307,12 +307,12 @@
      "t": "mc",
      "q": "Mark's family is ____.",
      "o": [
-      "small",
       "big",
+      "small",
       "enormous",
       "new"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Just four people."
     },
@@ -320,12 +320,12 @@
      "t": "mc",
      "q": "Mark's sister is studying to be a ____.",
      "o": [
-      "doctor",
       "nurse",
       "teacher",
-      "driver"
+      "driver",
+      "doctor"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Like her dad."
     },
@@ -340,12 +340,12 @@
      "t": "mc",
      "q": "Mark's school is only a couple of ____ from his house.",
      "o": [
-      "blocks",
       "hours",
       "miles",
-      "days"
+      "days",
+      "blocks"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Very close."
     }
@@ -381,12 +381,12 @@
      "t": "mc",
      "q": "Mark plays football on the local team called ____.",
      "o": [
-      "Square United",
       "New York City",
+      "Square United",
       "Gabby's Team",
       "The Parrots"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the email."
     },
@@ -423,12 +423,12 @@
      "t": "mc",
      "q": "Mark plays football in his ____.",
      "o": [
-      "free time",
       "school",
       "job",
-      "dreams"
+      "dreams",
+      "free time"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "After school."
     },
@@ -549,12 +549,12 @@
      "t": "mc",
      "q": "A hobby is ____.",
      "o": [
-      "something you like doing in free time",
       "a school subject",
       "a job",
-      "a place"
+      "a place",
+      "something you like doing in free time"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Free time."
     },
@@ -572,12 +572,12 @@
      "t": "mc",
      "q": "Mark's email ends with ____.",
      "o": [
-      "Take care",
       "Good night",
       "See you tomorrow",
+      "Take care",
       "Goodbye forever"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the email."
     }
@@ -587,12 +587,12 @@
      "t": "mc",
      "q": "Do you collect anything? Yes, I collect ____.",
      "o": [
-      "stamps",
       "houses",
+      "stamps",
       "trains",
       "emails"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Small things you keep."
     },
@@ -600,12 +600,12 @@
      "t": "mc",
      "q": "A school subject is ____.",
      "o": [
-      "English",
       "the mall",
       "football",
+      "English",
       "a parrot"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A class."
     },
@@ -645,12 +645,12 @@
      "t": "mc",
      "q": "Which question asks about animals?",
      "o": [
-      "Do you have any pets?",
       "Do you play a sport?",
+      "Do you have any pets?",
       "What hobbies do you have?",
       "Where do you live?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Pets."
     },
@@ -788,12 +788,12 @@
      "t": "mc",
      "q": "Who is that getting on the bus?",
      "o": [
-      "Ali",
       "The teacher",
       "Mr. Faisal",
-      "The mailman"
+      "The mailman",
+      "Ali"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -801,12 +801,12 @@
      "t": "mc",
      "q": "The mailman is ____ the mail.",
      "o": [
-      "delivering",
       "reading",
+      "delivering",
       "buying",
       "eating"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "His job."
     },
@@ -814,12 +814,12 @@
      "t": "mc",
      "q": "Something to put your books in is a ____.",
      "o": [
-      "backpack",
       "bench",
       "park",
+      "backpack",
       "street"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "On your back."
     },
@@ -827,12 +827,12 @@
      "t": "mc",
      "q": "The boy's neighbor is sitting on the ____.",
      "o": [
-      "bench",
       "bus",
       "phone",
-      "street"
+      "street",
+      "bench"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chant."
     }
@@ -842,12 +842,12 @@
      "t": "mc",
      "q": "Who is talking on the phone?",
      "o": [
-      "Mr. Faisal",
       "Ali",
+      "Mr. Faisal",
       "The teacher",
       "The brother"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the chant."
     },
@@ -921,12 +921,12 @@
      "t": "mc",
      "q": "The boy is walking to ____.",
      "o": [
-      "school",
       "the mall",
       "the park",
+      "school",
       "the bus"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "With his backpack."
     },

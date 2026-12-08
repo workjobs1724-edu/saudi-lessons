@@ -82,12 +82,12 @@
           "t": "mc",
           "q": "The watches the man was selling were:",
           "o": [
-            "fakes",
             "gold",
             "gifts",
-            "new"
+            "new",
+            "fakes"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Not real."
         },
@@ -105,12 +105,12 @@
           "t": "mc",
           "q": "The man giving directions to tourists is a:",
           "o": [
-            "guide",
             "thief",
+            "guide",
             "waiter",
             "reporter"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "He helps visitors."
         },
@@ -118,12 +118,12 @@
           "t": "mc",
           "q": "The police officer saw the thief:",
           "o": [
-            "stealing the boy's backpack",
             "hailing a taxi",
             "selling watches",
+            "stealing the boy's backpack",
             "waiting for a bus"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "When the officer saw him."
         }
@@ -133,12 +133,12 @@
           "t": "mc",
           "q": "The man hailing a taxi was in a hurry because:",
           "o": [
-            "he had to get to a business meeting",
             "he was lost",
+            "he had to get to a business meeting",
             "he was late for school",
             "his bus left"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "From the descriptions."
         },
@@ -163,12 +163,12 @@
           "t": "mc",
           "q": "What was the man doing while waiting for the bus?",
           "o": [
-            "Talking on his cell phone",
             "Sleeping",
             "Reading",
-            "Eating"
+            "Eating",
+            "Talking on his cell phone"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Pair Work answer."
         },
@@ -195,12 +195,12 @@
           "t": "mc",
           "q": "A 'fake' watch is:",
           "o": [
-            "not genuine",
             "expensive",
             "new",
+            "not genuine",
             "broken"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Vocabulary."
         },
@@ -323,12 +323,12 @@
           "t": "mc",
           "q": "The man ____ was talking to the tourists was friendly.",
           "o": [
-            "who",
             "which",
+            "who",
             "whose",
             "whom"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "People: who or that."
         },
@@ -348,12 +348,12 @@
           "t": "mc",
           "q": "An efficient person is someone who:",
           "o": [
-            "does things well and quickly",
             "speaks a lot",
             "dresses well",
+            "does things well and quickly",
             "makes you laugh"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From the definitions."
         },
@@ -361,12 +361,12 @@
           "t": "mc",
           "q": "I was crossing the street ____ the light changed.",
           "o": [
-            "when",
             "while",
+            "when",
             "during",
             "as long"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "when + short event."
         }
@@ -406,12 +406,12 @@
           "t": "mc",
           "q": "It was raining while Yahya was ____ the car.",
           "o": [
-            "washing",
             "washed",
+            "washing",
             "wash",
             "washes"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Past progressive."
         },
@@ -561,12 +561,12 @@
           "t": "mc",
           "q": "A generous person:",
           "o": [
-            "gives freely",
             "expects the worst",
             "forgets things",
+            "gives freely",
             "is lazy"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Giving freely."
         },
@@ -584,12 +584,12 @@
           "t": "mc",
           "q": "A pessimistic person:",
           "o": [
-            "expects bad things",
             "is always happy",
             "gives freely",
-            "works hard"
+            "works hard",
+            "expects bad things"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "The opposite of optimistic."
         },
@@ -612,12 +612,12 @@
           "t": "mc",
           "q": "An absentminded person:",
           "o": [
-            "forgets things",
             "is selfish",
+            "forgets things",
             "is polite",
             "is honest"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Forgetful."
         },
@@ -642,12 +642,12 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "Have you ever ridden in a pedal cab?",
             "What is your address?",
             "How old is your house?",
+            "Have you ever ridden in a pedal cab?",
             "What time is it?"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From the list."
         },
@@ -674,12 +674,12 @@
           "t": "mc",
           "q": "Which adjective describes yourself best? (from the box)",
           "o": [
-            "hardworking",
             "handsome",
             "purple",
+            "hardworking",
             "tall"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Personality, not looks."
         },
@@ -794,12 +794,12 @@
           "t": "mc",
           "q": "The charity event is 'a real treat' for Lars, meaning:",
           "o": [
-            "something very pleasant",
             "a dessert",
+            "something very pleasant",
             "a job",
             "a problem"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -830,12 +830,12 @@
           "t": "mc",
           "q": "Who is with Tony?",
           "o": [
-            "Patrick Logan, the football player",
             "a reporter",
             "Colin Parker",
+            "Patrick Logan, the football player",
             "B.W."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Not a reporter."
         }
@@ -845,12 +845,12 @@
           "t": "mc",
           "q": "Why didn't Lars recognize Patrick Logan?",
           "o": [
-            "He looks different in a suit",
             "He was far away",
             "He had a hat",
+            "He looks different in a suit",
             "It was dark"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From the conversation."
         },
@@ -875,12 +875,12 @@
           "t": "mc",
           "q": "Ken knows the celebrities because:",
           "o": [
-            "it's part of his job",
             "he is famous",
             "he is a reporter",
+            "it's part of his job",
             "he lives there"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Lars's first line."
         },
@@ -907,12 +907,12 @@
           "t": "mc",
           "q": "A possible ending: Ken and B.W....",
           "o": [
-            "went to college together",
             "are enemies",
+            "went to college together",
             "never met",
             "are brothers"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Your Ending option 1."
         },
@@ -1047,12 +1047,12 @@
           "t": "mc",
           "q": "Poor people used the small loans for:",
           "o": [
-            "their own small businesses",
             "cars",
             "houses",
-            "travel"
+            "travel",
+            "their own small businesses"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "For example, straw for stools."
         },
@@ -1075,12 +1075,12 @@
           "t": "mc",
           "q": "The Grameen Bank's repayment rate is:",
           "o": [
-            "99.6 percent",
             "50 percent",
             "10 percent",
-            "75 percent"
+            "75 percent",
+            "99.6 percent"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "A high rate."
         },
@@ -1105,12 +1105,12 @@
           "t": "mc",
           "q": "J-PAL's mission is to:",
           "o": [
-            "reduce poverty with scientifically-based solutions",
             "build banks",
             "sell bread",
-            "teach English"
+            "teach English",
+            "reduce poverty with scientifically-based solutions"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Expert researchers."
         },
@@ -1274,12 +1274,12 @@
           "t": "mc",
           "q": "Which verb form is most frequent in the text?",
           "o": [
-            "will + verb",
             "past simple",
             "present perfect",
-            "going to only"
+            "going to only",
+            "will + verb"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "The text is about the future."
         },
@@ -1287,12 +1287,12 @@
           "t": "mc",
           "q": "Saudi Arabia aims to be the transportation center for:",
           "o": [
-            "Europe, Africa, and Asia",
             "only Asia",
+            "Europe, Africa, and Asia",
             "the Americas",
             "one city"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Improved facilities."
         }
@@ -1302,12 +1302,12 @@
           "t": "mc",
           "q": "The society is defined by:",
           "o": [
-            "its Islamic values and family orientation",
             "its size",
             "its weather",
-            "its cars"
+            "its cars",
+            "its Islamic values and family orientation"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the text."
         },
@@ -1332,12 +1332,12 @@
           "t": "mc",
           "q": "Many government services will be:",
           "o": [
-            "privatized and monitored by the state",
             "cancelled",
             "hidden",
+            "privatized and monitored by the state",
             "sold abroad"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "For better performance."
         },
@@ -1364,12 +1364,12 @@
           "t": "mc",
           "q": "In Writing B, students write their vision of:",
           "o": [
-            "schools or their city in the future",
             "the past",
+            "schools or their city in the future",
             "sports",
             "food"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Choose a topic."
         },
@@ -1527,12 +1527,12 @@
           "t": "mc",
           "q": "To refuse politely, say:",
           "o": [
-            "I'm afraid that's not possible",
             "No way",
+            "I'm afraid that's not possible",
             "Never",
             "Go away"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Polite refusal."
         },
@@ -1540,12 +1540,12 @@
           "t": "mc",
           "q": "In the hotel conversation, how many guests?",
           "o": [
-            "Just one",
             "Two",
             "Four",
-            "None"
+            "None",
+            "Just one"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the dialogue."
         }
@@ -1555,12 +1555,12 @@
           "t": "mc",
           "q": "The bank receptionist asks the caller to leave:",
           "o": [
-            "a name and phone number",
             "money",
             "a letter",
+            "a name and phone number",
             "a key"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "So the manager can call back."
         },
@@ -1585,12 +1585,12 @@
           "t": "mc",
           "q": "The project asks you to research:",
           "o": [
-            "someone who made a difference",
             "a famous singer",
             "a sports team",
+            "someone who made a difference",
             "a car"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "And present it."
         },

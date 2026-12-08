@@ -145,11 +145,11 @@
      "q": "Choose: If you ___ your arm, you will need to rest.",
      "o": [
       "broke",
-      "breaks",
       "break",
+      "breaks",
       "breaking"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Simple Present after if."
     },
@@ -164,12 +164,12 @@
      "t": "mc",
      "q": "Where do you buy medicine?",
      "o": [
-      "pharmacy",
       "bakery",
+      "pharmacy",
       "stadium",
       "garden"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A shop."
     }
@@ -181,10 +181,10 @@
      "o": [
       "If you rest, you will feel better tomorrow.",
       "If I had rested, I felt better.",
-      "If we rest well, we feel better.",
-      "If I rested, I would feel better."
+      "If I rested, I would feel better.",
+      "If we rest well, we feel better."
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A general fact."
     },
@@ -207,10 +207,10 @@
      "o": [
       "a poster",
       "a bandage",
-      "an X-ray",
-      "a menu"
+      "a menu",
+      "an X-ray"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -259,12 +259,12 @@
      "t": "mc",
      "q": "Which is for a general fact?",
      "o": [
-      "Zero Conditional",
       "First Conditional",
       "Past Progressive",
-      "Passive"
+      "Passive",
+      "Zero Conditional"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "صعب",
      "hint": "Facts that are always true."
     },
@@ -304,12 +304,12 @@
      "t": "mc",
      "q": "If you eat well, you ___ healthy.",
      "o": [
-      "stay",
       "staying",
       "stayed",
-      "stays"
+      "stays",
+      "stay"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Zero Conditional."
     },
@@ -454,12 +454,12 @@
      "t": "mc",
      "q": "Choose: I need ___ salt.",
      "o": [
+      "a little",
       "many",
       "two",
-      "a few",
-      "a little"
+      "a few"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Salt is uncountable."
     },
@@ -469,10 +469,10 @@
      "o": [
       "much",
       "a",
-      "a little",
-      "a few"
+      "a few",
+      "a little"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Strawberries are countable."
     },
@@ -487,12 +487,12 @@
      "t": "mc",
      "q": "A nutritionist is an expert on:",
      "o": [
-      "healthy food",
       "sports shoes",
       "cars",
+      "healthy food",
       "music"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Vocabulary."
     }
@@ -502,12 +502,12 @@
      "t": "mc",
      "q": "Which noun is uncountable?",
      "o": [
-      "egg",
       "milk",
+      "egg",
       "olive",
       "strawberry"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "You cannot count it."
     },
@@ -515,12 +515,12 @@
      "t": "mc",
      "q": "Which noun is countable?",
      "o": [
-      "egg",
       "salt",
       "cereal",
-      "jam"
+      "jam",
+      "egg"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "One egg, two eggs."
     },
@@ -530,10 +530,10 @@
      "o": [
       "much",
       "little",
-      "lot",
-      "few"
+      "few",
+      "lot"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Countable."
     },
@@ -563,10 +563,10 @@
      "o": [
       "knife",
       "fork",
-      "plate",
-      "spoon"
+      "spoon",
+      "plate"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Kitchen words."
     },
@@ -802,11 +802,11 @@
      "q": "What is a blog post?",
      "o": [
       "a map",
-      "an online text about experiences",
       "a bill",
-      "a recipe only"
+      "a recipe only",
+      "an online text about experiences"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Genre."
     },
@@ -814,12 +814,12 @@
      "t": "mc",
      "q": "Which word is an adjective?",
      "o": [
+      "helpful",
       "help",
       "helping",
-      "helpful",
       "helped"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Word family."
     },
@@ -834,12 +834,12 @@
      "t": "mc",
      "q": "Which useful expression gives an opinion?",
      "o": [
-      "I liked it because ...",
       "When I went to ...",
       "In a minute",
-      "No problem"
+      "No problem",
+      "I liked it because ..."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Writing frames."
     }
@@ -875,12 +875,12 @@
      "t": "mc",
      "q": "Why did the writer dislike the famous restaurant?",
      "o": [
+      "The soup was mostly water and the kitchen was not clean",
       "It was closed",
       "It was too noisy",
-      "The soup was mostly water and the kitchen was not clean",
       "They did not order"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Detail."
     },
@@ -888,12 +888,12 @@
      "t": "mc",
      "q": "A person who serves food in a restaurant is a:",
      "o": [
+      "waiter",
       "driver",
       "farmer",
-      "waiter",
       "writer"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -970,12 +970,12 @@
      "t": "mc",
      "q": "The noun for a person who writes is:",
      "o": [
-      "writer",
       "writing",
+      "writer",
       "written",
       "write"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Word family."
     },

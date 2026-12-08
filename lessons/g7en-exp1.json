@@ -126,12 +126,12 @@
      "t": "mc",
      "q": "Which group does skeleton belong to?",
      "o": [
-      "Museum items",
       "Pets/Animals",
       "Words to describe",
-      "Countries"
+      "Countries",
+      "Museum items"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "You see it in a museum."
     },
@@ -152,12 +152,12 @@
      "t": "mc",
      "q": "Thank you. ____",
      "o": [
-      "You're welcome.",
       "Not bad.",
+      "You're welcome.",
       "Good evening.",
       "Yes, it is."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "The polite reply."
     },
@@ -177,12 +177,12 @@
      "t": "mc",
      "q": "Which word describes: ____ skeleton (very big)",
      "o": [
-      "enormous",
       "modern",
       "hot",
-      "famous"
+      "famous",
+      "enormous"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Very big."
     },
@@ -190,12 +190,12 @@
      "t": "mc",
      "q": "____ is your best friend? His name is Omar.",
      "o": [
-      "Who",
       "Where",
       "When",
-      "How"
+      "How",
+      "Who"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A person."
     },
@@ -407,12 +407,12 @@
      "t": "mc",
      "q": "The capital of the Dominican Republic is ____.",
      "o": [
-      "Santo Domingo",
       "Santiago",
+      "Santo Domingo",
       "San Juan",
       "Miami"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the answers."
     },
@@ -432,12 +432,12 @@
      "t": "mc",
      "q": "The Dominican Republic is on the island of ____.",
      "o": [
-      "Hispaniola",
       "Puerto Rico",
+      "Hispaniola",
       "Jamaica",
       "Cuba"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the answers."
     },
@@ -502,12 +502,12 @@
      "t": "mc",
      "q": "At random means ____.",
      "o": [
-      "by chance",
       "by age",
       "by name",
-      "by city"
+      "by city",
+      "by chance"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Luck."
     },
@@ -515,12 +515,12 @@
      "t": "mc",
      "q": "The trip is from Miami to ____.",
      "o": [
-      "the Dominican Republic",
       "Jamaica",
       "Spain",
+      "the Dominican Republic",
       "Brazil"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the ad."
     }
@@ -634,12 +634,12 @@
      "t": "mc",
      "q": "Also on the island of Hispaniola is ____.",
      "o": [
-      "Haiti",
       "Jamaica",
+      "Haiti",
       "Cuba",
       "Miami"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The other country."
     },
@@ -647,12 +647,12 @@
      "t": "mc",
      "q": "The beaches at Punta Cana and Puerto Plata are ____.",
      "o": [
-      "famous",
       "small",
       "cold",
+      "famous",
       "new"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Many people know them."
     },
@@ -862,12 +862,12 @@
      "t": "mc",
      "q": "Please come in and close the ____.",
      "o": [
-      "door",
       "phone",
       "book",
-      "bus"
+      "bus",
+      "door"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "You close it when you enter."
     },
@@ -875,12 +875,12 @@
      "t": "mc",
      "q": "Get off the ____ means stop talking on it.",
      "o": [
-      "phone",
       "bus",
+      "phone",
       "floor",
       "bed"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "You talk on it."
     },
@@ -907,12 +907,12 @@
      "t": "mc",
      "q": "Which is an after-school order?",
      "o": [
-      "Do your homework.",
       "Open your books.",
       "Work in groups.",
+      "Do your homework.",
       "Find a partner."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "At home."
     },
@@ -920,12 +920,12 @@
      "t": "mc",
      "q": "Work with a ____.",
      "o": [
-      "partner",
       "broom",
+      "partner",
       "bus",
       "break"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Two students."
     },

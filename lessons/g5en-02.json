@@ -99,11 +99,11 @@
      "q": "The key is in the:",
      "o": [
       "oven",
+      "lockbox",
       "fridge",
-      "basement",
-      "lockbox"
+      "basement"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -118,12 +118,12 @@
      "t": "mc",
      "q": "The Wi-Fi is next to the:",
      "o": [
-      "TV screen",
       "entrance",
       "oven",
-      "gate"
+      "gate",
+      "TV screen"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -157,11 +157,11 @@
      "q": "A gate is:",
      "o": [
       "a room",
-      "a screen",
       "a door outside in a wall or fence",
+      "a screen",
       "a key"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -171,10 +171,10 @@
      "o": [
       "basement",
       "oven",
-      "fridge",
-      "lockbox"
+      "lockbox",
+      "fridge"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -207,12 +207,12 @@
      "t": "mc",
      "q": "An architect is a person who:",
      "o": [
+      "designs buildings",
       "cooks food",
       "flies planes",
-      "designs buildings",
       "fixes cars"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -394,11 +394,11 @@
      "q": "After will we use the verb in the:",
      "o": [
       "plural",
-      "past form",
       "base form",
+      "past form",
       "-ing form"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -418,12 +418,12 @@
      "t": "mc",
      "q": "This pizza was awful! I ______ buy it again.",
      "o": [
+      "won't",
       "am",
       "will",
-      "won't",
       "did"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -432,11 +432,11 @@
      "q": "Will you be here tomorrow? Yes, I ______.",
      "o": [
       "do",
-      "will",
       "won't",
+      "will",
       "am"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -445,11 +445,11 @@
      "q": "It's dark in the basement. I ______ go without a flashlight.",
      "o": [
       "didn't",
-      "won't",
       "will",
+      "won't",
       "don't"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -512,12 +512,12 @@
      "t": "mc",
      "q": "The owner is the person who:",
      "o": [
-      "has the house",
       "sells food",
       "designs the game",
-      "rents the car"
+      "rents the car",
+      "has the house"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -661,12 +661,12 @@
      "t": "mc",
      "q": "Sophie found in the basement:",
      "o": [
-      "three raccoons painting the walls",
       "ghosts",
       "old boxes only",
-      "a big dog"
+      "a big dog",
+      "three raccoons painting the walls"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -686,12 +686,12 @@
      "t": "mc",
      "q": "Emily designs houses for:",
      "o": [
+      "animals going to Mars",
       "zoos",
       "astronauts",
-      "pets at home",
-      "animals going to Mars"
+      "pets at home"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -701,10 +701,10 @@
      "o": [
       "a pilot",
       "an astronaut",
-      "an architect",
-      "a zookeeper"
+      "a zookeeper",
+      "an architect"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -714,10 +714,10 @@
      "o": [
       "cheap",
       "paper",
-      "soft",
-      "strong"
+      "strong",
+      "soft"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -750,11 +750,11 @@
      "q": "A good title for the story is:",
      "o": [
       "Sophie's Lost Key",
-      "Sophie's New House",
       "Sophie's Singing",
-      "Sophie's First Day at School"
+      "Sophie's First Day at School",
+      "Sophie's New House"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -780,12 +780,12 @@
      "t": "mc",
      "q": "The second animal needs a home to:",
      "o": [
-      "sleep",
       "watch TV",
       "cook",
+      "sleep",
       "fly"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -925,12 +925,12 @@
      "t": "mc",
      "q": "We use be going to for plans made:",
      "o": [
+      "before now",
       "right now",
       "never",
-      "tomorrow only",
-      "before now"
+      "tomorrow only"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -947,10 +947,10 @@
      "o": [
       "last week",
       "before now",
-      "next year",
-      "at the moment"
+      "at the moment",
+      "next year"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -985,10 +985,10 @@
      "o": [
       "a slide",
       "a screen",
-      "one big window",
-      "three doors"
+      "three doors",
+      "one big window"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -1034,11 +1034,11 @@
      "q": "A cushion is:",
      "o": [
       "a tool",
-      "a soft bag for sitting",
       "a kind of door",
-      "a screen"
+      "a screen",
+      "a soft bag for sitting"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -1066,10 +1066,10 @@
      "o": [
       "a new school",
       "selling a house",
-      "changing his bedroom",
-      "moving house"
+      "moving house",
+      "changing his bedroom"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },

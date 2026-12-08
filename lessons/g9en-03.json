@@ -75,12 +75,12 @@
           "t": "mc",
           "q": "How many bags is the man checking?",
           "o": [
-            "One suitcase",
             "Two suitcases",
             "Three bags",
+            "One suitcase",
             "None"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Plus one carry-on."
         },
@@ -99,12 +99,12 @@
           "t": "mc",
           "q": "Why is the young man going to Hawaii?",
           "o": [
-            "To surf",
             "To study",
+            "To surf",
             "To work",
             "To visit family"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "He says: I'm going there to surf."
         },
@@ -112,12 +112,12 @@
           "t": "mc",
           "q": "Where should you put liquids when you travel?",
           "o": [
-            "In your checked baggage",
             "In your pockets",
             "In your carry-on",
-            "In your jacket"
+            "In your jacket",
+            "In your checked baggage"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Do not carry containers with liquids."
         }
@@ -127,12 +127,12 @@
           "t": "mc",
           "q": "Does the man need to take off his glasses?",
           "o": [
-            "No, that won't be necessary",
             "Yes, always",
             "Only at night",
+            "No, that won't be necessary",
             "Only in Japan"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "The security answer."
         },
@@ -157,12 +157,12 @@
           "t": "mc",
           "q": "Why is the pilot going to bed early?",
           "o": [
-            "He's flying to Japan tomorrow morning",
             "He is sick",
+            "He's flying to Japan tomorrow morning",
             "He works at night",
             "He's on vacation"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "His flight is tomorrow morning."
         },
@@ -349,12 +349,12 @@
           "t": "mc",
           "q": "For uncertain plans we use will with:",
           "o": [
-            "maybe or probably",
             "always or never",
             "yesterday or today",
+            "maybe or probably",
             "here or there"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Maybe I'll stay with friends."
         },
@@ -362,12 +362,12 @@
           "t": "mc",
           "q": "He got up early ____ the plane.",
           "o": [
-            "to catch",
             "catch",
+            "to catch",
             "catching",
             "caught"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Infinitive of purpose."
         }
@@ -407,12 +407,12 @@
           "t": "mc",
           "q": "'I'm not going to travel this year' is:",
           "o": [
-            "a negative plan",
             "a question",
             "a past habit",
-            "an offer"
+            "an offer",
+            "a negative plan"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "going to negative."
         },
@@ -439,12 +439,12 @@
           "t": "mc",
           "q": "Where is Flight 720 coming from?",
           "o": [
-            "Dubai",
             "London",
             "Paris",
-            "Abha"
+            "Abha",
+            "Dubai"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the exercise."
         },
@@ -566,12 +566,12 @@
           "t": "mc",
           "q": "Yahya is going to London on ____.",
           "o": [
-            "vacation",
             "business",
             "foot",
+            "vacation",
             "a school bus"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Next month."
         },
@@ -634,12 +634,12 @@
           "t": "mc",
           "q": "The -ing in 'arriving' sounds like:",
           "o": [
-            "ing",
             "ink",
+            "ing",
             "een",
             "ang"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Listen and practice."
         },
@@ -667,12 +667,12 @@
           "t": "mc",
           "q": "A good question about travel experiences:",
           "o": [
-            "Have you ever had a bad travel experience?",
             "What is a passport?",
             "Where is gate C10?",
+            "Have you ever had a bad travel experience?",
             "How much is a ticket?"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "From About You."
         },
@@ -785,12 +785,12 @@
           "t": "mc",
           "q": "Why is Mr. Parker going to Saudi Arabia?",
           "o": [
-            "On business",
             "To study Arabic",
+            "On business",
             "On vacation",
             "To visit family"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "His company has a branch in Riyadh."
         },
@@ -821,12 +821,12 @@
           "t": "mc",
           "q": "Mr. Parker thinks Abha has a wonderful climate but is kind of ____ compared to Riyadh.",
           "o": [
-            "slow",
             "hot",
+            "slow",
             "expensive",
             "noisy"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "kind of = slightly."
         }
@@ -836,12 +836,12 @@
           "t": "mc",
           "q": "'Pick up the language' means:",
           "o": [
-            "learn the language",
             "lift the language",
+            "learn the language",
             "buy a book",
             "call someone"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -1038,12 +1038,12 @@
           "t": "mc",
           "q": "'Unique' in the brochure means:",
           "o": [
-            "special",
             "strange",
             "chosen",
+            "special",
             "old"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "With traditions and historic places."
         },
@@ -1051,12 +1051,12 @@
           "t": "mc",
           "q": "Where will students live during their stay?",
           "o": [
-            "With a family",
             "In a hotel",
             "In a tent",
-            "At the school"
+            "At the school",
+            "With a family"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Accommodations."
         }
@@ -1066,12 +1066,12 @@
           "t": "mc",
           "q": "'To run out' means:",
           "o": [
-            "to come to an end, be left without",
             "to go out the door",
             "to run fast",
-            "to use up money"
+            "to use up money",
+            "to come to an end, be left without"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "You'll never run out of things to do."
         },
@@ -1249,12 +1249,12 @@
           "t": "mc",
           "q": "Intensifiers come ____ the adjective.",
           "o": [
-            "before",
             "after",
             "instead of",
+            "before",
             "far from"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Really friendly."
         },
@@ -1285,12 +1285,12 @@
           "t": "mc",
           "q": "Adnan has ____ hours of English every day.",
           "o": [
-            "four",
             "two",
             "six",
-            "eight"
+            "eight",
+            "four"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "So he's learning quite fast."
         }
@@ -1330,12 +1330,12 @@
           "t": "mc",
           "q": "Which is an intensifier?",
           "o": [
-            "extremely",
             "slowly",
+            "extremely",
             "yesterday",
             "under"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "very, quite, really, pretty, so, extremely."
         },
@@ -1514,12 +1514,12 @@
           "t": "mc",
           "q": "We place a comma after the time clause when it ____ the sentence.",
           "o": [
-            "begins",
             "ends",
+            "begins",
             "has no verb",
             "is negative"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "As soon as we arrive, ..."
         },
@@ -1527,12 +1527,12 @@
           "t": "mc",
           "q": "Passengers should wait by the gate ____ they call for boarding.",
           "o": [
-            "until",
             "across",
+            "until",
             "through",
             "around"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Wait and don't move."
         }
@@ -1542,12 +1542,12 @@
           "t": "mc",
           "q": "Which is a preposition of movement?",
           "o": [
-            "through",
             "very",
             "happy",
-            "slowly"
+            "slowly",
+            "through"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "into, out of, through..."
         },
@@ -1572,12 +1572,12 @@
           "t": "mc",
           "q": "The opposite of 'into' is:",
           "o": [
-            "out of",
             "along",
+            "out of",
             "around",
             "towards"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "In and out."
         },

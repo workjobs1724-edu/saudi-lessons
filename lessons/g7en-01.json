@@ -123,11 +123,11 @@
      "q": "You meet your teacher at 1:00 pm. What do you say?",
      "o": [
       "Good morning",
-      "Good afternoon",
       "Good night",
-      "Goodbye"
+      "Goodbye",
+      "Good afternoon"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "1:00 pm is after noon."
     },
@@ -135,12 +135,12 @@
      "t": "mc",
      "q": "Choose the polite reply to Nice to meet you.",
      "o": [
-      "Nice to meet you, too",
       "Good night",
+      "Nice to meet you, too",
       "See you later",
       "Not bad"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Say the same words back."
     },
@@ -168,11 +168,11 @@
      "q": "It is 8:00 pm and you are leaving. What do you say?",
      "o": [
       "Good morning",
+      "Good night",
       "Good afternoon",
-      "Good evening",
-      "Good night"
+      "Good evening"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A goodbye at night."
     },
@@ -180,12 +180,12 @@
      "t": "mc",
      "q": "Which is a friendly way to ask How are you?",
      "o": [
-      "How's it going?",
       "Go away!",
       "What time is it?",
+      "How's it going?",
       "Sit down."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A friendly question."
     },
@@ -204,11 +204,11 @@
      "q": "Which title is for a married woman?",
      "o": [
       "Mr.",
-      "Mrs.",
       "Miss",
+      "Mrs.",
       "Ms."
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Married woman."
     },
@@ -246,12 +246,12 @@
      "t": "mc",
      "q": "____, this is my friend, Hanan.",
      "o": [
-      "Asma",
       "Good night",
       "Bye",
-      "Take care"
+      "Take care",
+      "Asma"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Say the person's name first."
     },
@@ -427,12 +427,12 @@
      "t": "mc",
      "q": "____ Rana Atwan a teacher?",
      "o": [
-      "Is",
       "Are",
+      "Is",
       "Am",
       "Be"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "One person: is."
     },
@@ -440,12 +440,12 @@
      "t": "mc",
      "q": "He's a teacher. ____ name is Mr. Farhat.",
      "o": [
-      "Her",
       "His",
+      "Her",
       "My",
       "Your"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "A man: his."
     },
@@ -548,12 +548,12 @@
      "t": "mc",
      "q": "Which is a contraction?",
      "o": [
-      "I'm",
       "I am",
+      "I'm",
       "name",
       "friend"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Short form with apostrophe."
     }
@@ -669,12 +669,12 @@
      "t": "mc",
      "q": "Choose the best response to How's it going?",
      "o": [
-      "Not bad",
       "My name is Brad",
       "Nice to meet you",
+      "Not bad",
       "Good night"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A feeling answer."
     },
@@ -682,12 +682,12 @@
      "t": "mc",
      "q": "How do you spell your last name? asks for ____.",
      "o": [
-      "the letters of your family name",
       "your age",
+      "the letters of your family name",
       "your school",
       "your friend"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Spell = say the letters."
     },
@@ -868,12 +868,12 @@
      "t": "mc",
      "q": "Carlos works ____.",
      "o": [
-      "for Rick's company",
       "at a school",
+      "for Rick's company",
       "at the airport",
       "on a plane"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "I'm from your company."
     },
@@ -913,12 +913,12 @@
      "t": "mc",
      "q": "To check a person's name, Carlos says: ____.",
      "o": [
-      "Are you Rick Morgan?",
       "Who are you?",
       "What is Spain?",
+      "Are you Rick Morgan?",
       "How's it going?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A yes/no question."
     },
@@ -973,12 +973,12 @@
      "t": "mc",
      "q": "Where does the conversation happen?",
      "o": [
-      "At the airport",
       "At school",
+      "At the airport",
       "In a museum",
       "At home"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Planes, arrivals."
     },
@@ -1094,12 +1094,12 @@
      "t": "mc",
      "q": "Where is Ahmed from?",
      "o": [
-      "Abha",
       "Riyadh",
       "Jeddah",
+      "Abha",
       "Dammam"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "I'm from Abha."
     },
@@ -1107,12 +1107,12 @@
      "t": "mc",
      "q": "Ali and Ahmed are in ____.",
      "o": [
+      "Riyadh",
       "Jeddah",
       "Abha",
-      "Riyadh",
       "Spain"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Welcome to Riyadh."
     },
@@ -1162,12 +1162,12 @@
      "t": "mc",
      "q": "Omar, this is Ahmed. Here this is is used to ____.",
      "o": [
-      "introduce a person",
       "say goodbye",
       "ask a question",
+      "introduce a person",
       "tell the time"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "An introduction."
     },
@@ -1205,12 +1205,12 @@
      "t": "mc",
      "q": "Which is a goodbye expression?",
      "o": [
-      "See you tomorrow",
       "Nice to meet you",
       "This is Ahmed",
-      "How are you today?"
+      "How are you today?",
+      "See you tomorrow"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A leaving phrase."
     },
@@ -1348,11 +1348,11 @@
      "q": "Choose the correct sentence.",
      "o": [
       "she is a new student",
-      "She is a new student",
       "She is a new student?",
-      "she is a new student."
+      "she is a new student.",
+      "She is a new student"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Capital letter and period."
     },
@@ -1361,11 +1361,11 @@
      "q": "A question ends with ____.",
      "o": [
       "a period",
-      "a question mark",
       "a comma",
+      "a question mark",
       "a capital letter"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The ? sign."
     },
@@ -1403,12 +1403,12 @@
      "t": "mc",
      "q": "Answer: My name is Farah. The question is: ____.",
      "o": [
-      "What is your name?",
       "Where are you from?",
       "Are you a student?",
-      "How are you?"
+      "How are you?",
+      "What is your name?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A name."
     },
@@ -1416,12 +1416,12 @@
      "t": "mc",
      "q": "Answer: Miss Amal is my English teacher. The question is: ____.",
      "o": [
-      "Where are you from?",
       "What is your teacher's name?",
+      "Where are you from?",
       "Are you a new student?",
       "How are you today?"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "A teacher's name."
     },
@@ -1471,12 +1471,12 @@
      "t": "mc",
      "q": "Which question is correct?",
      "o": [
-      "Where is Farah from?",
       "Where Farah is from?",
       "Where from is Farah?",
+      "Where is Farah from?",
       "Is where Farah from?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Verb before subject."
     },
@@ -1632,12 +1632,12 @@
      "t": "mc",
      "q": "Which greeting is informal?",
      "o": [
-      "Hi! How's it going?",
       "Good morning, Mr. Porter.",
+      "Hi! How's it going?",
       "Good evening, Ms. Jones.",
       "Good afternoon, Mrs. Smith."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Friendly and relaxed."
     },
@@ -1664,12 +1664,12 @@
      "t": "mc",
      "q": "We ____ in our notebooks.",
      "o": [
-      "write",
       "cut",
+      "write",
       "paint",
       "color"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Notebooks are for writing."
     },
@@ -1678,11 +1678,11 @@
      "q": "Which greeting is formal?",
      "o": [
       "Hi!",
-      "How's it going?",
       "Good evening, Ms. Jones.",
+      "How's it going?",
       "See you later"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Polite with a title."
     },
@@ -1721,12 +1721,12 @@
      "t": "mc",
      "q": "An eraser is for ____.",
      "o": [
-      "erasing",
       "cutting",
       "painting",
-      "reading"
+      "reading",
+      "erasing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "The name says it."
     },

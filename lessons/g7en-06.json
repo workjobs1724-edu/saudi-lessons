@@ -88,12 +88,12 @@
      "t": "mc",
      "q": "There's a rug in the ____.",
      "o": [
-      "bedroom",
       "garage",
+      "bedroom",
       "garden",
       "bathroom"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Soft floor cover."
     },
@@ -121,12 +121,12 @@
      "t": "mc",
      "q": "The washer and dryer are in the ____.",
      "o": [
-      "laundry room",
       "kitchen",
       "bathroom",
-      "bedroom"
+      "bedroom",
+      "laundry room"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Where clothes are washed."
     }
@@ -149,12 +149,12 @@
      "t": "mc",
      "q": "Tom's apartment has a balcony with a beautiful ____.",
      "o": [
-      "view",
       "yard",
       "garage",
-      "garden"
+      "garden",
+      "view"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "What you see."
     },
@@ -173,12 +173,12 @@
      "t": "mc",
      "q": "Which is in the bathroom?",
      "o": [
-      "bathtub",
       "stove",
+      "bathtub",
       "bed",
       "washer"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "You wash in it."
     },
@@ -216,12 +216,12 @@
      "t": "mc",
      "q": "Behind Jim's house there are ____.",
      "o": [
-      "trees",
       "cars",
+      "trees",
       "flowers",
       "rooms"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Behind the house."
     },
@@ -339,12 +339,12 @@
      "t": "mc",
      "q": "This room is great. ____ a nice bed.",
      "o": [
-      "There is",
       "There are",
       "Is there",
-      "Are there"
+      "Are there",
+      "There is"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "One bed."
     },
@@ -365,12 +365,12 @@
      "t": "mc",
      "q": "____ chairs and a table.",
      "o": [
-      "There are",
       "There is",
+      "There are",
       "Is there",
       "There"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Chairs is plural."
     },
@@ -403,12 +403,12 @@
      "t": "mc",
      "q": "Is there a TV? No, there isn't. This is a room for a ____.",
      "o": [
-      "student",
       "teacher",
+      "student",
       "family",
       "baby"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -580,12 +580,12 @@
      "t": "mc",
      "q": "In the listening you ____ the missing objects in the room.",
      "o": [
-      "draw or write",
       "sing",
+      "draw or write",
       "read",
       "count"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "With a pencil."
     },
@@ -593,12 +593,12 @@
      "t": "mc",
      "q": "Is there a cat on the sofa? The intonation at the end goes ____.",
      "o": [
-      "up",
       "down",
       "flat",
+      "up",
       "quiet"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Rising."
     },
@@ -616,12 +616,12 @@
      "t": "mc",
      "q": "Which is a yes/no question?",
      "o": [
-      "Is there a garage?",
       "What's in your bedroom?",
       "Where is the cat?",
+      "Is there a garage?",
       "What's under your bed?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Answer yes or no."
     }
@@ -641,12 +641,12 @@
      "t": "mc",
      "q": "Are there pictures on the wall? Yes, ____.",
      "o": [
-      "there are",
       "there is",
+      "there are",
       "it is",
       "they are"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Short answer."
     },
@@ -654,12 +654,12 @@
      "t": "mc",
      "q": "What's in your bedroom? There's a bed and a ____.",
      "o": [
-      "desk",
       "stove",
       "toilet",
+      "desk",
       "washer"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Bedroom furniture."
     },
@@ -795,12 +795,12 @@
      "t": "mc",
      "q": "How many bedrooms are there in Tom's house?",
      "o": [
-      "Two",
       "Three",
       "One",
+      "Two",
       "Four"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Only two."
     },
@@ -808,12 +808,12 @@
      "t": "mc",
      "q": "Who shares the bedroom with Tom?",
      "o": [
-      "His brother",
       "His parents",
       "His sister",
-      "Nobody"
+      "Nobody",
+      "His brother"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "One for my brother and me."
     },
@@ -821,12 +821,12 @@
      "t": "mc",
      "q": "What's Tom's favorite room?",
      "o": [
-      "The bedroom",
       "The living room",
       "The kitchen",
+      "The bedroom",
       "The garden"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "It has his computer."
     },
@@ -846,12 +846,12 @@
      "t": "mc",
      "q": "Why is the bedroom Tom's favorite?",
      "o": [
-      "It has his computer",
       "It has a TV",
+      "It has his computer",
       "It is big",
       "It has a view"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -859,12 +859,12 @@
      "t": "mc",
      "q": "A huge TV is ____.",
      "o": [
-      "very big",
       "very small",
+      "very big",
       "old",
       "broken"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Huge."
     },
@@ -872,12 +872,12 @@
      "t": "mc",
      "q": "Which ending talks about music?",
      "o": [
-      "Because there's a great sound system.",
       "Because it has a huge TV.",
+      "Because there's a great sound system.",
       "Because there's a nice view.",
       "Because it is small."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Sound."
     },
@@ -929,12 +929,12 @@
      "t": "mc",
      "q": "Tom's parents have ____ bedroom.",
      "o": [
-      "one",
       "two",
       "three",
+      "one",
       "no"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "One for my parents."
     },
@@ -1030,12 +1030,12 @@
      "t": "mc",
      "q": "Are the cave houses cold or hot inside?",
      "o": [
-      "About 19 to 20 degrees all year",
       "Very hot",
       "Very cold",
+      "About 19 to 20 degrees all year",
       "Freezing"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The same all year."
     },
@@ -1063,12 +1063,12 @@
      "t": "mc",
      "q": "Who likes to live on houseboats?",
      "o": [
-      "Artists and young people",
       "Old people only",
       "Farmers",
-      "Fishermen"
+      "Fishermen",
+      "Artists and young people"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -1078,12 +1078,12 @@
      "t": "mc",
      "q": "Cave houses date back to the ____ century.",
      "o": [
-      "eighth",
       "tenth",
+      "eighth",
       "fifth",
       "twentieth"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Very old."
     },
@@ -1091,12 +1091,12 @@
      "t": "mc",
      "q": "Some cave houses have ____ rooms or more.",
      "o": [
-      "ten",
       "two",
       "three",
-      "five"
+      "five",
+      "ten"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Very large."
     },
@@ -1104,12 +1104,12 @@
      "t": "mc",
      "q": "Houseboats in Amsterdam have one thing in common: they all look ____.",
      "o": [
-      "different",
       "the same",
       "new",
-      "small"
+      "small",
+      "different"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1124,12 +1124,12 @@
      "t": "mc",
      "q": "Why are there houseboats in Amsterdam?",
      "o": [
-      "There are not enough houses for everyone",
       "People like fishing",
       "Boats are cheap",
-      "It rains a lot"
+      "It rains a lot",
+      "There are not enough houses for everyone"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Very crowded."
     }
@@ -1149,12 +1149,12 @@
      "t": "mc",
      "q": "The cave houses are in ____.",
      "o": [
-      "southern Spain",
       "Amsterdam",
       "France",
-      "Italy"
+      "Italy",
+      "southern Spain"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Near Granada."
     },
@@ -1273,12 +1273,12 @@
      "t": "mc",
      "q": "My room is small ____ comfortable.",
      "o": [
-      "but",
       "and",
       "or",
+      "but",
       "so"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Opposite ideas."
     },
@@ -1286,12 +1286,12 @@
      "t": "mc",
      "q": "There's a closet, a bed, ____ a desk in my room.",
      "o": [
-      "and",
       "but",
+      "and",
       "or",
       "so"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A list."
     },
@@ -1337,12 +1337,12 @@
      "t": "mc",
      "q": "In the model home, the kitchen has a table and chairs because there isn't a ____.",
      "o": [
-      "dining room",
       "living room",
+      "dining room",
       "bedroom",
       "balcony"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Where you eat."
     },
@@ -1350,12 +1350,12 @@
      "t": "mc",
      "q": "The best thing in the model home is ____.",
      "o": [
-      "the great view of the city",
       "the big kitchen",
       "the small bedroom",
+      "the great view of the city",
       "the garage"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1514,12 +1514,12 @@
      "t": "mc",
      "q": "You can sit on the sofa ____ the armchair.",
      "o": [
-      "or",
       "and",
+      "or",
       "but",
       "so"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A choice."
     },
@@ -1527,12 +1527,12 @@
      "t": "mc",
      "q": "There are flowers in the garden, ____ there aren't any trees.",
      "o": [
-      "but",
       "and",
+      "but",
       "or",
       "so"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Contrast."
     }
@@ -1542,12 +1542,12 @@
      "t": "mc",
      "q": "We read ____ write in class.",
      "o": [
-      "and",
       "but",
       "or",
+      "and",
       "so"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Similar ideas."
     },
@@ -1578,12 +1578,12 @@
      "t": "mc",
      "q": "You can write the word ____ draw a picture.",
      "o": [
-      "or",
       "and",
       "but",
+      "or",
       "so"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A choice."
     }
@@ -1603,12 +1603,12 @@
      "t": "mc",
      "q": "A conjunction connects ____.",
      "o": [
-      "words and ideas",
       "only verbs",
+      "words and ideas",
       "only nouns",
       "questions"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the grammar box."
     },

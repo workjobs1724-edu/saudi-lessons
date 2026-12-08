@@ -132,11 +132,11 @@
      "q": "Choose the correct sentence.",
      "o": [
       "She usually is reading a book every week.",
-      "She usually reads a book every week.",
       "She reading usually.",
-      "She usual reads a book."
+      "She usual reads a book.",
+      "She usually reads a book every week."
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "usually = a habit."
     },
@@ -153,10 +153,10 @@
      "o": [
       "I swim every day.",
       "I was swimming.",
-      "I swam yesterday.",
-      "I am going to swim on Tuesday."
+      "I am going to swim on Tuesday.",
+      "I swam yesterday."
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": "be going to."
     }
@@ -167,11 +167,11 @@
      "q": "What can you say politely instead of Go away?",
      "o": [
       "No way.",
-      "Be quiet.",
       "In a minute.",
+      "Be quiet.",
       "Leave now."
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A kinder reply."
     },
@@ -179,12 +179,12 @@
      "t": "mc",
      "q": "Choose the best word: My brother is ___ than me.",
      "o": [
-      "more tall",
       "taller",
+      "more tall",
       "tallest",
       "the taller"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Compare two people."
     },
@@ -192,12 +192,12 @@
      "t": "mc",
      "q": "Choose the best word: She is the ___ student in class.",
      "o": [
+      "youngest",
       "more young",
       "young",
-      "youngest",
       "younger"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Superlative."
     },
@@ -222,12 +222,12 @@
      "t": "mc",
      "q": "Choose: I ___ the tickets now, I decide.",
      "o": [
-      "will buy",
       "was buying",
       "buy",
-      "bought"
+      "bought",
+      "will buy"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A decision at the moment."
     },
@@ -235,12 +235,12 @@
      "t": "mc",
      "q": "Which word shows you are not sure about a plan?",
      "o": [
-      "may",
       "will",
+      "may",
       "am going to",
       "did"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Maybe."
     },
@@ -248,12 +248,12 @@
      "t": "mc",
      "q": "Choose the Past Progressive: At six p.m. I ___ homework.",
      "o": [
-      "was doing",
       "do",
       "am doing",
+      "was doing",
       "did"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "In progress in the past."
     },
@@ -291,12 +291,12 @@
      "t": "mc",
      "q": "Which sentence uses the Simple Past?",
      "o": [
-      "We played football yesterday.",
       "We will play football.",
       "We were playing football.",
+      "We played football yesterday.",
       "We are playing football."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Finished action."
     },
@@ -471,12 +471,12 @@
      "t": "mc",
      "q": "Choose the correct form: Dinosaur bones ___ by scientists.",
      "o": [
+      "are studied",
       "is studied",
       "studying",
-      "are studied",
       "study"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Plural subject: are."
     },
@@ -492,11 +492,11 @@
      "q": "In the story, what did Oli think the cat was?",
      "o": [
       "a beetle",
-      "a tiger",
       "a dinosaur",
+      "a tiger",
       "a swan"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Read the story slide."
     }
@@ -507,11 +507,11 @@
      "q": "Which word means no longer alive anywhere?",
      "o": [
       "furry",
-      "extinct",
       "quiet",
+      "extinct",
       "wild"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -534,10 +534,10 @@
      "o": [
       "Do",
       "Does",
-      "Is",
-      "Are"
+      "Are",
+      "Is"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Plural: Are."
     },
@@ -574,11 +574,11 @@
      "q": "Which animal has wings?",
      "o": [
       "tortoise",
-      "camel",
       "butterfly",
+      "camel",
       "octopus"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": "It flies."
     },
@@ -622,11 +622,11 @@
      "q": "Choose the passive: Fish ___ by sharks.",
      "o": [
       "eat",
-      "are eaten",
       "is eaten",
+      "are eaten",
       "eating"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Plural."
     },
@@ -799,11 +799,11 @@
      "q": "What does a camel's hump store?",
      "o": [
       "water",
-      "extra food",
       "air",
-      "sand"
+      "sand",
+      "extra food"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Read the traits slide."
     },
@@ -835,10 +835,10 @@
      "o": [
       "plants",
       "stars",
-      "animals",
-      "rocks"
+      "rocks",
+      "animals"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Vocabulary."
     },
@@ -848,10 +848,10 @@
      "o": [
       "lays",
       "laying",
-      "lay",
-      "laid"
+      "laid",
+      "lay"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Plural subject eagles."
     },
@@ -872,12 +872,12 @@
      "t": "mc",
      "q": "What keeps a polar bear warm?",
      "o": [
-      "feathers",
       "thick fur",
+      "feathers",
       "a hump",
       "flippers"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Body covering."
     },
@@ -913,12 +913,12 @@
      "t": "mc",
      "q": "Which animal changes color to hide from danger?",
      "o": [
-      "chameleon",
       "swan",
+      "chameleon",
       "tortoise",
       "camel"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Body covering."
     },
@@ -958,12 +958,12 @@
      "t": "mc",
      "q": "A trait can be a body part, a body covering or a:",
      "o": [
+      "behavior",
       "color only",
       "map",
-      "behavior",
       "name"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Three kinds."
     },

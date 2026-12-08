@@ -79,12 +79,12 @@
      "t": "mc",
      "q": "A translator ____.",
      "o": [
-      "translates",
       "teaches",
       "drives",
+      "translates",
       "writes"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Between languages."
     },
@@ -118,12 +118,12 @@
      "t": "mc",
      "q": "Farah can cook delicious Indian food. = Farah ____ how to cook delicious Indian food.",
      "o": [
-      "knows",
       "know",
       "cans",
+      "knows",
       "is"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "She + -s."
     }
@@ -133,12 +133,12 @@
      "t": "mc",
      "q": "Is the police officer wearing jeans? No, he isn't. He's wearing a ____.",
      "o": [
-      "uniform",
       "burger",
       "book",
-      "bike"
+      "bike",
+      "uniform"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the example."
     },
@@ -146,12 +146,12 @@
      "t": "mc",
      "q": "A vegetarian doesn't eat ____.",
      "o": [
-      "meat",
       "fruit",
       "dessert",
-      "bread"
+      "bread",
+      "meat"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "No meat."
     },
@@ -159,12 +159,12 @@
      "t": "mc",
      "q": "Some people become addicted to video games. They play for many ____.",
      "o": [
-      "hours",
       "minutes",
       "seconds",
-      "years"
+      "years",
+      "hours"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the review conversation."
     },
@@ -172,12 +172,12 @@
      "t": "mc",
      "q": "Maha wakes up early every day. The question is: ____",
      "o": [
-      "When does Maha wake up?",
       "Where is Maha?",
       "Who is Maha?",
+      "When does Maha wake up?",
       "What is Maha doing?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Asks about time."
     },
@@ -340,12 +340,12 @@
      "t": "mc",
      "q": "No country can compare to ____ for love of video games.",
      "o": [
-      "South Korea",
       "Japan",
+      "South Korea",
       "China",
       "Brazil"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -353,12 +353,12 @@
      "t": "mc",
      "q": "The COEX mall is in ____.",
      "o": [
-      "Seoul",
       "Tokyo",
+      "Seoul",
       "New York",
       "Busan"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Korea's capital."
     },
@@ -366,12 +366,12 @@
      "t": "mc",
      "q": "The fans are waving signs and chanting ____.",
      "o": [
-      "slogans",
       "songs",
       "names of food",
+      "slogans",
       "numbers"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -379,12 +379,12 @@
      "t": "mc",
      "q": "The sports stars play ____.",
      "o": [
-      "StarCraft",
       "football",
+      "StarCraft",
       "basketball",
       "tennis"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A strategy game."
     }
@@ -394,12 +394,12 @@
      "t": "mc",
      "q": "Are the players competing today?",
      "o": [
-      "No, they are here for selection for a coming tournament",
       "Yes, the finals",
       "Yes, every day",
+      "No, they are here for selection for a coming tournament",
       "They are sleeping"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -407,12 +407,12 @@
      "t": "mc",
      "q": "Where are the tournament finals?",
      "o": [
-      "In stadiums",
       "In the mall",
+      "In stadiums",
       "In schools",
       "Online only"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Thousands of fans attend."
     },
@@ -420,12 +420,12 @@
      "t": "mc",
      "q": "A bang is ____.",
      "o": [
-      "a public PC gaming room",
       "a loud noise",
       "a TV network",
+      "a public PC gaming room",
       "a kind of game"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "More than 20,000 in Korea."
     },
@@ -433,12 +433,12 @@
      "t": "mc",
      "q": "Bangs attract more than ____ people a day.",
      "o": [
-      "a million",
       "a thousand",
       "ten thousand",
+      "a million",
       "a hundred"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -468,12 +468,12 @@
      "t": "mc",
      "q": "Some parents think video games help children ____.",
      "o": [
-      "relax and use brainpower",
       "sleep more",
       "eat more",
+      "relax and use brainpower",
       "study less"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -605,12 +605,12 @@
      "t": "mc",
      "q": "How does the man feel in the morning?",
      "o": [
-      "Tired and unhappy",
       "Excited",
       "Great",
+      "Tired and unhappy",
       "Hungry only"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He doesn't feel like movin'."
     },
@@ -644,12 +644,12 @@
      "t": "mc",
      "q": "What does his boss complain about?",
      "o": [
-      "He's not doing his share",
       "He's late every day",
+      "He's not doing his share",
       "He talks too much",
       "He eats at his desk"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "You're not doing your share."
     }
@@ -659,12 +659,12 @@
      "t": "mc",
      "q": "What time does he finish work?",
      "o": [
-      "Six o'clock",
       "Eight o'clock",
       "Five o'clock",
-      "At night"
+      "At night",
+      "Six o'clock"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "It's six o'clock, time to go home."
     },
@@ -672,12 +672,12 @@
      "t": "mc",
      "q": "Crawl out of bed means ____.",
      "o": [
-      "get up slowly",
       "jump up",
       "run",
-      "sleep more"
+      "sleep more",
+      "get up slowly"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the expressions."
     },
@@ -698,12 +698,12 @@
      "t": "mc",
      "q": "You'll be laid off means ____.",
      "o": [
-      "you'll lose your job",
       "you'll get a better job",
       "you'll rest",
+      "you'll lose your job",
       "you'll travel"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the expressions."
     },
@@ -847,12 +847,12 @@
      "t": "mc",
      "q": "A typical day is a ____ day.",
      "o": [
-      "normal",
       "special",
       "sad",
-      "long"
+      "long",
+      "normal"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Usual."
     },
@@ -898,12 +898,12 @@
      "t": "mc",
      "q": "Which could be a line in your chant?",
      "o": [
-      "I wake up early and get ready for school.",
       "The man is tired.",
       "StarCraft is a game.",
+      "I wake up early and get ready for school.",
       "Seoul is a city."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "About your day."
     },
@@ -924,12 +924,12 @@
      "t": "mc",
      "q": "In the morning, the man grabs a cup of ____.",
      "o": [
-      "coffee",
       "tea",
       "water",
-      "juice"
+      "juice",
+      "coffee"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "From the chant."
     },
@@ -956,12 +956,12 @@
      "t": "mc",
      "q": "A schedule is ____.",
      "o": [
-      "a plan of your day",
       "a song",
       "a meal",
+      "a plan of your day",
       "a job"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Times and activities."
     },

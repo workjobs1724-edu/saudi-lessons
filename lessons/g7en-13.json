@@ -93,12 +93,12 @@
      "t": "mc",
      "q": "Steve is going to Rio de Janeiro on ____.",
      "o": [
-      "vacation",
       "work",
       "a school trip",
-      "business"
+      "business",
+      "vacation"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Fun, not work."
     },
@@ -106,12 +106,12 @@
      "t": "mc",
      "q": "Nawal is going to a ____ on the weekend.",
      "o": [
-      "wedding",
       "meeting",
+      "wedding",
       "test",
       "match"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A celebration."
     },
@@ -119,12 +119,12 @@
      "t": "mc",
      "q": "What clothes do I need for Jeddah in July?",
      "o": [
-      "Light clothes. The weather is very hot.",
       "Warm clothes. It is cold.",
       "A heavy coat.",
+      "Light clothes. The weather is very hot.",
       "Gloves and a scarf."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "July = hot!"
     },
@@ -174,12 +174,12 @@
      "t": "mc",
      "q": "For Abha in the winter you need ____ clothes.",
      "o": [
-      "warm",
       "light",
       "casual summer",
+      "warm",
       "beach"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Cold in the mountains!"
     },
@@ -207,12 +207,12 @@
      "t": "mc",
      "q": "Which is a formal item?",
      "o": [
-      "suit",
       "shorts",
+      "suit",
       "T-shirt",
       "sneakers"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "For special events."
     },
@@ -231,12 +231,12 @@
      "t": "mc",
      "q": "A long traditional garment for men in Saudi Arabia is the ____.",
      "o": [
-      "thobe",
       "blouse",
+      "thobe",
       "skirt",
       "jacket"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "With the shomagh."
     }
@@ -357,12 +357,12 @@
      "t": "mc",
      "q": "She ____ going to buy a new dress.",
      "o": [
-      "is",
       "are",
+      "is",
       "am",
       "be"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "She is."
     },
@@ -370,12 +370,12 @@
      "t": "mc",
      "q": "____ you going to wear jeans tomorrow?",
      "o": [
-      "Are",
       "Is",
       "Am",
-      "Do"
+      "Do",
+      "Are"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "You are."
     },
@@ -408,12 +408,12 @@
      "t": "mc",
      "q": "He is going to wear ____ to the beach.",
      "o": [
-      "sandals",
       "boots",
+      "sandals",
       "a suit",
       "a coat"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Hot sand!"
     },
@@ -471,12 +471,12 @@
      "t": "mc",
      "q": "You ____ going to need a suit for work.",
      "o": [
-      "are",
       "is",
       "am",
-      "be"
+      "be",
+      "are"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "You are."
     },
@@ -494,12 +494,12 @@
      "t": "mc",
      "q": "What do you usually wear on a plane?",
      "o": [
-      "I usually wear a T-shirt and jeans.",
       "I'm going to wear a plane.",
       "I wears a T-shirt.",
-      "I wear tomorrow."
+      "I wear tomorrow.",
+      "I usually wear a T-shirt and jeans."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "usually = simple present."
     }
@@ -613,12 +613,12 @@
      "t": "mc",
      "q": "Tom and Sam are going to go to ____.",
      "o": [
-      "Moscow",
       "Mexico",
+      "Moscow",
       "Tahiti",
       "the Andes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A cold city."
     },
@@ -626,12 +626,12 @@
      "t": "mc",
      "q": "In the listening chart, you write clothes, colors, and ____.",
      "o": [
-      "style",
       "prices",
       "names",
-      "dates"
+      "dates",
+      "style"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Three columns."
     },
@@ -651,12 +651,12 @@
      "t": "mc",
      "q": "In natural speech, going to sounds like ____.",
      "o": [
-      "gonna",
       "go to",
       "go-ing two",
-      "gone"
+      "gone",
+      "gonna"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Linked words."
     },
@@ -681,12 +681,12 @@
      "t": "mc",
      "q": "For the Andes mountains, George and Joe need ____ clothes.",
      "o": [
-      "warm",
       "light",
       "swimming",
-      "formal"
+      "formal",
+      "warm"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "High and cold."
     }
@@ -696,12 +696,12 @@
      "t": "mc",
      "q": "What are you going to wear?",
      "o": [
-      "I'm going to wear a sweater and jeans.",
       "I wear a sweater yesterday.",
       "I wearing jeans now.",
+      "I'm going to wear a sweater and jeans.",
       "A sweater is wear."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Future plan."
     },
@@ -719,12 +719,12 @@
      "t": "mc",
      "q": "The chart has a row for Adnan and a row for ____.",
      "o": [
-      "Mark",
       "Hussain",
       "Mel",
+      "Mark",
       "Bob"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Two shoppers."
     }
@@ -825,12 +825,12 @@
      "t": "mc",
      "q": "Andy is going to go to ____.",
      "o": [
-      "Norway",
       "Brazil",
       "Egypt",
-      "Tahiti"
+      "Tahiti",
+      "Norway"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Cold country."
     },
@@ -838,12 +838,12 @@
      "t": "mc",
      "q": "Andy is going to pack all his sweaters and warm ____.",
      "o": [
-      "socks",
       "shorts",
       "sandals",
-      "T-shirts"
+      "T-shirts",
+      "socks"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "For cold feet."
     },
@@ -851,12 +851,12 @@
      "t": "mc",
      "q": "put on means ____.",
      "o": [
-      "wear",
       "wash",
       "buy",
-      "pack"
+      "pack",
+      "wear"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -876,12 +876,12 @@
      "t": "mc",
      "q": "Josh thinks Andy is not going to need sunglasses because ____.",
      "o": [
-      "he isn't going to the beach",
       "he can't see",
       "they are expensive",
-      "it is dark in Norway"
+      "it is dark in Norway",
+      "he isn't going to the beach"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Josh's idea."
     },
@@ -1093,12 +1093,12 @@
      "t": "mc",
      "q": "Visitors wear waterproof jackets or ____ with hoods.",
      "o": [
-      "raincoats",
       "suits",
+      "raincoats",
       "dresses",
       "sweaters"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Rain clothes."
     },
@@ -1118,12 +1118,12 @@
      "t": "mc",
      "q": "The town near the falls is ____.",
      "o": [
-      "Foz do Iguassu",
       "Rio de Janeiro",
+      "Foz do Iguassu",
       "Buenos Aires",
       "Iguassu City"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "On the Brazilian side."
     },
@@ -1161,12 +1161,12 @@
      "t": "mc",
      "q": "Visitors also wear rubber boots or waterproof ____.",
      "o": [
-      "shoes",
       "gloves",
+      "shoes",
       "hats",
       "socks"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "For wet feet."
     }
@@ -1199,12 +1199,12 @@
      "t": "mc",
      "q": "For a great view, walk on the ____ side.",
      "o": [
-      "Brazilian",
       "Argentinian",
       "river",
+      "Brazilian",
       "left"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "In the text."
     }
@@ -1342,12 +1342,12 @@
      "t": "mc",
      "q": "Which is correct?",
      "o": [
-      "a nice new silk tie",
       "a silk new nice tie",
+      "a nice new silk tie",
       "a new silk nice tie",
       "a nice silk new tie"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "opinion, age, material."
     },
@@ -1355,12 +1355,12 @@
      "t": "mc",
      "q": "Opinion adjectives come ____.",
      "o": [
-      "first",
       "last",
       "after color",
-      "after material"
+      "after material",
+      "first"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "nice, beautiful ..."
     },
@@ -1368,12 +1368,12 @@
      "t": "mc",
      "q": "She has small round gold earrings. The order is ____.",
      "o": [
-      "size, shape, material",
       "opinion, size, color",
+      "size, shape, material",
       "color, size, material",
       "shape, size, origin"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "small = size."
     },
@@ -1393,12 +1393,12 @@
      "t": "mc",
      "q": "He's wearing an expensive ____ suit. (origin)",
      "o": [
-      "Italian",
       "silk",
       "old",
-      "round"
+      "round",
+      "Italian"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Origin before material."
     },
@@ -1423,12 +1423,12 @@
      "t": "mc",
      "q": "Material adjectives come ____.",
      "o": [
-      "last, before the noun",
       "first",
       "before opinion",
+      "last, before the noun",
       "before size"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "silk, leather, gold."
     },
@@ -1479,12 +1479,12 @@
      "t": "mc",
      "q": "In picture descriptions we ask: What is the boy ____?",
      "o": [
-      "wearing",
       "wear",
       "wears",
-      "wore"
+      "wore",
+      "wearing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Present progressive."
     }
@@ -1585,12 +1585,12 @@
      "t": "mc",
      "q": "Which shows a definite future arrangement?",
      "o": [
-      "He is wearing a suit to the graduation tonight.",
       "He wears a suit every day.",
       "He wore a suit last week.",
-      "He is wear a suit."
+      "He is wear a suit.",
+      "He is wearing a suit to the graduation tonight."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Progressive + time expression."
     },
@@ -1598,12 +1598,12 @@
      "t": "mc",
      "q": "When we use the present progressive for the future, we need ____.",
      "o": [
-      "time expressions like tonight or tomorrow",
       "a question mark",
       "two verbs",
-      "an adjective"
+      "an adjective",
+      "time expressions like tonight or tomorrow"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Otherwise it means now!"
     },
@@ -1611,12 +1611,12 @@
      "t": "mc",
      "q": "Qassim is ____ his friends this evening to invite them.",
      "o": [
-      "calling",
       "call",
+      "calling",
       "calls",
       "called"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Progressive: be + -ing."
     },
@@ -1636,12 +1636,12 @@
      "t": "mc",
      "q": "What are you doing tomorrow?",
      "o": [
-      "A definite arrangement in the future",
       "An action now",
       "A habit",
-      "The past"
+      "The past",
+      "A definite arrangement in the future"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "tomorrow = future."
     },
@@ -1701,12 +1701,12 @@
      "t": "mc",
      "q": "In the survey, you ask where classmates get ____ advice.",
      "o": [
-      "shopping",
       "travel",
       "cooking",
-      "homework"
+      "homework",
+      "shopping"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Clothing choices."
     },
@@ -1724,12 +1724,12 @@
      "t": "mc",
      "q": "Which is a survey option?",
      "o": [
-      "Fashion magazines",
       "Breakfast",
       "Homework",
+      "Fashion magazines",
       "Midnight"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Where people get advice."
     }

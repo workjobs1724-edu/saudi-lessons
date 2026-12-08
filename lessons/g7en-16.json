@@ -94,12 +94,12 @@
      "t": "mc",
      "q": "On Saturday, Omar went to a friend's house and played video games on his ____.",
      "o": [
-      "console",
       "smartphone",
       "laptop",
-      "TV only"
+      "TV only",
+      "console"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Game equipment."
     },
@@ -107,12 +107,12 @@
      "t": "mc",
      "q": "Ahmed bought a new ____.",
      "o": [
-      "smartphone",
       "console",
+      "smartphone",
       "car",
       "ball"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "High-tech phone."
     },
@@ -120,12 +120,12 @@
      "t": "mc",
      "q": "Saeed and his brothers drove to the beach to play ____.",
      "o": [
-      "beach volleyball",
       "football",
       "tennis",
-      "basketball"
+      "basketball",
+      "beach volleyball"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "On the sand."
     },
@@ -175,12 +175,12 @@
      "t": "mc",
      "q": "Did you have a test yesterday?",
      "o": [
-      "Yes, I did. / No, I didn't.",
       "Yes, I do.",
       "Yes, I was.",
+      "Yes, I did. / No, I didn't.",
       "Yes, I have."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Did? did."
     },
@@ -210,12 +210,12 @@
      "t": "mc",
      "q": "After the beach, Saeed and his brothers ate lunch at a ____.",
      "o": [
-      "restaurant",
       "zoo",
+      "restaurant",
       "museum",
       "mall"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Then we ate lunch."
     },
@@ -233,12 +233,12 @@
      "t": "mc",
      "q": "What did you do yesterday afternoon?",
      "o": [
-      "I went to the zoo.",
       "I go to the zoo.",
       "I am going to the zoo.",
-      "I goes to the zoo."
+      "I goes to the zoo.",
+      "I went to the zoo."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Past answer."
     }
@@ -373,12 +373,12 @@
      "t": "mc",
      "q": "work + ed = ____.",
      "o": [
-      "worked",
       "workd",
       "worken",
-      "workied"
+      "workied",
+      "worked"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Add -ed."
     },
@@ -386,12 +386,12 @@
      "t": "mc",
      "q": "study (past) = ____.",
      "o": [
-      "studied",
       "studyed",
+      "studied",
       "studed",
       "studid"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Consonant + y: -ied."
     },
@@ -424,12 +424,12 @@
      "t": "mc",
      "q": "go (past) = ____.",
      "o": [
-      "went",
       "goed",
+      "went",
       "gone",
       "goes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Irregular!"
     },
@@ -437,12 +437,12 @@
      "t": "mc",
      "q": "What did you do last night?",
      "o": [
-      "I went out.",
       "I go out.",
       "I going out.",
-      "I goes out."
+      "I goes out.",
+      "I went out."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Past answer."
     },
@@ -467,12 +467,12 @@
      "t": "mc",
      "q": "Which is a past time expression?",
      "o": [
-      "last week",
       "next week",
+      "last week",
       "tomorrow",
       "every day"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Past!"
     }
@@ -482,12 +482,12 @@
      "t": "mc",
      "q": "Did you eat a snack? Yes, I ____.",
      "o": [
-      "did",
       "do",
       "ate",
+      "did",
       "was"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Did? did."
     },
@@ -505,12 +505,12 @@
      "t": "mc",
      "q": "It was very cold last weekend. Which activity did Steve probably do?",
      "o": [
-      "drink hot chocolate",
       "go swimming",
       "work outside in the garden",
-      "take a long walk in the sun"
+      "take a long walk in the sun",
+      "drink hot chocolate"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Warm drink!"
     }
@@ -622,12 +622,12 @@
      "t": "mc",
      "q": "Which verb has the /t/ ending?",
      "o": [
-      "worked",
       "played",
       "wanted",
-      "cleaned"
+      "cleaned",
+      "worked"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "work + ed."
     },
@@ -635,12 +635,12 @@
      "t": "mc",
      "q": "Which verb has the /ɪd/ ending?",
      "o": [
-      "needed",
       "liked",
       "studied",
-      "washed"
+      "washed",
+      "needed"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Extra syllable."
     },
@@ -648,12 +648,12 @@
      "t": "mc",
      "q": "In the listening, question 1 asks: Who did Ken go out ____?",
      "o": [
-      "with",
       "for",
       "at",
-      "on"
+      "on",
+      "with"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "go out with someone."
     },
@@ -718,12 +718,12 @@
      "t": "mc",
      "q": "washed has the ____ ending.",
      "o": [
-      "/t/",
       "/d/",
       "/ɪd/",
+      "/t/",
       "/z/"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "After sh: /t/."
     },
@@ -742,12 +742,12 @@
      "t": "mc",
      "q": "Huda did something ____ dinner.",
      "o": [
-      "before",
       "after",
       "during",
+      "before",
       "at"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "before dinner."
     }
@@ -848,12 +848,12 @@
      "t": "mc",
      "q": "Dave Robbins is Sam's new friend from ____.",
      "o": [
-      "work",
       "school",
       "the club",
+      "work",
       "the team"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A colleague."
     },
@@ -861,12 +861,12 @@
      "t": "mc",
      "q": "Sam took Dave to an expensive ____ restaurant.",
      "o": [
-      "Indian",
       "Chinese",
       "Italian",
+      "Indian",
       "Saudi"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Spicy food!"
     },
@@ -874,12 +874,12 @@
      "t": "mc",
      "q": "Dave didn't like the ____ food.",
      "o": [
-      "spicy",
       "sweet",
+      "spicy",
       "cold",
       "fresh"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Hot taste."
     },
@@ -899,12 +899,12 @@
      "t": "mc",
      "q": "demanding means ____.",
      "o": [
-      "hard to please",
       "very funny",
       "always late",
+      "hard to please",
       "very quiet"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Wants a lot."
     },
@@ -1107,12 +1107,12 @@
      "t": "mc",
      "q": "The regular chocolate didn't ____ in the cookies.",
      "o": [
-      "melt",
       "taste",
       "bake",
-      "burn"
+      "burn",
+      "melt"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "It stayed in chips."
     },
@@ -1132,12 +1132,12 @@
      "t": "mc",
      "q": "At first, pizza was a meal for the ____.",
      "o": [
-      "poor",
       "kings",
       "queens",
-      "rich"
+      "rich",
+      "poor"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Before the 1800s."
     },
@@ -1162,12 +1162,12 @@
      "t": "mc",
      "q": "sushi is ____ food.",
      "o": [
-      "Japanese",
       "Italian",
       "American",
+      "Japanese",
       "Middle Eastern"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From Japan."
     }
@@ -1177,12 +1177,12 @@
      "t": "mc",
      "q": "kebabs are ____ food.",
      "o": [
-      "Middle Eastern",
       "Japanese",
       "Italian",
+      "Middle Eastern",
       "American"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Our region."
     },
@@ -1200,12 +1200,12 @@
      "t": "mc",
      "q": "The discussion asks: Is it important to know about different ethnic ____?",
      "o": [
-      "cuisines",
       "cars",
+      "cuisines",
       "games",
       "clothes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Traditional foods."
     }
@@ -1296,12 +1296,12 @@
      "t": "mc",
      "q": "Which is a sequence word?",
      "o": [
-      "first",
       "when",
       "until",
+      "first",
       "because"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Order words."
     },
@@ -1309,12 +1309,12 @@
      "t": "mc",
      "q": "Fry the onion in oil ____ it is golden brown.",
      "o": [
-      "until",
       "next",
+      "until",
       "first",
       "finally"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Time word."
     },
@@ -1347,12 +1347,12 @@
      "t": "mc",
      "q": "In the pancakes recipe, you beat the milk, egg, and oil ____.",
      "o": [
-      "first",
       "finally",
+      "first",
       "after that",
       "when"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Step 1."
     },
@@ -1377,12 +1377,12 @@
      "t": "mc",
      "q": "The recipe ingredients include 1 cup of ____.",
      "o": [
-      "flour",
       "rice",
       "salt only",
-      "water"
+      "water",
+      "flour"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "For the batter."
     }
@@ -1392,12 +1392,12 @@
      "t": "mc",
      "q": "Finally, serve the pancakes hot with your favorite ____.",
      "o": [
-      "toppings",
       "drinks",
+      "toppings",
       "books",
       "games"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "On top!"
     },
@@ -1535,12 +1535,12 @@
      "t": "mc",
      "q": "We often use ____ with the simple present.",
      "o": [
-      "always, usually, often, rarely, never",
       "yesterday, last night",
+      "always, usually, often, rarely, never",
       "two years ago",
       "last week"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Frequency words."
     },
@@ -1548,12 +1548,12 @@
      "t": "mc",
      "q": "Ali ____ his family yesterday.",
      "o": [
-      "phoned",
       "phones",
       "phone",
+      "phoned",
       "phoning"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "yesterday = past."
     },
@@ -1561,12 +1561,12 @@
      "t": "mc",
      "q": "My family and I ____ on vacation twice a year.",
      "o": [
-      "go",
       "went",
       "going",
-      "goes"
+      "goes",
+      "go"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A routine."
     },
@@ -1631,12 +1631,12 @@
      "t": "mc",
      "q": "When she was younger, my sister ____ like coffee.",
      "o": [
-      "didn't",
       "doesn't",
+      "didn't",
       "not",
       "wasn't"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Past negative."
     },
@@ -1654,12 +1654,12 @@
      "t": "mc",
      "q": "The project presentation is about a ____ dish in your country.",
      "o": [
-      "regional",
       "foreign",
+      "regional",
       "sweet only",
       "fast"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From your region."
     }

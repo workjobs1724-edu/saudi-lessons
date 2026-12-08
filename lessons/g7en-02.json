@@ -111,12 +111,12 @@
      "t": "mc",
      "q": "What day is today? ____",
      "o": [
-      "Today is Saturday.",
       "It's April.",
       "I'm seven.",
+      "Today is Saturday.",
       "It's June tenth."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A day answers a day question."
     },
@@ -125,11 +125,11 @@
      "q": "What month is it? ____",
      "o": [
       "Today is Saturday.",
-      "It's April.",
       "He's six months old.",
-      "On Monday."
+      "On Monday.",
+      "It's April."
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A month answers a month question."
     },
@@ -147,12 +147,12 @@
      "t": "mc",
      "q": "How old is the baby? ____",
      "o": [
-      "He's six months old.",
       "His name is Jamal.",
       "It's April.",
-      "Today is Saturday."
+      "Today is Saturday.",
+      "He's six months old."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "An age answer."
     }
@@ -162,12 +162,12 @@
      "t": "mc",
      "q": "Which is an ordinal number?",
      "o": [
-      "fifth",
       "five",
       "fifteen",
-      "fifty"
+      "fifty",
+      "fifth"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "It shows order."
     },
@@ -210,12 +210,12 @@
      "t": "mc",
      "q": "Which month comes after June?",
      "o": [
-      "July",
       "May",
       "August",
-      "January"
+      "January",
+      "July"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Say the months in order."
     }
@@ -235,12 +235,12 @@
      "t": "mc",
      "q": "1,000th = ____",
      "o": [
-      "one thousandth",
       "one hundredth",
       "one thousand",
-      "first"
+      "first",
+      "one thousandth"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The ordinal of 1,000."
     },
@@ -374,12 +374,12 @@
      "t": "mc",
      "q": "____ is your vacation? Our vacation is in May.",
      "o": [
-      "When",
       "What day",
       "How old",
-      "Where"
+      "Where",
+      "When"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A month: when."
     },
@@ -387,12 +387,12 @@
      "t": "mc",
      "q": "Our final test is ____ September 21st.",
      "o": [
-      "in",
       "on",
+      "in",
       "at",
       "of"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "A date: on."
     },
@@ -489,12 +489,12 @@
      "t": "mc",
      "q": "Our vacation is ____ the winter.",
      "o": [
-      "in",
       "on",
+      "in",
       "at",
       "of"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Season: in."
     },
@@ -512,12 +512,12 @@
      "t": "mc",
      "q": "What is the date tomorrow? ____",
      "o": [
-      "It's January 20th.",
       "In January.",
       "On Mondays.",
+      "It's January 20th.",
       "I'm fifteen."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A date answer."
     }
@@ -847,12 +847,12 @@
      "t": "mc",
      "q": "What day is it in the conversation?",
      "o": [
-      "Saturday",
       "Sunday",
       "Monday",
+      "Saturday",
       "Friday"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Today is Saturday."
     },
@@ -860,12 +860,12 @@
      "t": "mc",
      "q": "What is the date?",
      "o": [
-      "June tenth",
       "June third",
       "May tenth",
+      "June tenth",
       "June twenty-first"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Saturday, June tenth."
     },
@@ -892,12 +892,12 @@
      "t": "mc",
      "q": "____ = a polite reply to Thank you.",
      "o": [
-      "You're welcome",
       "Guess what",
       "Not bad",
+      "You're welcome",
       "Take care"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "After thank you."
     },
@@ -958,12 +958,12 @@
      "t": "mc",
      "q": "Dad has ____ today.",
      "o": [
-      "a meeting and a basketball game",
       "two meetings",
       "a test",
-      "a trip"
+      "a trip",
+      "a meeting and a basketball game"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Work, then the game."
     },
@@ -1101,12 +1101,12 @@
      "t": "mc",
      "q": "How old is Flipper?",
      "o": [
-      "5 years old",
       "15 years old",
       "95 years old",
-      "4 years old"
+      "4 years old",
+      "5 years old"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "The dolphin."
     },
@@ -1134,12 +1134,12 @@
      "t": "mc",
      "q": "Which animal lives the longest?",
      "o": [
-      "turtle",
       "parrot",
+      "turtle",
       "elephant",
       "horse"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "123 years."
     }
@@ -1149,12 +1149,12 @@
      "t": "mc",
      "q": "Which animal has the shortest life span?",
      "o": [
-      "mouse",
       "rabbit",
       "horse",
+      "mouse",
       "parrot"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "4 years."
     },
@@ -1179,12 +1179,12 @@
      "t": "mc",
      "q": "Flipper is a teen in ____ years.",
      "o": [
-      "dolphin",
       "human",
       "cat",
-      "elephant"
+      "elephant",
+      "dolphin"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A baby in human years."
     },
@@ -1222,12 +1222,12 @@
      "t": "mc",
      "q": "Life span means ____.",
      "o": [
-      "how long an animal lives",
       "how fast an animal runs",
       "how big an animal is",
-      "where an animal lives"
+      "where an animal lives",
+      "how long an animal lives"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Years of life."
     },
@@ -1357,12 +1357,12 @@
      "t": "mc",
      "q": "____ are you from? Chicago.",
      "o": [
-      "Where",
       "When",
       "What",
+      "Where",
       "How"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A place."
     },
@@ -1370,12 +1370,12 @@
      "t": "mc",
      "q": "Which sentence is correct?",
      "o": [
-      "I'm from riyadh, Saudi Arabia.",
       "I'm from Riyadh, Saudi Arabia.",
+      "I'm from riyadh, Saudi Arabia.",
       "i'm from Riyadh, Saudi Arabia.",
       "I'm from Riyadh, saudi arabia."
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "Cities and countries take capitals."
     },
@@ -1402,12 +1402,12 @@
      "t": "mc",
      "q": "____ is your birth date? June 17th, 2002.",
      "o": [
-      "When",
       "Where",
       "How",
+      "When",
       "Who"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A date."
     },
@@ -1416,11 +1416,11 @@
      "q": "Which day is written correctly?",
      "o": [
       "wednesday",
-      "Wednesday",
       "WEDNESDAY",
-      "wEDNESDAY"
+      "wEDNESDAY",
+      "Wednesday"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": "One capital at the start."
     },
@@ -1477,12 +1477,12 @@
      "t": "mc",
      "q": "Which needs a capital letter?",
      "o": [
-      "saeed",
       "boy",
       "school",
+      "saeed",
       "book"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A name."
     },
@@ -1490,12 +1490,12 @@
      "t": "mc",
      "q": "How do you spell that? asks for ____.",
      "o": [
-      "the letters of a word",
       "your age",
       "your city",
+      "the letters of a word",
       "a date"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "W-A-T-K-I-N-S."
     }
@@ -1609,12 +1609,12 @@
      "t": "mc",
      "q": "In the please game, you follow an instruction when ____.",
      "o": [
-      "you hear please",
       "it is short",
       "you like it",
-      "it is about books"
+      "it is about books",
+      "you hear please"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Only with please."
     },
@@ -1641,12 +1641,12 @@
      "t": "mc",
      "q": "Which is a classroom instruction?",
      "o": [
-      "Open your books.",
       "The book is open.",
       "I like books.",
+      "Open your books.",
       "Books are fun."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "It tells you what to do."
     },
@@ -1691,12 +1691,12 @@
      "t": "mc",
      "q": "Look at page twelve tells you to ____.",
      "o": [
-      "find a page in the book",
       "close the book",
+      "find a page in the book",
       "read page twenty",
       "draw a page"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Find the page."
     },

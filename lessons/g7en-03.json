@@ -93,12 +93,12 @@
      "t": "mc",
      "q": "What's this? ____",
      "o": [
-      "It's a radio.",
       "They're radios.",
       "It's radio.",
+      "It's a radio.",
       "A radios."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "One thing: it's."
     },
@@ -129,12 +129,12 @@
      "t": "mc",
      "q": "Which is an old invention?",
      "o": [
-      "typewriter",
       "television",
       "car",
-      "airplane"
+      "airplane",
+      "typewriter"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "People typed on it before computers."
     }
@@ -144,12 +144,12 @@
      "t": "mc",
      "q": "____ English class",
      "o": [
-      "an",
       "a",
+      "an",
       "the",
       "two"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "E is a vowel."
     },
@@ -174,12 +174,12 @@
      "t": "mc",
      "q": "The museum guide says: Please don't ____ anything.",
      "o": [
-      "touch",
       "buy",
       "eat",
-      "draw"
+      "draw",
+      "touch"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Keep your hands off."
     },
@@ -215,12 +215,12 @@
      "t": "mc",
      "q": "Which word starts with a vowel sound?",
      "o": [
-      "airplane",
       "bicycle",
+      "airplane",
       "camera",
       "radio"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "a, e, i, o, u."
     },
@@ -370,12 +370,12 @@
      "t": "mc",
      "q": "Look at ____ bird in the sky! (far)",
      "o": [
-      "this",
       "that",
+      "this",
       "these",
       "them"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Far + singular."
     },
@@ -394,12 +394,12 @@
      "t": "mc",
      "q": "Which word has the th sound of think?",
      "o": [
-      "thanks",
       "this",
       "they",
+      "thanks",
       "those"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Same group as think."
     }
@@ -422,12 +422,12 @@
      "t": "mc",
      "q": "Which is an imperative?",
      "o": [
-      "Don't touch.",
       "I am touching.",
       "He touched.",
+      "Don't touch.",
       "They touch."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A command."
     },
@@ -493,12 +493,12 @@
      "t": "mc",
      "q": "Which word has the th sound of this?",
      "o": [
-      "they",
       "think",
+      "they",
       "tenth",
       "thanks"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Same group as this."
     }
@@ -595,12 +595,12 @@
      "t": "mc",
      "q": "What's on your desk? A good answer is ____.",
      "o": [
-      "A pen and a notebook.",
       "It's far.",
       "They're at the museum.",
+      "A pen and a notebook.",
       "On Mondays."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Name things."
     },
@@ -628,12 +628,12 @@
      "t": "mc",
      "q": "Which answer uses a/an correctly?",
      "o": [
-      "an eraser",
       "a eraser",
+      "an eraser",
       "an pen",
       "a apple"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "e is a vowel."
     },
@@ -701,12 +701,12 @@
      "t": "mc",
      "q": "Which thing would you NOT find in a backpack?",
      "o": [
-      "washing machine",
       "notebook",
+      "washing machine",
       "pen",
       "eraser"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Too big."
     }
@@ -816,12 +816,12 @@
      "t": "mc",
      "q": "The rocks are really ____.",
      "o": [
-      "fossils",
       "diamonds",
       "eggs",
-      "meteors"
+      "meteors",
+      "fossils"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Not rocks."
     },
@@ -854,12 +854,12 @@
      "t": "mc",
      "q": "The skeleton's name is ____.",
      "o": [
-      "Jerry",
       "Mike",
+      "Jerry",
       "Tom",
       "Rex"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "His name is Jerry."
     },
@@ -923,12 +923,12 @@
      "t": "mc",
      "q": "A fossil is ____.",
      "o": [
-      "the shape of an old animal or plant in rock",
       "a living fish",
       "a kind of diamond",
-      "a photo"
+      "a photo",
+      "the shape of an old animal or plant in rock"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "In rock."
     },
@@ -1060,12 +1060,12 @@
      "t": "mc",
      "q": "The inventions are by ____.",
      "o": [
-      "Leonardo da Vinci",
       "Mark",
+      "Leonardo da Vinci",
       "Van Gogh",
       "Hameed"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The famous painter."
     },
@@ -1073,12 +1073,12 @@
      "t": "mc",
      "q": "The film is about ____.",
      "o": [
-      "Greece",
       "the moon",
       "submarines",
-      "dinosaurs"
+      "dinosaurs",
+      "Greece"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "In the 3-D theater."
     }
@@ -1278,12 +1278,12 @@
      "t": "mc",
      "q": "The museum has ____ dinosaur skeleton.",
      "o": [
-      "a",
       "an",
       "the",
-      "—"
+      "—",
+      "a"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "First time, consonant sound."
     },
@@ -1346,12 +1346,12 @@
      "t": "mc",
      "q": "The skeleton is about 12 million years old. Here the is used because ____.",
      "o": [
-      "we talked about the skeleton before",
       "skeleton starts with s",
       "it is plural",
-      "it is a name"
+      "it is a name",
+      "we talked about the skeleton before"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Second time."
     },
@@ -1379,12 +1379,12 @@
      "t": "mc",
      "q": "Welcome to the National Museum. The guide's instruction is ____.",
      "o": [
-      "Follow me.",
       "This is a meteorite.",
       "They're big.",
-      "It isn't a fish."
+      "It isn't a fish.",
+      "Follow me."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "An instruction tells visitors what to do."
     },
@@ -1498,12 +1498,12 @@
      "t": "mc",
      "q": "Riyadh is ____ capital of Saudi Arabia.",
      "o": [
-      "the",
       "a",
       "an",
+      "the",
       "—"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "One specific capital."
     },
@@ -1556,12 +1556,12 @@
      "t": "mc",
      "q": "We play ____ football in the park on Saturdays.",
      "o": [
-      "—",
       "the",
       "a",
-      "an"
+      "an",
+      "—"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "No the with sports."
     },
@@ -1610,12 +1610,12 @@
      "t": "mc",
      "q": "Spanish is ____ official language of Mexico.",
      "o": [
-      "the",
       "a",
       "an",
-      "—"
+      "—",
+      "the"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "One specific language."
     },

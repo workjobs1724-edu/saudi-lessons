@@ -77,12 +77,12 @@
      "t": "mc",
      "q": "What does the boy with the camera want?",
      "o": [
-      "Someone to take a photo of them",
       "Money",
       "Food",
-      "A drink"
+      "A drink",
+      "Someone to take a photo of them"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Could you take a photo?"
     },
@@ -90,12 +90,12 @@
      "t": "mc",
      "q": "What kind of drink would the old man like?",
      "o": [
-      "More coffee",
       "Tea",
+      "More coffee",
       "Juice",
       "Water"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the page."
     },
@@ -157,12 +157,12 @@
      "t": "mc",
      "q": "Could you lower your voice? means be ____.",
      "o": [
-      "quieter",
       "louder",
+      "quieter",
       "faster",
       "slower"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Lower."
     },
@@ -170,12 +170,12 @@
      "t": "mc",
      "q": "A gathering is ____.",
      "o": [
-      "a meeting of family or friends",
       "a meal only",
       "a party for one",
+      "a meeting of family or friends",
       "a class"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Family together."
     },
@@ -331,12 +331,12 @@
      "t": "mc",
      "q": "We want to take a photo. We don't have a camera. Request: ____",
      "o": [
-      "Could you lend us your camera?",
       "I'll take a photo.",
       "Give me the camera!",
+      "Could you lend us your camera?",
       "I want camera."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Borrow."
     },
@@ -344,12 +344,12 @@
      "t": "mc",
      "q": "I'm thirsty. I want something to drink. Request: ____",
      "o": [
-      "Could you get me some water?",
       "I'll get you water.",
       "Water!",
+      "Could you get me some water?",
       "I drink."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Polite."
     },
@@ -372,12 +372,12 @@
      "t": "mc",
      "q": "Your mother is trying to get a can from the top shelf. Offer: ____",
      "o": [
-      "I'll get it for you.",
       "Could you get it?",
       "Get it yourself.",
+      "I'll get it for you.",
       "You can reach."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Offer with I'll."
     },
@@ -398,12 +398,12 @@
      "t": "mc",
      "q": "Khalid wants his wife to pass him the ____.",
      "o": [
-      "salt",
       "camera",
+      "salt",
       "phone",
       "ball"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the exercise."
     },
@@ -559,12 +559,12 @@
      "t": "mc",
      "q": "An answering machine ____.",
      "o": [
-      "records phone messages",
       "makes calls",
       "cooks food",
-      "plays music"
+      "plays music",
+      "records phone messages"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Messages."
     },
@@ -585,12 +585,12 @@
      "t": "mc",
      "q": "Mask and flippers are for ____.",
      "o": [
-      "swimming and diving",
       "football",
       "cooking",
+      "swimming and diving",
       "running"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Water."
     },
@@ -613,12 +613,12 @@
      "t": "mc",
      "q": "Keep in touch means ____.",
      "o": [
-      "stay in contact",
       "touch things",
+      "stay in contact",
       "play together",
       "meet once"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Contact."
     },
@@ -626,12 +626,12 @@
      "t": "mc",
      "q": "Return a call means ____.",
      "o": [
-      "call back",
       "end a call",
+      "call back",
       "take a message",
       "hang up"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Call back."
     },
@@ -808,12 +808,12 @@
      "t": "mc",
      "q": "Why doesn't Ali want to talk to Fahd?",
      "o": [
-      "Fahd always wants help with his homework",
       "Fahd is angry",
       "Fahd is busy",
-      "They had a fight"
+      "They had a fight",
+      "Fahd always wants help with his homework"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -821,12 +821,12 @@
      "t": "mc",
      "q": "What is Fahd calling about?",
      "o": [
-      "He got free tickets for the football game tonight",
       "Homework help",
+      "He got free tickets for the football game tonight",
       "A party",
       "School"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The message."
     },
@@ -834,12 +834,12 @@
      "t": "mc",
      "q": "What does Fahd want Sultan to do?",
      "o": [
-      "Tell Ali about the free tickets",
       "Lend him money",
       "Do his homework",
-      "Come to the game alone"
+      "Come to the game alone",
+      "Tell Ali about the free tickets"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "The message."
     }
@@ -849,12 +849,12 @@
      "t": "mc",
      "q": "Will you do me a favor? means ____.",
      "o": [
-      "Will you help me with something?",
       "Will you pay me?",
       "Will you leave?",
+      "Will you help me with something?",
       "Will you call me?"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -862,12 +862,12 @@
      "t": "mc",
      "q": "I have no idea means ____.",
      "o": [
-      "I don't know",
       "I know everything",
       "Great idea",
+      "I don't know",
       "I disagree"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -888,12 +888,12 @@
      "t": "mc",
      "q": "Free tickets cost ____.",
      "o": [
-      "nothing",
       "a lot",
       "half price",
-      "ten riyals"
+      "ten riyals",
+      "nothing"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Free."
     },
@@ -1043,12 +1043,12 @@
      "t": "mc",
      "q": "What is the emergency?",
      "o": [
-      "Grandmother fell down the stairs and may have a broken hip",
       "A fire",
       "A car accident",
+      "Grandmother fell down the stairs and may have a broken hip",
       "Father is sick"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the note."
     },
@@ -1056,12 +1056,12 @@
      "t": "mc",
      "q": "What is Hameed going to do?",
      "o": [
-      "Drive his mother to the hospital",
       "Play football",
+      "Drive his mother to the hospital",
       "Cook dinner",
       "Do homework"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the note."
     },
@@ -1069,12 +1069,12 @@
      "t": "mc",
      "q": "What does the mother want Farah to do first?",
      "o": [
-      "Make dinner for the family",
       "Wash the car",
+      "Make dinner for the family",
       "Go to the hospital",
       "Buy food"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The meal."
     },
@@ -1082,12 +1082,12 @@
      "t": "mc",
      "q": "Why can't Hameed wash his uniform?",
      "o": [
-      "He is taking his mother to the hospital",
       "He is lazy",
+      "He is taking his mother to the hospital",
       "He is at school",
       "It is clean"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the note."
     }
@@ -1097,12 +1097,12 @@
      "t": "mc",
      "q": "The chicken is ____.",
      "o": [
-      "in the fridge",
       "in the oven",
+      "in the fridge",
       "at the store",
       "on the table"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Ready to cook."
     },
@@ -1110,12 +1110,12 @@
      "t": "mc",
      "q": "The father will be late because he has ____.",
      "o": [
-      "a meeting after work",
       "a game",
       "a doctor visit",
-      "a trip"
+      "a trip",
+      "a meeting after work"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the note."
     },
@@ -1136,12 +1136,12 @@
      "t": "mc",
      "q": "Who will call about grandmother's condition?",
      "o": [
-      "Hameed",
       "The father",
       "A doctor",
+      "Hameed",
       "Mona"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the note."
     },
@@ -1280,12 +1280,12 @@
      "t": "mc",
      "q": "Jim called. He wants Jason to buy ____.",
      "o": [
-      "some snacks for tomorrow",
       "a volleyball net",
+      "some snacks for tomorrow",
       "tickets",
       "a mask"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the model."
     },
@@ -1293,12 +1293,12 @@
      "t": "mc",
      "q": "A note should include only ____.",
      "o": [
-      "the necessary information",
       "everything",
       "long stories",
+      "the necessary information",
       "jokes"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Short."
     },
@@ -1306,12 +1306,12 @@
      "t": "mc",
      "q": "Which is the most polite request?",
      "o": [
-      "Could you please help me?",
       "Help me now!",
       "You must help me.",
-      "Do it!"
+      "Do it!",
+      "Could you please help me?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Please."
     },
@@ -1319,12 +1319,12 @@
      "t": "mc",
      "q": "When someone does you a favor, you should ____.",
      "o": [
-      "thank them",
       "forget it",
       "ask for more",
-      "say nothing"
+      "say nothing",
+      "thank them"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Thanks."
     }
@@ -1334,12 +1334,12 @@
      "t": "mc",
      "q": "I'm sorry, but I'm busy tonight. How about tomorrow? This is ____.",
      "o": [
-      "a polite refusal",
       "a request",
       "an offer",
+      "a polite refusal",
       "a promise"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Refusing."
     },
@@ -1347,12 +1347,12 @@
      "t": "mc",
      "q": "Refreshments are ____.",
      "o": [
-      "drinks and small food",
       "games",
       "tickets",
-      "books"
+      "books",
+      "drinks and small food"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Snacks and drinks."
     },
@@ -1370,12 +1370,12 @@
      "t": "mc",
      "q": "When you can't do a favor, apologize and ____.",
      "o": [
-      "explain why",
       "lie",
+      "explain why",
       "shout",
       "leave"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Give a reason."
     }
@@ -1395,12 +1395,12 @@
      "t": "mc",
      "q": "A note is ____.",
      "o": [
-      "a short written message",
       "a long letter",
       "a book",
-      "a speech"
+      "a speech",
+      "a short written message"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Short."
     },
@@ -1542,12 +1542,12 @@
      "t": "mc",
      "q": "I'll try harder next time.",
      "o": [
-      "promise",
       "threat",
+      "promise",
       "request",
       "refusal"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the table."
     },
@@ -1581,12 +1581,12 @@
      "t": "mc",
      "q": "Will you explain it again?",
      "o": [
-      "request",
       "offer",
       "promise",
-      "threat"
+      "threat",
+      "request"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Asking."
     }
@@ -1596,12 +1596,12 @@
      "t": "mc",
      "q": "Stop that or I'll tell the teacher.",
      "o": [
-      "threat",
       "promise",
+      "threat",
       "offer",
       "farewell"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A warning."
     },
@@ -1609,12 +1609,12 @@
      "t": "mc",
      "q": "He won't be home now.",
      "o": [
-      "deduction",
       "refusal",
+      "deduction",
       "threat",
       "offer"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A guess."
     },
@@ -1622,12 +1622,12 @@
      "t": "mc",
      "q": "I'm sorry that I let you down. I ____ you again. (not disappoint)",
      "o": [
-      "won't disappoint",
       "will disappoint",
       "don't disappoint",
-      "not disappoint"
+      "not disappoint",
+      "won't disappoint"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Promise."
     },
@@ -1635,12 +1635,12 @@
      "t": "mc",
      "q": "It's hot in here. ____ the air conditioner? (you / turn on)",
      "o": [
-      "Will you turn on",
       "You will turn on",
+      "Will you turn on",
       "Won't you turn on",
       "Turn on"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Request."
     },
@@ -1670,12 +1670,12 @@
      "t": "mc",
      "q": "We should wait. He won't want us to start without him. Won't want is ____.",
      "o": [
-      "deduction",
       "threat",
       "offer",
+      "deduction",
       "request"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "A guess."
     },

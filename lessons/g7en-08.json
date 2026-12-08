@@ -78,12 +78,12 @@
      "t": "mc",
      "q": "Matt is talking on his ____.",
      "o": [
-      "cell phone",
       "TV",
+      "cell phone",
       "computer",
       "radio"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -104,12 +104,12 @@
      "t": "mc",
      "q": "Ryan is surfing the Internet and drinking ____.",
      "o": [
-      "coffee",
       "tea",
       "soda",
-      "water"
+      "water",
+      "coffee"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the list."
     },
@@ -152,12 +152,12 @@
      "t": "mc",
      "q": "Jamal is working ____.",
      "o": [
-      "online",
       "outside",
       "at home",
-      "on the phone"
+      "on the phone",
+      "online"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the list."
     },
@@ -205,12 +205,12 @@
      "t": "mc",
      "q": "George and Peter are looking at ____.",
      "o": [
-      "maps",
       "magazines",
+      "maps",
       "TV",
       "phones"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the list."
     },
@@ -328,12 +328,12 @@
      "t": "mc",
      "q": "____ you studying now? No, I'm not. I'm playing video games.",
      "o": [
-      "Are",
       "Is",
       "Am",
-      "Do"
+      "Do",
+      "Are"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "With you."
     },
@@ -341,12 +341,12 @@
      "t": "mc",
      "q": "Yes. I'm ____ for the English test.",
      "o": [
-      "studying",
       "study",
+      "studying",
       "studies",
       "studied"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "-ing."
     },
@@ -367,12 +367,12 @@
      "t": "mc",
      "q": "Who ____ Ali calling? He is calling his brother.",
      "o": [
-      "is",
       "are",
+      "is",
       "am",
       "does"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Ali = he."
     }
@@ -382,12 +382,12 @@
      "t": "mc",
      "q": "What's Jake doing? He's ____ mail.",
      "o": [
-      "delivering",
       "deliver",
       "delivers",
-      "delivered"
+      "delivered",
+      "delivering"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "-ing."
     },
@@ -395,12 +395,12 @@
      "t": "mc",
      "q": "Are you watching TV, too? No, I ____. It's a kids' film.",
      "o": [
-      "'m not",
       "aren't",
+      "'m not",
       "isn't",
       "don't"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "With I."
     },
@@ -418,12 +418,12 @@
      "t": "mc",
      "q": "What ____ you doing? I'm studying.",
      "o": [
-      "are",
       "is",
       "am",
+      "are",
       "do"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "With you."
     },
@@ -462,12 +462,12 @@
      "t": "mc",
      "q": "The present progressive is for actions happening ____.",
      "o": [
-      "now",
       "yesterday",
       "tomorrow",
-      "always"
+      "always",
+      "now"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "At the present moment."
     },
@@ -572,12 +572,12 @@
      "t": "mc",
      "q": "These days Tom is ____.",
      "o": [
-      "finishing high school",
       "working in a bank",
       "traveling",
-      "cooking"
+      "cooking",
+      "finishing high school"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the chart."
     },
@@ -585,12 +585,12 @@
      "t": "mc",
      "q": "A funny film is a ____.",
      "o": [
-      "comedy",
       "documentary",
       "science fiction",
+      "comedy",
       "action"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Funny."
     },
@@ -623,12 +623,12 @@
      "t": "mc",
      "q": "Films about the future and space are ____.",
      "o": [
-      "science fiction",
       "documentaries",
       "comedies",
+      "science fiction",
       "cartoons"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Science."
     },
@@ -649,12 +649,12 @@
      "t": "mc",
      "q": "Which question is about kinds of films?",
      "o": [
-      "What kinds of films are they?",
       "Who are the actors?",
       "What are you doing?",
-      "Where is the TV?"
+      "Where is the TV?",
+      "What kinds of films are they?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Kinds."
     },
@@ -681,12 +681,12 @@
      "t": "mc",
      "q": "Carol is Tom's ____.",
      "o": [
-      "sister",
       "mother",
+      "sister",
       "aunt",
       "cousin"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the chart."
     },
@@ -801,12 +801,12 @@
      "t": "mc",
      "q": "Where is Logan?",
      "o": [
-      "At the train station",
       "At home",
       "At school",
+      "At the train station",
       "In Seattle"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -814,12 +814,12 @@
      "t": "mc",
      "q": "What's he doing?",
      "o": [
-      "Checking out the schedule",
       "Buying food",
       "Sleeping",
+      "Checking out the schedule",
       "Driving"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -827,12 +827,12 @@
      "t": "mc",
      "q": "Where is he planning to go?",
      "o": [
-      "To Seattle",
       "To the mall",
+      "To Seattle",
       "To school",
       "To work"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "His uncle lives there."
     },
@@ -840,12 +840,12 @@
      "t": "mc",
      "q": "What's up? means ____.",
      "o": [
-      "What's happening?",
       "What time is it?",
+      "What's happening?",
       "Where are you?",
       "Who are you?"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Real Talk."
     }
@@ -855,12 +855,12 @@
      "t": "mc",
      "q": "Checking out means ____.",
      "o": [
-      "looking for information",
       "buying a ticket",
+      "looking for information",
       "leaving",
       "sleeping"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Real Talk."
     },
@@ -881,12 +881,12 @@
      "t": "mc",
      "q": "Danny says Seattle is his favorite ____.",
      "o": [
-      "city",
       "food",
       "film",
+      "city",
       "train"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -894,12 +894,12 @@
      "t": "mc",
      "q": "I can't. I have to study for a ____.",
      "o": [
-      "test",
       "trip",
       "train",
+      "test",
       "party"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the ending."
     },
@@ -937,12 +937,12 @@
      "t": "mc",
      "q": "I'm busy now. I'm ____ my dad.",
      "o": [
-      "helping",
       "calling",
       "watching",
-      "visiting"
+      "visiting",
+      "helping"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the ending."
     },
@@ -1038,12 +1038,12 @@
      "t": "mc",
      "q": "Teens at the mall are chatting, talking on cell phones, or sending ____.",
      "o": [
-      "text messages",
       "letters",
       "emails",
-      "postcards"
+      "postcards",
+      "text messages"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Short messages."
     },
@@ -1051,12 +1051,12 @@
      "t": "mc",
      "q": "In the food court, teens are eating snacks or drinking ____.",
      "o": [
-      "soda",
       "tea",
       "coffee",
-      "water"
+      "water",
+      "soda"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1064,12 +1064,12 @@
      "t": "mc",
      "q": "Malls are teenagers' favorite place to ____.",
      "o": [
-      "meet friends and socialize",
       "study",
       "sleep",
+      "meet friends and socialize",
       "work"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1086,12 +1086,12 @@
      "t": "mc",
      "q": "Which is an advantage of malls as hangouts?",
      "o": [
-      "They're safe",
       "They're far",
+      "They're safe",
       "They're small",
       "They're empty"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1099,12 +1099,12 @@
      "t": "mc",
      "q": "Malls are comfortable in all kinds of ____.",
      "o": [
-      "weather",
       "food",
       "music",
+      "weather",
       "films"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Hot or cold outside."
     },
@@ -1112,12 +1112,12 @@
      "t": "mc",
      "q": "Malls have stores with the latest ____.",
      "o": [
-      "fashions",
       "books",
       "cars",
-      "animals"
+      "animals",
+      "fashions"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Clothes."
     },
@@ -1135,12 +1135,12 @@
      "t": "mc",
      "q": "A hangout is a place to ____.",
      "o": [
-      "spend free time",
       "work",
       "study",
+      "spend free time",
       "sleep"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Free time."
     }
@@ -1160,12 +1160,12 @@
      "t": "mc",
      "q": "Which is a possible disadvantage of malls?",
      "o": [
-      "You can spend too much money",
       "They're safe",
+      "You can spend too much money",
       "They're comfortable",
       "They have restaurants"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Think about money."
     },
@@ -1321,12 +1321,12 @@
      "t": "mc",
      "q": "Sabah's grandfather is drinking coffee and reading a ____.",
      "o": [
-      "newspaper",
       "book",
       "magazine",
-      "letter"
+      "letter",
+      "newspaper"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -1356,12 +1356,12 @@
      "t": "mc",
      "q": "Amal is a teacher. ____ is teaching her class.",
      "o": [
-      "She",
       "He",
+      "She",
       "They",
       "It"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Amal = she."
     },
@@ -1382,12 +1382,12 @@
      "t": "mc",
      "q": "Ali is in the park. He's riding his bike, or he's ____.",
      "o": [
-      "running",
       "swimming",
       "cooking",
+      "running",
       "sleeping"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1407,12 +1407,12 @@
      "t": "mc",
      "q": "My friends are at the mall. ____ are shopping.",
      "o": [
-      "They",
       "We",
+      "They",
       "He",
       "She"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Friends = they."
     },
@@ -1528,12 +1528,12 @@
      "t": "mc",
      "q": "What would you like? I'd like a ____.",
      "o": [
-      "sandwich",
       "to eat",
+      "sandwich",
       "going",
       "mall"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A noun."
     },
@@ -1541,12 +1541,12 @@
      "t": "mc",
      "q": "Would you like to watch TV? No, I'd like ____ a magazine.",
      "o": [
-      "to read",
       "read",
       "reading",
-      "reads"
+      "reads",
+      "to read"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "would like to + verb."
     },
@@ -1579,12 +1579,12 @@
      "t": "mc",
      "q": "When would you like to eat? I'd like to eat at ____ o'clock.",
      "o": [
-      "6",
       "the mall",
+      "6",
       "a burger",
       "TV"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A time."
     },
@@ -1661,12 +1661,12 @@
      "t": "mc",
      "q": "A waiter works in a ____.",
      "o": [
-      "café",
       "bank",
+      "café",
       "school",
       "hospital"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Brings food."
     },

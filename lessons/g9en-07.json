@@ -80,12 +80,12 @@
           "t": "mc",
           "q": "Who is organizing the garage sale?",
           "o": [
-            "John",
             "Andrew",
             "Steve",
-            "The elderly couple"
+            "The elderly couple",
+            "John"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "I'm John, the owner."
         },
@@ -116,12 +116,12 @@
           "t": "mc",
           "q": "Which item is used for repairing?",
           "o": [
-            "screwdriver",
             "teapot",
             "broom",
-            "teddy bear"
+            "teddy bear",
+            "screwdriver"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "A tool."
         }
@@ -161,12 +161,12 @@
           "t": "mc",
           "q": "Which group is for cleaning?",
           "o": [
-            "vacuum cleaner, broom, garbage can",
             "cups, saucers, knives",
             "ladder, saw, hammer",
+            "vacuum cleaner, broom, garbage can",
             "luggage, fan, chair"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "From the vocabulary list."
         },
@@ -351,12 +351,12 @@
           "t": "mc",
           "q": "You live in Dammam, ____?",
           "o": [
-            "don't you",
             "do you",
             "aren't you",
-            "isn't it"
+            "isn't it",
+            "don't you"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Affirmative sentence, negative tag."
         },
@@ -375,12 +375,12 @@
           "t": "mc",
           "q": "Mariam isn't American, ____?",
           "o": [
-            "is she",
             "isn't she",
             "does she",
+            "is she",
             "are they"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Negative sentence, affirmative tag."
         },
@@ -388,12 +388,12 @@
           "t": "mc",
           "q": "You aren't from Riyadh, are you? - ____, I'm from Jeddah.",
           "o": [
-            "No, I'm not",
             "Yes, I am",
+            "No, I'm not",
             "No, I am",
             "Yes, I'm not"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Agree with an affirmative tag with no."
         }
@@ -433,12 +433,12 @@
           "t": "mc",
           "q": "These toys are in good condition, ____?",
           "o": [
-            "aren't they",
             "are they",
             "isn't it",
+            "aren't they",
             "don't they"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "are → aren't."
         },
@@ -465,12 +465,12 @@
           "t": "mc",
           "q": "Will you be able to go out tomorrow? asks about:",
           "o": [
-            "ability",
             "permission only",
+            "ability",
             "the past",
             "a habit"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "be able to."
         },
@@ -591,12 +591,12 @@
           "t": "mc",
           "q": "Which volcano destroyed Pompeii?",
           "o": [
-            "Vesuvius",
             "Etna",
             "Fuji",
-            "Krakatoa"
+            "Krakatoa",
+            "Vesuvius"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "In Italy."
         },
@@ -627,12 +627,12 @@
           "t": "mc",
           "q": "Tag questions to confirm information have ____ intonation.",
           "o": [
-            "rising",
             "falling",
+            "rising",
             "flat",
             "no"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Listen and practice."
         }
@@ -642,12 +642,12 @@
           "t": "mc",
           "q": "In the quiz game, you use tag questions when you are:",
           "o": [
-            "not sure of an answer",
             "always right",
+            "not sure of an answer",
             "the teacher",
             "asleep"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "didn't it? wasn't he?"
         },
@@ -672,12 +672,12 @@
           "t": "mc",
           "q": "In the listening, you explain in your own words:",
           "o": [
-            "the misunderstanding between the two men",
             "a recipe",
+            "the misunderstanding between the two men",
             "a song",
             "the weather"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "The listening task."
         },
@@ -823,12 +823,12 @@
           "t": "mc",
           "q": "How did Ted guess Sean wasn't local?",
           "o": [
-            "His accent",
             "His clothes",
             "His car",
+            "His accent",
             "His age"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Your accent."
         },
@@ -846,12 +846,12 @@
           "t": "mc",
           "q": "What is Sean doing in Chicago?",
           "o": [
-            "He's an exchange student",
             "He's on vacation",
             "He works there",
-            "He's visiting family"
+            "He's visiting family",
+            "He's an exchange student"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Like Michael in Unit 3."
         },
@@ -859,12 +859,12 @@
           "t": "mc",
           "q": "What does Ted offer to do?",
           "o": [
-            "Show Sean around the campus",
             "Lend him money",
             "Drive him home",
+            "Show Sean around the campus",
             "Cook dinner"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "I'll be happy to..."
         }
@@ -874,12 +874,12 @@
           "t": "mc",
           "q": "Gaelic is:",
           "o": [
-            "the traditional Irish language",
             "a city in Ireland",
+            "the traditional Irish language",
             "a kind of food",
             "a sport"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Some Irish people speak it."
         },
@@ -904,12 +904,12 @@
           "t": "mc",
           "q": "'Show someone around' means:",
           "o": [
-            "act as a guide",
             "walk away",
             "take a photo",
+            "act as a guide",
             "introduce yourself"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Real Talk."
         },
@@ -936,12 +936,12 @@
           "t": "mc",
           "q": "A good expression to start a conversation with a stranger:",
           "o": [
-            "You aren't from around here, are you?",
             "Go away.",
             "What's my name?",
-            "Give me that."
+            "Give me that.",
+            "You aren't from around here, are you?"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Polite and friendly."
         },
@@ -1052,12 +1052,12 @@
           "t": "mc",
           "q": "How did Bobby and Eddy first meet?",
           "o": [
-            "A student who confused them introduced them",
             "At a garage sale",
+            "A student who confused them introduced them",
             "In the newspaper office",
             "At a hospital"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The two teens looked exactly alike."
         },
@@ -1088,12 +1088,12 @@
           "t": "mc",
           "q": "Why were Daphne and Barbara called the Giggle twins?",
           "o": [
-            "They laughed a lot",
             "They told jokes",
             "They were quiet",
-            "They sang"
+            "They sang",
+            "They laughed a lot"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Talkative and laughing."
         }
@@ -1133,12 +1133,12 @@
           "t": "mc",
           "q": "The twins' case seems to make a case for:",
           "o": [
-            "heredity",
             "environment only",
             "luck",
+            "heredity",
             "money"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Different environments, same personalities."
         },
@@ -1274,12 +1274,12 @@
           "t": "mc",
           "q": "For completed past events we use the:",
           "o": [
-            "simple past",
             "past perfect",
             "present perfect",
+            "simple past",
             "future"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "I heard, I turned."
         },
@@ -1297,12 +1297,12 @@
           "t": "mc",
           "q": "I hadn't seen him in five years because his family had moved to the U.S. The past perfect shows:",
           "o": [
-            "the earlier of two past actions",
             "a future plan",
+            "the earlier of two past actions",
             "a habit",
             "a suggestion"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "had + past participle."
         },
@@ -1310,12 +1310,12 @@
           "t": "mc",
           "q": "Who called Sean's name?",
           "o": [
-            "His cousin Mike",
             "Ted",
+            "His cousin Mike",
             "A teacher",
             "David"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "A familiar voice."
         }
@@ -1355,12 +1355,12 @@
           "t": "mc",
           "q": "'Catching up' means:",
           "o": [
-            "sharing news after a long time",
             "running fast",
             "eating lunch",
-            "studying"
+            "studying",
+            "sharing news after a long time"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Mike and I did a lot of catching up."
         },
@@ -1387,12 +1387,12 @@
           "t": "mc",
           "q": "Before writing, the book asks you to take notes in:",
           "o": [
-            "an event chain diagram",
             "a recipe card",
+            "an event chain diagram",
             "a map",
             "a list of prices"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Exercise B."
         },
@@ -1532,12 +1532,12 @@
           "t": "mc",
           "q": "____ we order a pizza?",
           "o": [
-            "Why don't",
             "Why not we",
             "Let's don't",
+            "Why don't",
             "Shouldn't we are"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "A suggestion form."
         },
@@ -1569,12 +1569,12 @@
           "t": "mc",
           "q": "Imad can't take his stuff to college because:",
           "o": [
-            "his room is really small",
             "he has no car",
+            "his room is really small",
             "his parents said no",
             "it's too old"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "From the conversation."
         }
@@ -1614,12 +1614,12 @@
           "t": "mc",
           "q": "Imad could use the money to buy:",
           "o": [
-            "books",
             "a car",
             "pizza",
-            "a skateboard"
+            "a skateboard",
+            "books"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "For college."
         },
@@ -1646,12 +1646,12 @@
           "t": "mc",
           "q": "In the school trip plan, group D says:",
           "o": [
-            "I think we should visit the zoo.",
             "The museum is best.",
             "Let's stay home.",
+            "I think we should visit the zoo.",
             "No trip."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Giving a suggestion."
         },

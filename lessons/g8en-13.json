@@ -86,12 +86,12 @@
      "t": "mc",
      "q": "Which city has hot summers?",
      "o": [
-      "Jeddah",
       "Chicago",
+      "Jeddah",
       "Montreal",
       "Kyoto"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "40 degrees Celsius."
     },
@@ -99,12 +99,12 @@
      "t": "mc",
      "q": "What's the temperature in Chicago in the winter?",
      "o": [
-      "Often below zero Celsius",
       "Around 30 degrees",
+      "Often below zero Celsius",
       "Warm and sunny",
       "52 degrees"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Very cold."
     },
@@ -112,12 +112,12 @@
      "t": "mc",
      "q": "What will Tomi see in the spring in Kyoto?",
      "o": [
-      "The cherry blossoms",
       "Snow",
       "Hurricanes",
-      "Colorful leaves"
+      "Colorful leaves",
+      "The cherry blossoms"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the plans."
     },
@@ -125,12 +125,12 @@
      "t": "mc",
      "q": "What is attractive about Canada in the fall?",
      "o": [
-      "Trees offer a magnificent display of colors",
       "Cherry blossoms",
       "Beaches",
+      "Trees offer a magnificent display of colors",
       "Skiing"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the plans."
     }
@@ -140,12 +140,12 @@
      "t": "mc",
      "q": "What will tomorrow's weather be like in Miami?",
      "o": [
-      "Cloudy, around 86 degrees Fahrenheit",
       "Snowy",
       "Sunny and cold",
+      "Cloudy, around 86 degrees Fahrenheit",
       "Windy and freezing"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the forecast."
     },
@@ -153,12 +153,12 @@
      "t": "mc",
      "q": "Hurricane George will ____ Mexico.",
      "o": [
-      "not hit",
       "destroy",
       "cross",
-      "hit hard"
+      "hit hard",
+      "not hit"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "It will stay over the gulf."
     },
@@ -166,12 +166,12 @@
      "t": "mc",
      "q": "Humidity is ____.",
      "o": [
-      "the amount of water in the air",
       "the temperature",
       "the wind",
-      "snow"
+      "snow",
+      "the amount of water in the air"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Water in air."
     },
@@ -179,12 +179,12 @@
      "t": "mc",
      "q": "Unpredictable weather ____.",
      "o": [
-      "changes and is hard to know before",
       "is always the same",
+      "changes and is hard to know before",
       "is always sunny",
       "never changes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From cool to cold."
     },
@@ -388,12 +388,12 @@
      "t": "mc",
      "q": "Will you travel next summer? Yes, I ____.",
      "o": [
-      "will",
       "do",
+      "will",
       "am",
       "won't"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Short answer."
     },
@@ -414,12 +414,12 @@
      "t": "mc",
      "q": "Which city will be the warmest tomorrow?",
      "o": [
-      "Abu Dhabi (30 C)",
       "Tabuk",
       "Abha",
+      "Abu Dhabi (30 C)",
       "Islamabad"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Compare the highs."
     },
@@ -468,12 +468,12 @@
      "t": "mc",
      "q": "What will you probably do in the summer? I'll probably go ____ in Najran.",
      "o": [
-      "horseback riding",
       "ice-skating",
       "skiing",
-      "sledding"
+      "sledding",
+      "horseback riding"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the exercise."
     },
@@ -629,12 +629,12 @@
      "t": "mc",
      "q": "The /l/ sound is in ____.",
      "o": [
-      "I'll",
       "rain",
       "snow",
-      "wind"
+      "wind",
+      "I'll"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Will contractions."
     },
@@ -655,12 +655,12 @@
      "t": "mc",
      "q": "Temperatures in the sixties are in degrees ____.",
      "o": [
-      "Fahrenheit",
       "Celsius",
       "Kelvin",
+      "Fahrenheit",
       "meters"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "60s F is mild."
     },
@@ -668,12 +668,12 @@
      "t": "mc",
      "q": "Boots and jackets are for ____.",
      "o": [
-      "cold and snow",
       "the beach",
+      "cold and snow",
       "summer",
       "hot days"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Winter."
     }
@@ -683,12 +683,12 @@
      "t": "mc",
      "q": "What subjects will you study next year? I will study ____.",
      "o": [
-      "English, math and science",
       "football",
       "cooking only",
-      "nothing"
+      "nothing",
+      "English, math and science"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "School courses."
     },
@@ -696,12 +696,12 @@
      "t": "mc",
      "q": "What will you probably do after high school? I'll probably ____.",
      "o": [
-      "go to college",
       "travel forever",
       "sleep",
+      "go to college",
       "nothing"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Your plan."
     },
@@ -709,12 +709,12 @@
      "t": "mc",
      "q": "A weather report tells you ____.",
      "o": [
-      "what the weather will be like",
       "the news of the world",
+      "what the weather will be like",
       "sports scores",
       "movies"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Forecast."
     },
@@ -748,12 +748,12 @@
      "t": "mc",
      "q": "College comes after ____.",
      "o": [
-      "high school",
       "primary school",
       "kindergarten",
-      "work"
+      "work",
+      "high school"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "After school."
     },
@@ -870,12 +870,12 @@
      "t": "mc",
      "q": "When will Adel go to Abha?",
      "o": [
-      "Probably next month",
       "Tomorrow",
       "Next year",
-      "He won't go"
+      "He won't go",
+      "Probably next month"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the conversation."
     },
@@ -896,12 +896,12 @@
      "t": "mc",
      "q": "Why isn't he going immediately?",
      "o": [
-      "He wants to spend the rest of the summer with his family",
       "He is sick",
+      "He wants to spend the rest of the summer with his family",
       "He has no money",
       "He changed his mind"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Family first."
     },
@@ -909,12 +909,12 @@
      "t": "mc",
      "q": "How long will he stay?",
      "o": [
-      "It depends",
       "One year",
       "Forever",
-      "Two weeks"
+      "Two weeks",
+      "It depends"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Not certain."
     }
@@ -924,12 +924,12 @@
      "t": "mc",
      "q": "I hear is a way to ____.",
      "o": [
-      "introduce news",
       "say goodbye",
+      "introduce news",
       "refuse",
       "complain"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -950,12 +950,12 @@
      "t": "mc",
      "q": "A trainee is ____.",
      "o": [
-      "a person learning a job",
       "a manager",
+      "a person learning a job",
       "a teacher",
       "a tourist"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Learning."
     },
@@ -1126,12 +1126,12 @@
      "t": "mc",
      "q": "Warm, sunny weather has a ____ impact on mental health.",
      "o": [
-      "positive",
       "negative",
       "zero",
-      "bad"
+      "bad",
+      "positive"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Good."
     },
@@ -1139,12 +1139,12 @@
      "t": "mc",
      "q": "SAD is a depression that comes back every ____.",
      "o": [
-      "winter",
       "summer",
       "spring",
+      "winter",
       "month"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Seasonal."
     },
@@ -1165,12 +1165,12 @@
      "t": "mc",
      "q": "Felipe lives on an island with about ____ beaches.",
      "o": [
-      "two hundred",
       "twenty",
       "two",
-      "two thousand"
+      "two thousand",
+      "two hundred"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -1180,12 +1180,12 @@
      "t": "mc",
      "q": "When Felipe gets cold, windy days, he feels ____.",
      "o": [
-      "down",
       "energetic",
       "great",
-      "excited"
+      "excited",
+      "down"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Sad."
     },
@@ -1193,12 +1193,12 @@
      "t": "mc",
      "q": "Keith feels tired and depressed when it's ____.",
      "o": [
-      "rainy and dreary",
       "sunny",
       "warm",
-      "clear"
+      "clear",
+      "rainy and dreary"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From Keith."
     },
@@ -1206,12 +1206,12 @@
      "t": "mc",
      "q": "A couch potato ____.",
      "o": [
-      "sits and watches TV a lot",
       "runs every day",
       "eats vegetables",
-      "works hard"
+      "works hard",
+      "sits and watches TV a lot"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Lazy."
     },
@@ -1219,12 +1219,12 @@
      "t": "mc",
      "q": "Keith's body and brain function better when it's ____.",
      "o": [
-      "sunny",
       "rainy",
+      "sunny",
       "cloudy",
       "dark"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1256,12 +1256,12 @@
      "t": "mc",
      "q": "A mood is ____.",
      "o": [
-      "how you feel inside",
       "the weather",
       "a kind of food",
+      "how you feel inside",
       "a season"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Feelings."
     },
@@ -1376,12 +1376,12 @@
      "t": "mc",
      "q": "Please, turn up the heat. It's ____ in here.",
      "o": [
-      "cold/freezing",
       "sleepy",
+      "cold/freezing",
       "cheerful",
       "bored"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Weather."
     },
@@ -1389,12 +1389,12 @@
      "t": "mc",
      "q": "Fahad went to bed late last night, so he feels ____.",
      "o": [
-      "sleepy/tired",
       "mild",
       "dreary",
+      "sleepy/tired",
       "harsh"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Mood."
     },
@@ -1402,12 +1402,12 @@
      "t": "mc",
      "q": "Because Noura was not interested in the conversation, she felt ____.",
      "o": [
-      "bored/indifferent",
       "boiling",
+      "bored/indifferent",
       "pleasant",
       "freezing"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Not interested."
     },
@@ -1415,12 +1415,12 @@
      "t": "mc",
      "q": "Ahmed was so ____ when his team lost the championship.",
      "o": [
-      "miserable/depressed",
       "mild",
       "lively",
+      "miserable/depressed",
       "cheerful"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Very sad."
     }
@@ -1430,12 +1430,12 @@
      "t": "mc",
      "q": "Camels can survive in the ____ conditions of the desert.",
      "o": [
-      "extreme/harsh",
       "mild",
       "pleasant",
-      "gloomy"
+      "gloomy",
+      "extreme/harsh"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Very hard."
     },
@@ -1443,12 +1443,12 @@
      "t": "mc",
      "q": "A healthy diet and an active lifestyle will make you feel more ____.",
      "o": [
-      "energetic/lively",
       "sleepy",
       "bored",
-      "miserable"
+      "miserable",
+      "energetic/lively"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Energy."
     },
@@ -1456,12 +1456,12 @@
      "t": "mc",
      "q": "The weather in spring is usually ____, not too cold or too hot.",
      "o": [
-      "pleasant/mild",
       "harsh",
       "freezing",
+      "pleasant/mild",
       "boiling"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "In between."
     },
@@ -1469,12 +1469,12 @@
      "t": "mc",
      "q": "This morning was wet and ____, but the sun has finally come out.",
      "o": [
-      "dreary/gloomy",
       "cheerful",
       "energetic",
-      "lively"
+      "lively",
+      "dreary/gloomy"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Dark weather."
     },
@@ -1505,12 +1505,12 @@
      "t": "mc",
      "q": "If it rains all day, I feel ____.",
      "o": [
-      "miserable",
       "boiling",
       "mild",
-      "pleasant"
+      "pleasant",
+      "miserable"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the examples."
     },
@@ -1624,12 +1624,12 @@
      "t": "mc",
      "q": "If you heat water to 100 degrees Celsius, it ____. (boil)",
      "o": [
-      "boils",
       "will boil",
+      "boils",
       "boiled",
       "boiling"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Present fact."
     },
@@ -1637,12 +1637,12 @@
      "t": "mc",
      "q": "Imad will stay late tonight if he ____ his work on time. (not finish)",
      "o": [
-      "doesn't finish",
       "won't finish",
       "not finish",
-      "didn't finish"
+      "didn't finish",
+      "doesn't finish"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Present in if-clause."
     },
@@ -1650,12 +1650,12 @@
      "t": "mc",
      "q": "The cell phone won't work if it ____ a battery. (not have)",
      "o": [
-      "doesn't have",
       "won't have",
       "not has",
+      "doesn't have",
       "hadn't"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Present in if-clause."
     },
@@ -1704,12 +1704,12 @@
      "t": "mc",
      "q": "It gets dark if the sun ____ down. (go)",
      "o": [
-      "goes",
       "will go",
       "went",
+      "goes",
       "going"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Present fact."
     },
@@ -1717,12 +1717,12 @@
      "t": "mc",
      "q": "If Noura doesn't study, she ____ fail the test. (possible)",
      "o": [
-      "might",
       "will",
       "always",
-      "never"
+      "never",
+      "might"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Possible, not certain."
     },
@@ -1752,12 +1752,12 @@
      "t": "mc",
      "q": "If it's hot and humid, I feel ____.",
      "o": [
-      "tired",
       "freezing",
       "mild",
+      "tired",
       "great"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Your answer."
     },

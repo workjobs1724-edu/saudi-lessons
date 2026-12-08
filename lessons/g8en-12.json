@@ -85,12 +85,12 @@
      "t": "mc",
      "q": "What does Global Tours offer?",
      "o": [
-      "Vacations anywhere in the world",
       "Cars for rent",
+      "Vacations anywhere in the world",
       "Cooking classes",
       "Jobs"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the ad."
     },
@@ -111,12 +111,12 @@
      "t": "mc",
      "q": "What are visitors going to see in Petra?",
      "o": [
-      "Buildings and tombs carved out in the rock",
       "Coral reefs",
       "Rainforests",
+      "Buildings and tombs carved out in the rock",
       "Wildlife herds"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Jordan."
     },
@@ -124,12 +124,12 @@
      "t": "mc",
      "q": "What kind of vacation are you going to have in Malaysia?",
      "o": [
-      "Ecotourism in the rainforest",
       "A safari",
       "A desert tour",
-      "A cultural trip"
+      "A cultural trip",
+      "Ecotourism in the rainforest"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Kinabalu Park."
     }
@@ -139,12 +139,12 @@
      "t": "mc",
      "q": "On the Serengeti Plain you can see ____.",
      "o": [
-      "wildebeest, gazelles, and zebra in their natural habitat",
       "sea turtles",
+      "wildebeest, gazelles, and zebra in their natural habitat",
       "tombs",
       "orchids"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The safari."
     },
@@ -152,12 +152,12 @@
      "t": "mc",
      "q": "The Frankincense Trail goes from Muscat to ____.",
      "o": [
-      "Salalah",
       "Petra",
       "Dubai",
+      "Salalah",
       "Madinah"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Oman."
     },
@@ -178,12 +178,12 @@
      "t": "mc",
      "q": "What's the Serengeti like? It's exciting. You can see ____.",
      "o": [
-      "wildlife in their natural habitat",
       "coral reefs",
+      "wildlife in their natural habitat",
       "museums",
       "theme parks"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Pair work."
     },
@@ -214,12 +214,12 @@
      "t": "mc",
      "q": "Orchids grow in the Malaysian ____.",
      "o": [
-      "rainforest",
       "desert",
       "mountains only",
-      "cities"
+      "cities",
+      "rainforest"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -353,12 +353,12 @@
      "t": "mc",
      "q": "What are you going to do on your vacation? I'm going to ____ to Africa.",
      "o": [
-      "travel",
       "traveled",
+      "travel",
       "traveling",
       "travels"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Base verb."
     },
@@ -366,12 +366,12 @@
      "t": "mc",
      "q": "____ are they going to stay? In a beautiful hotel.",
      "o": [
-      "Where",
       "When",
       "Who",
-      "How"
+      "How",
+      "Where"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A place."
     },
@@ -379,12 +379,12 @@
      "t": "mc",
      "q": "____ are we going to get there? By plane.",
      "o": [
-      "How",
       "Where",
+      "How",
       "When",
       "Who"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Transport."
     },
@@ -392,12 +392,12 @@
      "t": "mc",
      "q": "____ are they going to write to? To their parents.",
      "o": [
-      "Who",
       "What",
+      "Who",
       "Where",
       "How"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "People."
     }
@@ -407,12 +407,12 @@
      "t": "mc",
      "q": "They're going to Bali. They're going to need ____.",
      "o": [
-      "hats and sunglasses",
       "coats and boots",
       "suits",
+      "hats and sunglasses",
       "umbrellas"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Hot island."
     },
@@ -420,12 +420,12 @@
      "t": "mc",
      "q": "Antarctica is an exotic place. The adjective comes ____.",
      "o": [
-      "before the noun",
       "after the noun",
       "after be",
+      "before the noun",
       "at the end"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Position."
     },
@@ -433,12 +433,12 @@
      "t": "mc",
      "q": "Jazan is famous for its tropical fruits like ____.",
      "o": [
-      "mango, figs, and papaya",
       "apples",
+      "mango, figs, and papaya",
       "grapes",
       "oranges"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -446,12 +446,12 @@
      "t": "mc",
      "q": "The Jazani hut is a style unique to ____.",
      "o": [
-      "the Tihama coast",
       "the mountains",
       "Riyadh",
-      "the desert"
+      "the desert",
+      "the Tihama coast"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -482,12 +482,12 @@
      "t": "mc",
      "q": "Jazan is known for its generous and ____ people.",
      "o": [
-      "hospitable",
       "cold",
       "quiet",
+      "hospitable",
       "rich"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Welcoming."
     },
@@ -618,12 +618,12 @@
      "t": "mc",
      "q": "To climb means to ____.",
      "o": [
-      "go up a mountain",
       "swim in the sea",
       "fish",
-      "ski"
+      "ski",
+      "go up a mountain"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Up."
     },
@@ -631,12 +631,12 @@
      "t": "mc",
      "q": "Wild animals live ____.",
      "o": [
-      "free in nature",
       "in houses",
       "in shops",
+      "free in nature",
       "in schools"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Not pets."
     }
@@ -646,12 +646,12 @@
      "t": "mc",
      "q": "Who is going to help on a farm? Listen and match: Andy, Rod or ____.",
      "o": [
-      "Sam",
       "Ali",
+      "Sam",
       "Omar",
       "Fahd"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Three speakers."
     },
@@ -659,12 +659,12 @@
      "t": "mc",
      "q": "How often do you take a vacation? Once a ____.",
      "o": [
-      "year",
       "minute",
+      "year",
       "second",
       "day always"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Frequency."
     },
@@ -672,12 +672,12 @@
      "t": "mc",
      "q": "What are you going to do on your next vacation? I'm going to ____.",
      "o": [
-      "visit my grandmother",
       "yesterday",
       "last week",
+      "visit my grandmother",
       "went swimming"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Future."
     },
@@ -707,12 +707,12 @@
      "t": "mc",
      "q": "Popular has the ____ sound.",
      "o": [
-      "/ɒ/",
       "/æ/",
+      "/ɒ/",
       "/e/",
       "/i/"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Like exotic."
     },
@@ -855,12 +855,12 @@
      "t": "mc",
      "q": "In Costa Rica you can stay in a ____ resort.",
      "o": [
-      "treetop",
       "beach",
       "snow",
+      "treetop",
       "city"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "In the jungle."
     },
@@ -868,12 +868,12 @@
      "t": "mc",
      "q": "In the Alps you experience French, Swiss, Italian and ____ cultures.",
      "o": [
-      "German",
       "Indian",
+      "German",
       "Arabic",
       "Japanese"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Four countries."
     }
@@ -883,12 +883,12 @@
      "t": "mc",
      "q": "Actually is used to introduce ____.",
      "o": [
-      "an opposing idea",
       "a question",
       "a greeting",
+      "an opposing idea",
       "good news"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -922,12 +922,12 @@
      "t": "mc",
      "q": "A travel agent ____.",
      "o": [
-      "arranges trips",
       "sells cars",
       "teaches English",
+      "arranges trips",
       "cooks food"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Trips."
     },
@@ -965,12 +965,12 @@
      "t": "mc",
      "q": "A unique jungle experience means ____.",
      "o": [
-      "one of a kind",
       "very common",
       "boring",
+      "one of a kind",
       "cheap"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Unique."
     },
@@ -1077,12 +1077,12 @@
      "t": "mc",
      "q": "Adel arrived in Al-Ula after a long bus journey from ____.",
      "o": [
-      "Madinah",
       "Riyadh",
+      "Madinah",
       "Jeddah",
       "Tabuk"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the email."
     },
@@ -1090,12 +1090,12 @@
      "t": "mc",
      "q": "Tomorrow a guide is going to show them around ____.",
      "o": [
-      "the site of Mada'in Saleh",
       "a mall",
       "a factory",
-      "a farm"
+      "a farm",
+      "the site of Mada'in Saleh"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the email."
     },
@@ -1131,12 +1131,12 @@
      "t": "mc",
      "q": "The monuments are well preserved because of ____.",
      "o": [
-      "the dry climate",
       "the rain",
       "the tourists",
+      "the dry climate",
       "the museum"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Dry."
     },
@@ -1144,12 +1144,12 @@
      "t": "mc",
      "q": "One rock formation resembles a giant ____.",
      "o": [
-      "elephant",
       "camel",
       "horse",
+      "elephant",
       "bird"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Carved by wind."
     },
@@ -1157,12 +1157,12 @@
      "t": "mc",
      "q": "Al-Deerah has over 500 houses from the ____.",
      "o": [
-      "13th century",
       "first century",
+      "13th century",
       "18th century",
       "20th century"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1170,12 +1170,12 @@
      "t": "mc",
      "q": "The inhabitants used the sundial to determine ____.",
      "o": [
-      "the start of Ramadan",
       "the weather",
+      "the start of Ramadan",
       "the time for school",
       "the price of gold"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1331,12 +1331,12 @@
      "t": "mc",
      "q": "They caught a high-speed ____ to the island.",
      "o": [
-      "ferry",
       "plane",
+      "ferry",
       "train",
       "bus"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A boat."
     },
@@ -1372,12 +1372,12 @@
      "t": "mc",
      "q": "Greek food is absolutely ____.",
      "o": [
-      "delicious",
       "terrible",
+      "delicious",
       "cold",
       "expensive"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1385,12 +1385,12 @@
      "t": "mc",
      "q": "Tomorrow Khalid is going to try ____.",
      "o": [
-      "windsurfing",
       "skiing",
       "climbing",
+      "windsurfing",
       "diving"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "At Golden Beach."
     },
@@ -1398,12 +1398,12 @@
      "t": "mc",
      "q": "Which is an adjective?",
      "o": [
-      "picturesque",
       "finally",
       "really",
+      "picturesque",
       "absolutely"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Describes a noun."
     },
@@ -1411,12 +1411,12 @@
      "t": "mc",
      "q": "Which is an adverb?",
      "o": [
-      "finally",
       "wonderful",
       "scenic",
-      "soft"
+      "soft",
+      "finally"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Describes a verb."
     },
@@ -1446,12 +1446,12 @@
      "t": "mc",
      "q": "The first part of the email plan is ____.",
      "o": [
-      "greetings",
       "the journey",
       "the place",
-      "closing"
+      "closing",
+      "greetings"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Start."
     },
@@ -1571,12 +1571,12 @@
      "t": "mc",
      "q": "Adel is a careful driver. Adel drives ____.",
      "o": [
-      "carefully",
       "careful",
+      "carefully",
       "carefull",
       "care"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Double the l."
     },
@@ -1584,12 +1584,12 @@
      "t": "mc",
      "q": "Hameed has a loud laugh. Hameed laughs ____.",
      "o": [
-      "loudly",
       "loud",
       "loudlyy",
-      "louder"
+      "louder",
+      "loudly"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Add -ly."
     },
@@ -1610,12 +1610,12 @@
      "t": "mc",
      "q": "Learning English is easy for him. He learns English ____.",
      "o": [
-      "easily",
       "easy",
       "easyly",
+      "easily",
       "easely"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "y to i."
     }
@@ -1625,12 +1625,12 @@
      "t": "mc",
      "q": "Majid and Ali are fast runners. They run ____.",
      "o": [
-      "fast",
       "fastly",
       "fasterly",
-      "quick"
+      "quick",
+      "fast"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Same form."
     },
@@ -1638,12 +1638,12 @@
      "t": "mc",
      "q": "The plane shook ____. (wild)",
      "o": [
-      "wildly",
       "wild",
       "wildlyy",
+      "wildly",
       "wilder"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Add -ly."
     },
@@ -1651,12 +1651,12 @@
      "t": "mc",
      "q": "I was happy when it landed ____. (safe)",
      "o": [
-      "safely",
       "safe",
+      "safely",
       "safer",
       "safety"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "e + ly."
     },
@@ -1664,12 +1664,12 @@
      "t": "mc",
      "q": "I sat ____ by the fire. (comfortable)",
      "o": [
-      "comfortably",
       "comfortable",
+      "comfortably",
       "comfort",
       "comforting"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "-ably."
     },
@@ -1699,12 +1699,12 @@
      "t": "mc",
      "q": "We ate a late dinner. We ate dinner ____.",
      "o": [
-      "late",
       "lately",
       "latter",
+      "late",
       "lateness"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Same form."
     },

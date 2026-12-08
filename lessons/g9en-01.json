@@ -105,12 +105,12 @@
           "t": "mc",
           "q": "Who seldom spends less than three hours a day on the computer?",
           "o": [
-            "Josh",
             "John",
             "Martin",
+            "Josh",
             "Arthur"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "The Internet addict."
         },
@@ -118,12 +118,12 @@
           "t": "mc",
           "q": "What does Noura do for at least two hours every evening?",
           "o": [
-            "She paints",
             "She works out",
             "She chats online",
-            "She watches TV"
+            "She watches TV",
+            "She paints"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "She wants to be an artist."
         }
@@ -133,12 +133,12 @@
           "t": "mc",
           "q": "Martin rarely takes a ____.",
           "o": [
-            "vacation",
             "taxi",
             "walk",
+            "vacation",
             "breakfast"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "He is devoted to his job."
         },
@@ -153,12 +153,12 @@
           "t": "mc",
           "q": "Refaa sometimes drinks six cups a day of ____.",
           "o": [
-            "herbal tea",
             "coffee",
             "cola",
+            "herbal tea",
             "juice"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "She never drinks coffee."
         },
@@ -195,12 +195,12 @@
           "t": "mc",
           "q": "Hardly ever means:",
           "o": [
-            "almost never",
             "every day",
             "twice a week",
+            "almost never",
             "all the time"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Close to 0 percent."
         },
@@ -341,12 +341,12 @@
           "t": "mc",
           "q": "____ do you use your cell phone? Twenty times a day.",
           "o": [
-            "How often",
             "How long",
             "How much",
+            "How often",
             "How far"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "It asks about frequency."
         },
@@ -392,12 +392,12 @@
           "t": "mc",
           "q": "Hardly ever is closest in meaning to:",
           "o": [
-            "rarely",
             "usually",
+            "rarely",
             "always",
             "often"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "1%-19% of the time."
         },
@@ -422,12 +422,12 @@
           "t": "mc",
           "q": "How ____ time do you spend in the shower?",
           "o": [
-            "much",
             "often",
+            "much",
             "long",
             "many"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Time is uncountable here."
         },
@@ -454,12 +454,12 @@
           "t": "mc",
           "q": "Which is correct?",
           "o": [
-            "He is always late.",
             "He always is late never.",
+            "He is always late.",
             "Always he late is.",
             "He late always is."
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "After the verb be."
         },
@@ -575,12 +575,12 @@
           "t": "mc",
           "q": "Musa is a professional ____ player.",
           "o": [
-            "football",
             "tennis",
             "basketball",
-            "volleyball"
+            "volleyball",
+            "football"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "The most popular sport in Saudi Arabia."
         },
@@ -620,12 +620,12 @@
           "t": "mc",
           "q": "The listening is about Musa's career and ____.",
           "o": [
-            "lifestyle",
             "family tree",
+            "lifestyle",
             "school",
             "house"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "The unit topic."
         },
@@ -650,12 +650,12 @@
           "t": "mc",
           "q": "Fashionable clothes are clothes that are:",
           "o": [
-            "in the latest style",
             "very old",
             "very cheap",
-            "only for sports"
+            "only for sports",
+            "in the latest style"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Fashion = style."
         }
@@ -682,12 +682,12 @@
           "t": "mc",
           "q": "A person with a poor background comes from a family with ____ money.",
           "o": [
-            "little",
             "a lot of",
             "enough",
-            "old"
+            "old",
+            "little"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Poor = little money."
         }
@@ -796,12 +796,12 @@
           "t": "mc",
           "q": "Omar works out every day except ____.",
           "o": [
-            "weekends",
             "Mondays",
             "Fridays",
+            "weekends",
             "mornings"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Two days at the end of the week."
         },
@@ -819,12 +819,12 @@
           "t": "mc",
           "q": "'I'm a bit of an exercise freak' means Omar:",
           "o": [
-            "loves exercise",
             "hates exercise",
             "never exercises",
-            "is afraid of exercise"
+            "is afraid of exercise",
+            "loves exercise"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Freak = loves something very much."
         },
@@ -832,12 +832,12 @@
           "t": "mc",
           "q": "Omar takes his smartphone with him ____ he goes.",
           "o": [
-            "wherever",
             "whatever",
             "whenever",
+            "wherever",
             "however"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "In any place."
         }
@@ -847,12 +847,12 @@
           "t": "mc",
           "q": "What is Omar doing now?",
           "o": [
-            "Checking his email",
             "Working out",
+            "Checking his email",
             "Sleeping",
             "Shopping"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "His answer to Majid."
         },
@@ -877,12 +877,12 @@
           "t": "mc",
           "q": "'Anyway' in the conversation is used to:",
           "o": [
-            "change the topic",
             "say goodbye",
+            "change the topic",
             "agree",
             "ask a name"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "Majid moves to a new question."
         },
@@ -910,12 +910,12 @@
           "t": "mc",
           "q": "A good title for the conversation:",
           "o": [
-            "Different habits",
             "At the mall",
             "A football match",
-            "School subjects"
+            "School subjects",
+            "Different habits"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Exercise vs. Internet."
         },
@@ -1035,12 +1035,12 @@
           "t": "mc",
           "q": "The research was carried out at a ____.",
           "o": [
-            "local college",
             "hospital",
             "shopping mall",
-            "sports club"
+            "sports club",
+            "local college"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Where students study."
         },
@@ -1058,12 +1058,12 @@
           "t": "mc",
           "q": "When students got enough sleep, their exam scores were ____.",
           "o": [
-            "much higher",
             "much lower",
             "the same",
-            "zero"
+            "zero",
+            "much higher"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "The Sleep and Test Scores graph."
         },
@@ -1071,12 +1071,12 @@
           "t": "mc",
           "q": "Most students get about ____ hours of sleep a night.",
           "o": [
-            "six",
             "eight",
             "ten",
+            "six",
             "four"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Less than they need."
         }
@@ -1116,12 +1116,12 @@
           "t": "mc",
           "q": "Which food is on the brain-power list?",
           "o": [
-            "Dark chocolate",
             "White bread",
             "Fried potatoes",
-            "Candy"
+            "Candy",
+            "Dark chocolate"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "A sweet that helps memory."
         },
@@ -1148,12 +1148,12 @@
           "t": "mc",
           "q": "'Time management' means:",
           "o": [
-            "organizing your time well",
             "buying a clock",
             "sleeping late",
+            "organizing your time well",
             "working all night"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "All it takes is some good time management."
         },
@@ -1266,12 +1266,12 @@
           "t": "mc",
           "q": "Cohesion in writing means:",
           "o": [
-            "the way sentences link together",
             "using long words",
             "writing fast",
-            "using capital letters"
+            "using capital letters",
+            "the way sentences link together"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Cohesion = linking."
         },
@@ -1289,12 +1289,12 @@
           "t": "mc",
           "q": "Pronouns help avoid:",
           "o": [
-            "repeating the same words",
             "making mistakes",
             "long sentences",
+            "repeating the same words",
             "difficult topics"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "It replaces football."
         },
@@ -1317,12 +1317,12 @@
           "t": "mc",
           "q": "In the Reading, 'they' and 'their' usually refer to:",
           "o": [
-            "college students",
             "teachers",
+            "college students",
             "parents",
             "doctors"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The article's subject."
         },
@@ -1347,12 +1347,12 @@
           "t": "mc",
           "q": "The majority of ____ spend two to three hours a day on the computer.",
           "o": [
-            "them",
             "they",
             "their",
-            "theirs"
+            "theirs",
+            "them"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "After 'of' use the object pronoun."
         },
@@ -1379,12 +1379,12 @@
           "t": "mc",
           "q": "Which sentence is most cohesive?",
           "o": [
-            "Football is fun. It has simple rules.",
             "Football is fun. Football has rules.",
             "Fun football rules.",
+            "Football is fun. It has simple rules.",
             "Rules are football."
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "It replaces football."
         },
@@ -1601,12 +1601,12 @@
           "t": "mc",
           "q": "The project survey asks how often and how ____ members spend on activities.",
           "o": [
-            "long",
             "much",
             "many",
+            "long",
             "far"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Duration."
         },
@@ -1633,12 +1633,12 @@
           "t": "mc",
           "q": "Which question is correct?",
           "o": [
-            "Are you all having fun?",
             "All are you having fun?",
+            "Are you all having fun?",
             "You all are fun having?",
             "Having fun all you are?"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "All after the auxiliary are."
         },

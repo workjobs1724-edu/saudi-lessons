@@ -90,12 +90,12 @@
      "t": "mc",
      "q": "When did the accident happen?",
      "o": [
-      "Around 3:15 p.m.",
       "At 10 a.m.",
       "At midnight",
-      "Last week"
+      "Last week",
+      "Around 3:15 p.m."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the police report."
     },
@@ -103,12 +103,12 @@
      "t": "mc",
      "q": "Did the car stop at the stop sign?",
      "o": [
-      "No, it didn't",
       "Yes, it did",
       "It stopped slowly",
-      "The sign was hidden"
+      "The sign was hidden",
+      "No, it didn't"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "The driver's fault."
     },
@@ -116,12 +116,12 @@
      "t": "mc",
      "q": "Were there any injuries?",
      "o": [
-      "No, fortunately there were no injuries",
       "Yes, two people",
+      "No, fortunately there were no injuries",
       "Yes, the driver",
       "Yes, a passenger"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Fortunately."
     },
@@ -129,12 +129,12 @@
      "t": "mc",
      "q": "How many accidents happened at this corner this week?",
      "o": [
-      "Three",
       "One",
+      "Three",
       "Two",
       "Five"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The police officer says."
     }
@@ -157,12 +157,12 @@
      "t": "mc",
      "q": "An intersection is ____.",
      "o": [
-      "where two roads cross",
       "a traffic light",
       "a parking lot",
+      "where two roads cross",
       "a highway"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Two roads."
     },
@@ -170,12 +170,12 @@
      "t": "mc",
      "q": "Why was the car driver worried?",
      "o": [
-      "He doesn't have car insurance",
       "He was sleepy",
       "He lost his phone",
+      "He doesn't have car insurance",
       "He was late"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the scene."
     },
@@ -183,12 +183,12 @@
      "t": "mc",
      "q": "Why was the witness relieved?",
      "o": [
-      "Because no one was hurt",
       "Because the car was fine",
       "Because the police came",
-      "Because it was sunny"
+      "Because it was sunny",
+      "Because no one was hurt"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Relieved = a worry is gone."
     },
@@ -218,12 +218,12 @@
      "t": "mc",
      "q": "Insurance pays for ____.",
      "o": [
-      "costs of an accident",
       "a new car",
+      "costs of an accident",
       "gas",
       "licenses"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The meaning."
     },
@@ -337,12 +337,12 @@
      "t": "mc",
      "q": "____ three accidents this week.",
      "o": [
-      "There were",
       "There was",
       "There is",
-      "It was"
+      "It was",
+      "There were"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Three = plural."
     },
@@ -350,12 +350,12 @@
      "t": "mc",
      "q": "____ a traffic light at the corner, so accidents happen.",
      "o": [
-      "There wasn't",
       "There weren't",
+      "There wasn't",
       "There was",
       "It wasn't"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "A light = singular."
     },
@@ -363,12 +363,12 @@
      "t": "mc",
      "q": "Why are the fans happy? ____ their team won the game.",
      "o": [
-      "Because",
       "So",
       "But",
+      "Because",
       "When"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "A reason."
     },
@@ -376,12 +376,12 @@
      "t": "mc",
      "q": "I saw Ahmed in his office 10 minutes ____.",
      "o": [
-      "ago",
       "before",
+      "ago",
       "last",
       "past"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "The past time word."
     }
@@ -391,12 +391,12 @@
      "t": "mc",
      "q": "I was there, but I didn't see ____.",
      "o": [
-      "anything",
       "something",
+      "anything",
       "nothing",
       "no one"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Negative + anything."
     },
@@ -404,12 +404,12 @@
      "t": "mc",
      "q": "Fortunately, ____ was hurt in the accident.",
      "o": [
-      "no one",
       "someone",
+      "no one",
       "anyone",
       "nothing"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Zero people."
     },
@@ -430,12 +430,12 @@
      "t": "mc",
      "q": "The children are bored because there's ____ to do here.",
      "o": [
-      "nothing",
       "anything",
       "something",
+      "nothing",
       "no one"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Zero things."
     },
@@ -465,12 +465,12 @@
      "t": "mc",
      "q": "I'm surprised ____ heard the loud crash. It was very quiet here.",
      "o": [
-      "no one",
       "someone",
       "anyone",
+      "no one",
       "everyone"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Quiet = no one heard? Actually 'I'm surprised no one heard' means shock. Read again: the crash was loud, so surprise that no one heard it.",
      "exp": "The crash was loud, so it is surprising that no one heard it."
@@ -575,12 +575,12 @@
      "t": "mc",
      "q": "In Harry's report, the truck hit ____.",
      "o": [
-      "the bus",
       "a car",
+      "the bus",
       "a tree",
       "a wall"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the listening."
     },
@@ -601,12 +601,12 @@
      "t": "mc",
      "q": "Injured means ____.",
      "o": [
-      "hurt",
       "sleepy",
+      "hurt",
       "angry",
       "lost"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From an accident."
     },
@@ -626,12 +626,12 @@
      "t": "mc",
      "q": "A crash is ____.",
      "o": [
-      "an accident where vehicles hit",
       "a loud TV show",
+      "an accident where vehicles hit",
       "a traffic light",
       "a road sign"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Vehicles hit."
     },
@@ -685,12 +685,12 @@
      "t": "mc",
      "q": "A survey asks questions to ____.",
      "o": [
-      "many people",
       "one friend",
+      "many people",
       "the police",
       "a doctor"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Many answers."
     },
@@ -813,12 +813,12 @@
      "t": "mc",
      "q": "What is the bad news?",
      "o": [
-      "She broke the washing machine",
       "She lost her phone",
+      "She broke the washing machine",
       "She failed a test",
       "She crashed the car"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Soap and water everywhere."
     },
@@ -826,12 +826,12 @@
      "t": "mc",
      "q": "Why can't her mom talk at first?",
      "o": [
-      "She is busy",
       "She is angry",
       "She is asleep",
-      "She is out"
+      "She is out",
+      "She is busy"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "I'm busy right now."
     },
@@ -839,12 +839,12 @@
      "t": "mc",
      "q": "What's up? means ____.",
      "o": [
-      "What's happening?",
       "What's that?",
       "Who is it?",
-      "Where are you?"
+      "Where are you?",
+      "What's happening?"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Real Talk."
     }
@@ -854,12 +854,12 @@
      "t": "mc",
      "q": "Don't lose your cool means ____.",
      "o": [
-      "don't get angry",
       "don't be cold",
+      "don't get angry",
       "don't leave",
       "don't cry"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -867,12 +867,12 @@
      "t": "mc",
      "q": "The thing is means ____.",
      "o": [
-      "the problem is",
       "the thing is here",
+      "the problem is",
       "I like it",
       "it's new"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -880,12 +880,12 @@
      "t": "mc",
      "q": "It'll only take a minute means ____.",
      "o": [
-      "it's going to be very quick",
       "one minute late",
       "a minute ago",
+      "it's going to be very quick",
       "wait a minute"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -893,12 +893,12 @@
      "t": "mc",
      "q": "You did what? shows the mother is ____.",
      "o": [
-      "surprised and shocked",
       "happy",
       "sleepy",
+      "surprised and shocked",
       "bored"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "The bad news."
     },
@@ -1050,12 +1050,12 @@
      "t": "mc",
      "q": "The ideas come from ____.",
      "o": [
-      "Teenage Express magazine",
       "a police report",
       "the news",
+      "Teenage Express magazine",
       "a story book"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1063,12 +1063,12 @@
      "t": "mc",
      "q": "Your clothes ____.",
      "o": [
-      "just have to look nice",
       "must be expensive",
       "must be the latest style",
-      "don't matter at all"
+      "don't matter at all",
+      "just have to look nice"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Not expensive."
     },
@@ -1089,12 +1089,12 @@
      "t": "mc",
      "q": "People usually like an ____ person.",
      "o": [
-      "outgoing",
       "angry",
       "quiet and shy",
+      "outgoing",
       "expensive"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Meet new people."
     }
@@ -1117,12 +1117,12 @@
      "t": "mc",
      "q": "Being cool does not mean being ____.",
      "o": [
-      "silly or stupid",
       "smart",
       "friendly",
-      "yourself"
+      "yourself",
+      "silly or stupid"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Study hard."
     },
@@ -1130,12 +1130,12 @@
      "t": "mc",
      "q": "Your friends will respect you if you ____.",
      "o": [
-      "study hard and learn about many topics",
       "buy expensive clothes",
       "copy others",
-      "stay home"
+      "stay home",
+      "study hard and learn about many topics"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Be smart."
     },
@@ -1143,12 +1143,12 @@
      "t": "mc",
      "q": "Being cool is mostly a matter of ____.",
      "o": [
-      "attitude",
       "money",
+      "attitude",
       "fashion",
       "luck"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1178,12 +1178,12 @@
      "t": "mc",
      "q": "A compliment is ____.",
      "o": [
-      "saying something nice",
       "a criticism",
       "a question",
+      "saying something nice",
       "a joke"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Nice words."
     },
@@ -1303,12 +1303,12 @@
      "t": "mc",
      "q": "The witness heard the explosion while ____.",
      "o": [
-      "watching the six o'clock news",
       "sleeping",
       "cooking",
+      "watching the six o'clock news",
       "driving"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1316,12 +1316,12 @@
      "t": "mc",
      "q": "What caught fire?",
      "o": [
-      "The gas tank",
       "The fence",
+      "The gas tank",
       "The house",
       "The tree"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1344,12 +1344,12 @@
      "t": "mc",
      "q": "I was in the park when the accident happened. The connecting word is ____.",
      "o": [
-      "when",
       "but",
+      "when",
       "so",
       "because"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Time connector."
     },
@@ -1357,12 +1357,12 @@
      "t": "mc",
      "q": "There was ice on the road, so the driver lost control. So shows ____.",
      "o": [
-      "a result",
       "a reason",
       "a time",
-      "a place"
+      "a place",
+      "a result"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Result."
     },
@@ -1381,12 +1381,12 @@
      "t": "mc",
      "q": "The five W's are who, what, where, when, why and ____.",
      "o": [
-      "how",
       "which",
       "whose",
+      "how",
       "whom"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "The sixth question."
     },
@@ -1544,12 +1544,12 @@
      "t": "mc",
      "q": "The driver was sleepy, ____ he didn't see the stop sign.",
      "o": [
-      "so",
       "because",
       "but",
+      "so",
       "when"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Result."
     },
@@ -1583,12 +1583,12 @@
      "t": "mc",
      "q": "She wasn't injured in the crash ____ she was wearing a seat belt.",
      "o": [
-      "because",
       "so",
+      "because",
       "but",
       "when"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Reason."
     }
@@ -1598,12 +1598,12 @@
      "t": "mc",
      "q": "I don't have a driver's license. Agree: ____.",
      "o": [
-      "Neither do I",
       "So do I",
+      "Neither do I",
       "So am I",
       "Neither am I"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Negative + do."
     },
@@ -1611,12 +1611,12 @@
      "t": "mc",
      "q": "I always wear a seat belt in the car. Agree: ____.",
      "o": [
-      "So do I",
       "Neither do I",
       "So am I",
-      "Neither am I"
+      "Neither am I",
+      "So do I"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Affirmative + do."
     },
@@ -1624,12 +1624,12 @@
      "t": "mc",
      "q": "There's nothing to do. I'm bored. Agree: ____.",
      "o": [
-      "So am I",
       "Neither am I",
+      "So am I",
       "So do I",
       "Neither do I"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Affirmative + be."
     },
@@ -1637,12 +1637,12 @@
      "t": "mc",
      "q": "I didn't see anything. Agree: ____.",
      "o": [
-      "Neither did I",
       "So did I",
       "So do I",
-      "Neither do I"
+      "Neither do I",
+      "Neither did I"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Negative past."
     },

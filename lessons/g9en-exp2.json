@@ -113,12 +113,12 @@
           "t": "mc",
           "q": "Tony doesn't eat seafood because he is ____.",
           "o": [
-            "allergic to it",
             "on a diet",
             "cooking",
-            "fasting"
+            "fasting",
+            "allergic to it"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From exercise A."
         },
@@ -141,12 +141,12 @@
           "t": "mc",
           "q": "'Isn't as noisy as the old one' means:",
           "o": [
-            "the new one is less noisy",
             "the new one is noisier",
             "they are equal",
+            "the new one is less noisy",
             "the old one is quiet"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Same meaning."
         },
@@ -171,12 +171,12 @@
           "t": "mc",
           "q": "Which adventure uses a boat?",
           "o": [
-            "white-water rafting",
             "skydiving",
+            "white-water rafting",
             "go-kart racing",
             "riding a camel"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "On a river."
         },
@@ -203,12 +203,12 @@
           "t": "mc",
           "q": "The superlative for 'dangerous' is:",
           "o": [
-            "the most dangerous",
             "the dangerousest",
             "dangerouser",
+            "the most dangerous",
             "the more dangerous"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Long adjective."
         },
@@ -328,12 +328,12 @@
           "t": "mc",
           "q": "SKYHI's facility is in:",
           "o": [
-            "Colorado, USA",
             "Bavaria",
             "Chile",
-            "Patagonia"
+            "Patagonia",
+            "Colorado, USA"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "1 hour from Denver."
         },
@@ -351,12 +351,12 @@
           "t": "mc",
           "q": "Germany's highest mountain is:",
           "o": [
-            "Zugspitze",
             "The Alps",
             "Danube",
-            "Garmisch"
+            "Garmisch",
+            "Zugspitze"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Near Garmisch-Partenkirchen."
         },
@@ -364,12 +364,12 @@
           "t": "mc",
           "q": "Who smelled the fresh scent of plants?",
           "o": [
-            "Daniel Garcia",
             "Mitch Taylor",
+            "Daniel Garcia",
             "Neil Davenport",
             "The instructor"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "The biker."
         }
@@ -379,12 +379,12 @@
           "t": "mc",
           "q": "Mitch checked his ____ and pulled the ripcord.",
           "o": [
-            "altimeter",
             "watch",
             "phone",
+            "altimeter",
             "camera"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "It shows height."
         },
@@ -409,12 +409,12 @@
           "t": "mc",
           "q": "The rafting company says its ride is safe even for:",
           "o": [
-            "beginners",
             "experts only",
+            "beginners",
             "children only",
             "no one"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "The safest ride there is."
         },
@@ -441,12 +441,12 @@
           "t": "mc",
           "q": "A brochure should include:",
           "o": [
-            "location and information",
             "only prices",
             "only photos",
+            "location and information",
             "nothing about the trip"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Like the three examples."
         },
@@ -567,12 +567,12 @@
           "t": "mc",
           "q": "The student hasn't ____ his family for a long time.",
           "o": [
-            "seen",
             "called only",
+            "seen",
             "written to",
             "missed"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "It's been a long, long time."
         },
@@ -590,12 +590,12 @@
           "t": "mc",
           "q": "'Terribly' in the chant means:",
           "o": [
-            "very much",
             "not well",
             "just a little",
+            "very much",
             "badly"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "I've missed you so terribly."
         },
@@ -618,12 +618,12 @@
           "t": "mc",
           "q": "'You have grown an inch or two!' is said to:",
           "o": [
-            "the little brother",
             "the mother",
             "the father",
-            "the teacher"
+            "the teacher",
+            "the little brother"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Children grow."
         },
@@ -648,12 +648,12 @@
           "t": "mc",
           "q": "'Constantly' means:",
           "o": [
-            "all the time",
             "forever only",
             "occasionally",
+            "all the time",
             "never"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Vocabulary A."
         },
@@ -680,12 +680,12 @@
           "t": "mc",
           "q": "The project asks about methods of:",
           "o": [
-            "long-distance communication",
             "cooking",
+            "long-distance communication",
             "travel",
             "sports"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "Calls, messages, video."
         },

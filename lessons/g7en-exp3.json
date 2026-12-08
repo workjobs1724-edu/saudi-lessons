@@ -106,12 +106,12 @@
      "t": "mc",
      "q": "What should your class do to celebrate graduation?",
      "o": [
-      "Watch fireworks.",
       "Open an account.",
       "Ride a canoe.",
-      "Go to the dentist."
+      "Go to the dentist.",
+      "Watch fireworks."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A celebration!"
     },
@@ -119,12 +119,12 @@
      "t": "mc",
      "q": "At the museum, students mustn't ____ the objects.",
      "o": [
-      "touch",
       "see",
+      "touch",
       "look at",
       "photograph"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Hands off!"
     },
@@ -132,12 +132,12 @@
      "t": "mc",
      "q": "Write your schedule: What time do you usually ____? (first question)",
      "o": [
-      "get up",
       "got up",
+      "get up",
       "getting up",
       "gets up"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "usually + base verb."
     },
@@ -157,12 +157,12 @@
      "t": "mc",
      "q": "An EXIT sign means ____.",
      "o": [
-      "Go out this way.",
       "Come in.",
       "Be quiet.",
-      "Don't touch."
+      "Don't touch.",
+      "Go out this way."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Out!"
     },
@@ -187,12 +187,12 @@
      "t": "mc",
      "q": "Which job fits a person who likes to work with plants or animals?",
      "o": [
-      "veterinarian",
       "website designer",
       "writer",
+      "veterinarian",
       "carpenter"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Animals!"
     },
@@ -220,12 +220,12 @@
      "t": "mc",
      "q": "At the beach, Fahd should wear ____.",
      "o": [
-      "sunglasses",
       "a suit",
       "a tie",
-      "boots"
+      "boots",
+      "sunglasses"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Sunny!"
     },
@@ -243,12 +243,12 @@
      "t": "mc",
      "q": "The word bank has nouns (boots, fireworks), verbs (decorate, hang out), and ____.",
      "o": [
-      "adjectives (casual, formal, quiet, traditional)",
       "adverbs",
       "prepositions",
+      "adjectives (casual, formal, quiet, traditional)",
       "numbers"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Three groups."
     }
@@ -341,12 +341,12 @@
      "t": "mc",
      "q": "Some students complain that they don't use any English ____.",
      "o": [
-      "outside the classroom",
       "in the classroom",
       "at school",
-      "in books"
+      "in books",
+      "outside the classroom"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "They are wrong!"
     },
@@ -367,12 +367,12 @@
      "t": "mc",
      "q": "Most of the films on cable TV are available in ____.",
      "o": [
-      "English",
       "Arabic only",
       "French",
+      "English",
       "Spanish"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Read the text."
     },
@@ -421,12 +421,12 @@
      "t": "mc",
      "q": "When you pick up a product, you can check the label or the ____.",
      "o": [
-      "instructions",
       "homework",
+      "instructions",
       "schedule",
       "survey"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "How to use it."
     }
@@ -436,12 +436,12 @@
      "t": "mc",
      "q": "What is computer jargon? ____.",
      "o": [
-      "Special computer words like window, mouse, click, drag",
       "Words for food",
       "Long films",
+      "Special computer words like window, mouse, click, drag",
       "School rules"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Find it in the text."
     },
@@ -459,12 +459,12 @@
      "t": "mc",
      "q": "Discussion: Why is it important to know English?",
      "o": [
-      "Games, the Internet, films, travel, and information are often in English",
       "It is not important",
+      "Games, the Internet, films, travel, and information are often in English",
       "Only teachers need it",
       "Only for tests"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "English is everywhere."
     }
@@ -606,12 +606,12 @@
      "t": "mc",
      "q": "We say How do you do? ____.",
      "o": [
-      "when we meet someone for the first time",
       "when we meet a friend",
+      "when we meet someone for the first time",
       "in an email",
       "in class only"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Formal first meeting."
     },
@@ -619,12 +619,12 @@
      "t": "mc",
      "q": "Repeat after me is something ____ says.",
      "o": [
-      "the teacher",
       "the doctor",
       "the driver",
-      "a friend"
+      "a friend",
+      "the teacher"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "In class."
     },
@@ -632,12 +632,12 @@
      "t": "mc",
      "q": "A drone belongs in the ____ group.",
      "o": [
-      "Technology",
       "Classroom",
+      "Technology",
       "Transportation",
       "Clothes"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A machine."
     },
@@ -668,12 +668,12 @@
      "t": "mc",
      "q": "We click with the ____.",
      "o": [
-      "mouse",
       "keyboard",
       "pad",
+      "mouse",
       "screen"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Click, click."
     },
@@ -713,12 +713,12 @@
      "t": "mc",
      "q": "We reply when we write an answer to an ____.",
      "o": [
-      "email",
       "exam",
       "apple",
-      "exit"
+      "exit",
+      "email"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Write back."
     },
@@ -829,12 +829,12 @@
      "t": "mc",
      "q": "The chant starts: It's a car. It's a ____.",
      "o": [
-      "plane",
       "train",
       "bus",
+      "plane",
       "bike"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "It flies!"
     },
@@ -842,12 +842,12 @@
      "t": "mc",
      "q": "What's this? It's a book. It's a ____.",
      "o": [
-      "pen",
       "pear",
       "bat",
-      "hat"
+      "hat",
+      "pen"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "You write with it."
     },
@@ -855,12 +855,12 @@
      "t": "mc",
      "q": "In the project, you keep a ____ of what you do in English each day.",
      "o": [
-      "record",
       "resort",
       "brochure",
-      "chant"
+      "chant",
+      "record"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Notes about your day."
     },
@@ -925,12 +925,12 @@
      "t": "mc",
      "q": "What's that? It's a pencil and ____.",
      "o": [
-      "crayon",
       "chair",
       "car",
+      "crayon",
       "apple"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "You color with it."
     },
@@ -948,12 +948,12 @@
      "t": "mc",
      "q": "Chants help students ____.",
      "o": [
-      "remember words with rhythm",
       "sleep",
       "cook",
-      "drive"
+      "drive",
+      "remember words with rhythm"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Rhythm helps memory."
     }

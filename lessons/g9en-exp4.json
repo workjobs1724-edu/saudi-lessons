@@ -83,12 +83,12 @@
           "t": "mc",
           "q": "I hope ____ a good grade.",
           "o": [
-            "to get",
             "getting",
             "get",
-            "got"
+            "got",
+            "to get"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "hope + infinitive."
         },
@@ -106,12 +106,12 @@
           "t": "mc",
           "q": "Our neighbors promised ____ our plants.",
           "o": [
-            "to water",
             "watering",
             "water",
-            "watered"
+            "watered",
+            "to water"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "promise + infinitive."
         },
@@ -119,12 +119,12 @@
           "t": "mc",
           "q": "We stopped ____ tennis in the winter.",
           "o": [
-            "playing",
             "to play",
             "play",
+            "playing",
             "played"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "stop + gerund here."
         }
@@ -134,12 +134,12 @@
           "t": "mc",
           "q": "Talking on a cell phone while driving is:",
           "o": [
-            "not allowed",
             "healthy",
             "advised",
-            "required"
+            "required",
+            "not allowed"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the rules."
         },
@@ -164,12 +164,12 @@
           "t": "mc",
           "q": "My co-workers refuse ____ on weekends.",
           "o": [
-            "to work",
             "working",
+            "to work",
             "work",
             "worked"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "refuse + infinitive."
         },
@@ -196,12 +196,12 @@
           "t": "mc",
           "q": "If I study hard this year, I ____ pass. (certain)",
           "o": [
-            "will",
             "would",
             "had",
+            "will",
             "am"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "will for certain results."
         },
@@ -337,12 +337,12 @@
           "t": "mc",
           "q": "'Time is money' cultures see siestas as:",
           "o": [
-            "wasteful and unproductive",
             "healthy",
             "required",
-            "fun"
+            "fun",
+            "wasteful and unproductive"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Americans and Northern Europeans."
         },
@@ -350,12 +350,12 @@
           "t": "mc",
           "q": "Blood sugar drops after a big meal, causing:",
           "o": [
-            "drowsiness",
             "energy",
             "hunger",
-            "headache"
+            "headache",
+            "drowsiness"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Biological need."
         }
@@ -365,12 +365,12 @@
           "t": "mc",
           "q": "The original concept of siesta was to:",
           "o": [
-            "spend time with family and friends",
             "avoid work",
             "save money",
-            "eat more"
+            "eat more",
+            "spend time with family and friends"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Many believe this."
         },
@@ -427,12 +427,12 @@
           "t": "mc",
           "q": "The word 'siesta' comes from:",
           "o": [
-            "Spain",
             "Italy",
+            "Spain",
             "Brazil",
             "Greece"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "The Spanish custom."
         },
@@ -545,12 +545,12 @@
           "t": "mc",
           "q": "'To hold dear' means:",
           "o": [
-            "to cherish",
             "to hold tightly",
             "to be expensive",
+            "to cherish",
             "to forget"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "Vocabulary."
         },
@@ -568,12 +568,12 @@
           "t": "mc",
           "q": "Assimilating is the key to:",
           "o": [
-            "co-existing in harmony",
             "making money",
             "traveling",
-            "cooking"
+            "cooking",
+            "co-existing in harmony"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "From the chant."
         },
@@ -626,12 +626,12 @@
           "t": "mc",
           "q": "Mutual respect makes friendship:",
           "o": [
-            "strong",
             "weak",
             "impossible",
-            "short"
+            "short",
+            "strong"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "The chorus."
         },
@@ -658,12 +658,12 @@
           "t": "mc",
           "q": "The writing task asks about:",
           "o": [
-            "how newcomers fit in and how locals help",
             "cooking recipes",
             "sports rules",
-            "travel tickets"
+            "travel tickets",
+            "how newcomers fit in and how locals help"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Section 5."
         },

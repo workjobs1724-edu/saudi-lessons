@@ -90,12 +90,12 @@
      "t": "mc",
      "q": "The cookies need flour, butter, chocolate, and:",
      "o": [
-      "sugar or honey",
       "eggs only",
       "rice",
+      "sugar or honey",
       "milk"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -111,11 +111,11 @@
      "q": "A topping goes:",
      "o": [
       "inside the dough",
+      "on top of the food",
       "in the pan",
-      "in the oven",
-      "on top of the food"
+      "in the oven"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -136,11 +136,11 @@
      "q": "Mutabbaq is a dish common in:",
      "o": [
       "France",
-      "Texas",
       "Saudi Arabia",
+      "Texas",
       "Thailand"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -199,11 +199,11 @@
      "q": "To melt butter you use a:",
      "o": [
       "cup",
-      "bag",
       "pan",
+      "bag",
       "plate"
      ],
-     "a": 2,
+     "a": 1,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -229,12 +229,12 @@
      "t": "mc",
      "q": "Dough is a soft mix of flour and:",
      "o": [
-      "oil only",
       "water or butter",
+      "oil only",
       "only sugar",
       "juice"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -366,12 +366,12 @@
      "t": "mc",
      "q": "For advice we use:",
      "o": [
-      "should",
       "will",
+      "should",
       "had better",
       "must not"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -388,10 +388,10 @@
      "o": [
       "past form",
       "-ing form",
-      "plural",
-      "base form"
+      "base form",
+      "plural"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -411,12 +411,12 @@
      "t": "mc",
      "q": "In the chant, you had better watch the:",
      "o": [
+      "clock",
       "door",
       "window",
-      "clock",
       "TV"
      ],
-     "a": 2,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -426,10 +426,10 @@
      "o": [
       "cold",
       "soft",
-      "sweet",
-      "small"
+      "small",
+      "sweet"
      ],
-     "a": 2,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -474,12 +474,12 @@
      "t": "mc",
      "q": "Which is advice?",
      "o": [
-      "You should buy the ingredients first",
       "You had better not forget",
+      "You should buy the ingredients first",
       "Ouch!",
       "Yesterday I baked"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -506,11 +506,11 @@
      "q": "A mixture is:",
      "o": [
       "a kind of oven",
-      "foods mixed together",
       "a sweet snack",
-      "a pan"
+      "a pan",
+      "foods mixed together"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -638,12 +638,12 @@
      "t": "mc",
      "q": "Layla brings to cooking class:",
      "o": [
-      "meat",
       "vegetables",
+      "meat",
       "milk",
       "fruit"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -659,11 +659,11 @@
      "q": "Layla's first mistake ingredient was:",
      "o": [
       "sugar",
+      "garlic",
       "chocolate",
-      "carrot",
-      "garlic"
+      "carrot"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -683,12 +683,12 @@
      "t": "mc",
      "q": "At the end, Layla's cookies smell:",
      "o": [
+      "sweet",
       "horrible",
       "strange",
-      "burnt",
-      "sweet"
+      "burnt"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -697,11 +697,11 @@
      "q": "Gabriel does not eat:",
      "o": [
       "chocolate",
-      "breakfast",
       "pizza",
-      "cake"
+      "cake",
+      "breakfast"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "سهل",
      "hint": ""
     },
@@ -709,12 +709,12 @@
      "t": "mc",
      "q": "Breakfast is important because it gives you:",
      "o": [
-      "energy",
       "homework",
+      "energy",
       "money",
       "sleep"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -777,12 +777,12 @@
      "t": "mc",
      "q": "An experiment means:",
      "o": [
-      "trying something new",
       "washing hands",
       "reading a recipe",
+      "trying something new",
       "eating lunch"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -940,11 +940,11 @@
      "q": "To move food with a spoon is to:",
      "o": [
       "measure",
+      "stir",
       "roll",
-      "pour",
-      "stir"
+      "pour"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
@@ -984,12 +984,12 @@
      "t": "mc",
      "q": "You shouldn't eat meat that:",
      "o": [
+      "smells bad",
       "is fresh",
       "tastes good",
-      "is cooked",
-      "smells bad"
+      "is cooked"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": ""
     },
@@ -1012,10 +1012,10 @@
      "o": [
       "dairy",
       "fatty foods",
-      "sweets",
-      "fruits and vegetables"
+      "fruits and vegetables",
+      "sweets"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },
@@ -1048,11 +1048,11 @@
      "q": "If you don't eat meat, eat ______ instead.",
      "o": [
       "sugar",
-      "beans or eggs",
       "bread",
-      "butter"
+      "butter",
+      "beans or eggs"
      ],
-     "a": 1,
+     "a": 3,
      "lvl": "متوسط",
      "hint": ""
     },
@@ -1079,11 +1079,11 @@
      "q": "Fresh ingredients taste better and are:",
      "o": [
       "sweeter",
-      "healthier",
       "cheaper",
+      "healthier",
       "faster"
      ],
-     "a": 1,
+     "a": 2,
      "lvl": "سهل",
      "hint": ""
     },

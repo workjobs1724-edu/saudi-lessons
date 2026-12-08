@@ -81,12 +81,12 @@
      "t": "mc",
      "q": "Old Riyadh was an area of about ____ square kilometer(s).",
      "o": [
-      "one",
       "seven",
       "1,500",
-      "14,000"
+      "14,000",
+      "one"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Small town!"
     },
@@ -94,12 +94,12 @@
      "t": "mc",
      "q": "The walls of old Riyadh had houses made of ____.",
      "o": [
-      "mud-brick",
       "concrete",
       "glass",
+      "mud-brick",
       "steel"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the earth."
     },
@@ -132,12 +132,12 @@
      "t": "mc",
      "q": "Majed was born in ____ but moved to Riyadh.",
      "o": [
-      "Jeddah",
       "Dammam",
+      "Jeddah",
       "Abha",
       "Taif"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "A port city."
     },
@@ -194,12 +194,12 @@
      "t": "mc",
      "q": "Was Majed in Jeddah when he was a teenager?",
      "o": [
-      "No, he wasn't. He was in Riyadh.",
       "Yes, he was.",
       "No, he was in Jeddah.",
+      "No, he wasn't. He was in Riyadh.",
       "Yes, in high school."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "He moved young."
     },
@@ -217,12 +217,12 @@
      "t": "mc",
      "q": "Vendors showed their products in the plazas and ____.",
      "o": [
-      "souqs",
       "malls",
       "hotels",
+      "souqs",
       "schools"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Old markets."
     }
@@ -344,12 +344,12 @@
      "t": "mc",
      "q": "____ your father born in the States?",
      "o": [
-      "Was",
       "Were",
+      "Was",
       "Did",
       "Is"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "father = he."
     },
@@ -357,12 +357,12 @@
      "t": "mc",
      "q": "He and his brother ____ waiters.",
      "o": [
-      "were",
       "was",
       "are",
-      "did"
+      "did",
+      "were"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Two people."
     },
@@ -370,12 +370,12 @@
      "t": "mc",
      "q": "How ____ the graduation party? It ____ great.",
      "o": [
-      "was / was",
       "were / were",
+      "was / was",
       "was / were",
       "were / was"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The party = it."
     },
@@ -395,12 +395,12 @@
      "t": "mc",
      "q": "Were his grades good? No, they ____.",
      "o": [
-      "weren't",
       "wasn't",
       "didn't",
+      "weren't",
       "aren't"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "grades = they."
     },
@@ -425,12 +425,12 @@
      "t": "mc",
      "q": "Were you late for school? Yes, I ____.",
      "o": [
-      "was",
       "were",
+      "was",
       "did",
       "am"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "I was."
     },
@@ -458,12 +458,12 @@
      "t": "mc",
      "q": "Who ____ at the party? All our friends ____ there.",
      "o": [
-      "was / were",
       "were / was",
       "was / was",
+      "was / were",
       "were / were"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "who = was; friends = were."
     },
@@ -481,12 +481,12 @@
      "t": "mc",
      "q": "What was Oscar like? He ____ very smart.",
      "o": [
-      "was",
       "were",
       "did",
+      "was",
       "had"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Oscar = he."
     }
@@ -588,12 +588,12 @@
      "t": "mc",
      "q": "How was your vacation? - It was great. - ____",
      "o": [
-      "That's good!",
       "That's too bad!",
+      "That's good!",
       "No way!",
       "You're kidding!"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Good news!"
     },
@@ -601,12 +601,12 @@
      "t": "mc",
      "q": "Which is a negative adjective?",
      "o": [
-      "crowded",
       "beautiful",
+      "crowded",
       "awesome",
       "interesting"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Too many people."
     },
@@ -614,12 +614,12 @@
      "t": "mc",
      "q": "In the listening, you complete Majed's nickname, schools, football experience, national records, and ____.",
      "o": [
-      "National Team",
       "favorite food",
+      "National Team",
       "address",
       "shoe size"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Five items."
     },
@@ -639,12 +639,12 @@
      "t": "mc",
      "q": "The Great Wall is in ____.",
      "o": [
-      "China",
       "Italy",
       "Mexico",
+      "China",
       "Brazil"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Very long!"
     },
@@ -669,12 +669,12 @@
      "t": "mc",
      "q": "The Coliseum is in ____.",
      "o": [
-      "Rome",
       "Rio",
+      "Rome",
       "Madrid",
       "Cairo"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Italy."
     }
@@ -684,12 +684,12 @@
      "t": "mc",
      "q": "How was everything at the restaurant?",
      "o": [
-      "Ask about the past with was/were.",
       "Ask about the future.",
+      "Ask about the past with was/were.",
       "Order food.",
       "Pay the bill."
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "How was ...?"
     },
@@ -814,12 +814,12 @@
      "t": "mc",
      "q": "Neil was in Leo's class in ____ grade.",
      "o": [
-      "ninth",
       "sixth",
       "third",
-      "twelfth"
+      "twelfth",
+      "ninth"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "In the conversation."
     },
@@ -840,12 +840,12 @@
      "t": "mc",
      "q": "Keith Anderson was always the winner of school ____.",
      "o": [
-      "competitions",
       "tests only",
       "races only",
-      "games"
+      "games",
+      "competitions"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "He won!"
     },
@@ -865,12 +865,12 @@
      "t": "mc",
      "q": "Derek Adams is now a successful ____.",
      "o": [
-      "businessman",
       "teacher",
       "footballer",
+      "businessman",
       "doctor"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "And Neil's boss!"
     },
@@ -913,12 +913,12 @@
      "t": "mc",
      "q": "Neil is surprised that Derek is his ____.",
      "o": [
-      "boss",
       "teacher",
+      "boss",
       "cousin",
       "neighbor"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "He works for him!"
     },
@@ -936,12 +936,12 @@
      "t": "mc",
      "q": "In the role-play, you discuss classmates, teachers, and ____.",
      "o": [
-      "events",
       "prices",
       "food only",
+      "events",
       "the weather"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Things that happened."
     }
@@ -1038,12 +1038,12 @@
      "t": "mc",
      "q": "Yao was born on September 12, 1980, in ____.",
      "o": [
-      "Shanghai",
       "Beijing",
       "Houston",
-      "Tokyo"
+      "Tokyo",
+      "Shanghai"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "A Chinese city."
     },
@@ -1051,12 +1051,12 @@
      "t": "mc",
      "q": "As a child, Yao was tall but very thin, and he wasn't very ____.",
      "o": [
-      "strong",
       "fast",
       "happy",
+      "strong",
       "short"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Not interested in basketball."
     },
@@ -1089,12 +1089,12 @@
      "t": "mc",
      "q": "By 2002, he was a member of the Houston ____, in the U.S.",
      "o": [
-      "Rockets",
       "Bulls",
       "Lakers",
-      "Stars"
+      "Stars",
+      "Rockets"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "A top professional team."
     },
@@ -1268,12 +1268,12 @@
      "t": "mc",
      "q": "Khaled Al-Eid is a famous Saudi ____.",
      "o": [
-      "horseman",
       "footballer",
       "swimmer",
-      "runner"
+      "runner",
+      "horseman"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Equestrian Team."
     },
@@ -1291,12 +1291,12 @@
      "t": "mc",
      "q": "Khaled first learned to ride with his father when he was ____ years old.",
      "o": [
-      "ten",
       "five",
       "sixteen",
-      "twenty"
+      "twenty",
+      "ten"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Young rider."
     },
@@ -1304,12 +1304,12 @@
      "t": "mc",
      "q": "In 2000, Khaled competed in the Olympic Games in ____.",
      "o": [
-      "Sydney",
       "London",
       "Beijing",
+      "Sydney",
       "Riyadh"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Australia."
     },
@@ -1336,12 +1336,12 @@
      "t": "mc",
      "q": "Khaled was more interested in ____ than racing.",
      "o": [
-      "show jumping",
       "football",
       "swimming",
-      "running"
+      "running",
+      "show jumping"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "With jumps!"
     },
@@ -1359,12 +1359,12 @@
      "t": "mc",
      "q": "Khaled's brother was named ____.",
      "o": [
-      "Fahad",
       "Majed",
       "Yao",
-      "Neil"
+      "Neil",
+      "Fahad"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Same team."
     }
@@ -1472,12 +1472,12 @@
      "t": "mc",
      "q": "There ____ an old castle. (singular, +)",
      "o": [
-      "was",
       "were",
       "is",
+      "was",
       "are"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "One castle."
     },
@@ -1485,12 +1485,12 @@
      "t": "mc",
      "q": "There ____ many traditional houses. (plural, +)",
      "o": [
-      "were",
       "was",
       "are",
-      "is"
+      "is",
+      "were"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Many!"
     },
@@ -1498,12 +1498,12 @@
      "t": "mc",
      "q": "____ there any stores? No, there weren't.",
      "o": [
-      "Were",
       "Was",
       "Are",
+      "Were",
       "Did"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "stores = plural."
     },
@@ -1553,12 +1553,12 @@
      "t": "mc",
      "q": "In the old apartment, there weren't any other ____.",
      "o": [
-      "rooms",
       "books",
       "lights",
-      "shelves"
+      "shelves",
+      "rooms"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Only one room."
     },
@@ -1584,12 +1584,12 @@
      "t": "mc",
      "q": "In the new apartment, there are some books on a ____.",
      "o": [
-      "shelf",
       "floor",
+      "shelf",
       "roof",
       "wall"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "For books."
     },

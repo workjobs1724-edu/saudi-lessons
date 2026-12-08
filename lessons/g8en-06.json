@@ -81,12 +81,12 @@
      "t": "mc",
      "q": "Where can you see dinosaurs?",
      "o": [
-      "The Museum of Natural History",
       "The Museum of Contemporary Art",
+      "The Museum of Natural History",
       "The Islamic Heritage Museum",
       "The Sports Museum"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "The Jurassic Experience."
     },
@@ -94,12 +94,12 @@
      "t": "mc",
      "q": "Where can you learn about calligraphy?",
      "o": [
-      "The Islamic Heritage Museum",
       "The Science Museum",
       "The Natural History Museum",
+      "The Islamic Heritage Museum",
       "The Art Museum"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Art of the Pen."
     },
@@ -107,12 +107,12 @@
      "t": "mc",
      "q": "The Jurassic Experience is closed on ____.",
      "o": [
-      "Saturdays",
       "Sundays",
       "Mondays",
-      "Fridays"
+      "Fridays",
+      "Saturdays"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the guide."
     },
@@ -120,12 +120,12 @@
      "t": "mc",
      "q": "Tickets for the Jurassic Experience are $5. Students are ____.",
      "o": [
-      "free",
       "$5",
+      "free",
       "$8",
       "$11"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Students free."
     }
@@ -135,12 +135,12 @@
      "t": "mc",
      "q": "Which exhibit has a special discount for school groups?",
      "o": [
-      "Art of the Pen",
       "The World of Miro",
+      "Art of the Pen",
       "The Jurassic Experience",
       "The Sky's Not the Limit"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Calligraphy."
     },
@@ -148,12 +148,12 @@
      "t": "mc",
      "q": "Where can you shake hands with a moving robot?",
      "o": [
-      "Robotics",
       "Navigation",
+      "Robotics",
       "Transportation",
       "Electricity"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Robots."
     },
@@ -161,12 +161,12 @@
      "t": "mc",
      "q": "Planetarium shows are at ____.",
      "o": [
-      "6 p.m. and 7 p.m.",
       "10 a.m.",
       "9 a.m.",
-      "5 p.m."
+      "5 p.m.",
+      "6 p.m. and 7 p.m."
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "From the guide."
     },
@@ -214,12 +214,12 @@
      "t": "mc",
      "q": "The Sky's Not the Limit is about ____.",
      "o": [
-      "technology",
       "dinosaurs",
       "calligraphy",
+      "technology",
       "art"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Past, present, future."
     },
@@ -340,12 +340,12 @@
      "t": "mc",
      "q": "They really ____ much better. (be)",
      "o": [
-      "were",
       "was",
       "are",
-      "did"
+      "did",
+      "were"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "They + were."
     },
@@ -353,12 +353,12 @@
      "t": "mc",
      "q": "What ____ the food like? It was Indian.",
      "o": [
-      "was",
       "were",
+      "was",
       "is",
       "did"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Food = it."
     },
@@ -394,12 +394,12 @@
      "t": "mc",
      "q": "The team ____ a fantastic game. (play)",
      "o": [
-      "played",
       "play",
       "playing",
-      "plays"
+      "plays",
+      "played"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "-ed."
     },
@@ -407,12 +407,12 @@
      "t": "mc",
      "q": "Did they win the game? Yes, they ____ by one goal.",
      "o": [
-      "won",
       "win",
       "winning",
+      "won",
       "wins"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "win-won."
     },
@@ -420,12 +420,12 @@
      "t": "mc",
      "q": "He wanted to travel to the future, but something happened, and he ____ back to the age of the dinosaurs.",
      "o": [
-      "went",
       "goed",
       "goes",
+      "went",
       "gone"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "go-went."
     },
@@ -568,12 +568,12 @@
      "t": "mc",
      "q": "Which word has the /t/ ending?",
      "o": [
-      "watched",
       "played",
+      "watched",
       "visited",
       "happened"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Like liked."
     },
@@ -581,12 +581,12 @@
      "t": "mc",
      "q": "Which word has the /ɪd/ ending?",
      "o": [
-      "needed",
       "played",
       "liked",
-      "missed"
+      "missed",
+      "needed"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "An extra syllable."
     },
@@ -594,12 +594,12 @@
      "t": "mc",
      "q": "A review gives ____.",
      "o": [
-      "an opinion",
       "a price",
       "a ticket",
-      "a menu"
+      "a menu",
+      "an opinion"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Good or bad."
     },
@@ -619,12 +619,12 @@
      "t": "mc",
      "q": "Which word has the /d/ ending?",
      "o": [
-      "played",
       "watched",
+      "played",
       "visited",
       "liked"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Like happened."
     },
@@ -632,12 +632,12 @@
      "t": "mc",
      "q": "The reporter talks about the football game, the restaurant, the art exhibit and ____.",
      "o": [
-      "the new shopping mall",
       "the school",
       "the hospital",
+      "the new shopping mall",
       "the airport"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the listening."
     },
@@ -677,12 +677,12 @@
      "t": "mc",
      "q": "An event is ____.",
      "o": [
-      "something that happens, like a game",
       "a kind of food",
       "a place",
-      "a person"
+      "a person",
+      "something that happens, like a game"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Happening."
     },
@@ -780,12 +780,12 @@
      "t": "mc",
      "q": "Where was Walid last night?",
      "o": [
-      "At home studying",
       "At the pizzeria",
       "At the mall",
+      "At home studying",
       "At a game"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -806,12 +806,12 @@
      "t": "mc",
      "q": "Why did Majid call him?",
      "o": [
-      "He had invitations for the opening of a new pizzeria",
       "He needed help with homework",
       "He wanted a pizza recipe",
+      "He had invitations for the opening of a new pizzeria",
       "He was lost"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Vesuvius."
     },
@@ -819,12 +819,12 @@
      "t": "mc",
      "q": "What was the restaurant like?",
      "o": [
-      "Like the inside of a volcano",
       "Like a garden",
       "Like a museum",
+      "Like the inside of a volcano",
       "Like a ship"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Vesuvius."
     }
@@ -847,12 +847,12 @@
      "t": "mc",
      "q": "What was the service like?",
      "o": [
-      "Great",
       "Slow",
+      "Great",
       "Terrible",
       "Bad"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the conversation."
     },
@@ -873,12 +873,12 @@
      "t": "mc",
      "q": "That's too bad shows ____.",
      "o": [
-      "you're sorry about what the speaker said",
       "you're happy",
       "you're hungry",
+      "you're sorry about what the speaker said",
       "you're angry"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -1020,12 +1020,12 @@
      "t": "mc",
      "q": "Calligraphy means ____.",
      "o": [
-      "beautiful writing",
       "fast writing",
+      "beautiful writing",
       "old books",
       "printing"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the text."
     },
@@ -1033,12 +1033,12 @@
      "t": "mc",
      "q": "The true beauty of calligraphy is that it writes ____.",
      "o": [
-      "the holy words of the Qur'an",
       "letters to friends",
       "shopping lists",
+      "the holy words of the Qur'an",
       "signs"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "How the art started."
     },
@@ -1046,12 +1046,12 @@
      "t": "mc",
      "q": "One of the oldest styles is ____.",
      "o": [
-      "Kufic",
       "Diwani",
+      "Kufic",
       "Naskh",
       "Farsi"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Geometric letters."
     },
@@ -1087,12 +1087,12 @@
      "t": "mc",
      "q": "The script of the Saudi Arabian flag is ____.",
      "o": [
-      "Thuluth",
       "Kufic",
+      "Thuluth",
       "Naskh",
       "Diwani"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1100,12 +1100,12 @@
      "t": "mc",
      "q": "Which scripts are common in printing and handwriting?",
      "o": [
-      "Naskh and Ruq'ah",
       "Kufic and Farsi",
       "Thuluth and Diwani",
+      "Naskh and Ruq'ah",
       "Farsi and Kufic"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Smaller and easier."
     },
@@ -1113,12 +1113,12 @@
      "t": "mc",
      "q": "Farsi or Ta'liq means ____.",
      "o": [
-      "hanging",
       "beautiful",
       "fast",
+      "hanging",
       "old"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1148,12 +1148,12 @@
      "t": "mc",
      "q": "How many main styles of Arabic calligraphy are there?",
      "o": [
-      "Six",
       "Four",
+      "Six",
       "Two",
       "Ten"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1260,12 +1260,12 @@
      "t": "mc",
      "q": "While the jockeys paraded past us, one horse jumped up. The horse was named ____.",
      "o": [
-      "Prince",
       "Thunder",
       "King",
+      "Prince",
       "Star"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     },
@@ -1286,12 +1286,12 @@
      "t": "mc",
      "q": "Suddenly the crowd was ____.",
      "o": [
-      "silent",
       "loud",
+      "silent",
       "angry",
       "gone"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Before the start."
     },
@@ -1299,12 +1299,12 @@
      "t": "mc",
      "q": "Prince was the winner by two ____.",
      "o": [
-      "lengths",
       "minutes",
       "meters",
+      "lengths",
       "necks"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "From the text."
     }
@@ -1314,12 +1314,12 @@
      "t": "mc",
      "q": "An exclamation point (!) shows ____.",
      "o": [
-      "strong feelings",
       "a question",
+      "strong feelings",
       "the end",
       "a list"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "Like shouting."
     },
@@ -1327,12 +1327,12 @@
      "t": "mc",
      "q": "We put quotation marks around ____.",
      "o": [
-      "the exact words a person says",
       "names of places",
       "all verbs",
+      "the exact words a person says",
       "long words"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Exact words."
     },
@@ -1395,12 +1395,12 @@
      "t": "mc",
      "q": "I said to my father, That's the winner! The quotation marks show ____.",
      "o": [
-      "his exact words",
       "a title",
+      "his exact words",
       "a place",
       "a mistake"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "What he said."
     },
@@ -1548,12 +1548,12 @@
      "t": "mc",
      "q": "The new pizzeria is ____ popular. (extremely / completely)",
      "o": [
-      "extremely",
       "completely",
       "absolutely",
-      "totally"
+      "totally",
+      "extremely"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "متوسط",
      "hint": "Popular is not a strong adjective."
     },
@@ -1574,12 +1574,12 @@
      "t": "mc",
      "q": "The Red Hot special is absolutely ____.",
      "o": [
-      "delicious",
       "tasty",
       "good",
+      "delicious",
       "salty"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Strong adjective with absolutely."
     },
@@ -1602,12 +1602,12 @@
      "t": "mc",
      "q": "Which means very bad?",
      "o": [
-      "awful",
       "delicious",
       "brilliant",
+      "awful",
       "huge"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "Strong adjective."
     },
@@ -1615,12 +1615,12 @@
      "t": "mc",
      "q": "Which means very tasty?",
      "o": [
-      "delicious",
       "awful",
       "tiny",
-      "certain"
+      "certain",
+      "delicious"
      ],
-     "a": 0,
+     "a": 3,
      "lvl": "سهل",
      "hint": "Strong adjective."
     },
@@ -1628,12 +1628,12 @@
      "t": "mc",
      "q": "The exhibit was very good. Rewrite with a strong adjective: The exhibit was ____.",
      "o": [
-      "fantastic",
       "very fantastic",
       "absolutely good",
+      "fantastic",
       "quite good enough"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "No very."
     },
@@ -1677,12 +1677,12 @@
      "t": "mc",
      "q": "The food was very bad. Rewrite: The food was ____.",
      "o": [
-      "awful",
       "very awful",
+      "awful",
       "absolutely bad",
       "quite bad enough"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Strong adjective, no very."
     },

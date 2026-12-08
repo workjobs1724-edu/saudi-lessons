@@ -91,12 +91,12 @@
           "t": "mc",
           "q": "Mr. Morris is a driving instructor, ____?",
           "o": [
-            "isn't he",
             "is he",
             "doesn't he",
-            "wasn't he"
+            "wasn't he",
+            "isn't he"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "Positive statement, negative tag."
         },
@@ -114,12 +114,12 @@
           "t": "mc",
           "q": "Khalid isn't careful when he drives. He doesn't drive ____.",
           "o": [
-            "carefully",
             "careful",
             "care",
+            "carefully",
             "caring"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "متوسط",
           "hint": "An adverb."
         },
@@ -127,12 +127,12 @@
           "t": "mc",
           "q": "Mariam is a good writer. She writes very ____.",
           "o": [
-            "well",
             "good",
+            "well",
             "goodly",
             "best"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "good → well."
         }
@@ -142,12 +142,12 @@
           "t": "mc",
           "q": "In the story, the other driver was talking on his:",
           "o": [
-            "cell phone",
             "radio",
             "map",
-            "passenger"
+            "passenger",
+            "cell phone"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "That's why he crashed."
         },
@@ -204,12 +204,12 @@
           "t": "mc",
           "q": "Ahmed likes extreme sports. He enjoys living ____.",
           "o": [
-            "dangerously",
             "dangerous",
             "danger",
-            "dangers"
+            "dangers",
+            "dangerously"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "An adverb."
         },
@@ -323,12 +323,12 @@
           "t": "mc",
           "q": "Aptitude tests help people decide on:",
           "o": [
-            "a career path",
             "a holiday",
             "a car",
+            "a career path",
             "a house"
           ],
-          "a": 0,
+          "a": 2,
           "lvl": "سهل",
           "hint": "Or a career change."
         },
@@ -346,12 +346,12 @@
           "t": "mc",
           "q": "IQ stands for:",
           "o": [
-            "Intelligence Quotient",
             "Intelligent Questions",
+            "Intelligence Quotient",
             "Internal Quality",
             "Idea Quotient"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "سهل",
           "hint": "The abbreviation."
         },
@@ -374,12 +374,12 @@
           "t": "mc",
           "q": "A score over 130 shows:",
           "o": [
-            "exceptional intelligence",
             "average ability",
+            "exceptional intelligence",
             "low ability",
             "nothing"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "A genius."
         },
@@ -404,12 +404,12 @@
           "t": "mc",
           "q": "Which is NOT an IQ test area?",
           "o": [
-            "personality",
             "mathematical reasoning",
+            "personality",
             "memory",
             "language ability"
           ],
-          "a": 0,
+          "a": 1,
           "lvl": "متوسط",
           "hint": "IQ measures logic."
         },
@@ -605,12 +605,12 @@
           "t": "mc",
           "q": "In the chant, the boy is:",
           "o": [
-            "still in high school",
             "a graduate",
             "a teacher",
-            "a pilot"
+            "a pilot",
+            "still in high school"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "سهل",
           "hint": "Sixteen and a half."
         },
@@ -667,12 +667,12 @@
           "t": "mc",
           "q": "A 'vocation' is a type of:",
           "o": [
-            "job",
             "holiday",
             "school",
-            "test"
+            "test",
+            "job"
           ],
-          "a": 0,
+          "a": 3,
           "lvl": "متوسط",
           "hint": "A profession."
         },
