@@ -1,0 +1,1965 @@
+{
+ "2": [
+  {
+   "id": "g2en2_01_03",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Unit 1: Wild Animals",
+   "title": "Rhythms and Phonics: Animal Chant, o, u, oo, ea and final s",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 4-5, 8-9, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can chant the Animal Chant",
+    "I can match o and o_e, u and u_e, oo and ea words",
+    "I can read words that end in s"
+   ],
+   "hook": {
+    "q": "In the chant, what do we catch a monkey by?",
+    "a": "By the toes!"
+   },
+   "vocab": [
+    [
+     "monkey",
+     "an animal that climbs trees"
+    ],
+    [
+     "trunk",
+     "an elephant's long nose"
+    ],
+    [
+     "tail",
+     "the part at the back of an animal"
+    ],
+    [
+     "peach",
+     "a soft fruit"
+    ],
+    [
+     "bread",
+     "food made from flour"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Animal Chant",
+     "b": [
+      "I will catch a monkey, by the toes",
+      "I will catch an elephant, by the trunk",
+      "I will catch a tiger, by the tail",
+      "I will catch a snake, by the head",
+      "I will catch a bear, by the nose"
+     ]
+    },
+    {
+     "h": "Sounds and Letters: o and o_e",
+     "b": [
+      "o: octopus, fox",
+      "o_e: rose, rope"
+     ]
+    },
+    {
+     "h": "Phonics: u, u_e, oo, ea",
+     "b": [
+      "u: cup, bus, duck",
+      "u_e: cube, uniform, huge",
+      "oo: food, foot, book, moon, boot, cook",
+      "ea: head, feather, bread / read, peach, meat"
+     ]
+    },
+    {
+     "h": "Final s",
+     "b": [
+      "arms, trunks, noses",
+      "hippos, crocodiles, snakes, elephants, dresses, faces"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "We catch an elephant by the:",
+     "o": [
+      "toes",
+      "trunk",
+      "tail",
+      "nose"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has o_e?",
+     "o": [
+      "rose",
+      "fox",
+      "octopus",
+      "cup"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the sound u_e like cube?",
+     "o": [
+      "bus",
+      "duck",
+      "huge",
+      "cup"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "We catch a tiger by the ______.",
+     "a": "tail",
+     "acc": [
+      "tail"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "We catch a snake by the:",
+     "o": [
+      "head",
+      "toes",
+      "trunk",
+      "nose"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "We catch a bear by the:",
+     "o": [
+      "tail",
+      "head",
+      "nose",
+      "toes"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has o_e?",
+     "o": [
+      "fox",
+      "rope",
+      "octopus",
+      "box"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has ea like bread?",
+     "o": [
+      "feather",
+      "peach",
+      "meat",
+      "food"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has oo like book?",
+     "o": [
+      "moon",
+      "boot",
+      "food",
+      "cook"
+     ],
+     "a": 3,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Hippos, snakes, and faces all end with the letter s.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word has u like duck?",
+     "o": [
+      "cup",
+      "cube",
+      "huge",
+      "rose"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Octopus has the o sound like fox.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "We catch a monkey by the ______.",
+     "a": "toes",
+     "acc": [
+      "toes"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Chant: I will catch a monkey by the toes",
+    "o and o_e: fox, rose",
+    "oo: book, food",
+    "Words with s: hippos, snakes, faces"
+   ],
+   "teacher": {
+    "materials": "Pictures of animals, word cards",
+    "flow": "Chant and mime (10 min), Sounds and Letters (10), Phonics pages 8-9 (15), Fun Time game (10); needs a teacher check",
+    "misconceptions": "Mixing the short and long oo sounds",
+    "diff": "Support: point and say with picture cards. Challenge: write the missing letters in words"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_02_03",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Unit 2: From Here to There",
+   "title": "Rhythms and Phonics: When You See a Red Light and bl, cl, fl, gl, pl",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 12-13, 16-17, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can chant When You See a Red Light and do the actions",
+    "I can read and write bl, cl, fl, gl, pl words"
+   ],
+   "hook": {
+    "q": "What do you do when you see a red light?",
+    "a": "Stop!"
+   },
+   "vocab": [
+    [
+     "red light",
+     "a traffic light that means stop"
+    ],
+    [
+     "yellow light",
+     "a traffic light that means wait"
+    ],
+    [
+     "green light",
+     "a traffic light that means go"
+    ],
+    [
+     "flag",
+     "a piece of cloth with colors on it"
+    ],
+    [
+     "plant",
+     "a living thing that grows in soil"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "When You See a Red Light",
+     "b": [
+      "red light: stop",
+      "yellow light: wait",
+      "green light: go"
+     ]
+    },
+    {
+     "h": "Sounds and Letters",
+     "b": [
+      "The chant sounds: ship, chip, slip",
+      "Listen, say, and number the words"
+     ]
+    },
+    {
+     "h": "Phonics: bl, cl, fl, gl, pl",
+     "b": [
+      "bl: black",
+      "cl: clock",
+      "fl: flag",
+      "gl: glass",
+      "pl: plant"
+     ]
+    },
+    {
+     "h": "Picture Puzzle",
+     "b": [
+      "Write five words from the photos",
+      "Use the first letters: b, b, p, c, b"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "A green light says:",
+     "o": [
+      "Go!",
+      "Stop!",
+      "Wait!",
+      "Hurry!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "A yellow light says:",
+     "o": [
+      "Stop!",
+      "Wait!",
+      "Go!",
+      "Run!"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with bl?",
+     "o": [
+      "flag",
+      "plant",
+      "black",
+      "glass"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A red light says ______.",
+     "a": "stop",
+     "acc": [
+      "stop"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "A red light says:",
+     "o": [
+      "Stop!",
+      "Go!",
+      "Wait!",
+      "Jump!"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with fl?",
+     "o": [
+      "clock",
+      "flag",
+      "glass",
+      "plate"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with pl?",
+     "o": [
+      "black",
+      "clock",
+      "plant",
+      "flag"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with gl?",
+     "o": [
+      "plant",
+      "clock",
+      "flag",
+      "glass"
+     ],
+     "a": 3,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with cl?",
+     "o": [
+      "black",
+      "clock",
+      "flag",
+      "plant"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Glass starts with gl.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word starts with pl?",
+     "o": [
+      "plant",
+      "glass",
+      "black",
+      "clock"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Clock starts with fl.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "When you see a green light, you ______.",
+     "a": "go",
+     "acc": [
+      "go"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Red light: stop; yellow light: wait; green light: go",
+    "bl: black; cl: clock; fl: flag; gl: glass; pl: plant"
+   ],
+   "teacher": {
+    "materials": "Red, yellow, and green cards",
+    "flow": "Chant with actions (10 min), Sounds and Letters (10), Phonics page 16 (15), Fun Time puzzle (10); needs a teacher check",
+    "misconceptions": "Reading two letters as separate sounds",
+    "diff": "Support: cards with pictures. Challenge: write missing letters"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_03_03",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Unit 3: My House",
+   "title": "Rhythms and Phonics: Where's the Boy? and short o and u",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 20-21, 24-25, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can chant Where's the Boy?",
+    "I can ask Where's ...? and answer In the ...",
+    "I can read and spell three-letter words with o and u"
+   ],
+   "hook": {
+    "q": "How do you ask where someone is?",
+    "a": "Where's ...?"
+   },
+   "vocab": [
+    [
+     "where",
+     "a word to ask about a place"
+    ],
+    [
+     "ox",
+     "a big farm animal"
+    ],
+    [
+     "box",
+     "a container"
+    ],
+    [
+     "fun",
+     "something enjoyable"
+    ],
+    [
+     "sun",
+     "the star that gives us light"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Where's the Boy?",
+     "b": [
+      "Where's ...? In the ...",
+      "He's in the bathroom",
+      "Where is = Where's; He is = He's"
+     ]
+    },
+    {
+     "h": "Sounds and Letters",
+     "b": [
+      "Words: prize, fries, present, frog"
+     ]
+    },
+    {
+     "h": "The Ox Story: o and u",
+     "b": [
+      "ox, box, hot, not",
+      "fun, sun"
+     ]
+    },
+    {
+     "h": "Speed-reading",
+     "b": [
+      "dot, not, hot, ox, fox, box",
+      "nut, but, cut, sun, fun, run"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Where is = ?",
+     "o": [
+      "Where he",
+      "Whose",
+      "Where's",
+      "Where do"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has o like ox?",
+     "o": [
+      "box",
+      "sun",
+      "fun",
+      "nut"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has u like sun?",
+     "o": [
+      "hot",
+      "run",
+      "fox",
+      "dot"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "How do you spell ox? o-___.",
+     "a": "x",
+     "acc": [
+      "x"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word has o?",
+     "o": [
+      "hot",
+      "cut",
+      "but",
+      "run"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has u?",
+     "o": [
+      "not",
+      "fox",
+      "fun",
+      "box"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "He is = ?",
+     "o": [
+      "His",
+      "He's",
+      "He do",
+      "Her"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Where's Hashim? He's in the ______.",
+     "o": [
+      "bathroom",
+      "hot",
+      "sun",
+      "nut"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word rhymes with sun?",
+     "o": [
+      "not",
+      "fox",
+      "run",
+      "dot"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Fox has the o sound like ox.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word rhymes with hot?",
+     "o": [
+      "not",
+      "nut",
+      "run",
+      "cut"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Fun has the o sound.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "How do you spell sun? s-u-___.",
+     "a": "n",
+     "acc": [
+      "n"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Where's ...? In the ...",
+    "o words: ox, box, hot, not",
+    "u words: fun, sun, run"
+   ],
+   "teacher": {
+    "materials": "Picture of rooms in a house, word cards",
+    "flow": "Chant (10 min), Sounds and Letters (10), The Ox Story page 24 (15), Speed-reading (10); needs a teacher check",
+    "misconceptions": "Mixing o and u in short words",
+    "diff": "Support: clap the three sounds. Challenge: spell more three-letter words"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_04_03",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Unit 4: My Things",
+   "title": "Rhythms and Phonics: Things on My Desk, sm, sn, sp, sw and A Funny Day",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 28-29, 32-33, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can chant Things on My Desk",
+    "I can ask Can I use your ...?",
+    "I can read sm, sn, sp, sw words and count 40 to 100"
+   ],
+   "hook": {
+    "q": "What can you ask to borrow a pen?",
+    "a": "Can I use your pen?"
+   },
+   "vocab": [
+    [
+     "pencil",
+     "a tool for writing"
+    ],
+    [
+     "scissors",
+     "a tool for cutting paper"
+    ],
+    [
+     "eraser",
+     "a tool that rubs out pencil marks"
+    ],
+    [
+     "snail",
+     "a small animal with a shell"
+    ],
+    [
+     "spider",
+     "an animal with eight legs"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Things on My Desk",
+     "b": [
+      "Pens and pencils",
+      "Paper and glue",
+      "Scissors and erasers",
+      "Candy for you"
+     ]
+    },
+    {
+     "h": "Sounds and Letters: sm and sn",
+     "b": [
+      "sm: smile, small",
+      "sn: snail, snack"
+     ]
+    },
+    {
+     "h": "Phonics: sp and sw",
+     "b": [
+      "sp: spider",
+      "sw: sweater"
+     ]
+    },
+    {
+     "h": "A Funny Day",
+     "b": [
+      "Read the story: a fat cat, a fat hen, a fat fox, a fat bug",
+      "Count from 40 to 100"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Ask to borrow scissors:",
+     "o": [
+      "Can I use your scissors?",
+      "Where's the boy?",
+      "What's this?",
+      "I like it"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has sm?",
+     "o": [
+      "snail",
+      "smile",
+      "spider",
+      "sweater"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has sw?",
+     "o": [
+      "spider",
+      "small",
+      "sweater",
+      "snack"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "A snail is ______ and quiet.",
+     "a": "small",
+     "acc": [
+      "small"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word starts with sn?",
+     "o": [
+      "snack",
+      "smile",
+      "spider",
+      "sweater"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with sp?",
+     "o": [
+      "sweater",
+      "spider",
+      "snail",
+      "small"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with sw?",
+     "o": [
+      "spider",
+      "smile",
+      "sweater",
+      "snail"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The answer to Can I use your eraser? is:",
+     "o": [
+      "Here you go.",
+      "Where's it?",
+      "It's big.",
+      "I'm ten."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "After 49 comes:",
+     "o": [
+      "50",
+      "60",
+      "40",
+      "45"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Spider starts with sp.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word starts with sm?",
+     "o": [
+      "small",
+      "sweater",
+      "spider",
+      "snail"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Sweater starts with sn.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Here ______ go.",
+     "a": "you",
+     "acc": [
+      "you"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Things on My Desk chant",
+    "Can I use your ...?",
+    "sm, sn, sp, sw words",
+    "Count 40 to 100"
+   ],
+   "teacher": {
+    "materials": "Desk items, number cards",
+    "flow": "Chant (10 min), Sounds and Letters (10), Phonics page 32 (15), Fun Time number game (10); needs a teacher check",
+    "misconceptions": "Mixing sn and sm",
+    "diff": "Support: picture cards. Challenge: write the missing letters"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_05_03",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Unit 5: My Day, Animals, Places",
+   "title": "Rhythms and Phonics: Which animal is it?, weather, ee, ea and irregular plurals",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 36-37, 40-41, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can ask and answer with can and can't about animals",
+    "I can talk about the weather",
+    "I can read ee and ea words and irregular plurals"
+   ],
+   "hook": {
+    "q": "Can ostriches fly?",
+    "a": "No, they can't. They can run!"
+   },
+   "vocab": [
+    [
+     "sunny",
+     "with lots of sun"
+    ],
+    [
+     "cloudy",
+     "with many clouds"
+    ],
+    [
+     "rainy",
+     "with rain"
+    ],
+    [
+     "snowy",
+     "with snow"
+    ],
+    [
+     "teeth",
+     "more than one tooth"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Which animal is it?",
+     "b": [
+      "Can ostriches run? Yes. Can they fly? No.",
+      "Ostriches can run but they can't fly",
+      "Can kangaroos fly? Can they jump?",
+      "Can polar bears swim?"
+     ]
+    },
+    {
+     "h": "Weather",
+     "b": [
+      "sunny, cloudy, rainy, snowy",
+      "Talk about the weather in summer, autumn, winter, spring"
+     ]
+    },
+    {
+     "h": "ee and ea",
+     "b": [
+      "ee: sleep",
+      "ea: read",
+      "ea: head"
+     ]
+    },
+    {
+     "h": "Irregular plurals",
+     "b": [
+      "man, men; woman, women; child, children",
+      "What's that? It's a tooth. What are those? They're teeth."
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Can ostriches fly?",
+     "o": [
+      "No, they can't.",
+      "Yes, they can.",
+      "It's sunny.",
+      "They're teeth."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has ee?",
+     "o": [
+      "read",
+      "sleep",
+      "head",
+      "tooth"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The plural of woman is:",
+     "o": [
+      "womans",
+      "woman",
+      "women",
+      "wimen"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "It's ______ and cold. (snowy)",
+     "a": "snowy",
+     "acc": [
+      "snowy"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Ostriches can run but they can't:",
+     "o": [
+      "fly",
+      "run",
+      "jump",
+      "walk"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "The plural of child is:",
+     "o": [
+      "childs",
+      "childes",
+      "children",
+      "child"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has ea like head?",
+     "o": [
+      "head",
+      "sleep",
+      "tooth",
+      "teeth"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "What are those?",
+     "o": [
+      "It's a tooth.",
+      "They're teeth.",
+      "It's sunny.",
+      "He's a man."
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which weather word means with rain?",
+     "o": [
+      "rainy",
+      "sunny",
+      "snowy",
+      "cloudy"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "The plural of man is men.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "The plural of tooth is:",
+     "o": [
+      "teeth",
+      "tooths",
+      "tooth",
+      "teeths"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Sleep has the letters ee.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "What's that? It's a ______. (one tooth)",
+     "a": "tooth",
+     "acc": [
+      "tooth"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "can and can't for animals",
+    "sunny, cloudy, rainy, snowy",
+    "ee and ea words",
+    "man, men; woman, women; child, children"
+   ],
+   "teacher": {
+    "materials": "Animal pictures, weather cards",
+    "flow": "Chant (10 min), weather talk (10), Phonics page 40 (15), Places and house game (10); needs a teacher check",
+    "misconceptions": "Adding s to irregular plurals",
+    "diff": "Support: matching cards. Challenge: write sentences with can and can't"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_06_01",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Phonics Practice",
+   "title": "Phonics Practice 1: -s endings, bl and pl, oo, gr gl cr cl",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 42-45, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can say /s/, /z/ and /ɪz/ endings",
+    "I can read bl, pl, gr, gl, cr, cl words",
+    "I can tell short and long oo"
+   ],
+   "hook": {
+    "q": "What word do you hear first in grass?",
+    "a": "gr"
+   },
+   "vocab": [
+    [
+     "carrots",
+     "more than one carrot"
+    ],
+    [
+     "plane",
+     "a vehicle that flies"
+    ],
+    [
+     "blouse",
+     "a shirt for girls"
+    ],
+    [
+     "crab",
+     "a sea animal with claws"
+    ],
+    [
+     "moon",
+     "it shines at night"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Words with -s ending",
+     "b": [
+      "/s/: carrots",
+      "/z/: pizzas",
+      "/ɪz/: oranges"
+     ]
+    },
+    {
+     "h": "bl and pl",
+     "b": [
+      "bl: blouse, black, blue",
+      "pl: plane, plate, play"
+     ]
+    },
+    {
+     "h": "Short and long oo",
+     "b": [
+      "short oo: book, foot, cook",
+      "long oo: zoo, moon, spoon"
+     ]
+    },
+    {
+     "h": "gr, gl, cr, cl",
+     "b": [
+      "gr: grass, green",
+      "gl: glass",
+      "cr: crab, crayon",
+      "cl: class, clay"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word starts with bl?",
+     "o": [
+      "plane",
+      "blouse",
+      "glass",
+      "crab"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which has short oo like book?",
+     "o": [
+      "foot",
+      "moon",
+      "zoo",
+      "spoon"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with cr?",
+     "o": [
+      "class",
+      "grass",
+      "crab",
+      "glass"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Plane starts with b or pl? Write: ______",
+     "a": "pl",
+     "acc": [
+      "pl"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word starts with pl?",
+     "o": [
+      "plane",
+      "blouse",
+      "black",
+      "blue"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long oo?",
+     "o": [
+      "book",
+      "cook",
+      "moon",
+      "foot"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with gl?",
+     "o": [
+      "grass",
+      "glue",
+      "green",
+      "crab"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with cl?",
+     "o": [
+      "class",
+      "crab",
+      "grass",
+      "glass"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word means more than one orange?",
+     "o": [
+      "oranges",
+      "orange",
+      "orangs",
+      "oranj"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Cook has the short oo sound.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word starts with gr?",
+     "o": [
+      "green",
+      "glass",
+      "glue",
+      "class"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Zoo has the short oo sound.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Crab starts with c and then ______.",
+     "a": "r",
+     "acc": [
+      "r"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "-s endings: /s/, /z/, /ɪz/",
+    "bl, pl, gr, gl, cr, cl",
+    "short oo and long oo"
+   ],
+   "teacher": {
+    "materials": "Picture cards",
+    "flow": "Listen, point, and say (15 min), write and check (20), review (10); needs a teacher check",
+    "misconceptions": "Confusing gr and gl",
+    "diff": "Support: picture-word matching. Challenge: write more words"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_06_02",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Phonics Practice",
+   "title": "Phonics Practice 2: fl fr dr tr, br pr, wh w h ph, sm sn st sl",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 46-49, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can read fl, fr, dr, tr, br, pr words",
+    "I can find silent w and h and the ph sound",
+    "I can read sm, sn, st, sl words"
+   ],
+   "hook": {
+    "q": "Which two letters begin the word whale?",
+    "a": "wh"
+   },
+   "vocab": [
+    [
+     "flag",
+     "a piece of cloth with colors on it"
+    ],
+    [
+     "fruit",
+     "apples and oranges are fruit"
+    ],
+    [
+     "bridge",
+     "it goes over a river"
+    ],
+    [
+     "whale",
+     "a very big sea animal"
+    ],
+    [
+     "phone",
+     "you can call people with it"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "fl, fr, dr, tr",
+     "b": [
+      "fl: flag",
+      "fr: fruit, frog, friends, flower",
+      "dr: dress, drink",
+      "tr: tree, truck, train"
+     ]
+    },
+    {
+     "h": "br and pr",
+     "b": [
+      "br: bridge, bread, brown",
+      "pr: prize, present, prince"
+     ]
+    },
+    {
+     "h": "wh, w, h, ph",
+     "b": [
+      "w: walk",
+      "wh: whale",
+      "h: hose",
+      "wh: whose",
+      "ph: phone, photo"
+     ]
+    },
+    {
+     "h": "sm, sn, st, sl",
+     "b": [
+      "sm: smile",
+      "sn: snail, snorkel",
+      "st: stop",
+      "sl: slot, sleep"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word starts with fr?",
+     "o": [
+      "flag",
+      "frog",
+      "train",
+      "tree"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with tr?",
+     "o": [
+      "dress",
+      "drink",
+      "truck",
+      "flag"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with br?",
+     "o": [
+      "bread",
+      "prize",
+      "present",
+      "prince"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Phone starts with ______. (ph)",
+     "a": "ph",
+     "acc": [
+      "ph"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word starts with dr?",
+     "o": [
+      "drink",
+      "tree",
+      "truck",
+      "train"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with pr?",
+     "o": [
+      "bread",
+      "prize",
+      "brown",
+      "bridge"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with sn?",
+     "o": [
+      "smile",
+      "stop",
+      "snail",
+      "sleep"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has the ph sound like f?",
+     "o": [
+      "photo",
+      "whale",
+      "white",
+      "walk"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word starts with st?",
+     "o": [
+      "slot",
+      "smile",
+      "snail",
+      "stop"
+     ],
+     "a": 3,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Whale starts with wh.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word starts with sl?",
+     "o": [
+      "sleep",
+      "stop",
+      "smile",
+      "snail"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Phone starts with wh.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Smile starts with ______. (sm)",
+     "a": "sm",
+     "acc": [
+      "sm"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "fl, fr, dr, tr; br, pr",
+    "wh, w, h, ph",
+    "sm, sn, st, sl"
+   ],
+   "teacher": {
+    "materials": "Picture cards, word cards",
+    "flow": "Listen, point, and say (15 min), circle and write (20), snorkel chant (10); needs a teacher check",
+    "misconceptions": "Reading wh as w only",
+    "diff": "Support: picture matching. Challenge: tongue twister page 47"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  },
+  {
+   "id": "g2en2_06_03",
+   "grade": 2,
+   "subject": "English",
+   "lang": "en",
+   "term": 2,
+   "unit": "Phonics Practice",
+   "title": "Phonics Practice 3: blend review and long vowel sounds",
+   "src": "Self-written based on We Can! Student's Book 2, Part 2 (1448H edition, Ministry of Education), pages 50-51, as read from the official PDF listed on books.shawahid.sa; needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "I can write and read blend words",
+    "I can sort long o, u, i, e, a words"
+   ],
+   "hook": {
+    "q": "Which word has a long o sound: go or cat?",
+    "a": "go"
+   },
+   "vocab": [
+    [
+     "crayon",
+     "a colored pencil made of wax"
+    ],
+    [
+     "fresh",
+     "just made or picked"
+    ],
+    [
+     "frog",
+     "a green animal that jumps"
+    ],
+    [
+     "tomato",
+     "a red vegetable-fruit"
+    ],
+    [
+     "sky",
+     "above us"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "Write the words and read",
+     "b": [
+      "flag, green, fresh, black, swan, clock",
+      "frog, fruit, crayon, brown"
+     ]
+    },
+    {
+     "h": "Chant: The wheels on the bus",
+     "b": [
+      "The wheels on the bus go round and round",
+      "The driver says, Move on back!"
+     ]
+    },
+    {
+     "h": "Long o and long u",
+     "b": [
+      "Long o: go, show, no, snow, so, tomato",
+      "Long u: glue, blue"
+     ]
+    },
+    {
+     "h": "Long i, e, a",
+     "b": [
+      "Long i: pie, bye, dry, sky",
+      "Long e: me, piece, donkey",
+      "Long a: shake, break, steak, weight"
+     ]
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "Which word has long o?",
+     "o": [
+      "glue",
+      "snow",
+      "pie",
+      "me"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long i?",
+     "o": [
+      "dry",
+      "go",
+      "blue",
+      "shake"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long a?",
+     "o": [
+      "me",
+      "dry",
+      "shake",
+      "glue"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Crayon starts with c and then ______.",
+     "a": "r",
+     "acc": [
+      "r"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "Which word has long o?",
+     "o": [
+      "go",
+      "pie",
+      "glue",
+      "me"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long e?",
+     "o": [
+      "me",
+      "go",
+      "dry",
+      "shake"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long i?",
+     "o": [
+      "pie",
+      "snow",
+      "glue",
+      "shake"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long u?",
+     "o": [
+      "go",
+      "blue",
+      "pie",
+      "me"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "Which word has long a?",
+     "o": [
+      "snow",
+      "dry",
+      "break",
+      "blue"
+     ],
+     "a": 2,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Sky has a long i sound.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "Which word has long o?",
+     "o": [
+      "pie",
+      "no",
+      "me",
+      "blue"
+     ],
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "Glue has a long i sound.",
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "Fresh, frog, and fruit all start with ______. (fr)",
+     "a": "fr",
+     "acc": [
+      "fr"
+     ],
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "Blend words: flag, frog, crayon, clock",
+    "Long o: go, no, snow",
+    "Long i: pie, dry, sky"
+   ],
+   "teacher": {
+    "materials": "Word cards, picture cards",
+    "flow": "Write and read (15 min), chant (10), long vowel clouds page 51 (20); needs a teacher check",
+    "misconceptions": "Mixing vowel sounds in tomato, piece, weight",
+    "diff": "Support: word-picture matching. Challenge: add words to each cloud"
+   },
+   "accent": "#16a34a",
+   "pptx": ""
+  }
+ ]
+}
