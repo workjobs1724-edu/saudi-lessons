@@ -574,10 +574,10 @@
      "t": "mc",
      "q": "Why do the boys hurry at the end?",
      "o": [
-      "They are tired",
+      "They are tired of waiting",
       "They are late for a football match",
       "They want more milk",
-      "The pan is hot"
+      "They are tired"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -801,9 +801,9 @@
      "t": "mc",
      "q": "What is a blog post?",
      "o": [
+      "a map of the city",
+      "a bill from a shop",
       "a map",
-      "a bill",
-      "a recipe only",
       "an online text about experiences"
      ],
      "a": 3,
@@ -835,8 +835,8 @@
      "q": "Which useful expression gives an opinion?",
      "o": [
       "When I went to ...",
+      "In a minute ...",
       "In a minute",
-      "No problem",
       "I liked it because ..."
      ],
      "a": 3,
@@ -862,10 +862,10 @@
      "t": "mc",
      "q": "What did the cousins eat with the fried dough snacks?",
      "o": [
-      "jam",
+      "strawberry jam",
       "warm chocolate sauce",
-      "soup",
-      "salt"
+      "hot soup",
+      "jam"
      ],
      "a": 1,
      "lvl": "متوسط",

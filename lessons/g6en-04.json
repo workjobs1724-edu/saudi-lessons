@@ -155,8 +155,8 @@
      "o": [
       "sells tickets",
       "sends signals from space",
-      "cooks",
-      "grows food"
+      "cooks food",
+      "cooks"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -252,8 +252,8 @@
      "o": [
       "computer information",
       "farm animals",
-      "books",
-      "cars"
+      "library books",
+      "books"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -470,10 +470,10 @@
      "t": "mc",
      "q": "What does a police officer do?",
      "o": [
-      "grows trees",
+      "grows fruit trees",
       "keeps people safe",
       "writes poems",
-      "bakes bread"
+      "grows trees"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -485,9 +485,9 @@
      "t": "mc",
      "q": "What was the event at school?",
      "o": [
-      "Book Fair",
+      "Book Fair Day",
       "Sports Day",
-      "Math Quiz",
+      "Book Fair",
       "Future Professions Day"
      ],
      "a": 3,
@@ -499,9 +499,9 @@
      "q": "What is Amal's mom?",
      "o": [
       "a doctor",
-      "a cleaner",
+      "a teacher",
       "an astronaut",
-      "a teacher"
+      "a cleaner"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -511,10 +511,10 @@
      "t": "mc",
      "q": "Why did Sahar look unhappy?",
      "o": [
-      "She was hungry",
-      "She was late",
+      "She was very hungry",
+      "She was late for class",
       "She thought doctors are more important",
-      "She lost her bag"
+      "She was hungry"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -526,8 +526,8 @@
      "o": [
       "Doctors are not needed",
       "All professions are valuable",
-      "Astronauts are best",
-      "Nothing"
+      "Astronauts are the best",
+      "Astronauts are best"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -565,8 +565,8 @@
      "q": "A fire station is a place for:",
      "o": [
       "teachers",
-      "pilots",
       "farmers",
+      "pilots",
       "firefighters"
      ],
      "a": 3,
@@ -788,9 +788,9 @@
      "q": "What is phishing?",
      "o": [
       "a kind of fishing",
-      "a gift",
+      "a gift from a friend",
       "tricking people to give away information",
-      "a computer game"
+      "a gift"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -801,9 +801,9 @@
      "q": "What should you do with a strange message?",
      "o": [
       "Delete it and tell an adult",
-      "Click the link",
-      "Forward it to everyone",
-      "Send your password"
+      "Click the link at once",
+      "Send your password back",
+      "Click the link"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -835,9 +835,9 @@
      "t": "mc",
      "q": "What did Rana receive?",
      "o": [
-      "a gift",
+      "a gift box",
       "a phone call",
-      "a letter",
+      "a gift",
       "a video message"
      ],
      "a": 3,
@@ -850,8 +850,8 @@
      "o": [
       "Her name was spelled wrong",
       "It was too short",
-      "It was in color",
-      "It was from her mom"
+      "It was from her mom",
+      "It was in color"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -912,8 +912,8 @@
      "o": [
       "robotics engineer",
       "firefighter",
-      "none",
-      "police officer"
+      "police officer",
+      "none"
      ],
      "a": 0,
      "lvl": "متوسط",

@@ -91,9 +91,9 @@
      "q": "The cookies need flour, butter, chocolate, and:",
      "o": [
       "eggs only",
-      "rice",
+      "rice and milk",
       "sugar or honey",
-      "milk"
+      "rice"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -137,8 +137,8 @@
      "o": [
       "France",
       "Saudi Arabia",
-      "Texas",
-      "Thailand"
+      "Thailand",
+      "Texas"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -231,8 +231,8 @@
      "o": [
       "water or butter",
       "oil only",
-      "only sugar",
-      "juice"
+      "sugar only",
+      "only sugar"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -474,10 +474,10 @@
      "t": "mc",
      "q": "Which is advice?",
      "o": [
-      "You had better not forget",
+      "Ouch, that is hot",
       "You should buy the ingredients first",
-      "Ouch!",
-      "Yesterday I baked"
+      "Yesterday I baked a cake",
+      "You had better not forget"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -639,9 +639,9 @@
      "q": "Layla brings to cooking class:",
      "o": [
       "vegetables",
-      "meat",
-      "milk",
-      "fruit"
+      "fresh meat",
+      "fresh milk",
+      "meat"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -748,8 +748,8 @@
      "o": [
       "Layla Bakes at Home",
       "An Experiment in Cooking Class",
-      "The Cooking Teacher",
-      "Layla's Birthday Cake"
+      "The Cooking Teacher Retires",
+      "The Cooking Teacher"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -777,10 +777,10 @@
      "t": "mc",
      "q": "An experiment means:",
      "o": [
-      "washing hands",
+      "washing your hands",
       "reading a recipe",
       "trying something new",
-      "eating lunch"
+      "washing hands"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -960,8 +960,8 @@
      "q": "In the zero conditional both verbs are in the:",
      "o": [
       "-ing form",
+      "future form",
       "future",
-      "past",
       "Simple Present"
      ],
      "a": 3,
@@ -1010,10 +1010,10 @@
      "t": "mc",
      "q": "Most of your plate should be:",
      "o": [
-      "dairy",
-      "fatty foods",
+      "dairy products",
+      "fatty foods and sweets",
       "fruits and vegetables",
-      "sweets"
+      "dairy"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1047,9 +1047,9 @@
      "t": "mc",
      "q": "If you don't eat meat, eat ______ instead.",
      "o": [
+      "sugar or honey",
+      "bread or butter",
       "sugar",
-      "bread",
-      "butter",
       "beans or eggs"
      ],
      "a": 3,

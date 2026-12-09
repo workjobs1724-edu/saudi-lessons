@@ -156,10 +156,10 @@
      "t": "mc",
      "q": "A gate is:",
      "o": [
-      "a room",
+      "a room inside a house",
       "a door outside in a wall or fence",
-      "a screen",
-      "a key"
+      "a screen on a computer",
+      "a room"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -208,9 +208,9 @@
      "q": "An architect is a person who:",
      "o": [
       "designs buildings",
-      "cooks food",
-      "flies planes",
-      "fixes cars"
+      "designs buildings and houses",
+      "cooks food in restaurants",
+      "flies planes in the sky"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -238,9 +238,9 @@
      "t": "mc",
      "q": "Strong materials make the home:",
      "o": [
-      "smaller",
-      "noisy",
-      "weak",
+      "safe and lasting for years",
+      "smaller and noisy",
+      "weak and easy to break",
       "safe and lasting"
      ],
      "a": 3,
@@ -373,9 +373,9 @@
      "t": "mc",
      "q": "We use will for decisions made:",
      "o": [
+      "a long time ago yesterday",
+      "last year in the past",
       "yesterday",
-      "never",
-      "last year",
       "at the moment of speaking"
      ],
      "a": 3,
@@ -481,10 +481,10 @@
      "t": "mc",
      "q": "Which sentence is a quick decision?",
      "o": [
-      "I am eating now",
+      "I am eating a pizza now",
       "I will order a pizza",
-      "I ate an hour ago",
-      "I went yesterday"
+      "I ate a pizza an hour ago",
+      "I am eating now"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -641,9 +641,9 @@
      "t": "mc",
      "q": "Sophie was nervous about:",
      "o": [
-      "her new school",
-      "the weather",
-      "the dog",
+      "leaving her friends behind",
+      "her new school building",
+      "the weather in the city",
       "leaving her friends"
      ],
      "a": 3,
@@ -661,9 +661,9 @@
      "t": "mc",
      "q": "Sophie found in the basement:",
      "o": [
+      "some ghosts in the dark",
+      "a big friendly dog",
       "ghosts",
-      "old boxes only",
-      "a big dog",
       "three raccoons painting the walls"
      ],
      "a": 3,
@@ -687,9 +687,9 @@
      "q": "Emily designs houses for:",
      "o": [
       "animals going to Mars",
-      "zoos",
-      "astronauts",
-      "pets at home"
+      "astronauts going to school",
+      "pets staying at home",
+      "zoos"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -945,10 +945,10 @@
      "t": "mc",
      "q": "I will ask for chicken instead is a decision made:",
      "o": [
-      "last week",
-      "before now",
+      "at the moment of speaking",
+      "last week before now",
       "at the moment",
-      "next year"
+      "next year in the future"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -983,9 +983,9 @@
      "t": "mc",
      "q": "Instead of two small windows, the builders will put:",
      "o": [
-      "a slide",
-      "a screen",
-      "three doors",
+      "one big window instead",
+      "a slide in the garden",
+      "three small doors",
       "one big window"
      ],
      "a": 3,
@@ -1033,9 +1033,9 @@
      "t": "mc",
      "q": "A cushion is:",
      "o": [
+      "a tool for fixing things",
+      "a kind of door handle",
       "a tool",
-      "a kind of door",
-      "a screen",
       "a soft bag for sitting"
      ],
      "a": 3,
@@ -1064,9 +1064,9 @@
      "t": "mc",
      "q": "In the email to Young Architects, Kai writes about:",
      "o": [
+      "moving to a new school",
+      "selling his old house",
       "a new school",
-      "selling a house",
-      "moving house",
       "changing his bedroom"
      ],
      "a": 3,

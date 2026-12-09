@@ -468,10 +468,10 @@
      "t": "mc",
      "q": "What problem does Victor have?",
      "o": [
-      "He cannot hear",
+      "He cannot hear well",
       "The violin is not popular with his classmates",
-      "He has no time",
-      "He lost his violin"
+      "He lost his violin",
+      "He cannot hear"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -489,9 +489,9 @@
      "q": "Respecting someone means:",
      "o": [
       "accepting their interests",
-      "copying them",
-      "laughing at them",
-      "ignoring them"
+      "copying their style",
+      "laughing at their ideas",
+      "copying them"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -873,8 +873,8 @@
      "o": [
       "So they can play together",
       "To sell the board",
-      "To win prizes",
-      "To teach her mom"
+      "To win some prizes",
+      "To win prizes"
      ],
      "a": 0,
      "lvl": "متوسط",

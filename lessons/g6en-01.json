@@ -152,7 +152,7 @@
      "q": "Which sentence is a plan?",
      "o": [
       "I swim every day.",
-      "I was swimming.",
+      "I was swimming now.",
       "I am going to swim on Tuesday.",
       "I swam yesterday."
      ],
@@ -460,8 +460,8 @@
      "o": [
       "Insects eat beetles.",
       "Insects are eaten by beetles.",
-      "Beetles are eating.",
-      "Beetles eat insects."
+      "Beetles are eating now.",
+      "Beetles eat many insects."
      ],
      "a": 1,
      "lvl": "سهل",
@@ -798,9 +798,9 @@
      "t": "mc",
      "q": "What does a camel's hump store?",
      "o": [
-      "water",
-      "air",
-      "sand",
+      "water for drinking",
+      "air for breathing",
+      "sand from the desert",
       "extra food"
      ],
      "a": 3,

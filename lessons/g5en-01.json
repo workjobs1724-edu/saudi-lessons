@@ -1002,10 +1002,10 @@
      "t": "mc",
      "q": "Chloe invited Ava to:",
      "o": [
-      "watch TV alone",
-      "go home",
+      "watch TV alone at home",
+      "go home and rest",
       "play video games with them",
-      "cook dinner"
+      "cook dinner for the family"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1275,10 +1275,10 @@
      "t": "mc",
      "q": "The prefix un- makes a word mean:",
      "o": [
-      "bigger",
+      "the opposite meaning",
       "the opposite",
-      "the same",
-      "a place"
+      "the bigger size",
+      "the same meaning"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1384,9 +1384,9 @@
      "q": "Toy voyaging means taking photos of:",
      "o": [
       "toys in special places",
-      "food",
-      "cars",
-      "buildings"
+      "food in restaurants",
+      "cars on the road",
+      "food"
      ],
      "a": 0,
      "lvl": "متوسط",

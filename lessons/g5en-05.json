@@ -231,9 +231,9 @@
      "q": "An exciting movie that keeps you guessing is a:",
      "o": [
       "mystery or thriller",
-      "musical",
-      "cartoon",
-      "news"
+      "musical or cartoon",
+      "news or weather",
+      "musical"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -353,9 +353,9 @@
      "t": "mc",
      "q": "Past Progressive is:",
      "o": [
-      "have plus past",
-      "verb plus -s",
-      "will plus verb",
+      "was or were plus verb-ing",
+      "have plus past form",
+      "will plus base verb",
       "was/were plus verb-ing"
      ],
      "a": 3,
@@ -398,9 +398,9 @@
      "t": "mc",
      "q": "In the chant, the friends were:",
      "o": [
+      "sleeping and resting",
+      "eating and laughing",
       "sleeping",
-      "eating",
-      "laughing",
       "screaming and running"
      ],
      "a": 3,
@@ -671,8 +671,8 @@
      "o": [
       "drew on the poster",
       "stayed calm and kept going",
-      "told a joke",
-      "ran out"
+      "ran out of the room",
+      "told a joke"
      ],
      "a": 1,
      "lvl": "سهل",

@@ -199,8 +199,8 @@
      "o": [
       "8 to 10 a.m.",
       "10 a.m. to 5 p.m.",
-      "all night",
-      "5 to 9 p.m."
+      "5 to 9 p.m.",
+      "all night"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -386,9 +386,9 @@
      "q": "Julian might not be a pilot because he:",
      "o": [
       "is scared of planes",
-      "likes cars",
-      "is too young",
-      "can't fly a kite"
+      "likes fast cars",
+      "is too young to fly",
+      "likes cars"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -745,9 +745,9 @@
      "t": "mc",
      "q": "In the role play, Student A says they are going to:",
      "o": [
+      "go shopping at the mall",
+      "cook dinner at home",
       "shop",
-      "cook",
-      "sleep",
       "move to another country"
      ],
      "a": 3,
@@ -776,9 +776,9 @@
      "t": "mc",
      "q": "A talent is:",
      "o": [
+      "a school subject you study",
+      "a kind of game you play",
       "a school subject",
-      "a game",
-      "a kind of money",
       "something you are very good at"
      ],
      "a": 3,
@@ -938,10 +938,10 @@
      "t": "mc",
      "q": "A journalist works in a:",
      "o": [
-      "shop",
-      "factory",
+      "toy shop",
+      "car factory",
       "news studio",
-      "stage"
+      "shop"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -984,9 +984,9 @@
      "t": "mc",
      "q": "Food engineers are going to design:",
      "o": [
+      "the cars we might drive",
+      "the clothes we might wear",
       "cars",
-      "clothes",
-      "houses",
       "the food we might eat"
      ],
      "a": 3,
@@ -997,9 +997,9 @@
      "t": "mc",
      "q": "A psychologist studies people's:",
      "o": [
+      "cars and engines",
+      "food and drinks",
       "cars",
-      "food",
-      "clothes",
       "minds and behaviors"
      ],
      "a": 3,
@@ -1011,9 +1011,9 @@
      "q": "The workforce means everyone who:",
      "o": [
       "has a job or is looking for work",
-      "is retired",
-      "travels",
-      "is at school"
+      "is retired from work",
+      "is studying at school",
+      "is retired"
      ],
      "a": 0,
      "lvl": "سهل",
