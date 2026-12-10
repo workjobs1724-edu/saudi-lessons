@@ -77,9 +77,9 @@
      "t": "mc",
      "q": "What does the boy with the camera want?",
      "o": [
-      "Money",
-      "Food",
-      "A drink",
+      "Money for the camera and the film",
+      "Food and drinks for the picnic",
+      "A cold drink for the hot day",
       "Someone to take a photo of them"
      ],
      "a": 3,
@@ -117,9 +117,9 @@
      "q": "What does the boy offer to do for the woman with the cake?",
      "o": [
       "Carry it for her",
-      "Eat it",
-      "Buy it",
-      "Cut it"
+      "Eat it with her",
+      "Buy it from her",
+      "Cut it for her"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -170,10 +170,10 @@
      "t": "mc",
      "q": "A gathering is ____.",
      "o": [
-      "a meal only",
-      "a party for one",
+      "a meal with one person at home",
+      "a party for one person only",
       "a meeting of family or friends",
-      "a class"
+      "a class at school with students"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -206,9 +206,9 @@
      "q": "To refuse a request politely, say ____.",
      "o": [
       "Sorry, I can't",
-      "No way",
-      "Go away",
-      "Never"
+      "No way, forget it",
+      "Go away from here",
+      "Never, not ever"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -319,9 +319,9 @@
      "q": "This bag is really heavy. I can't carry it. Request: ____",
      "o": [
       "Could you help me with this bag?",
-      "I'll help you.",
-      "Let me carry you.",
-      "Help me now!"
+      "I'll help you with it right now.",
+      "Let me carry you instead of it.",
+      "Help me right now, please hurry!"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -331,10 +331,10 @@
      "t": "mc",
      "q": "We want to take a photo. We don't have a camera. Request: ____",
      "o": [
-      "I'll take a photo.",
-      "Give me the camera!",
+      "I'll take a photo for you.",
+      "Give me the camera now!",
       "Could you lend us your camera?",
-      "I want camera."
+      "I want a camera please."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -344,10 +344,10 @@
      "t": "mc",
      "q": "I'm thirsty. I want something to drink. Request: ____",
      "o": [
-      "I'll get you water.",
-      "Water!",
+      "I'll get you some water.",
+      "Water! Give me water!",
       "Could you get me some water?",
-      "I drink."
+      "I drink water every day."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -358,9 +358,9 @@
      "q": "There are a lot of plates in the kitchen sink. Offer: ____",
      "o": [
       "I'll wash them for you.",
-      "Could you wash them?",
-      "Wash them!",
-      "You wash."
+      "Could you wash them please?",
+      "Wash them right now!",
+      "You wash them yourself."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -386,9 +386,9 @@
      "q": "The mother wants her son to ____.",
      "o": [
       "take out the garbage",
-      "watch TV",
-      "play games",
-      "sleep"
+      "watch TV in the living room",
+      "play games on his phone",
+      "sleep in his room"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -559,9 +559,9 @@
      "t": "mc",
      "q": "An answering machine ____.",
      "o": [
-      "makes calls",
-      "cooks food",
-      "plays music",
+      "makes calls for you",
+      "cooks food for you",
+      "plays music for you",
       "records phone messages"
      ],
      "a": 3,
@@ -573,9 +573,9 @@
      "q": "Pick him up at 8:00 a.m. means ____.",
      "o": [
       "take him in a car",
-      "wake him up",
-      "call him",
-      "visit him"
+      "wake him up early",
+      "call him on the phone",
+      "visit him at home"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -585,10 +585,10 @@
      "t": "mc",
      "q": "Mask and flippers are for ____.",
      "o": [
-      "football",
-      "cooking",
+      "playing football",
+      "cooking in the kitchen",
       "swimming and diving",
-      "running"
+      "running in the park"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -613,10 +613,10 @@
      "t": "mc",
      "q": "Keep in touch means ____.",
      "o": [
-      "touch things",
+      "touch things with hands",
       "stay in contact",
-      "play together",
-      "meet once"
+      "play together every day",
+      "meet only one time"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -640,9 +640,9 @@
      "q": "A volleyball net is used to ____.",
      "o": [
       "play volleyball",
-      "fish",
-      "swim",
-      "camp"
+      "fish in the deep sea",
+      "swim in the pool",
+      "camp in the desert"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -796,9 +796,9 @@
      "q": "What does Ali want Sultan to do?",
      "o": [
       "Tell Fahd that Ali is not home",
-      "Do his homework",
-      "Buy tickets",
-      "Call Fahd"
+      "Do his homework for him tonight",
+      "Buy tickets for the game tonight",
+      "Call Fahd back later tonight"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -808,9 +808,9 @@
      "t": "mc",
      "q": "Why doesn't Ali want to talk to Fahd?",
      "o": [
-      "Fahd is angry",
-      "Fahd is busy",
-      "They had a fight",
+      "Fahd is angry with him since last week",
+      "Fahd is very busy now with his work",
+      "They had a fight yesterday at school",
       "Fahd always wants help with his homework"
      ],
      "a": 3,
@@ -821,10 +821,10 @@
      "t": "mc",
      "q": "What is Fahd calling about?",
      "o": [
-      "Homework help",
+      "Homework help for tonight and tomorrow morning",
       "He got free tickets for the football game tonight",
-      "A party",
-      "School"
+      "A party on the weekend at his friend's house",
+      "School work for tomorrow and the day after"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -834,9 +834,9 @@
      "t": "mc",
      "q": "What does Fahd want Sultan to do?",
      "o": [
-      "Lend him money",
-      "Do his homework",
-      "Come to the game alone",
+      "Lend him some money for the tickets",
+      "Do his homework for him tonight",
+      "Come to the game alone without Ali",
       "Tell Ali about the free tickets"
      ],
      "a": 3,
@@ -849,10 +849,10 @@
      "t": "mc",
      "q": "Will you do me a favor? means ____.",
      "o": [
-      "Will you pay me?",
-      "Will you leave?",
+      "Will you pay me some money?",
+      "Will you leave this place?",
       "Will you help me with something?",
-      "Will you call me?"
+      "Will you call me tonight?"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1043,10 +1043,10 @@
      "t": "mc",
      "q": "What is the emergency?",
      "o": [
-      "A fire",
-      "A car accident",
+      "A fire in the kitchen and the house is full of smoke now",
+      "A car accident in the street and the car is badly damaged",
       "Grandmother fell down the stairs and may have a broken hip",
-      "Father is sick"
+      "Father is sick in bed with a high fever since yesterday"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1056,10 +1056,10 @@
      "t": "mc",
      "q": "What is Hameed going to do?",
      "o": [
-      "Play football",
+      "Play football with his friends",
       "Drive his mother to the hospital",
-      "Cook dinner",
-      "Do homework"
+      "Cook dinner for the family",
+      "Do his homework first"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1069,10 +1069,10 @@
      "t": "mc",
      "q": "What does the mother want Farah to do first?",
      "o": [
-      "Wash the car",
+      "Wash the car outside",
       "Make dinner for the family",
-      "Go to the hospital",
-      "Buy food"
+      "Go to the hospital with him",
+      "Buy food from the store"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1082,10 +1082,10 @@
      "t": "mc",
      "q": "Why can't Hameed wash his uniform?",
      "o": [
-      "He is lazy",
+      "He is too lazy to wash it and doesn't want to do it",
       "He is taking his mother to the hospital",
-      "He is at school",
-      "It is clean"
+      "He is at school right now and cannot do it",
+      "It is already clean and doesn't need washing"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1110,9 +1110,9 @@
      "t": "mc",
      "q": "The father will be late because he has ____.",
      "o": [
-      "a game",
-      "a doctor visit",
-      "a trip",
+      "a game after work",
+      "a doctor visit after work",
+      "a trip after work",
       "a meeting after work"
      ],
      "a": 3,
@@ -1124,9 +1124,9 @@
      "q": "What should Mona and Imad do after dinner?",
      "o": [
       "Help wash up and do all their homework",
-      "Watch TV",
-      "Play outside",
-      "Sleep"
+      "Watch TV in the living room until late at night",
+      "Play outside with their friends until dark",
+      "Sleep early in their rooms without dinner"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1173,9 +1173,9 @@
      "q": "Iron your father's clothes means make them ____.",
      "o": [
       "smooth with heat",
-      "wet",
-      "dirty",
-      "new"
+      "wet with water",
+      "dirty with dust",
+      "new and clean"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1280,10 +1280,10 @@
      "t": "mc",
      "q": "Jim called. He wants Jason to buy ____.",
      "o": [
-      "a volleyball net",
+      "a volleyball net for the game",
       "some snacks for tomorrow",
-      "tickets",
-      "a mask"
+      "tickets for the match",
+      "a mask for diving"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1293,10 +1293,10 @@
      "t": "mc",
      "q": "A note should include only ____.",
      "o": [
-      "everything",
-      "long stories",
+      "everything that happened",
+      "long stories and details",
       "the necessary information",
-      "jokes"
+      "jokes and funny things"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1306,9 +1306,9 @@
      "t": "mc",
      "q": "Which is the most polite request?",
      "o": [
-      "Help me now!",
-      "You must help me.",
-      "Do it!",
+      "Help me right now, don't be late!",
+      "You must help me now, come on!",
+      "Do it immediately, hurry up!",
       "Could you please help me?"
      ],
      "a": 3,
@@ -1334,10 +1334,10 @@
      "t": "mc",
      "q": "I'm sorry, but I'm busy tonight. How about tomorrow? This is ____.",
      "o": [
-      "a request",
-      "an offer",
+      "a request for help",
+      "an offer to help",
       "a polite refusal",
-      "a promise"
+      "a promise for tomorrow"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1347,9 +1347,9 @@
      "t": "mc",
      "q": "Refreshments are ____.",
      "o": [
-      "games",
-      "tickets",
-      "books",
+      "games and toys",
+      "tickets for shows",
+      "books and magazines",
       "drinks and small food"
      ],
      "a": 3,
@@ -1395,9 +1395,9 @@
      "t": "mc",
      "q": "A note is ____.",
      "o": [
-      "a long letter",
-      "a book",
-      "a speech",
+      "a long letter to a friend",
+      "a book with many pages",
+      "a speech in front of people",
       "a short written message"
      ],
      "a": 3,
@@ -1569,9 +1569,9 @@
      "q": "I'll have a chicken burger.",
      "o": [
       "instant decision",
-      "deduction",
-      "threat",
-      "request"
+      "a deduction from facts",
+      "a threat to someone",
+      "a request to someone"
      ],
      "a": 0,
      "lvl": "متوسط",

@@ -85,10 +85,10 @@
      "t": "mc",
      "q": "What does Global Tours offer?",
      "o": [
-      "Cars for rent",
+      "Cars for rent in the city",
       "Vacations anywhere in the world",
-      "Cooking classes",
-      "Jobs"
+      "Cooking classes for adults",
+      "Jobs in travel companies"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -99,9 +99,9 @@
      "q": "What can you do in the Red Sea?",
      "o": [
       "Scuba dive in the coral reefs",
-      "Ski",
-      "Climb mountains",
-      "Visit tombs"
+      "Ski on the high mountains",
+      "Climb the rocky mountains",
+      "Visit the ancient tombs"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -111,10 +111,10 @@
      "t": "mc",
      "q": "What are visitors going to see in Petra?",
      "o": [
-      "Coral reefs",
-      "Rainforests",
+      "Coral reefs and colorful fish under the sea",
+      "Rainforests and wild animals in the trees",
       "Buildings and tombs carved out in the rock",
-      "Wildlife herds"
+      "Wildlife herds on the plains and hills"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -124,9 +124,9 @@
      "t": "mc",
      "q": "What kind of vacation are you going to have in Malaysia?",
      "o": [
-      "A safari",
-      "A desert tour",
-      "A cultural trip",
+      "A safari on the plains",
+      "A desert tour by camel",
+      "A cultural trip to museums",
       "Ecotourism in the rainforest"
      ],
      "a": 3,
@@ -139,10 +139,10 @@
      "t": "mc",
      "q": "On the Serengeti Plain you can see ____.",
      "o": [
-      "sea turtles",
+      "sea turtles on the beaches and in the warm sea water",
       "wildebeest, gazelles, and zebra in their natural habitat",
-      "tombs",
-      "orchids"
+      "ancient tombs in the rocks and old buildings there",
+      "orchids in the rainforest and other flowers too"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -166,9 +166,9 @@
      "q": "In Dubai you experience ____.",
      "o": [
       "the old and the new",
-      "only malls",
-      "only beaches",
-      "snow"
+      "only modern shopping malls",
+      "only beaches and sunshine",
+      "snow and winter skiing"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -178,10 +178,10 @@
      "t": "mc",
      "q": "What's the Serengeti like? It's exciting. You can see ____.",
      "o": [
-      "coral reefs",
+      "coral reefs under the sea and colorful fish",
       "wildlife in their natural habitat",
-      "museums",
-      "theme parks"
+      "museums and art galleries in the city",
+      "theme parks and rides for children"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -407,10 +407,10 @@
      "t": "mc",
      "q": "They're going to Bali. They're going to need ____.",
      "o": [
-      "coats and boots",
-      "suits",
+      "coats and warm boots",
+      "suits and ties",
       "hats and sunglasses",
-      "umbrellas"
+      "umbrellas and raincoats"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -420,10 +420,10 @@
      "t": "mc",
      "q": "Antarctica is an exotic place. The adjective comes ____.",
      "o": [
-      "after the noun",
-      "after be",
+      "after the noun always",
+      "after the verb be",
       "before the noun",
-      "at the end"
+      "at the end of the sentence"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -433,10 +433,10 @@
      "t": "mc",
      "q": "Jazan is famous for its tropical fruits like ____.",
      "o": [
-      "apples",
+      "apples and pears from the north",
       "mango, figs, and papaya",
-      "grapes",
-      "oranges"
+      "grapes and berries from the farms",
+      "oranges and lemons from the south"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -446,9 +446,9 @@
      "t": "mc",
      "q": "The Jazani hut is a style unique to ____.",
      "o": [
-      "the mountains",
-      "Riyadh",
-      "the desert",
+      "the high mountains",
+      "the city of Riyadh",
+      "the empty desert",
       "the Tihama coast"
      ],
      "a": 3,
@@ -618,9 +618,9 @@
      "t": "mc",
      "q": "To climb means to ____.",
      "o": [
-      "swim in the sea",
-      "fish",
-      "ski",
+      "swim in the deep sea",
+      "fish in a river",
+      "ski on the snow",
       "go up a mountain"
      ],
      "a": 3,
@@ -631,10 +631,10 @@
      "t": "mc",
      "q": "Wild animals live ____.",
      "o": [
-      "in houses",
-      "in shops",
+      "in houses with people",
+      "in shops in the city",
       "free in nature",
-      "in schools"
+      "in schools and zoos"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -672,10 +672,10 @@
      "t": "mc",
      "q": "What are you going to do on your next vacation? I'm going to ____.",
      "o": [
-      "yesterday",
-      "last week",
+      "yesterday afternoon",
+      "last week on Monday",
       "visit my grandmother",
-      "went swimming"
+      "went swimming yesterday"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -830,9 +830,9 @@
      "q": "Why doesn't Omar want to go to India?",
      "o": [
       "It's too crowded and the food is not his favorite",
-      "It's too cold",
-      "It's too expensive",
-      "It's too far"
+      "It's too cold in the winter and he hates the snow",
+      "It's too expensive to visit and he has no money",
+      "It's too far to travel and the trip is long"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -843,9 +843,9 @@
      "q": "What's wrong with Costa Rica?",
      "o": [
       "He's allergic to mosquitoes",
-      "It's too crowded",
-      "There is no nature",
-      "It's too cold"
+      "It's too crowded for him",
+      "There is no nature there",
+      "It's too cold there"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -883,10 +883,10 @@
      "t": "mc",
      "q": "Actually is used to introduce ____.",
      "o": [
-      "a question",
-      "a greeting",
+      "a question to ask",
+      "a greeting to friends",
       "an opposing idea",
-      "good news"
+      "good news to share"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -897,9 +897,9 @@
      "q": "Off the beaten track means ____.",
      "o": [
       "not visited by many tourists",
-      "a broken road",
-      "a busy place",
-      "a long trip"
+      "a broken road in the desert",
+      "a busy place in the city",
+      "a long trip by car"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -965,10 +965,10 @@
      "t": "mc",
      "q": "A unique jungle experience means ____.",
      "o": [
-      "very common",
-      "boring",
+      "very common and usual",
+      "boring and ordinary",
       "one of a kind",
-      "cheap"
+      "cheap and simple"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1090,9 +1090,9 @@
      "t": "mc",
      "q": "Tomorrow a guide is going to show them around ____.",
      "o": [
-      "a mall",
-      "a factory",
-      "a farm",
+      "a big mall in the city",
+      "a factory outside the city",
+      "a farm in the countryside",
       "the site of Mada'in Saleh"
      ],
      "a": 3,
@@ -1104,9 +1104,9 @@
      "q": "The site was settled by the Nabataeans in the ____.",
      "o": [
       "first century",
-      "13th century",
-      "19th century",
-      "1970s"
+      "the 13th century",
+      "the 19th century",
+      "the 1970s"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1131,10 +1131,10 @@
      "t": "mc",
      "q": "The monuments are well preserved because of ____.",
      "o": [
-      "the rain",
-      "the tourists",
+      "the heavy rain there",
+      "the many tourists there",
       "the dry climate",
-      "the museum"
+      "the museum nearby"
      ],
      "a": 2,
      "lvl": "متوسط",

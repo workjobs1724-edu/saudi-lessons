@@ -187,8 +187,8 @@
      "q": "The doctor says the patient should ____.",
      "o": [
       "stay in bed and rest",
-      "go out",
-      "play sports",
+      "go out with his friends",
+      "play sports at school",
       "eat a big meal"
      ],
      "a": 0,
@@ -660,9 +660,9 @@
      "q": "Swallow means to ____.",
      "o": [
       "make food go down your throat",
-      "sneeze loudly",
-      "sleep deeply",
-      "run fast"
+      "sneeze loudly and suddenly",
+      "sleep deeply for hours",
+      "run fast for a long time"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -687,10 +687,10 @@
      "t": "mc",
      "q": "Healthy means ____.",
      "o": [
-      "very tired",
+      "very tired and weak",
       "well, not sick",
-      "hungry",
-      "angry"
+      "hungry all the time",
+      "angry very often"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -860,10 +860,10 @@
      "t": "mc",
      "q": "What's wrong with him?",
      "o": [
-      "He has a toothache",
+      "He has a bad toothache since the morning",
       "He has a stomachache and feels like vomiting",
-      "He has a cold",
-      "He broke his leg"
+      "He has a cold and a fever since yesterday",
+      "He broke his leg playing football"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -873,10 +873,10 @@
      "t": "mc",
      "q": "The doctor gave him ____.",
      "o": [
-      "an aspirin only",
+      "an aspirin and some water only for now",
       "a prescription for some medicine",
-      "a shot",
-      "water"
+      "a shot in his arm at the clinic",
+      "a glass of water only, nothing else"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -886,9 +886,9 @@
      "t": "mc",
      "q": "The doctor said he should have only ____.",
      "o": [
-      "seafood and steak",
-      "ice cream and cake",
-      "pizza",
+      "seafood and steak with mushroom sauce",
+      "ice cream and chocolate fudge cake",
+      "pizza and a burger with fries",
       "tea, toast, rice, and things like that"
      ],
      "a": 3,
@@ -902,9 +902,9 @@
      "q": "What did Bud eat?",
      "o": [
       "Seafood, steak, pudding, ice cream and chocolate fudge cake",
-      "Only a salad",
-      "Rice and tea",
-      "Nothing at all"
+      "Only a small green salad with some tomatoes on the side",
+      "Only rice and some tea with a piece of bread",
+      "Nothing at all that day because he was busy"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -914,9 +914,9 @@
      "t": "mc",
      "q": "What did Omar want to do?",
      "o": [
-      "Go to the doctor",
-      "Cook at home",
-      "Sleep",
+      "Go to the doctor with Bud in the morning",
+      "Cook dinner at home for Bud tonight",
+      "Sleep early at home after work",
       "Invite Bud to go out for dinner"
      ],
      "a": 3,
@@ -928,9 +928,9 @@
      "q": "I just did means ____.",
      "o": [
       "I did that a short time ago",
-      "I will do it",
-      "I never do it",
-      "I do it every day"
+      "I will do it very soon",
+      "I never do it at all",
+      "I do it every single day"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -941,9 +941,9 @@
      "q": "Nothing much means ____.",
      "o": [
       "not a great amount",
-      "nothing at all",
-      "a lot",
-      "everything"
+      "nothing at all ever",
+      "a lot of things",
+      "everything possible"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -985,10 +985,10 @@
      "t": "mc",
      "q": "An all-you-can-eat buffet means ____.",
      "o": [
-      "free food",
+      "free food for everyone who comes in",
       "pay once, eat as much as you like",
-      "one small plate",
-      "cooking at home"
+      "one small plate only for each person",
+      "cooking at home alone for yourself"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1130,10 +1130,10 @@
      "t": "mc",
      "q": "Colds usually last ____.",
      "o": [
-      "one day",
-      "two weeks",
+      "only one short day",
+      "about two long weeks",
       "five to seven days",
-      "a month"
+      "a whole month"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1143,9 +1143,9 @@
      "t": "mc",
      "q": "Medicines cannot cure the cold. They provide ____.",
      "o": [
-      "a full cure",
-      "a vaccine",
-      "nothing",
+      "a full and complete cure for the cold",
+      "a vaccine against the cold virus",
+      "nothing at all for the patient",
       "temporary relief from symptoms"
      ],
      "a": 3,
@@ -1159,9 +1159,9 @@
      "q": "Additional flu symptoms are a high fever and ____.",
      "o": [
       "severe muscle aches and pains",
-      "watery eyes only",
-      "a sore throat",
-      "sneezing"
+      "watery eyes and nothing else",
+      "a sore throat only",
+      "sneezing now and then"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1197,10 +1197,10 @@
      "t": "mc",
      "q": "The 1919 flu affected younger people more because ____.",
      "o": [
-      "they went out more",
+      "they went out more often than the other people",
       "their bodies didn't have defenses against the virus",
-      "they were weaker",
-      "they ate badly"
+      "they were weaker than the other people around",
+      "they ate badly every day of the week"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1234,9 +1234,9 @@
      "q": "You can pick up viruses from objects like ____.",
      "o": [
       "a doorknob, a telephone, a keyboard",
-      "fresh air",
-      "clean water",
-      "sunlight"
+      "fresh air in the morning in the park",
+      "clean water from the tap at home",
+      "sunlight in the afternoon outside"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1353,9 +1353,9 @@
      "t": "mc",
      "q": "Heat exhaustion comes from ____.",
      "o": [
-      "cold weather",
-      "eating sugar",
-      "running",
+      "very cold weather outside",
+      "eating too much sugar",
+      "running for a long time",
       "too many hours in the hot sun"
      ],
      "a": 3,
@@ -1379,9 +1379,9 @@
      "t": "mc",
      "q": "First, you should get out of the sun and find ____.",
      "o": [
-      "a warm room",
-      "the beach",
-      "a bus",
+      "a warm room with a heater and blankets",
+      "the beach in the sun with friends",
+      "a bus in the sun without shade",
       "a cool or air-conditioned place"
      ],
      "a": 3,
@@ -1407,9 +1407,9 @@
      "t": "mc",
      "q": "Lie down and put your feet up. This prevents ____.",
      "o": [
-      "sunburn",
-      "sweating",
-      "thirst",
+      "sunburn on the skin",
+      "sweating too much",
+      "thirst and dryness",
       "shock or fainting"
      ],
      "a": 3,
@@ -1433,9 +1433,9 @@
      "t": "mc",
      "q": "Bullet points make a list ____.",
      "o": [
-      "long and hard",
+      "long and hard to read",
       "in order of time",
-      "numbered",
+      "numbered from one to ten",
       "clear and simple to read"
      ],
      "a": 3,
@@ -1447,9 +1447,9 @@
      "q": "Use numbers for ____.",
      "o": [
       "steps to follow in a certain order",
-      "symptoms",
-      "ingredients",
-      "short words"
+      "symptoms of an illness or disease",
+      "ingredients of a recipe or dish",
+      "short words in a shopping list"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1704,10 +1704,10 @@
      "t": "mc",
      "q": "It's not Tom's football. It's mine. Mine is a ____.",
      "o": [
-      "subject pronoun",
-      "object pronoun",
+      "a subject pronoun",
+      "an object pronoun",
       "possessive pronoun",
-      "verb"
+      "a verb in the past"
      ],
      "a": 2,
      "lvl": "متوسط",

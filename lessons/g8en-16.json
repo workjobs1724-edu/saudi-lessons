@@ -76,10 +76,10 @@
      "t": "mc",
      "q": "John has flown in a small plane.",
      "o": [
-      "Yes, many times.",
-      "Yes, last year.",
+      "Yes, many times before with his friends.",
+      "Yes, he flew last year with his uncle.",
       "No, never. This is his first time.",
-      "He is a pilot."
+      "He is a pilot himself and flies often."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -130,9 +130,9 @@
      "t": "mc",
      "q": "A zorse is ____.",
      "o": [
-      "a wild horse",
-      "a big zebra",
-      "a camel",
+      "a wild horse in Africa",
+      "a big zebra in the zoo",
+      "a kind of camel",
       "half zebra, half horse"
      ],
      "a": 3,
@@ -143,9 +143,9 @@
      "t": "mc",
      "q": "Faisal went on a desert safari ____ near Riyadh.",
      "o": [
-      "last week",
-      "yesterday",
-      "next year",
+      "last week on Friday",
+      "yesterday morning",
+      "next year in summer",
       "two years ago"
      ],
      "a": 3,
@@ -156,10 +156,10 @@
      "t": "mc",
      "q": "Don hasn't tried cliff hanging because ____.",
      "o": [
-      "he is busy",
-      "it is expensive",
+      "he is busy with work and has no free time",
+      "it is expensive for him and he has no money",
       "no ropes, no harness - he's not crazy",
-      "he is sick"
+      "he is sick these days and stays at home"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -170,9 +170,9 @@
      "q": "Which is a sport?",
      "o": [
       "hang gliding",
-      "durian",
-      "zorse",
-      "camel"
+      "the durian fruit",
+      "the zorse animal",
+      "the desert camel"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -445,10 +445,10 @@
      "t": "mc",
      "q": "Which sentence has a specific past time?",
      "o": [
-      "I've been to Bahrain.",
+      "I've been to Bahrain before.",
       "I was in Bahrain last year.",
-      "Have you ever been?",
-      "I've never been."
+      "Have you ever been there?",
+      "I've never been there."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -576,10 +576,10 @@
      "t": "mc",
      "q": "A volcano is ____.",
      "o": [
-      "a river",
+      "a river with hot water",
       "a mountain that can erupt",
-      "a forest",
-      "a lake"
+      "a forest with old trees",
+      "a lake with fish"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -589,9 +589,9 @@
      "t": "mc",
      "q": "A grasshopper is ____.",
      "o": [
-      "a bird",
-      "a fish",
-      "a plant",
+      "a small green bird",
+      "a kind of fish",
+      "a garden plant",
       "a jumping insect"
      ],
      "a": 3,
@@ -630,10 +630,10 @@
      "t": "mc",
      "q": "Historic places are ____.",
      "o": [
-      "new",
+      "new and modern",
       "old and important",
-      "modern",
-      "cheap"
+      "modern and cheap",
+      "cheap and simple"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -781,10 +781,10 @@
      "t": "mc",
      "q": "Where did Andrew go on his vacation?",
      "o": [
-      "Egypt",
+      "Egypt in North Africa",
       "Gansbaai, South Africa",
-      "Brazil",
-      "Australia"
+      "Brazil in South America",
+      "Australia in the Pacific"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -848,10 +848,10 @@
      "t": "mc",
      "q": "Scared to death means ____.",
      "o": [
-      "dead",
+      "dead and gone",
       "very frightened",
-      "brave",
-      "calm"
+      "brave and strong",
+      "calm and relaxed"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -862,9 +862,9 @@
      "q": "To be honest means ____.",
      "o": [
       "to tell the truth",
-      "to lie",
-      "to joke",
-      "to ask"
+      "to lie about something",
+      "to joke about something",
+      "to ask about something"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -874,10 +874,10 @@
      "t": "mc",
      "q": "What does Michael think about shark diving?",
      "o": [
-      "He wants to try it",
+      "He wants to try it soon with his friends",
       "It's crazy; he'll never do it",
-      "It's boring",
-      "It's cheap"
+      "It's boring for him and not interesting",
+      "It's cheap and easy for everyone"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -921,10 +921,10 @@
      "t": "mc",
      "q": "Definitely shows ____.",
      "o": [
-      "doubt",
+      "doubt and uncertainty about something",
       "a high degree of certainty",
-      "fear",
-      "anger"
+      "fear and worry about the future",
+      "anger and hate toward someone"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1065,10 +1065,10 @@
      "t": "mc",
      "q": "A camel moves its legs ____.",
      "o": [
-      "all four together",
+      "all four legs together at the same time",
       "two right together, then two left",
-      "one by one",
-      "front first"
+      "one leg at a time, slowly and carefully",
+      "front legs first always, then the back"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1078,9 +1078,9 @@
      "t": "mc",
      "q": "This walking style makes the rider ____.",
      "o": [
-      "fall off",
-      "sleep",
-      "go faster",
+      "fall off the camel",
+      "sleep on the camel",
+      "go faster and faster",
       "swing from side to side"
      ],
      "a": 3,
@@ -1106,9 +1106,9 @@
      "t": "mc",
      "q": "Get on when the camel is ____.",
      "o": [
-      "standing",
-      "running",
-      "eating",
+      "standing on its legs",
+      "running in the desert",
+      "eating some grass",
       "in a sitting position"
      ],
      "a": 3,
@@ -1167,10 +1167,10 @@
      "t": "mc",
      "q": "A cameleer is ____.",
      "o": [
-      "a camel's baby",
-      "a saddle",
+      "a camel's baby, small and cute and young",
+      "a camel's saddle, made of leather and wood",
       "a person who knows and leads camels",
-      "a desert"
+      "a desert area with sand and camels"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1332,9 +1332,9 @@
      "q": "Hameed is a travel writer who promotes ____.",
      "o": [
       "youth tourism in the Kingdom",
-      "food",
-      "cars",
-      "sports clothes"
+      "food and restaurants in the big cities",
+      "cars and driving on the highways",
+      "sports clothes and shoes for athletes"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1370,9 +1370,9 @@
      "t": "mc",
      "q": "He has promised to take the writer mountain biking around ____ when he's 16.",
      "o": [
-      "Shada Mountain",
-      "the Red Sea",
-      "Al Baha",
+      "Shada Mountain in Al Baha",
+      "the Red Sea coast",
+      "the city of Al Baha",
       "Al Souda Mountain"
      ],
      "a": 3,
@@ -1610,9 +1610,9 @@
      "t": "mc",
      "q": "She has lost her keys, so now she ____ the house to find them. (search)",
      "o": [
-      "searches",
+      "searches every day",
       "is searching",
-      "searched"
+      "searched yesterday"
      ],
      "a": 1,
      "lvl": "متوسط",

@@ -172,10 +172,10 @@
      "t": "mc",
      "q": "Maha wakes up early every day. The question is: ____",
      "o": [
-      "Where is Maha?",
-      "Who is Maha?",
+      "Where is Maha right now?",
+      "Who is Maha exactly?",
       "When does Maha wake up?",
-      "What is Maha doing?"
+      "What is Maha doing now?"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -394,10 +394,10 @@
      "t": "mc",
      "q": "Are the players competing today?",
      "o": [
-      "Yes, the finals",
-      "Yes, every day",
+      "Yes, the finals are today and the game starts at eight in the evening",
+      "Yes, they play every day and the tournament ends next week on Friday",
       "No, they are here for selection for a coming tournament",
-      "They are sleeping"
+      "They are sleeping now because they are very tired after the long trip"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -420,10 +420,10 @@
      "t": "mc",
      "q": "A bang is ____.",
      "o": [
-      "a loud noise",
-      "a TV network",
+      "a loud noise or sound",
+      "a TV network channel",
       "a public PC gaming room",
-      "a kind of game"
+      "a kind of video game"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -468,10 +468,10 @@
      "t": "mc",
      "q": "Some parents think video games help children ____.",
      "o": [
-      "sleep more",
-      "eat more",
+      "sleep more every night",
+      "eat more every day",
       "relax and use brainpower",
-      "study less"
+      "study less at school"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -605,8 +605,8 @@
      "t": "mc",
      "q": "How does the man feel in the morning?",
      "o": [
-      "Excited",
-      "Great",
+      "Excited and happy",
+      "Great and energetic",
       "Tired and unhappy",
       "Hungry only"
      ],
@@ -619,9 +619,9 @@
      "q": "Does he eat breakfast?",
      "o": [
       "Yes, he makes himself a bite",
-      "No, nothing",
-      "Only fruit",
-      "A big meal"
+      "No, he eats nothing at all",
+      "Only fruit and juice",
+      "A big meal with eggs"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -632,9 +632,9 @@
      "q": "Why is his head aching?",
      "o": [
       "He didn't sleep all night",
-      "He is sick",
-      "He hit his head",
-      "The coffee is hot"
+      "He is sick with a cold",
+      "He hit his head on the door",
+      "The coffee is too hot"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -644,9 +644,9 @@
      "t": "mc",
      "q": "What does his boss complain about?",
      "o": [
-      "He's late every day",
+      "He's late every single day",
       "He's not doing his share",
-      "He talks too much",
+      "He talks too much at work",
       "He eats at his desk"
      ],
      "a": 1,
@@ -672,9 +672,9 @@
      "t": "mc",
      "q": "Crawl out of bed means ____.",
      "o": [
-      "jump up",
-      "run",
-      "sleep more",
+      "jump up quickly",
+      "run out of the room",
+      "sleep more and more",
       "get up slowly"
      ],
      "a": 3,
@@ -884,9 +884,9 @@
      "q": "A verse is ____.",
      "o": [
       "a part of a song or chant",
-      "a kind of food",
-      "a job",
-      "a place"
+      "a kind of food or drink for dinner",
+      "a kind of job in an office",
+      "a place in the city to visit"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -898,10 +898,10 @@
      "t": "mc",
      "q": "Which could be a line in your chant?",
      "o": [
-      "The man is tired.",
-      "StarCraft is a game.",
+      "The man is very tired today and wants to sleep.",
+      "StarCraft is a computer game from Korea.",
       "I wake up early and get ready for school.",
-      "Seoul is a city."
+      "Seoul is a big city in South Korea."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -956,10 +956,10 @@
      "t": "mc",
      "q": "A schedule is ____.",
      "o": [
-      "a song",
-      "a meal",
+      "a song you sing in the morning",
+      "a meal you eat with your family",
       "a plan of your day",
-      "a job"
+      "a job you do at the office"
      ],
      "a": 2,
      "lvl": "سهل",

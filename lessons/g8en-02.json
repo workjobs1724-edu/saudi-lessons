@@ -237,9 +237,9 @@
      "t": "mc",
      "q": "A person who writes a film script is writing ____.",
      "o": [
-      "the music",
-      "the tickets",
-      "the camera",
+      "the music for the film",
+      "the tickets for the film",
+      "the camera for the film",
       "the story and words"
      ],
      "a": 3,
@@ -631,9 +631,9 @@
      "q": "The /i/ sound is often spelled with ____.",
      "o": [
       "e, ea, or ee",
-      "only i",
-      "only a",
-      "u"
+      "only the letter i",
+      "only the letter a",
+      "only the letter u"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -819,9 +819,9 @@
      "t": "mc",
      "q": "What kind of project is Jet working on?",
      "o": [
-      "A funny film",
-      "A cooking show",
-      "A music video",
+      "A funny film about school life and friends",
+      "A cooking show for teenagers at home",
+      "A music video for a new pop song",
       "A documentary series about martial arts"
      ],
      "a": 3,
@@ -846,9 +846,9 @@
      "q": "Is Jet using a stuntman?",
      "o": [
       "No, he does the stunts himself",
-      "Yes, always",
-      "Yes, for all scenes",
-      "Only for fights"
+      "Yes, he uses one for all scenes",
+      "Yes, but only in the fight scenes",
+      "Yes, always in every scene"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -871,9 +871,9 @@
      "q": "All by myself means ____.",
      "o": [
       "with no one else's help",
-      "with my friends",
-      "with a stuntman",
-      "with the director"
+      "with the help of my friends",
+      "with the help of a stuntman",
+      "with the help of the director"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -883,9 +883,9 @@
      "t": "mc",
      "q": "What does Jet say about karate today?",
      "o": [
-      "It's about fighting",
-      "It's about films",
-      "It's easy",
+      "It's about fighting and beating other people",
+      "It's about making action films for cinemas",
+      "It's easy for everyone in the world",
       "It's about physical strength and balance"
      ],
      "a": 3,
@@ -896,10 +896,10 @@
      "t": "mc",
      "q": "Are they planning a lot of episodes?",
      "o": [
-      "No, never",
+      "No, they are never planning that",
       "Yes, if the first one is a success",
-      "Yes, ten already",
-      "They don't know"
+      "Yes, ten are ready already",
+      "They don't know anything yet"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1167,10 +1167,10 @@
      "t": "mc",
      "q": "A how-to video teaches you to ____.",
      "o": [
-      "read books",
+      "read more books",
       "do something",
-      "watch films",
-      "sleep"
+      "watch more films",
+      "sleep more hours"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1375,10 +1375,10 @@
      "t": "mc",
      "q": "Interactive means ____.",
      "o": [
-      "you only watch",
-      "it is old",
+      "you only watch it quietly",
+      "it is very old and slow",
       "you do things with it",
-      "it is slow"
+      "it is slow and boring"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1388,10 +1388,10 @@
      "t": "mc",
      "q": "Which linking word is like for example?",
      "o": [
-      "because",
+      "because of this",
       "for instance",
-      "but",
-      "and"
+      "but not always",
+      "and also this"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1549,9 +1549,9 @@
      "t": "mc",
      "q": "Write the negative imperative of: Feed the fish.",
      "o": [
-      "No feeding.",
-      "You don't feed.",
-      "Not feed the fish.",
+      "No feeding the fish now.",
+      "You don't feed the fish.",
+      "Not feed the fish today.",
       "Don't feed the fish."
      ],
      "a": 3,
@@ -1629,9 +1629,9 @@
      "t": "mc",
      "q": "Which gives advice?",
      "o": [
-      "I'm eating pizza.",
-      "The pizza is hot.",
-      "Pizza is food.",
+      "I'm eating pizza right now.",
+      "The pizza is very hot.",
+      "Pizza is a kind of food.",
       "Try the pizza. It's excellent."
      ],
      "a": 3,
@@ -1681,9 +1681,9 @@
      "q": "A how-to video teaches people to ____.",
      "o": [
       "do something",
-      "sleep",
+      "sleep all day",
       "watch films",
-      "eat"
+      "eat more food"
      ],
      "a": 0,
      "lvl": "سهل",

@@ -90,9 +90,9 @@
      "t": "mc",
      "q": "When did the accident happen?",
      "o": [
-      "At 10 a.m.",
-      "At midnight",
-      "Last week",
+      "At 10 a.m. in the morning",
+      "At midnight exactly",
+      "Last week on Monday",
       "Around 3:15 p.m."
      ],
      "a": 3,
@@ -116,10 +116,10 @@
      "t": "mc",
      "q": "Were there any injuries?",
      "o": [
-      "Yes, two people",
+      "Yes, two people were injured in the crash",
       "No, fortunately there were no injuries",
-      "Yes, the driver",
-      "Yes, a passenger"
+      "Yes, the driver was injured in the crash",
+      "Yes, a passenger was injured in the crash"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -157,10 +157,10 @@
      "t": "mc",
      "q": "An intersection is ____.",
      "o": [
-      "a traffic light",
-      "a parking lot",
+      "a kind of traffic light",
+      "a parking lot for cars",
       "where two roads cross",
-      "a highway"
+      "a highway between cities"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -170,10 +170,10 @@
      "t": "mc",
      "q": "Why was the car driver worried?",
      "o": [
-      "He was sleepy",
-      "He lost his phone",
+      "He was very sleepy and tired",
+      "He lost his new phone",
       "He doesn't have car insurance",
-      "He was late"
+      "He was late for his work"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -218,10 +218,10 @@
      "t": "mc",
      "q": "Insurance pays for ____.",
      "o": [
-      "a new car",
+      "a new car every year",
       "costs of an accident",
-      "gas",
-      "licenses"
+      "gas for the car",
+      "driver's licenses"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -626,10 +626,10 @@
      "t": "mc",
      "q": "A crash is ____.",
      "o": [
-      "a loud TV show",
+      "a loud show on the TV",
       "an accident where vehicles hit",
-      "a traffic light",
-      "a road sign"
+      "a traffic light in town",
+      "a road sign on the highway"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -801,9 +801,9 @@
      "q": "What is the good news?",
      "o": [
       "The daughter got an A on her history report",
-      "She won a prize",
-      "She bought a new machine",
-      "She passed her driving test"
+      "She won a prize in a competition at school",
+      "She bought a new machine for the house",
+      "She passed her driving test yesterday"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -813,10 +813,10 @@
      "t": "mc",
      "q": "What is the bad news?",
      "o": [
-      "She lost her phone",
+      "She lost her new phone",
       "She broke the washing machine",
-      "She failed a test",
-      "She crashed the car"
+      "She failed a test at school",
+      "She crashed the family car"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -839,9 +839,9 @@
      "t": "mc",
      "q": "What's up? means ____.",
      "o": [
-      "What's that?",
-      "Who is it?",
-      "Where are you?",
+      "What's that over there?",
+      "Who is it at the door?",
+      "Where are you right now?",
       "What's happening?"
      ],
      "a": 3,
@@ -854,10 +854,10 @@
      "t": "mc",
      "q": "Don't lose your cool means ____.",
      "o": [
-      "don't be cold",
+      "don't be cold outside",
       "don't get angry",
-      "don't leave",
-      "don't cry"
+      "don't leave the house",
+      "don't cry at all"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -880,10 +880,10 @@
      "t": "mc",
      "q": "It'll only take a minute means ____.",
      "o": [
-      "one minute late",
-      "a minute ago",
+      "one minute late for the meeting",
+      "a minute ago exactly, just now",
       "it's going to be very quick",
-      "wait a minute"
+      "wait a minute please, hold on"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -893,10 +893,10 @@
      "t": "mc",
      "q": "You did what? shows the mother is ____.",
      "o": [
-      "happy",
-      "sleepy",
+      "happy and excited about it",
+      "sleepy and tired after work",
       "surprised and shocked",
-      "bored"
+      "bored and tired of it"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -939,9 +939,9 @@
      "q": "A mess is ____.",
      "o": [
       "a dirty, untidy state",
-      "a machine",
-      "a meal",
-      "a message"
+      "a kind of machine in the house",
+      "a kind of meal at dinner",
+      "a kind of message on the phone"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1050,10 +1050,10 @@
      "t": "mc",
      "q": "The ideas come from ____.",
      "o": [
-      "a police report",
-      "the news",
+      "a police report about teens",
+      "the news on television",
       "Teenage Express magazine",
-      "a story book"
+      "a story book for children"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1077,9 +1077,9 @@
      "q": "If someone bothers you, ____.",
      "o": [
       "defend yourself and say what you think",
-      "cry",
-      "stay silent always",
-      "hit them"
+      "cry and go home quickly to your parents",
+      "stay silent all the time and say nothing",
+      "hit them with your hands and fight"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1117,9 +1117,9 @@
      "t": "mc",
      "q": "Being cool does not mean being ____.",
      "o": [
-      "smart",
-      "friendly",
-      "yourself",
+      "smart and clever",
+      "friendly to others",
+      "true to yourself",
       "silly or stupid"
      ],
      "a": 3,
@@ -1130,9 +1130,9 @@
      "t": "mc",
      "q": "Your friends will respect you if you ____.",
      "o": [
-      "buy expensive clothes",
-      "copy others",
-      "stay home",
+      "buy expensive clothes and shoes every week",
+      "copy others all the time in everything",
+      "stay home all the time and do nothing",
       "study hard and learn about many topics"
      ],
      "a": 3,
@@ -1178,10 +1178,10 @@
      "t": "mc",
      "q": "A compliment is ____.",
      "o": [
-      "a criticism",
-      "a question",
+      "a criticism of someone",
+      "a question for someone",
       "saying something nice",
-      "a joke"
+      "a joke about someone"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1291,9 +1291,9 @@
      "q": "The smoke was from ____.",
      "o": [
       "Mr. Dooley's barbecue",
-      "a house fire",
-      "a car",
-      "a factory"
+      "a house fire in the street",
+      "a car on fire",
+      "a factory nearby"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1303,10 +1303,10 @@
      "t": "mc",
      "q": "The witness heard the explosion while ____.",
      "o": [
-      "sleeping",
-      "cooking",
+      "sleeping in his bed at that time",
+      "cooking dinner at home for the family",
       "watching the six o'clock news",
-      "driving"
+      "driving home from work in his car"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1316,10 +1316,10 @@
      "t": "mc",
      "q": "What caught fire?",
      "o": [
-      "The fence",
+      "The wooden fence",
       "The gas tank",
-      "The house",
-      "The tree"
+      "The whole house",
+      "The big tree"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1433,9 +1433,9 @@
      "q": "A witness report describes events ____.",
      "o": [
       "in the order they happened",
-      "in any order",
-      "only at the end",
-      "with no details"
+      "in any order at all",
+      "only at the very end",
+      "with no details at all"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1637,9 +1637,9 @@
      "t": "mc",
      "q": "I didn't see anything. Agree: ____.",
      "o": [
-      "So did I",
-      "So do I",
-      "Neither do I",
+      "So did I, too",
+      "So do I, too",
+      "Neither do I, too",
       "Neither did I"
      ],
      "a": 3,

@@ -367,10 +367,10 @@
      "t": "mc",
      "q": "How often do you work out? I work out ____.",
      "o": [
-      "very good",
-      "at school",
+      "very good at it",
+      "at school every day",
       "three times a week",
-      "with friends"
+      "with my friends"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -502,9 +502,9 @@
      "t": "mc",
      "q": "Once a week means ____.",
      "o": [
-      "two times",
-      "every day",
-      "never",
+      "two times every week",
+      "every day of the week",
+      "never at all",
       "one time a week"
      ],
      "a": 3,
@@ -622,10 +622,10 @@
      "t": "mc",
      "q": "Indoor climbing happens ____.",
      "o": [
-      "on mountains",
+      "on high mountains",
       "inside a building",
-      "in the sea",
-      "in the air"
+      "in the deep sea",
+      "in the open air"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -829,9 +829,9 @@
      "q": "What's Rick's pastime?",
      "o": [
       "Flying model airplanes",
-      "Playing basketball",
-      "Cooking",
-      "Painting"
+      "Playing basketball with friends",
+      "Cooking food for the family",
+      "Painting pictures of planes"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -841,10 +841,10 @@
      "t": "mc",
      "q": "How often does he do it?",
      "o": [
-      "Every day",
-      "Once a month",
+      "Every day after school",
+      "Once a month only",
       "On the weekend",
-      "Never"
+      "Never at all now"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -854,9 +854,9 @@
      "t": "mc",
      "q": "Does he perform stunts?",
      "o": [
-      "No, never",
-      "Only on Mondays",
-      "Only in films",
+      "No, he never performs stunts",
+      "Only on Mondays and Fridays",
+      "Only in films and shows",
       "Yes, he does aerobatics"
      ],
      "a": 3,
@@ -867,10 +867,10 @@
      "t": "mc",
      "q": "I see means ____.",
      "o": [
-      "I watch TV",
+      "I watch TV a lot",
       "I understand",
-      "I agree",
-      "I go"
+      "I agree with you",
+      "I go there often"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -882,10 +882,10 @@
      "t": "mc",
      "q": "What does Rick invite Jason to do?",
      "o": [
-      "Buy a plane",
-      "Watch TV",
+      "Buy a new model plane from the store",
+      "Watch TV at his house tonight",
       "Come along to the flying club",
-      "Play basketball"
+      "Play basketball with him after school"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -895,9 +895,9 @@
      "t": "mc",
      "q": "You mean, you perform stunts? You mean is used to ____.",
      "o": [
-      "ask a new question",
-      "say goodbye",
-      "invite someone",
+      "ask a completely new question about it",
+      "say goodbye politely and leave",
+      "invite someone to dinner at home",
       "confirm you understand correctly"
      ],
      "a": 3,
@@ -908,9 +908,9 @@
      "t": "mc",
      "q": "Stuff like that means ____.",
      "o": [
-      "nothing",
-      "everything",
-      "new things",
+      "nothing at all",
+      "everything possible",
+      "new things only",
       "that kind of thing"
      ],
      "a": 3,
@@ -921,9 +921,9 @@
      "t": "mc",
      "q": "Is it dangerous? Rick says ____.",
      "o": [
-      "Yes, very.",
-      "Maybe.",
-      "Always.",
+      "Yes, it is very dangerous for everyone.",
+      "Maybe it is dangerous sometimes, yes.",
+      "Always, it is dangerous for pilots.",
       "No, not at all. It's really very safe."
      ],
      "a": 3,
@@ -1059,10 +1059,10 @@
      "t": "mc",
      "q": "Nowadays, the big thing in aeromodelling is ____.",
      "o": [
-      "elastic-propelled planes",
-      "cable planes",
+      "elastic-propelled model planes",
+      "cable-controlled model planes",
       "radio-controlled airplanes",
-      "paper planes"
+      "paper planes and kites"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1072,10 +1072,10 @@
      "t": "mc",
      "q": "The Mini Flyer-plane has a wingspan of ____.",
      "o": [
-      "9 meters",
+      "9 meters long",
       "9 inches (23 cm)",
-      "29 feet",
-      "236 miles"
+      "29 feet wide",
+      "236 miles wide"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1085,10 +1085,10 @@
      "t": "mc",
      "q": "Prices vary from $30 to ____.",
      "o": [
-      "$100",
-      "$500",
+      "about one hundred dollars",
+      "about five hundred dollars",
       "several thousand dollars",
-      "a million"
+      "about a million dollars"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1098,9 +1098,9 @@
      "t": "mc",
      "q": "People control the planes through ____.",
      "o": [
-      "cables",
-      "wires",
-      "hands",
+      "strong steel cables",
+      "long thin wires",
+      "their own hands",
       "radio signals"
      ],
      "a": 3,
@@ -1187,10 +1187,10 @@
      "t": "mc",
      "q": "The Academy of Model Aeronautics is in ____.",
      "o": [
-      "Saudi Arabia",
-      "France",
+      "in Saudi Arabia and the Gulf",
+      "in France and Europe",
       "the United States",
-      "Japan"
+      "in Japan and Asia"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1368,9 +1368,9 @@
      "q": "Noura paints in her room or in the garden because she likes painting ____.",
      "o": [
       "flowers and trees",
-      "people",
-      "cars",
-      "houses"
+      "people and faces",
+      "cars and streets",
+      "houses and rooms"
      ],
      "a": 0,
      "lvl": "متوسط",

@@ -94,10 +94,10 @@
      "t": "mc",
      "q": "Where can you learn about calligraphy?",
      "o": [
-      "The Science Museum",
-      "The Natural History Museum",
+      "The Science Museum in the city",
+      "The Natural History Museum nearby",
       "The Islamic Heritage Museum",
-      "The Art Museum"
+      "The Art Museum in the center"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -161,9 +161,9 @@
      "t": "mc",
      "q": "Planetarium shows are at ____.",
      "o": [
-      "10 a.m.",
-      "9 a.m.",
-      "5 p.m.",
+      "at 10 a.m. only",
+      "at 9 a.m. only",
+      "at 5 p.m. only",
       "6 p.m. and 7 p.m."
      ],
      "a": 3,
@@ -632,10 +632,10 @@
      "t": "mc",
      "q": "The reporter talks about the football game, the restaurant, the art exhibit and ____.",
      "o": [
-      "the school",
-      "the hospital",
+      "the new school in town",
+      "the new city hospital",
       "the new shopping mall",
-      "the airport"
+      "the new airport"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -677,9 +677,9 @@
      "t": "mc",
      "q": "An event is ____.",
      "o": [
-      "a kind of food",
-      "a place",
-      "a person",
+      "a kind of food or drink in a restaurant",
+      "a place in the city you visit",
+      "a person you know very well",
       "something that happens, like a game"
      ],
      "a": 3,
@@ -780,10 +780,10 @@
      "t": "mc",
      "q": "Where was Walid last night?",
      "o": [
-      "At the pizzeria",
-      "At the mall",
+      "At the pizzeria with friends",
+      "At the mall with friends",
       "At home studying",
-      "At a game"
+      "At a football game"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -794,9 +794,9 @@
      "q": "Why didn't he get Majid's messages?",
      "o": [
       "His cell phone was turned off",
-      "He lost his phone",
-      "He was asleep",
-      "The phone was broken"
+      "He lost his cell phone at the mall",
+      "He was asleep at home all evening",
+      "The phone was broken and old"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -806,10 +806,10 @@
      "t": "mc",
      "q": "Why did Majid call him?",
      "o": [
-      "He needed help with homework",
-      "He wanted a pizza recipe",
+      "He needed help with his homework for school",
+      "He wanted a recipe for making pizza at home",
       "He had invitations for the opening of a new pizzeria",
-      "He was lost"
+      "He was lost in the city and needed directions"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -819,10 +819,10 @@
      "t": "mc",
      "q": "What was the restaurant like?",
      "o": [
-      "Like a garden",
-      "Like a museum",
+      "Like a beautiful garden with flowers",
+      "Like a quiet museum with old art",
       "Like the inside of a volcano",
-      "Like a ship"
+      "Like a big ship on the ocean"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -873,10 +873,10 @@
      "t": "mc",
      "q": "That's too bad shows ____.",
      "o": [
-      "you're happy",
-      "you're hungry",
+      "you're happy about the good news today",
+      "you're hungry for some food right now",
       "you're sorry about what the speaker said",
-      "you're angry"
+      "you're angry with the speaker a lot"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1020,10 +1020,10 @@
      "t": "mc",
      "q": "Calligraphy means ____.",
      "o": [
-      "fast writing",
+      "very fast writing",
       "beautiful writing",
-      "old books",
-      "printing"
+      "very old books",
+      "printing machines"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1033,10 +1033,10 @@
      "t": "mc",
      "q": "The true beauty of calligraphy is that it writes ____.",
      "o": [
-      "letters to friends",
-      "shopping lists",
+      "letters to friends and family",
+      "shopping lists for the week",
       "the holy words of the Qur'an",
-      "signs"
+      "signs for shops and streets"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1274,9 +1274,9 @@
      "q": "The horses thundered past us. Thundered means moved with ____.",
      "o": [
       "a loud heavy sound",
-      "no sound",
-      "slow steps",
-      "music"
+      "no sound at all",
+      "slow quiet steps",
+      "beautiful music"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1314,10 +1314,10 @@
      "t": "mc",
      "q": "An exclamation point (!) shows ____.",
      "o": [
-      "a question",
+      "a question to answer",
       "strong feelings",
-      "the end",
-      "a list"
+      "the end of a list",
+      "a long list"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1327,10 +1327,10 @@
      "t": "mc",
      "q": "We put quotation marks around ____.",
      "o": [
-      "names of places",
-      "all verbs",
+      "the names of places and cities",
+      "all the verbs in a long text",
       "the exact words a person says",
-      "long words"
+      "the long words in a text"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1351,9 +1351,9 @@
      "q": "Sensory details are about what you ____.",
      "o": [
       "see, hear, smell, touch and feel",
-      "think only",
-      "read",
-      "count"
+      "think about in your mind only and imagine",
+      "read in a book or magazine",
+      "count on your fingers one by one"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1395,10 +1395,10 @@
      "t": "mc",
      "q": "I said to my father, That's the winner! The quotation marks show ____.",
      "o": [
-      "a title",
+      "the title of a book",
       "his exact words",
-      "a place",
-      "a mistake"
+      "the name of a place",
+      "a mistake in the text"
      ],
      "a": 1,
      "lvl": "سهل",

@@ -337,10 +337,10 @@
      "t": "mc",
      "q": "What was the problem with margarine?",
      "o": [
-      "It was too expensive",
-      "It had no taste",
+      "It was too expensive to buy for most families at that time",
+      "It had no taste at all and people didn't like eating it",
       "It contained trans fats, worse than the fat in butter",
-      "It was only for children"
+      "It was only for children and adults couldn't eat it"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -350,10 +350,10 @@
      "t": "mc",
      "q": "Why are eggs good for healthy people?",
      "o": [
-      "They cure colds",
-      "They have no calories",
+      "They cure colds and flu quickly and make you feel better in one day",
+      "They have no calories at all and you can eat as many as you want",
       "They are a good source of protein and good for the heart and brain",
-      "They make you tall"
+      "They make you tall and strong and help you grow very fast"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -364,9 +364,9 @@
      "q": "How does dark chocolate protect the heart?",
      "o": [
       "It reduces the bad cholesterol and helps lower blood pressure",
-      "It has no sugar",
-      "It is full of vitamins",
-      "It stops hunger"
+      "It has no sugar at all and you can eat it without any worry about health",
+      "It is full of vitamins and minerals that the body needs every day",
+      "It stops hunger for hours and helps you eat less during the day"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -376,10 +376,10 @@
      "t": "mc",
      "q": "How much chocolate do some nutritionists recommend a day?",
      "o": [
-      "A whole bar",
-      "None ever",
+      "A whole bar every day",
+      "None ever at all",
       "One square from a bar",
-      "Ten squares"
+      "Ten squares a day"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -391,10 +391,10 @@
      "t": "mc",
      "q": "Why is olive oil good for you?",
      "o": [
-      "It is cheap",
+      "It is cheap to buy everywhere and every family can afford it easily",
       "It increases the good cholesterol and helps eliminate the bad",
-      "It has no fat",
-      "It tastes sweet"
+      "It has no fat at all and you can use it in cooking every day",
+      "It tastes sweet and nice and children love it very much"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -404,10 +404,10 @@
      "t": "mc",
      "q": "Why can't many people drink milk?",
      "o": [
-      "It is too cold",
-      "It has sugar",
+      "It is too cold for them and hurts their stomach badly",
+      "It has too much sugar and is bad for their teeth",
       "They cannot tolerate the lactose in cow's milk",
-      "It is expensive"
+      "It is too expensive for them to buy every week"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -646,9 +646,9 @@
      "q": "A helping hand when no one's there means ____.",
      "o": [
       "someone helps you when you are alone",
-      "you are lost",
-      "nobody likes you",
-      "you need money"
+      "you are lost in a big city without any friends",
+      "nobody likes you at all and you are sad",
+      "you need money urgently and have none"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -660,10 +660,10 @@
      "t": "mc",
      "q": "Why don't you bring me all your worries? I'm sure that things ____.",
      "o": [
-      "are terrible",
-      "never change",
+      "are terrible for sure",
+      "never change at all",
       "can't be so bad",
-      "are over"
+      "are finished forever"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -687,9 +687,9 @@
      "q": "To ease your pain means to ____.",
      "o": [
       "make the pain less",
-      "cause pain",
-      "hide the pain",
-      "share pain"
+      "cause more pain to you",
+      "hide the pain inside",
+      "share the pain with others"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -699,10 +699,10 @@
      "t": "mc",
      "q": "Two sentences that show the friend is helping: I've got the right answers for you and ____.",
      "o": [
-      "Go away.",
+      "Go away from me now and don't come back here.",
       "Why don't you bring me all your worries?",
-      "I don't care.",
-      "Ask someone else."
+      "I don't care about you or your problems.",
+      "Ask someone else instead because I'm busy."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -735,9 +735,9 @@
      "q": "Writing task: write about a food and ____.",
      "o": [
       "defend your point of view",
-      "copy the book",
-      "list prices",
-      "draw a picture"
+      "copy the book exactly",
+      "list the prices of food",
+      "draw a nice picture"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -847,10 +847,10 @@
      "t": "mc",
      "q": "Healthful means ____.",
      "o": [
-      "tasty only",
-      "expensive",
+      "tasty and delicious only",
+      "expensive and rare",
       "good for your health",
-      "fast"
+      "fast and easy"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -860,10 +860,10 @@
      "t": "mc",
      "q": "A diet is ____.",
      "o": [
-      "a kind of exercise",
-      "a medicine",
+      "a kind of exercise or sport",
+      "a kind of medicine",
       "the food you usually eat",
-      "a restaurant"
+      "a restaurant in town"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -873,10 +873,10 @@
      "t": "mc",
      "q": "Which is usually unhealthful for young people?",
      "o": [
-      "Fruit",
-      "Milk",
+      "Fruit and fresh juices every morning",
+      "Milk and dairy products every day",
       "Fast food with a lot of fat and salt",
-      "Fish"
+      "Fish and vegetables every week"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -886,9 +886,9 @@
      "t": "mc",
      "q": "Which is healthful?",
      "o": [
-      "Candy",
-      "Chips",
-      "Soda",
+      "Candy and chocolate",
+      "Chips and fries",
+      "Soda and cola",
       "Fresh orange juice"
      ],
      "a": 3,
@@ -901,10 +901,10 @@
      "t": "mc",
      "q": "Who can you ask for advice?",
      "o": [
-      "A stranger",
+      "A stranger in the street you don't know at all",
       "A parent, teacher or friend you trust",
-      "Nobody ever",
-      "Only the internet"
+      "Nobody ever at all, just keep it to yourself",
+      "Only people on the internet you never met"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -914,10 +914,10 @@
      "t": "mc",
      "q": "Good advice for a friend who feels sad: ____.",
      "o": [
-      "Stay alone forever",
-      "Eat a lot of candy",
+      "Stay alone in your room forever and talk to no one",
+      "Eat a lot of candy and sweets to feel better",
       "Talk about it with someone you trust",
-      "Sleep all day"
+      "Sleep all day and night and never go out"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -940,9 +940,9 @@
      "q": "A healthful sandwich has whole wheat bread and ____.",
      "o": [
       "turkey or smoked salmon with vegetables",
-      "only butter",
-      "candy",
-      "fries"
+      "only butter and nothing else inside it at all",
+      "candy and chocolate spread with extra sugar",
+      "fries and ketchup with a lot of salt"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -964,10 +964,10 @@
      "t": "mc",
      "q": "The project asks you to research ____.",
      "o": [
-      "video games",
+      "video games and apps",
       "healthful diets",
-      "cars",
-      "music"
+      "cars and engines",
+      "music and songs"
      ],
      "a": 1,
      "lvl": "سهل",

@@ -93,10 +93,10 @@
      "t": "mc",
      "q": "Judy is a nurse. She is studying to be a child ____.",
      "o": [
-      "doctor",
+      "doctor for children",
       "psychologist",
-      "teacher",
-      "lawyer"
+      "teacher in a school",
+      "lawyer in a court"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -106,10 +106,10 @@
      "t": "mc",
      "q": "Oscar organizes tours. He is a ____.",
      "o": [
-      "pilot",
-      "waiter",
+      "airplane pilot",
+      "waiter in a hotel",
       "travel agent",
-      "reporter"
+      "news reporter"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -147,9 +147,9 @@
      "t": "mc",
      "q": "Yousef Qassim's company builds ____.",
      "o": [
-      "houses",
-      "schools",
-      "cars",
+      "houses and schools",
+      "schools and hospitals",
+      "cars and trucks",
       "roads and bridges"
      ],
      "a": 3,
@@ -160,9 +160,9 @@
      "t": "mc",
      "q": "Which people want to change their jobs?",
      "o": [
-      "Only Lee",
-      "Nobody",
-      "Only Judy",
+      "Only Lee wants to change his job now",
+      "Nobody wants to change their job at all",
+      "Only Judy wants to change her job",
       "Hussain, Judy, Oscar, Rajesh, and Yousef"
      ],
      "a": 3,
@@ -813,10 +813,10 @@
      "t": "mc",
      "q": "What does David want to be?",
      "o": [
-      "A writer",
+      "A writer of stories",
       "A pilot like his dad",
-      "A teacher",
-      "An engineer"
+      "A teacher of English",
+      "An engineer of roads"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -826,10 +826,10 @@
      "t": "mc",
      "q": "What does Ross's dad do?",
      "o": [
-      "He's a pilot",
+      "He's a pilot for a big international airline",
       "He's a writer for a sports magazine",
-      "He's a teacher",
-      "He's a scientist"
+      "He's a teacher in a primary school",
+      "He's a scientist in a research lab"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -851,10 +851,10 @@
      "t": "mc",
      "q": "What does Ross want to be?",
      "o": [
-      "A pilot",
-      "A writer",
+      "A pilot like his dad",
+      "A writer of stories",
       "A chemistry teacher",
-      "A doctor"
+      "A doctor in a hospital"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -877,10 +877,10 @@
      "t": "mc",
      "q": "You know is used to ____.",
      "o": [
-      "ask a question",
-      "say goodbye",
+      "ask a question in a polite way",
+      "say goodbye to your good friends",
       "explain something you just said",
-      "spell a name"
+      "spell a difficult name for someone"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -890,9 +890,9 @@
      "t": "mc",
      "q": "Which is a good response to Ross's idea?",
      "o": [
-      "That's a terrible idea.",
-      "Teachers don't work.",
-      "Chemistry is bad.",
+      "That's a terrible idea, really.",
+      "Teachers don't work very hard.",
+      "Chemistry is a bad subject.",
       "Yeah, teaching is an interesting job."
      ],
      "a": 3,
@@ -1061,9 +1061,9 @@
      "t": "mc",
      "q": "The country started a Job Creation Team to ____.",
      "o": [
-      "build roads",
-      "make films",
-      "teach English",
+      "build new roads and bridges",
+      "make films about the country",
+      "teach English in schools",
       "help people find jobs"
      ],
      "a": 3,
@@ -1109,10 +1109,10 @@
      "t": "mc",
      "q": "The education system was improved to fit with ____.",
      "o": [
-      "old traditions",
+      "old traditions and customs",
       "the jobs the economy needs",
-      "foreign books",
-      "sports"
+      "foreign books and ideas",
+      "sports and games"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1123,9 +1123,9 @@
      "q": "What kind of culture is the country building?",
      "o": [
       "A culture of determination and achieving goals",
-      "A culture of rest",
-      "A culture of games",
-      "A culture of travel"
+      "A culture of rest and relaxation after work",
+      "A culture of games and fun for everyone",
+      "A culture of travel and tourism abroad"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1159,9 +1159,9 @@
      "q": "An asset is ____.",
      "o": [
       "an advantage",
-      "a problem",
-      "a job",
-      "a plan"
+      "a problem to solve",
+      "a job to do",
+      "a plan to make"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1323,9 +1323,9 @@
      "t": "mc",
      "q": "In the model text, a bad thing about being a journalist is ____.",
      "o": [
-      "traveling",
-      "meeting people",
-      "writing stories",
+      "traveling to many places",
+      "meeting many new people",
+      "writing interesting stories",
       "a lot of deadlines"
      ],
      "a": 3,
@@ -1337,9 +1337,9 @@
      "q": "A good thing about being a journalist is ____.",
      "o": [
       "meeting new people every day",
-      "stress",
-      "deadlines",
-      "low pay"
+      "a lot of stress at work",
+      "many deadlines every week",
+      "very low pay at first"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1359,9 +1359,9 @@
      "t": "mc",
      "q": "A satisfying job makes you feel ____.",
      "o": [
-      "tired",
-      "angry",
-      "bored",
+      "tired after your work",
+      "angry about your work",
+      "bored with your work",
       "good about your work"
      ],
      "a": 3,

@@ -143,9 +143,9 @@
      "t": "mc",
      "q": "For here or to go? means ____.",
      "o": [
-      "now or later",
-      "hot or cold",
-      "big or small",
+      "now or later in the day today",
+      "hot or cold food from the menu",
+      "big or small meal for lunch",
       "eat here or take it away"
      ],
      "a": 3,
@@ -169,9 +169,9 @@
      "t": "mc",
      "q": "Which is a beverage?",
      "o": [
-      "Steak",
-      "Cheesecake",
-      "Salad",
+      "A grilled steak",
+      "A sweet cheesecake",
+      "A green salad",
       "Fresh fruit juice"
      ],
      "a": 3,
@@ -225,9 +225,9 @@
      "q": "Do any dishes come with French fries?",
      "o": [
       "No, they come with baked potato or rice",
-      "Yes, all of them",
-      "Only the steak",
-      "Only the pasta"
+      "Yes, all of them come with fries",
+      "Only the steak comes with fries",
+      "Only the pasta comes with fries"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -617,9 +617,9 @@
      "q": "Fish of the day is ____.",
      "o": [
       "the fresh fish offered today",
-      "frozen fish",
-      "fish with chips",
-      "fish soup"
+      "frozen fish from the freezer",
+      "fish with chips and salad",
+      "fish soup with bread"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -642,9 +642,9 @@
      "q": "An ethnic restaurant serves food from ____.",
      "o": [
       "a country or culture",
-      "only fast food",
-      "only desserts",
-      "schools"
+      "only fast food places",
+      "only desserts and sweets",
+      "schools and colleges"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -654,10 +654,10 @@
      "t": "mc",
      "q": "Which is a popular food question?",
      "o": [
-      "Where is the kitchen?",
+      "Where is the kitchen, please? I need it.",
       "What are the most popular foods in your country?",
-      "How old are you?",
-      "What time is lunch?"
+      "How old are you exactly, if I may ask?",
+      "What time is lunch today in this place?"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -699,10 +699,10 @@
      "t": "mc",
      "q": "Do you like to try different kinds of foods? Yes, I like ____.",
      "o": [
-      "only rice",
+      "only rice and bread",
       "trying new dishes",
-      "nothing new",
-      "no food"
+      "nothing new at all",
+      "no food at all"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -858,9 +858,9 @@
      "q": "What would he like to drink?",
      "o": [
       "Some water, no ice",
-      "Coffee",
-      "Iced tea",
-      "Soda"
+      "A cup of coffee",
+      "A glass of iced tea",
+      "A can of soda"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -898,9 +898,9 @@
      "t": "mc",
      "q": "Medium rare steak is ____.",
      "o": [
-      "very cooked",
-      "not cooked",
-      "burned",
+      "very well cooked all the way through",
+      "not cooked at all, completely raw",
+      "burned on the outside and black",
       "cooked a little, still red inside"
      ],
      "a": 3,
@@ -1062,10 +1062,10 @@
      "t": "mc",
      "q": "In Japan, you can get a ____ at McDonald's.",
      "o": [
-      "shawarma",
-      "doner",
+      "a shawarma sandwich",
+      "a doner kebab",
       "shrimp burger",
-      "taco"
+      "a taco"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1103,10 +1103,10 @@
      "t": "mc",
      "q": "What did Coca Cola do in Peru?",
      "o": [
-      "They left the country",
+      "They left the country completely",
       "They bought the Inca Kola factory",
-      "They made tea",
-      "They closed shops"
+      "They made a new tea drink",
+      "They closed all the shops"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1116,10 +1116,10 @@
      "t": "mc",
      "q": "Is Starbucks successful in China?",
      "o": [
-      "No, people only drink tea",
+      "No, people there only drink tea every day",
       "Yes, there are about 4,800 coffee shops",
-      "No, there are no shops",
-      "It closed"
+      "No, there are no coffee shops at all",
+      "It closed down many years ago"
      ],
      "a": 1,
      "lvl": "متوسط",

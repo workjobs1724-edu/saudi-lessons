@@ -78,10 +78,10 @@
      "t": "mc",
      "q": "Be fired means ____.",
      "o": [
-      "get a job",
+      "get a new job",
       "lose one's job",
-      "be burned",
-      "be promoted"
+      "be burned in a fire",
+      "be promoted at work"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -91,9 +91,9 @@
      "t": "mc",
      "q": "Shriek means ____.",
      "o": [
-      "whisper",
-      "sing",
-      "cry quietly",
+      "whisper very quietly",
+      "sing a beautiful song",
+      "cry quietly alone",
       "shout loudly"
      ],
      "a": 3,
@@ -104,10 +104,10 @@
      "t": "mc",
      "q": "What was the grandson doing when the snake appeared?",
      "o": [
-      "Swimming alone",
+      "Swimming alone in the sea far from the beach",
       "Playing with friends near a river",
-      "Fishing",
-      "Sleeping"
+      "Fishing in the river with his father",
+      "Sleeping under a tree in the garden"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -117,10 +117,10 @@
      "t": "mc",
      "q": "What was Ricardo doing when he was struck by lightning?",
      "o": [
-      "Playing football",
+      "Playing football with his friends in the park nearby",
       "Listening to the football game on his smartphone",
-      "Running home",
-      "Watching TV"
+      "Running home in the rain as fast as he could",
+      "Watching TV at home with his family"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -133,9 +133,9 @@
      "q": "Risk means ____.",
      "o": [
       "take a chance",
-      "be safe",
-      "win",
-      "lose"
+      "be safe and careful",
+      "win every time",
+      "lose every time"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -171,10 +171,10 @@
      "t": "mc",
      "q": "A device is ____.",
      "o": [
-      "a wound",
+      "a kind of wound on the skin",
       "a piece of equipment",
-      "a storm",
-      "a snake"
+      "a kind of storm in the sea",
+      "a kind of snake in the desert"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -388,10 +388,10 @@
      "t": "mc",
      "q": "The students ____ for the bus when the rain started. (wait)",
      "o": [
-      "was waiting",
+      "was waiting for it",
       "were waiting",
-      "waited",
-      "waits"
+      "waited for it",
+      "waits for it"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -414,10 +414,10 @@
      "t": "mc",
      "q": "The long action uses the ____.",
      "o": [
-      "simple past",
-      "present",
+      "the simple past",
+      "the simple present",
       "past progressive",
-      "future"
+      "the future with will"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -571,10 +571,10 @@
      "t": "mc",
      "q": "A blackout is ____.",
      "o": [
-      "a dark room",
+      "a dark room at night",
       "a time with no electricity",
-      "a storm",
-      "night"
+      "a big storm outside",
+      "the middle of the night"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -625,10 +625,10 @@
      "t": "mc",
      "q": "An incident is ____.",
      "o": [
-      "a building",
-      "a machine",
+      "a building in the city",
+      "a machine in a factory",
       "an event, often unusual",
-      "a person"
+      "a person you know"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -638,10 +638,10 @@
      "t": "mc",
      "q": "Communicate means ____.",
      "o": [
-      "sleep",
-      "travel",
+      "sleep for many hours",
+      "travel to many places",
       "talk or send messages",
-      "eat"
+      "eat a lot of food"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -651,10 +651,10 @@
      "t": "mc",
      "q": "What were you doing when the blackout happened? I ____ TV.",
      "o": [
-      "watched",
+      "watched it",
       "was watching",
-      "am watching",
-      "watch"
+      "am watching it",
+      "watch it daily"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -689,10 +689,10 @@
      "t": "mc",
      "q": "An unusual incident is ____.",
      "o": [
-      "a normal day",
+      "a normal day at school with lessons",
       "something strange that happened",
-      "a lesson",
-      "a meal"
+      "a lesson in class with the teacher",
+      "a meal at home with the family"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -798,10 +798,10 @@
      "t": "mc",
      "q": "What was Robert doing in the building?",
      "o": [
-      "Visiting a friend",
+      "Visiting a friend in the building",
       "Delivering a pizza and a soda",
-      "Fixing the elevator",
-      "Working"
+      "Fixing the elevator there",
+      "Working in an office there"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -824,10 +824,10 @@
      "t": "mc",
      "q": "Why didn't he use his cell phone?",
      "o": [
-      "It was broken",
-      "No signal",
+      "It was broken and old and didn't work",
+      "There was no signal inside the building",
       "He wasn't carrying it; he forgot it",
-      "The battery died"
+      "The battery died quickly that morning"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -852,10 +852,10 @@
      "t": "mc",
      "q": "How did he get out?",
      "o": [
-      "He climbed out",
-      "The police came",
+      "He climbed out through the top of the elevator and then walked down the stairs",
+      "The police came and helped him get out of the elevator after an hour",
       "Residents called the building manager, who got the elevator started",
-      "He fixed it"
+      "He fixed it himself easily and got out without any help from anyone"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -865,10 +865,10 @@
      "t": "mc",
      "q": "Kept my cool means ____.",
      "o": [
-      "felt cold",
-      "shouted",
+      "felt very cold inside",
+      "shouted very loudly",
       "didn't get stressed",
-      "cried"
+      "cried a lot"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -878,10 +878,10 @@
      "t": "mc",
      "q": "When they got the elevator started, Robert was ____.",
      "o": [
-      "shouting",
-      "eating",
+      "shouting for help loudly and calling people on the phone",
+      "eating the pizza happily and drinking the soda slowly",
       "sleeping on the floor with the empty pizza box",
-      "crying"
+      "crying in the corner and waiting for someone to come"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -936,10 +936,10 @@
      "t": "mc",
      "q": "A high-rise is ____.",
      "o": [
-      "a small house",
-      "a shop",
+      "a small house in the country",
+      "a shop in the mall",
       "a very tall building",
-      "a school"
+      "a school in the city"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1045,10 +1045,10 @@
      "t": "mc",
      "q": "Marta was sitting in the backseat when ____.",
      "o": [
-      "the car broke down",
+      "the car broke down suddenly in the middle of the busy street",
       "a stranger appeared and pushed her father out of the way",
-      "it started to rain",
-      "her mother called"
+      "it started to rain heavily and everyone ran to find shelter",
+      "her mother called her on the phone to ask where they were"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1059,9 +1059,9 @@
      "q": "Marta's father fought with the thief, but ____.",
      "o": [
       "the thief overpowered him and got in the car",
-      "he won",
-      "the police came",
-      "the thief ran away"
+      "he won the fight easily and the thief fell to the ground",
+      "the police came quickly and arrested the thief at once",
+      "the thief ran away fast and disappeared in the crowd"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1071,10 +1071,10 @@
      "t": "mc",
      "q": "Marta hit the thief and pulled his hair until ____.",
      "o": [
-      "he drove faster",
+      "he drove faster and faster until he reached the edge of the city and escaped",
       "he got tired of it, stopped the car and ordered the children out",
-      "he cried",
-      "the police arrived"
+      "he cried and asked her to stop and promised to give the car back to them",
+      "the police arrived at once and arrested him before he could drive away"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1085,9 +1085,9 @@
      "q": "Marta's dad was sitting on the side of the road when ____.",
      "o": [
       "his two kids came toward him",
-      "the car came back",
-      "an ambulance came",
-      "it got dark"
+      "the car came back to him",
+      "an ambulance came for him",
+      "it got dark very quickly"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1099,10 +1099,10 @@
      "t": "mc",
      "q": "A stranger is ____.",
      "o": [
-      "a friend",
-      "a relative",
+      "a close friend of yours",
+      "a relative of your family",
       "a person you don't know",
-      "a policeman"
+      "a policeman on duty"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1138,10 +1138,10 @@
      "t": "mc",
      "q": "The police officer called Marta ____.",
      "o": [
-      "foolish",
+      "a foolish little girl",
       "a brave little girl",
-      "unlucky",
-      "fast"
+      "an unlucky little girl",
+      "a fast little girl"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1294,10 +1294,10 @@
      "t": "mc",
      "q": "The first step in writing a summary is ____.",
      "o": [
-      "write the headline",
-      "add your opinion",
+      "write the headline first and then the story",
+      "add your own opinion about the events",
       "skim the text for the main idea",
-      "copy the text"
+      "copy the whole text word by word"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1334,9 +1334,9 @@
      "q": "The building manager found Robert ____.",
      "o": [
       "asleep inside the elevator",
-      "crying",
-      "shouting",
-      "hurt"
+      "crying for help loudly and afraid",
+      "shouting at people angrily",
+      "hurt and bleeding badly"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1348,10 +1348,10 @@
      "t": "mc",
      "q": "Skim means ____.",
      "o": [
-      "read every word slowly",
+      "read every word very slowly",
       "read quickly for the main idea",
-      "translate",
-      "memorize"
+      "translate every word",
+      "memorize the whole text"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1362,9 +1362,9 @@
      "q": "A headline is ____.",
      "o": [
       "the title of a news story",
-      "the last sentence",
-      "a picture",
-      "a name"
+      "the last sentence of a story",
+      "a picture in a story",
+      "a name in a story"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1618,10 +1618,10 @@
      "t": "mc",
      "q": "Adverbs of degree go ____.",
      "o": [
-      "at the end always",
-      "after the noun",
+      "at the end of the sentence always and after everything",
+      "after the noun every time and before the verb",
       "before the main verb and before the adjective",
-      "before the subject"
+      "before the subject always and at the start"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1657,10 +1657,10 @@
      "t": "mc",
      "q": "I could run fast when I was young. Could here shows ____.",
      "o": [
-      "one specific action",
-      "future",
+      "one specific action in the past",
+      "a future plan or dream",
       "general past ability",
-      "permission"
+      "permission from someone"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1693,9 +1693,9 @@
      "q": "Finally, the thief couldn't stand it any longer. Stand here means ____.",
      "o": [
       "accept or bear",
-      "get up",
-      "watch",
-      "stop"
+      "get up from a chair",
+      "watch something carefully",
+      "stop doing something"
      ],
      "a": 0,
      "lvl": "متوسط",

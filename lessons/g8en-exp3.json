@@ -147,10 +147,10 @@
      "t": "mc",
      "q": "Which city has the most ancient history?",
      "o": [
-      "Tabuk",
-      "Dammam",
+      "Tabuk in the north",
+      "Dammam in the east",
       "Najran (4,000 B.C.E.)",
-      "All the same"
+      "All the same age"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -161,9 +161,9 @@
      "q": "Which city probably has fewer college students?",
      "o": [
       "Najran (one university)",
-      "Dammam",
-      "Tabuk",
-      "All equal"
+      "Dammam in the east",
+      "Tabuk in the north",
+      "All equal in number"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -174,9 +174,9 @@
      "q": "Dammam's main industries are ____.",
      "o": [
       "oil and shipping",
-      "agriculture",
-      "military",
-      "tourism"
+      "agriculture and farming",
+      "military and defense",
+      "tourism and hotels"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -202,8 +202,8 @@
      "q": "Adnan is writing the postcard in English because he wants to ____.",
      "o": [
       "practice the language",
-      "send it fast",
-      "save money",
+      "send it very fast",
+      "save money on stamps",
       "impress his friend"
      ],
      "a": 0,
@@ -227,10 +227,10 @@
      "t": "mc",
      "q": "You can't climb the 1,860 steps anymore. You have to take ____.",
      "o": [
-      "the stairs",
+      "the stairs as before",
       "the elevator",
-      "a bus",
-      "a taxi"
+      "a bus to the top",
+      "a taxi to the top"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -473,9 +473,9 @@
      "t": "mc",
      "q": "The Ile de la Cite is ____.",
      "o": [
-      "a bridge",
-      "a museum",
-      "a tower",
+      "a bridge over the river in the old city",
+      "a museum of art in the city center",
+      "a tall tower near the river",
       "an island in the middle of the Seine"
      ],
      "a": 3,
@@ -508,10 +508,10 @@
      "t": "mc",
      "q": "The Louvre possesses the world's largest and richest collection of ____.",
      "o": [
-      "books",
+      "books and manuscripts",
       "art and antiques",
-      "coins",
-      "cars"
+      "coins and medals",
+      "cars and engines"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -704,10 +704,10 @@
      "t": "mc",
      "q": "Which is related to the sense of smell?",
      "o": [
-      "See the palace",
+      "See the palace in the city",
       "Smell the cherry blossoms",
-      "Listen to the roar",
-      "Taste Italian cuisine"
+      "Listen to the roar of the falls",
+      "Taste the Italian cuisine"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -717,9 +717,9 @@
      "t": "mc",
      "q": "Which is related to the sense of hearing?",
      "o": [
-      "Taste Italian cuisine",
-      "Smell the cherry blossoms",
-      "See the palace",
+      "Taste the Italian cuisine in a nice restaurant",
+      "Smell the cherry blossoms in the spring",
+      "See the palace in the city center",
       "Listen to the roar of Venezuelan Falls"
      ],
      "a": 3,
@@ -888,9 +888,9 @@
      "t": "mc",
      "q": "A presentation is ____.",
      "o": [
-      "a written test",
-      "a picture only",
-      "a song",
+      "a written test in class with many questions",
+      "a picture on the wall only, nothing more",
+      "a song you sing with your friends",
       "talking to the class about your work"
      ],
      "a": 3,
@@ -902,9 +902,9 @@
      "q": "Research means ____.",
      "o": [
       "finding facts",
-      "traveling",
-      "drawing",
-      "sleeping"
+      "traveling to places",
+      "drawing pictures",
+      "sleeping at home"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -915,9 +915,9 @@
      "q": "Which question helps your research?",
      "o": [
       "What is my favorite food?",
-      "How old am I?",
+      "How old am I exactly?",
       "What can visitors do there?",
-      "What time is it?"
+      "What time is it now?"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -927,10 +927,10 @@
      "t": "mc",
      "q": "Tourists are attracted by ____.",
      "o": [
-      "nothing",
+      "nothing at all, they come for no reason",
       "interesting sites and good services",
-      "homework",
-      "exams"
+      "homework and exams at the schools there",
+      "exams and tests at the universities"
      ],
      "a": 1,
      "lvl": "متوسط",

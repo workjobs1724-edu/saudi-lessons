@@ -345,10 +345,10 @@
      "t": "mc",
      "q": "The brothers started by changing money for travelers going to ____.",
      "o": [
-      "Egypt",
+      "Egypt and Sudan",
       "Makkah and Madinah",
-      "Europe",
-      "Asia"
+      "Europe and America",
+      "Asia and Africa"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -464,9 +464,9 @@
      "q": "Sulaiman Al-Rajhi University offers courses in ____.",
      "o": [
       "Nursing, Medicine, and Health Sciences",
-      "Law",
-      "Engineering only",
-      "Art"
+      "Law and Political Science and International Relations",
+      "Engineering only, and no other subjects at all",
+      "Art and Design and Music and Theater"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -674,9 +674,9 @@
      "q": "MS-DOS became the operating system for ____.",
      "o": [
       "PCs all over the world",
-      "phones",
-      "games",
-      "banks"
+      "phones and tablets everywhere",
+      "games and consoles at home",
+      "banks and ATMs in cities"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -819,9 +819,9 @@
      "t": "mc",
      "q": "Which countries has the speaker been to?",
      "o": [
-      "Spain and Italy",
-      "Egypt and Oman",
-      "China and India",
+      "Spain and Italy only, in Europe",
+      "Egypt and Oman only, in the Middle East",
+      "China and India only, in Asia",
       "Jamaica, Japan, France, Britain"
      ],
      "a": 3,
@@ -886,10 +886,10 @@
      "t": "mc",
      "q": "Which jobs has he had?",
      "o": [
-      "doctor and nurse",
-      "teacher",
+      "doctor and nurse only, in a big hospital in the city",
+      "teacher only, in a small school in the countryside",
       "sailor, waiter, writer, teller, driver, fighter",
-      "farmer"
+      "farmer only, on a big farm outside the city"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -899,10 +899,10 @@
      "t": "mc",
      "q": "Has he ever done anything wrong?",
      "o": [
-      "Yes, he stole gold.",
+      "Yes, he stole gold once.",
       "No, he's never broken the law.",
-      "Yes, he lied.",
-      "He went to prison."
+      "Yes, he lied many times.",
+      "He went to prison twice."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -912,9 +912,9 @@
      "t": "mc",
      "q": "What kind of life has he had?",
      "o": [
-      "Boring",
-      "Easy",
-      "Sad",
+      "Boring and ordinary, with nothing new",
+      "Easy and simple, with no problems",
+      "Sad and difficult, with many losses",
       "Full of travel and many jobs"
      ],
      "a": 3,

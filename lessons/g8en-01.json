@@ -92,9 +92,9 @@
      "q": "His nickname is Pancho. Who is he?",
      "o": [
       "Francisco Ramirez",
-      "Robert Atkinson",
-      "Jean Fournier",
-      "Colin"
+      "Robert Atkinson Jr.",
+      "Jean Fournier from Paris",
+      "Colin Baker"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -156,9 +156,9 @@
      "q": "Nice to meet you, Lee. The reply is ____.",
      "o": [
       "Nice to meet you, too.",
-      "Fine, thanks.",
-      "Take care.",
-      "See you tomorrow."
+      "Fine, thanks very much.",
+      "Take care, see you.",
+      "See you tomorrow morning."
      ],
      "a": 0,
      "lvl": "سهل",
@@ -211,10 +211,10 @@
      "t": "mc",
      "q": "He's checking into the hotel. Who is he?",
      "o": [
-      "Ketan",
-      "Faris",
+      "Ketan the student",
+      "Faris from Riyadh",
       "Jean Fournier",
-      "Joe"
+      "Joe the pilot"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -587,10 +587,10 @@
      "t": "mc",
      "q": "The purpose of a visit is ____.",
      "o": [
-      "the hotel name",
+      "the name of the hotel",
       "the reason for the trip",
-      "the room number",
-      "the price"
+      "the number of the room",
+      "the price of the room"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -651,10 +651,10 @@
      "t": "mc",
      "q": "In the listening you complete Mr. Wilson's nationality, room, days and ____.",
      "o": [
-      "favorite food",
-      "age",
+      "his favorite food",
+      "his age and job",
       "purpose of visit",
-      "job title"
+      "his job title"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -823,10 +823,10 @@
      "t": "mc",
      "q": "Is Ibrahim at the hotel on business?",
      "o": [
-      "Yes, for the conference",
+      "Yes, he's there for the conference",
       "No, he's on vacation with his family",
-      "Yes, for work",
-      "No, he's at home"
+      "Yes, he's there for his work",
+      "No, he's still at home"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -864,10 +864,10 @@
      "t": "mc",
      "q": "Here you are means ____.",
      "o": [
-      "Come here",
+      "Please come here now",
       "I'm giving this to you",
-      "You are here",
-      "Sit here"
+      "You are right here",
+      "Sit down here please"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -946,9 +946,9 @@
      "q": "Have a nice stay means ____.",
      "o": [
       "a wish for a good time",
-      "leave now",
-      "pay now",
-      "come back"
+      "a request to leave now",
+      "a request to pay now",
+      "an order to come back"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1037,9 +1037,9 @@
      "t": "mc",
      "q": "Young tourists are usually ____.",
      "o": [
-      "rich",
-      "old",
-      "famous",
+      "very rich people",
+      "old and famous",
+      "famous athletes",
       "on a low budget"
      ],
      "a": 3,
@@ -1085,10 +1085,10 @@
      "t": "mc",
      "q": "Why are hostels inexpensive?",
      "o": [
-      "They are far away",
-      "They have no beds",
+      "They are far from the city center and attractions",
+      "They don't have beds for all the guests",
       "Guests usually share rooms and bathrooms",
-      "They are very old"
+      "They are very old buildings in the city"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1098,10 +1098,10 @@
      "t": "mc",
      "q": "Some hostels are inside ____.",
      "o": [
-      "schools",
+      "schools and universities in the city",
       "old historic buildings, castles, and on boats",
-      "hospitals",
-      "airports"
+      "hospitals and clinics near the center",
+      "airports and train stations nearby"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1286,10 +1286,10 @@
      "t": "mc",
      "q": "Which is more polite?",
      "o": [
-      "What do you want?",
-      "Tell me.",
+      "What do you want now?",
+      "Tell me your problem.",
       "Can I help you, sir?",
-      "Say that again."
+      "Say that again please."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1299,9 +1299,9 @@
      "t": "mc",
      "q": "Which is more polite?",
      "o": [
-      "Say that again.",
-      "What?",
-      "Repeat!",
+      "Say that again right now.",
+      "What? I can't hear you.",
+      "Repeat it one more time!",
       "Could you repeat that, please?"
      ],
      "a": 3,
@@ -1337,9 +1337,9 @@
      "t": "mc",
      "q": "What day are you arriving? asks for the ____.",
      "o": [
-      "name",
-      "payment",
-      "room number",
+      "the guest's name",
+      "the payment type",
+      "the room number",
       "arrival date"
      ],
      "a": 3,
@@ -1350,9 +1350,9 @@
      "t": "mc",
      "q": "How long are you staying? asks for the ____.",
      "o": [
-      "arrival date",
-      "address",
-      "nationality",
+      "the arrival date",
+      "the home address",
+      "the nationality",
       "length of stay"
      ],
      "a": 3,
@@ -1376,10 +1376,10 @@
      "t": "mc",
      "q": "Which is a polite question?",
      "o": [
-      "Give me your credit card.",
+      "Give me your credit card right now.",
       "May I have your credit card?",
-      "Your card!",
-      "Card, now."
+      "Your card right now, please hurry!",
+      "Card, now, quickly, don't be late."
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1621,10 +1621,10 @@
      "t": "mc",
      "q": "Which asks politely for a place?",
      "o": [
-      "Bank! Where?",
-      "Take me to the bank.",
+      "Bank! Where is it? Tell me right now, please.",
+      "Take me to the bank right now, please hurry.",
       "Can you tell me where the nearest bank is?",
-      "Bank, now."
+      "Bank, now, please hurry up, let's go."
      ],
      "a": 2,
      "lvl": "سهل",

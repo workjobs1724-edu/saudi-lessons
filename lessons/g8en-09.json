@@ -111,10 +111,10 @@
      "t": "mc",
      "q": "Which is a chore?",
      "o": [
-      "go bowling",
+      "go bowling with friends",
       "do the laundry",
-      "go swimming",
-      "hang out"
+      "go swimming at the pool",
+      "hang out at the mall"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -153,9 +153,9 @@
      "q": "Take out the garbage means to ____.",
      "o": [
       "carry the trash outside",
-      "clean the dishes",
-      "wash clothes",
-      "buy food"
+      "clean the dishes in the kitchen",
+      "wash the clothes in the machine",
+      "buy food from the store"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -165,9 +165,9 @@
      "t": "mc",
      "q": "What do you have to do today? I have to ____.",
      "o": [
-      "go swimming",
-      "watch TV",
-      "play",
+      "go swimming with friends",
+      "watch TV all afternoon",
+      "play games online",
       "do the laundry"
      ],
      "a": 3,
@@ -359,10 +359,10 @@
      "t": "mc",
      "q": "To politely refuse a suggestion you say ____.",
      "o": [
-      "Good idea",
+      "Good idea, let's go",
       "Sorry, I can't",
-      "Sure",
-      "All right"
+      "Sure, I'd love to",
+      "All right, why not"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -426,9 +426,9 @@
      "t": "mc",
      "q": "Omar can't play tennis today because he has to ____.",
      "o": [
-      "go swimming",
-      "watch TV",
-      "sleep",
+      "go swimming with the team",
+      "watch TV with his family",
+      "sleep all afternoon",
       "study for a test"
      ],
      "a": 3,
@@ -572,9 +572,9 @@
      "t": "mc",
      "q": "An excuse is ____.",
      "o": [
-      "an invitation",
-      "a chore",
-      "a plan",
+      "an invitation to a party or a wedding",
+      "a chore you do at home every week",
+      "a plan for the weekend with friends",
       "a reason you give for not doing something"
      ],
      "a": 3,
@@ -623,9 +623,9 @@
      "t": "mc",
      "q": "Usually means ____.",
      "o": [
-      "never",
-      "once",
-      "tomorrow",
+      "never at all",
+      "only one time",
+      "tomorrow morning",
       "most of the time"
      ],
      "a": 3,
@@ -636,10 +636,10 @@
      "t": "mc",
      "q": "What things did you have to do yesterday? I had to ____.",
      "o": [
-      "will go out",
-      "going to play",
+      "go out with my friends",
+      "play games all day",
       "wash the dishes",
-      "hang out"
+      "hang out at the mall"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -681,9 +681,9 @@
      "t": "mc",
      "q": "Babysit means to ____.",
      "o": [
-      "clean the house",
-      "cook dinner",
-      "wash clothes",
+      "clean the whole house",
+      "cook dinner for the family",
+      "wash the clothes",
       "take care of a child"
      ],
      "a": 3,
@@ -802,10 +802,10 @@
      "t": "mc",
      "q": "What does Fahd want to do?",
      "o": [
-      "Stay home",
-      "Go shopping",
+      "Stay home all day",
+      "Go shopping at the mall",
       "Go cycling to the beach",
-      "Study"
+      "Study for his exams"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -815,9 +815,9 @@
      "t": "mc",
      "q": "Why doesn't Yahya want to go at first?",
      "o": [
-      "He is sick",
-      "He has no bike",
-      "It is raining",
+      "He is sick in bed with a fever",
+      "He has no bike at all right now",
+      "It is raining outside very hard",
       "He has things to do at home"
      ],
      "a": 3,
@@ -828,10 +828,10 @@
      "t": "mc",
      "q": "Yahya has to take care of his ____.",
      "o": [
-      "dog",
-      "grandmother",
+      "his little dog",
+      "his old grandmother",
       "little brother",
-      "house"
+      "his big house"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -856,10 +856,10 @@
      "t": "mc",
      "q": "Come on is used to ____.",
      "o": [
-      "say goodbye",
+      "say goodbye to a friend at the airport",
       "encourage someone to do something",
-      "refuse",
-      "apologize"
+      "refuse an invitation politely and kindly",
+      "apologize for a mistake you made"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -869,9 +869,9 @@
      "t": "mc",
      "q": "Let down means to ____.",
      "o": [
-      "help someone",
-      "call someone",
-      "meet someone",
+      "help someone with work",
+      "call someone on the phone",
+      "meet someone at the mall",
       "disappoint someone"
      ],
      "a": 3,
@@ -882,10 +882,10 @@
      "t": "mc",
      "q": "I don't want to get in trouble means he doesn't want ____.",
      "o": [
-      "to swim",
+      "to swim in the sea",
       "to be punished",
-      "to ride",
-      "to eat"
+      "to ride his bike",
+      "to eat at home"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -895,10 +895,10 @@
      "t": "mc",
      "q": "Yahya's real feeling: I really want to ____.",
      "o": [
-      "stay home",
-      "study",
+      "stay home and help",
+      "study for his exams",
       "go to the beach",
-      "babysit"
+      "babysit his brother"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -943,9 +943,9 @@
      "q": "A good excuse for not going out: ____.",
      "o": [
       "I have to study for a test",
-      "The weather is great",
-      "Let's go",
-      "Sure, good idea"
+      "The weather is great today",
+      "Let's go right now",
+      "Sure, that's a good idea"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1073,9 +1073,9 @@
      "t": "mc",
      "q": "Teens feel their parents are always ____.",
      "o": [
-      "helping them",
-      "giving money",
-      "sleeping",
+      "helping them with everything",
+      "giving them money all the time",
+      "sleeping all day long",
       "nagging and complaining"
      ],
      "a": 3,
@@ -1087,9 +1087,9 @@
      "q": "The major problem is about ____.",
      "o": [
       "when teens do the chores",
-      "money",
-      "school grades",
-      "food"
+      "money and allowances",
+      "school grades and exams",
+      "food and cooking"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1099,10 +1099,10 @@
      "t": "mc",
      "q": "One mother and her daughter make ____.",
      "o": [
-      "dinner together",
-      "a garden",
+      "dinner together every night",
+      "a garden behind the house",
       "a list of chores each week",
-      "a schedule for TV"
+      "a schedule for watching TV"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1114,10 +1114,10 @@
      "t": "mc",
      "q": "No chores, no money makes teens ____.",
      "o": [
-      "lazy",
+      "lazy and inactive all day at home",
       "responsible for earning their money",
-      "rich",
-      "angry at friends"
+      "rich without any work at all",
+      "angry at their friends all the time"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1127,10 +1127,10 @@
      "t": "mc",
      "q": "An allowance is ____.",
      "o": [
-      "a kind of chore",
-      "a school subject",
+      "a kind of chore at home every week",
+      "a subject at school like math",
       "money parents give regularly",
-      "a list"
+      "a list of tasks to do"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1339,10 +1339,10 @@
      "t": "mc",
      "q": "They also use it to do research. It refers to ____.",
      "o": [
-      "research",
+      "the research itself",
       "the Internet",
-      "school",
-      "homework"
+      "the school library",
+      "the homework"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1354,10 +1354,10 @@
      "t": "mc",
      "q": "Pronouns help avoid ____.",
      "o": [
-      "writing sentences",
+      "writing long sentences",
       "repeating the same word",
-      "using verbs",
-      "making mistakes"
+      "using too many verbs",
+      "making many mistakes"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1367,9 +1367,9 @@
      "t": "mc",
      "q": "This and that can refer to ____.",
      "o": [
-      "only people",
-      "only places",
-      "only verbs",
+      "only people and animals",
+      "only places and cities",
+      "only verbs and actions",
       "one word or a whole idea"
      ],
      "a": 3,
@@ -1393,9 +1393,9 @@
      "t": "mc",
      "q": "Socialize means to ____.",
      "o": [
-      "study alone",
-      "work online",
-      "sleep",
+      "study alone at home",
+      "work online all day",
+      "sleep for many hours",
       "spend time with people"
      ],
      "a": 3,
@@ -1565,9 +1565,9 @@
      "t": "mc",
      "q": "We ____ go to school yesterday. It was Saturday.",
      "o": [
-      "mustn't",
-      "had to",
-      "has to",
+      "must not ever go",
+      "had to go",
+      "has to go",
       "didn't have to"
      ],
      "a": 3,
@@ -1620,7 +1620,7 @@
      "q": "Mother ____ cook tonight because we're going out for dinner.",
      "o": [
       "doesn't have to",
-      "mustn't",
+      "must not ever do it",
       "has to",
       "must"
      ],
@@ -1667,9 +1667,9 @@
      "t": "mc",
      "q": "Don't have to means ____.",
      "o": [
-      "it is forbidden",
-      "you must",
-      "you can't",
+      "it is completely forbidden",
+      "you must do it",
+      "you can't do it",
       "it isn't necessary"
      ],
      "a": 3,

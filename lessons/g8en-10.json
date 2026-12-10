@@ -147,9 +147,9 @@
           "t": "mc",
           "q": "A bargain is ____.",
           "o": [
-            "an expensive thing",
-            "a broken thing",
-            "a gift",
+            "an expensive thing in a shop",
+            "a broken thing at home",
+            "a gift from a friend",
             "something good at a low price"
           ],
           "a": 3,
@@ -160,10 +160,10 @@
           "t": "mc",
           "q": "Wallets are on sale now. On sale means ____.",
           "o": [
-            "sold out",
-            "new",
+            "sold out completely",
+            "new in the shop",
             "at a lower price",
-            "expensive"
+            "very expensive"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -429,9 +429,9 @@
           "t": "mc",
           "q": "The shoes are too big. Too means ____.",
           "o": [
-            "a little",
-            "not",
-            "very good",
+            "a little bit only",
+            "not at all ever",
+            "very good indeed",
             "more than wanted"
           ],
           "a": 3,
@@ -576,9 +576,9 @@
           "q": "An ad is ____.",
           "o": [
             "a notice that sells something",
-            "a kind of shop",
-            "a price",
-            "a floor"
+            "a kind of shop in a big mall",
+            "a price of a thing in a store",
+            "a floor of a tall building"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -601,10 +601,10 @@
           "t": "mc",
           "q": "A habit is ____.",
           "o": [
-            "a one-time event",
-            "a store",
+            "a one-time event in your life",
+            "a store in the city",
             "something you do regularly",
-            "a price"
+            "a price of an item"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -798,10 +798,10 @@
           "t": "mc",
           "q": "What is the interviewer doing in the mall?",
           "o": [
-            "Selling clothes",
+            "Selling clothes in a store in the mall",
             "Doing a survey of teenage shopping habits",
-            "Buying shoes",
-            "Meeting friends"
+            "Buying shoes for himself and his family",
+            "Meeting friends for lunch at the food court"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -811,9 +811,9 @@
           "t": "mc",
           "q": "Why doesn't Faisal shop online?",
           "o": [
-            "He has no computer",
-            "It is too expensive",
-            "He can't type",
+            "He has no computer at home to use for shopping",
+            "It is too expensive for him to shop online",
+            "He can't type very well on the keyboard",
             "He doesn't trust the security features on the Internet"
           ],
           "a": 3,
@@ -824,10 +824,10 @@
           "t": "mc",
           "q": "Faisal likes clothes that ____.",
           "o": [
-            "are designer",
+            "are designer and very expensive and famous",
             "aren't too expensive and are comfortable",
-            "are very expensive",
-            "are from the Internet"
+            "are very expensive and famous brands only",
+            "are only from the Internet and cheap"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -838,9 +838,9 @@
           "q": "He spends his money mostly on ____.",
           "o": [
             "food, video games, and electronic stuff",
-            "books",
-            "clothes",
-            "toys"
+            "books and magazines only, nothing else",
+            "clothes and shoes only, nothing else",
+            "toys and games only, nothing else"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -853,9 +853,9 @@
           "q": "Do you mind answering a few questions? is ____.",
           "o": [
             "a polite request",
-            "an order",
-            "a complaint",
-            "a joke"
+            "an order from a boss",
+            "a complaint about service",
+            "a joke between friends"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -865,10 +865,10 @@
           "t": "mc",
           "q": "Not at all means ____.",
           "o": [
-            "no, go away",
-            "maybe later",
+            "no, go away from me right now",
+            "maybe later, not now at all",
             "yes, I agree to the request",
-            "I don't know"
+            "I don't know the answer to that"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -891,10 +891,10 @@
           "t": "mc",
           "q": "Stuff means ____.",
           "o": [
-            "money only",
+            "money and nothing else",
             "things in general",
-            "clothes only",
-            "food only"
+            "clothes and shoes only",
+            "food and drinks only"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1060,9 +1060,9 @@
           "q": "What is similar about street markets around the world?",
           "o": [
             "A lively atmosphere and they sell nearly anything",
-            "They all sell gold",
-            "They are all new",
-            "They are expensive"
+            "They all sell gold and jewelry and watches",
+            "They are all new and modern and clean",
+            "They are all very expensive and fancy"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1072,10 +1072,10 @@
           "t": "mc",
           "q": "Does Haraj only sell used items?",
           "o": [
-            "Yes, everything is old",
-            "Only furniture",
+            "Yes, everything there is old and second-hand",
+            "Only furniture is sold there in the market",
             "No, many so-called used items aren't used at all",
-            "Only clothes"
+            "Only clothes are sold there in the market"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1126,10 +1126,10 @@
           "t": "mc",
           "q": "Where can you find a camel?",
           "o": [
-            "Al-Deira",
-            "Haraj",
+            "Souq Al-Deira",
+            "Haraj market",
             "Souq Al-Jimal",
-            "the mall"
+            "the shopping mall"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1139,10 +1139,10 @@
           "t": "mc",
           "q": "Al-Bat'ha sells electronics, watches, jewelry, perfume, furniture and ____.",
           "o": [
-            "camels",
-            "gold only",
+            "camels and horses",
+            "gold and silver only",
             "food and bicycles",
-            "books only"
+            "books and magazines only"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1152,9 +1152,9 @@
           "t": "mc",
           "q": "The main attraction of traditional markets for many visitors is ____.",
           "o": [
-            "the air conditioning",
-            "the fast food",
-            "the parking",
+            "the air conditioning inside",
+            "the fast food restaurants",
+            "the big parking lots",
             "the cultural experience"
           ],
           "a": 3,
@@ -1189,10 +1189,10 @@
           "t": "mc",
           "q": "A ridiculous price is ____.",
           "o": [
-            "very high",
+            "very high and expensive",
             "very low, hard to believe",
-            "normal",
-            "fixed"
+            "normal and expected",
+            "fixed and unchangeable"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1308,9 +1308,9 @@
           "t": "mc",
           "q": "The writer can't stand malls because ____.",
           "o": [
-            "they are too cheap",
-            "they are closed",
-            "they are small",
+            "they are too cheap for him to buy anything",
+            "they are closed most of the time anyway",
+            "they are too small for him to shop in",
             "they're too crowded and it takes too long"
           ],
           "a": 3,
@@ -1335,9 +1335,9 @@
           "q": "E-stores guarantee the lowest price and also ____.",
           "o": [
             "make exchanges or refund your money",
-            "deliver by camel",
-            "give free food",
-            "close early"
+            "deliver your orders by camel in the desert",
+            "give you free food with all your orders",
+            "close early every day of the week"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1348,9 +1348,9 @@
           "q": "To shop safely online, choose ____.",
           "o": [
             "well-known and secure websites",
-            "any website",
-            "the cheapest site",
-            "new sites"
+            "any website you find first",
+            "the cheapest website always",
+            "new websites with no reviews"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1362,10 +1362,10 @@
           "t": "mc",
           "q": "The writer usually buys ____.",
           "o": [
-            "books",
+            "books and magazines online every month or so when needed",
             "electronic stuff, bike accessories and sports clothes",
-            "food",
-            "toys"
+            "food and drinks online every week or so when needed",
+            "toys and games online every year or so when needed"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1401,10 +1401,10 @@
           "t": "mc",
           "q": "In informal writing, you can refer to ____.",
           "o": [
-            "only the writer",
-            "only the reader",
+            "only the writer himself",
+            "only the reader of the text",
             "any person or people in general",
-            "children"
+            "only children and teens"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1597,10 +1597,10 @@
           "t": "mc",
           "q": "May I pay by check? Sorry, we only take ____.",
           "o": [
-            "checks",
-            "gifts",
+            "checks only, I'm afraid",
+            "gifts and coupons only",
             "cash and credit cards",
-            "coupons"
+            "coupons only, I'm afraid"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1624,9 +1624,9 @@
           "q": "Could I have a student discount? Of course. May I see your ____?",
           "o": [
             "student card",
-            "money",
-            "bag",
-            "jacket"
+            "your money first",
+            "your school bag",
+            "your new jacket"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1677,10 +1677,10 @@
           "t": "mc",
           "q": "She might not come to class today. Might means she ____.",
           "o": [
-            "must come",
+            "must come today",
             "possibly won't come",
-            "always comes",
-            "can't come ever"
+            "always comes to class",
+            "can't come ever again"
           ],
           "a": 1,
           "lvl": "متوسط",

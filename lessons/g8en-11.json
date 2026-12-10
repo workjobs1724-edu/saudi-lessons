@@ -128,9 +128,9 @@
           "t": "mc",
           "q": "The fastest moving creature on Earth is ____.",
           "o": [
-            "the cheetah",
-            "the shark",
-            "the horse",
+            "the cheetah on land",
+            "the shark in the sea",
+            "the horse on the farm",
             "the Peregrine Falcon"
           ],
           "a": 3,
@@ -357,9 +357,9 @@
           "q": "Summer is ____ and ____ time of the year. (warm, dry)",
           "o": [
             "the warmest, the driest",
-            "warmer, drier",
-            "warm, dry",
-            "most warm, most dry"
+            "warmer and drier than other times",
+            "warm and dry at the same time",
+            "most warm, most dry of all"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -369,10 +369,10 @@
           "t": "mc",
           "q": "My room is ____ room in the house. (quiet)",
           "o": [
-            "quieter",
+            "more quiet than others",
             "the quietest",
             "quiet",
-            "most quiet"
+            "the most quiet of all"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -384,10 +384,10 @@
           "t": "mc",
           "q": "The Taj Mahal in India is one of ____ buildings in the world. (beautiful)",
           "o": [
-            "most beautiful",
+            "most beautiful of all",
             "the most beautiful",
-            "beautifuler",
-            "the beautifulest"
+            "beautifuler than others",
+            "the beautifulest of all"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -572,9 +572,9 @@
           "q": "Diamonds are formed ____.",
           "o": [
             "deep down in the Earth",
-            "in rivers",
-            "in the sea",
-            "in factories"
+            "in rivers and lakes",
+            "in the sea and oceans",
+            "in factories and labs"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -622,10 +622,10 @@
           "t": "mc",
           "q": "A mine is ____.",
           "o": [
-            "a kind of jewel",
-            "a tool",
+            "a kind of precious jewel or stone",
+            "a tool for digging in the ground",
             "a deep hole where minerals are dug",
-            "a museum"
+            "a museum for rocks and stones"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -792,9 +792,9 @@
           "q": "What does Badr say about laptops?",
           "o": [
             "They are friendlier to use and cheaper",
-            "They are too expensive",
-            "They break easily",
-            "They are slow"
+            "They are too expensive to buy for most people",
+            "They break very easily after a short time",
+            "They are slow and heavy to carry around"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -805,9 +805,9 @@
           "q": "Why does Ali prefer desktops?",
           "o": [
             "They are easier to use, especially for writing and printing",
-            "They are smaller",
-            "They are cheaper",
-            "They need no electricity"
+            "They are smaller and lighter than the other computers at home",
+            "They are cheaper to buy than the other computers in shops",
+            "They need no electricity at all and work without power"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -818,9 +818,9 @@
           "q": "Why doesn't Ali like laptops?",
           "o": [
             "You have to recharge them all the time and the screen is much smaller",
-            "They are too big",
-            "They have no Internet",
-            "They are ugly"
+            "They are too big and heavy to carry around with you every day at school",
+            "They have no Internet at all and you cannot connect them to the web",
+            "They are ugly and old and nobody wants to buy them anymore"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -830,10 +830,10 @@
           "t": "mc",
           "q": "Why does Badr think laptops are the best?",
           "o": [
-            "They never break",
-            "They are free",
+            "They never break down at all and last for many years",
+            "They are completely free and you pay nothing for them",
             "You can surf the Net, send emails and study anywhere",
-            "They print fast"
+            "They print very fast and the pages come out quickly"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -845,10 +845,10 @@
           "t": "mc",
           "q": "What's new? means ____.",
           "o": [
-            "what is the news on TV",
-            "what did you buy",
+            "what is the news on TV today in the evening",
+            "what did you buy at the store yesterday",
             "tell me what happened to you recently",
-            "how are you"
+            "how are you feeling today my friend"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -930,10 +930,10 @@
           "t": "mc",
           "q": "Install means to ____.",
           "o": [
-            "break a computer",
+            "break a computer into pieces",
             "set up a program or service",
-            "buy a computer",
-            "turn off"
+            "buy a new computer",
+            "turn off the computer"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1075,9 +1075,9 @@
           "q": "What kind of society does the Kingdom have?",
           "o": [
             "A family-oriented, Islamic society",
-            "A farming society",
-            "An industrial society",
-            "A tourist society"
+            "A farming and agricultural society",
+            "An industrial and modern society",
+            "A tourist and visitor society"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1102,10 +1102,10 @@
           "t": "mc",
           "q": "What will attract investors from different countries?",
           "o": [
-            "Cheap oil only",
-            "Camels",
+            "Cheap oil and gas only, nothing else",
+            "Camels and desert tours for visitors",
             "Quality services and facilities",
-            "Deserts"
+            "Deserts and sand dunes everywhere"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1142,9 +1142,9 @@
           "q": "Technology will make it easier to communicate across the globe and ____.",
           "o": [
             "access information",
-            "buy camels",
-            "travel by ship",
-            "grow food"
+            "buy camels in the market",
+            "travel by ship overseas",
+            "grow food in the desert"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1382,9 +1382,9 @@
           "q": "Diamonds are pushed to the surface by ____.",
           "o": [
             "volcanic activity",
-            "rivers",
-            "wind",
-            "people"
+            "rivers and floods",
+            "wind and storms",
+            "people and machines"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1620,10 +1620,10 @@
           "t": "mc",
           "q": "Combine: The children were tired after their school trip. They fell asleep on the bus.",
           "o": [
-            "The children were such tired that they fell asleep.",
-            "So tired children fell asleep.",
+            "The children were such tired that they fell asleep on the bus after their long school trip.",
+            "So tired children fell asleep on the bus after the trip because they were very tired indeed.",
             "The children were so tired after their school trip that they fell asleep on the bus.",
-            "The children slept so that they were tired."
+            "The children slept so that they were tired on the bus after the long school trip was over."
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1657,9 +1657,9 @@
           "t": "mc",
           "q": "Ahmed was so hungry that he ate ____.",
           "o": [
-            "an apple",
-            "nothing",
-            "soup only",
+            "an apple and some water and a piece of bread",
+            "nothing at all, not even a piece of bread",
+            "soup only, not even a piece of bread",
             "three burgers and two sides of fries"
           ],
           "a": 3,
