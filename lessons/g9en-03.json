@@ -112,9 +112,9 @@
           "t": "mc",
           "q": "Where should you put liquids when you travel?",
           "o": [
-            "In your pockets",
-            "In your carry-on",
-            "In your jacket",
+            "In your pockets and jacket",
+            "In your carry-on bag",
+            "In your jacket pocket",
             "In your checked baggage"
           ],
           "a": 3,
@@ -127,10 +127,10 @@
           "t": "mc",
           "q": "Does the man need to take off his glasses?",
           "o": [
-            "Yes, always",
-            "Only at night",
+            "Yes, always and every time",
+            "Only at night flights",
             "No, that won't be necessary",
-            "Only in Japan"
+            "Only in Japan airports"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -157,10 +157,10 @@
           "t": "mc",
           "q": "Why is the pilot going to bed early?",
           "o": [
-            "He is sick",
+            "He is feeling very sick and extremely tired",
             "He's flying to Japan tomorrow morning",
-            "He works at night",
-            "He's on vacation"
+            "He usually works very late hours at night",
+            "He's on vacation with his family this week"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -190,9 +190,9 @@
           "q": "A carry-on is:",
           "o": [
             "a small bag you take on the plane",
-            "a big suitcase",
-            "a kind of ticket",
-            "a passport photo"
+            "a big suitcase for clothes",
+            "a kind of ticket for travel",
+            "a passport photo for travel"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -407,9 +407,9 @@
           "t": "mc",
           "q": "'I'm not going to travel this year' is:",
           "o": [
-            "a question",
-            "a past habit",
-            "an offer",
+            "a question about travel",
+            "a past habit of travel",
+            "an offer to travel",
             "a negative plan"
           ],
           "a": 3,
@@ -667,10 +667,10 @@
           "t": "mc",
           "q": "A good question about travel experiences:",
           "o": [
-            "What is a passport?",
-            "Where is gate C10?",
+            "What exactly is a passport used for?",
+            "Where is gate C10 in this airport?",
             "Have you ever had a bad travel experience?",
-            "How much is a ticket?"
+            "How much does a ticket usually cost?"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -836,10 +836,10 @@
           "t": "mc",
           "q": "'Pick up the language' means:",
           "o": [
-            "lift the language",
+            "lift the language books",
             "learn the language",
-            "buy a book",
-            "call someone"
+            "buy a language book",
+            "call someone who speaks it"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -899,9 +899,9 @@
           "q": "In the role-play, cue 2 asks:",
           "o": [
             "Why are you going to this place?",
-            "What's your name?",
-            "How old are you?",
-            "Where is the airport?"
+            "What exactly is your full name?",
+            "How old are you at the moment?",
+            "Where is the nearest airport?"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1066,9 +1066,9 @@
           "t": "mc",
           "q": "'To run out' means:",
           "o": [
-            "to go out the door",
-            "to run fast",
-            "to use up money",
+            "to go out of the door very quickly",
+            "to run as fast as possible in a race",
+            "to use up all of your money quickly",
             "to come to an end, be left without"
           ],
           "a": 3,
@@ -1098,9 +1098,9 @@
           "q": "'Buzzing' marketplace means:",
           "o": [
             "busy and lively",
-            "chaotic",
-            "very hot",
-            "empty"
+            "chaotic and dangerous",
+            "very hot and dry",
+            "empty and quiet"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1130,9 +1130,9 @@
           "q": "Why is Abha popular with visitors?",
           "o": [
             "Its mild climate, heritage, and summer festivals",
-            "Its beaches",
-            "Its airports",
-            "Its malls"
+            "Its beautiful sandy beaches and very warm sea",
+            "Its many large airports and cheap flights",
+            "Its modern malls and designer shops"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1301,9 +1301,9 @@
           "q": "What was difficult for Adnan at first?",
           "o": [
             "Adjusting to the weather and food",
-            "Finding the airport",
-            "Speaking French",
-            "Buying clothes"
+            "Finding the airport in the city",
+            "Speaking French with people",
+            "Buying clothes in the shops"
           ],
           "a": 0,
           "lvl": "سهل",

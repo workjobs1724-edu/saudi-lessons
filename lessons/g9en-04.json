@@ -100,10 +100,10 @@
           "t": "mc",
           "q": "What does the woman need for the appetizer?",
           "o": [
-            "Chicken and rice",
-            "Dates",
+            "Chicken and rice for the main dish",
+            "Fresh dates for the dessert afterwards",
             "Tomatoes, peppers, onions, and olive oil",
-            "Chocolate"
+            "Some chocolate for the birthday cake"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -113,10 +113,10 @@
           "t": "mc",
           "q": "Why does she need dates?",
           "o": [
-            "For the salad",
+            "For the salad dressing",
             "For the date cakes",
-            "For the chicken",
-            "For breakfast"
+            "For the chicken dish",
+            "For breakfast tomorrow"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -128,9 +128,9 @@
           "t": "mc",
           "q": "'Buy one and get the second for half price' means the second item costs:",
           "o": [
-            "nothing",
-            "double",
-            "the same",
+            "nothing at all, it is free",
+            "double the usual price",
+            "the same as the first",
             "50% of the price"
           ],
           "a": 3,
@@ -158,9 +158,9 @@
           "t": "mc",
           "q": "Ketchup belongs with:",
           "o": [
-            "fruit",
-            "meat",
-            "drinks",
+            "fruit and vegetables",
+            "meat and chicken",
+            "drinks and juices",
             "oils and condiments"
           ],
           "a": 3,
@@ -411,9 +411,9 @@
           "q": "In the pizza recipe, what do you do after making the dough?",
           "o": [
             "Let it stand for about 30 minutes",
-            "Eat it",
-            "Add the cheese first",
-            "Freeze it"
+            "Eat it right away while it's hot",
+            "Add all of the cheese before the dough",
+            "Freeze it overnight for a full day"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -648,10 +648,10 @@
           "t": "mc",
           "q": "In the listening, you write down what is in Asma's:",
           "o": [
-            "refrigerator",
-            "kitchen",
+            "her refrigerator at home",
+            "her kitchen at home",
             "shopping cart",
-            "restaurant"
+            "her restaurant in town"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -674,9 +674,9 @@
           "q": "Which is an unusual dish question?",
           "o": [
             "Have you ever eaten an unusual dish?",
-            "What is a cart?",
-            "How much is milk?",
-            "Where is the store?"
+            "What exactly is a shopping cart?",
+            "How much does the milk cost here?",
+            "Where is the nearest grocery store?"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -801,10 +801,10 @@
           "t": "mc",
           "q": "The first dish on the menu is:",
           "o": [
-            "chicken tagine",
-            "coffee",
+            "a traditional chicken tagine served with rice",
+            "some Arabic coffee served with fresh dates",
             "a Mexican dip with tortilla chips and guacamole",
-            "mousse"
+            "a chocolate mousse for dessert"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -824,9 +824,9 @@
           "t": "mc",
           "q": "Does the mother need help in the kitchen?",
           "o": [
-            "Yes, with everything",
-            "Yes, with the dessert",
-            "Only with coffee",
+            "Yes, with everything in the kitchen",
+            "Yes, with the dessert only",
+            "Only with the coffee",
             "No, everything's under control"
           ],
           "a": 3,
@@ -838,9 +838,9 @@
           "q": "What does the daughter suggest?",
           "o": [
             "Her mother should start her own restaurant",
-            "Eating out",
-            "Ordering pizza",
-            "Buying a cookbook"
+            "Eating out together at a nice restaurant",
+            "Ordering a large pizza for their dinner",
+            "Buying a brand new cookbook for her"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -882,9 +882,9 @@
           "t": "mc",
           "q": "'I can't wait' means:",
           "o": [
-            "I am late",
-            "I am full",
-            "I am tired",
+            "I am late for it",
+            "I am full of food",
+            "I am tired of it",
             "I am very eager"
           ],
           "a": 3,
@@ -915,9 +915,9 @@
           "q": "The mother says cooking is:",
           "o": [
             "lots of fun and relaxing",
-            "boring",
-            "too difficult",
-            "expensive"
+            "boring and tiring",
+            "too difficult for her",
+            "expensive and wasteful"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1140,9 +1140,9 @@
           "t": "mc",
           "q": "In the brownie recipe, you bake at 180 C for:",
           "o": [
-            "10 minutes",
-            "2 hours",
-            "20 minutes",
+            "10 minutes only",
+            "2 full hours",
+            "20 minutes only",
             "40 to 45 minutes"
           ],
           "a": 3,
@@ -1261,10 +1261,10 @@
           "t": "mc",
           "q": "Sequence words show:",
           "o": [
-            "prices",
-            "tastes",
+            "the prices of things",
+            "the tastes of food",
             "the order things happen",
-            "names"
+            "the names of dishes"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1342,9 +1342,9 @@
           "t": "mc",
           "q": "Maha says to buy olive oil because:",
           "o": [
-            "it's on sale",
-            "it's cheap",
-            "her dad likes it",
+            "it's on sale this week",
+            "it's cheap this week",
+            "her dad likes it a lot",
             "there isn't much left"
           ],
           "a": 3,
@@ -1647,9 +1647,9 @@
           "q": "Join: 'I can't make cookies. I don't have all the ingredients.'",
           "o": [
             "I can't make cookies because I don't have all the ingredients.",
-            "I can't make cookies so I have all the ingredients.",
-            "Because cookies, so ingredients.",
-            "So because cookies."
+            "I can't make cookies, so I have all the ingredients ready at home.",
+            "Because of cookies, so ingredients, I can't make any of them right now today.",
+            "So because cookies and ingredients together now."
           ],
           "a": 0,
           "lvl": "متوسط",

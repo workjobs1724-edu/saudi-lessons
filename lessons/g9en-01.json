@@ -83,9 +83,9 @@
           "q": "How often does Arthur go rock climbing?",
           "o": [
             "From time to time",
-            "Twice a week",
-            "Every day",
-            "Never"
+            "Twice a week always",
+            "Every single day",
+            "Never at all"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -650,9 +650,9 @@
           "t": "mc",
           "q": "Fashionable clothes are clothes that are:",
           "o": [
-            "very old",
-            "very cheap",
-            "only for sports",
+            "very old and worn out",
+            "very cheap and simple",
+            "only for sports and games",
             "in the latest style"
           ],
           "a": 3,
@@ -847,10 +847,10 @@
           "t": "mc",
           "q": "What is Omar doing now?",
           "o": [
-            "Working out",
+            "Working out at the gym",
             "Checking his email",
-            "Sleeping",
-            "Shopping"
+            "Sleeping in his bed",
+            "Shopping at the mall"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -877,10 +877,10 @@
           "t": "mc",
           "q": "'Anyway' in the conversation is used to:",
           "o": [
-            "say goodbye",
+            "say goodbye politely",
             "change the topic",
-            "agree",
-            "ask a name"
+            "agree with the speaker",
+            "ask for a name"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1148,10 +1148,10 @@
           "t": "mc",
           "q": "'Time management' means:",
           "o": [
-            "buying a clock",
-            "sleeping late",
+            "buying a new clock",
+            "sleeping late every day",
             "organizing your time well",
-            "working all night"
+            "working all night long"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1266,9 +1266,9 @@
           "t": "mc",
           "q": "Cohesion in writing means:",
           "o": [
-            "using long words",
-            "writing fast",
-            "using capital letters",
+            "using long and difficult words",
+            "writing very fast always",
+            "using capital letters everywhere",
             "the way sentences link together"
           ],
           "a": 3,
@@ -1289,10 +1289,10 @@
           "t": "mc",
           "q": "Pronouns help avoid:",
           "o": [
-            "making mistakes",
-            "long sentences",
+            "making grammar mistakes",
+            "writing long sentences",
             "repeating the same words",
-            "difficult topics"
+            "choosing difficult topics"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1303,9 +1303,9 @@
           "q": "'Their teammates' contains a:",
           "o": [
             "possessive adjective",
-            "verb",
-            "adverb",
-            "preposition"
+            "a verb in the past",
+            "an adverb of manner",
+            "a preposition of place"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1317,10 +1317,10 @@
           "t": "mc",
           "q": "In the Reading, 'they' and 'their' usually refer to:",
           "o": [
-            "teachers",
+            "the teachers at college",
             "college students",
-            "parents",
-            "doctors"
+            "the parents at home",
+            "the doctors at work"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1380,9 +1380,9 @@
           "q": "Which sentence is most cohesive?",
           "o": [
             "Football is fun. Football has rules.",
-            "Fun football rules.",
+            "Fun football rules are simple.",
             "Football is fun. It has simple rules.",
-            "Rules are football."
+            "Rules are football and fun."
           ],
           "a": 2,
           "lvl": "سهل",

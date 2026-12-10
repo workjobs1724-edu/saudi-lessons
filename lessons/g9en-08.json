@@ -108,9 +108,9 @@
           "t": "mc",
           "q": "The rearview mirror helps the driver see:",
           "o": [
-            "the engine",
-            "the tires",
-            "the map",
+            "the engine under the hood",
+            "the tires on the road",
+            "the map on the seat",
             "behind the car"
           ],
           "a": 3,
@@ -137,9 +137,9 @@
           "q": "What does the No Passing sign mean?",
           "o": [
             "You must not pass other cars",
-            "You must stop",
-            "You can park",
-            "You must speed"
+            "You must stop the car here",
+            "You can park your car here",
+            "You must drive much faster"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -166,10 +166,10 @@
           "t": "mc",
           "q": "What is the first thing a driver should do?",
           "o": [
-            "Turn on the radio",
-            "Open the windows",
+            "Turn on the radio for music",
+            "Open all the windows wide",
             "Put on the seat belt",
-            "Call a friend"
+            "Call a friend on the phone"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -580,9 +580,9 @@
           "q": "Tailgating means:",
           "o": [
             "driving closely behind the car in front",
-            "driving slowly",
-            "parking badly",
-            "using GPS"
+            "driving very slowly on the highway",
+            "parking badly in the wrong place",
+            "using the GPS while driving"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -603,9 +603,9 @@
           "q": "When you meet an aggressive driver, you should:",
           "o": [
             "get out of the way",
-            "race them",
-            "follow them",
-            "argue"
+            "race them to the next light",
+            "follow them wherever they go",
+            "argue with them about it"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -615,10 +615,10 @@
           "t": "mc",
           "q": "Which is NOT aggressive driving?",
           "o": [
-            "Running red lights",
+            "Running red lights at full speed",
             "Being courteous to other motorists",
-            "Tailgating",
-            "Flashing lights"
+            "Tailgating the car in front",
+            "Flashing the headlights angrily"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -693,8 +693,8 @@
           "q": "An About You question:",
           "o": [
             "What is the driving age in your country?",
-            "What is your favorite food?",
-            "Where is the mall?",
+            "What is your favorite food to eat daily?",
+            "Where is the nearest shopping mall to your house?",
             "How old is your car's color?"
           ],
           "a": 0,
@@ -811,10 +811,10 @@
           "t": "mc",
           "q": "How does the father want George to drive?",
           "o": [
-            "Fast",
+            "Fast, to save some time",
             "Slowly and carefully",
-            "On the highway only",
-            "Without a belt"
+            "On the highway roads only",
+            "Without wearing a seat belt"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -834,10 +834,10 @@
           "t": "mc",
           "q": "Why does the father prefer the highway?",
           "o": [
-            "It's prettier",
-            "It's empty",
+            "It's prettier than the other roads",
+            "It's empty most of the time",
             "It's faster because it's more direct",
-            "It's cheaper"
+            "It's cheaper than other routes"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -863,9 +863,9 @@
           "q": "'You can't be serious!' shows:",
           "o": [
             "surprise or disbelief",
-            "agreement",
-            "happiness",
-            "thanks"
+            "agreement with the speaker",
+            "happiness about the news",
+            "thanks for the kind offer"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -925,10 +925,10 @@
           "t": "mc",
           "q": "A funny ending from the book:",
           "o": [
-            "Dad, drive faster.",
-            "Let's fly instead.",
+            "Dad, please drive much faster.",
+            "Let's fly there instead, Dad.",
             "Dad, why don't you get a cab?",
-            "Sell the car."
+            "Sell the car right away, Dad."
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1063,10 +1063,10 @@
           "t": "mc",
           "q": "Why did horsemen ride on the left?",
           "o": [
-            "The horses liked it",
-            "The roads were better",
+            "Their horses simply liked that side of the road much more",
+            "The roads were in better shape on that side",
             "Their sword was ready between them and others",
-            "The law said so"
+            "The law of the land forced them to do so"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1091,9 +1091,9 @@
           "t": "mc",
           "q": "Why did countries conquered by France drive on the right?",
           "o": [
-            "They liked it",
-            "Their cars were American",
-            "No reason",
+            "They simply liked driving that way",
+            "Their cars were all American-made",
+            "There was no reason at all",
             "France made them follow its custom"
           ],
           "a": 3,
@@ -1122,9 +1122,9 @@
           "q": "A 'trend' is:",
           "o": [
             "a direction of change",
-            "a car",
-            "a law",
-            "a road"
+            "a kind of fast sports car",
+            "a type of traffic law",
+            "a long and busy road"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1153,10 +1153,10 @@
           "t": "mc",
           "q": "Many countries use left or right because of:",
           "o": [
-            "America and Japan",
-            "Sweden",
+            "America and Japan only",
+            "Sweden and Norway only",
             "England and France",
-            "Rome only"
+            "Rome and nothing else"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1271,9 +1271,9 @@
           "q": "In Canada, new drivers first get a:",
           "o": [
             "Learner's License",
-            "full license",
-            "Novice License",
-            "truck license"
+            "a full driver's license",
+            "a Novice License instead",
+            "a heavy truck license"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1293,9 +1293,9 @@
           "t": "mc",
           "q": "'Due to' expresses:",
           "o": [
-            "a result",
-            "a question",
-            "a suggestion",
+            "a result of something",
+            "a question about something",
+            "a suggestion for someone",
             "a cause or reason"
           ],
           "a": 3,
@@ -1306,10 +1306,10 @@
           "t": "mc",
           "q": "Teenagers are easily distracted by:",
           "o": [
-            "the weather",
-            "the radio only",
+            "the weather outside the car",
+            "the radio and nothing else",
             "their cell phone",
-            "nothing"
+            "nothing can distract them"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1351,9 +1351,9 @@
           "t": "mc",
           "q": "'Road rage' happens when drivers cannot control their:",
           "o": [
-            "cars",
-            "maps",
-            "radios",
+            "cars on the highway",
+            "maps in the glove box",
+            "radios in their cars",
             "emotions and impulses"
           ],
           "a": 3,
@@ -1383,10 +1383,10 @@
           "t": "mc",
           "q": "The essay should argue that the driving age should be:",
           "o": [
-            "lowered to 14",
-            "removed",
+            "lowered to 14 years old",
+            "removed completely for all",
             "raised to 18 or older",
-            "kept secret"
+            "kept secret from the public"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1560,9 +1560,9 @@
           "t": "mc",
           "q": "To agree to a request, say:",
           "o": [
-            "Sorry, I can't.",
-            "Not now.",
-            "Never.",
+            "Sorry, I can't do that.",
+            "Not now, maybe later.",
+            "Never, not a chance.",
             "Sure. No problem."
           ],
           "a": 3,
@@ -1575,10 +1575,10 @@
           "t": "mc",
           "q": "Which is a command?",
           "o": [
-            "I turn right.",
-            "He turned right.",
+            "I turn right every morning.",
+            "He turned right an hour ago.",
             "Turn right at the intersection.",
-            "Right is turning."
+            "Right is turning at the corner."
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1605,10 +1605,10 @@
           "t": "mc",
           "q": "In exercise B, the instructor asked the student to pull over because:",
           "o": [
-            "the car broke",
+            "the car suddenly broke down",
             "he was driving dangerously",
-            "it rained",
-            "class ended"
+            "it started to rain heavily",
+            "the class had already ended"
           ],
           "a": 1,
           "lvl": "متوسط",

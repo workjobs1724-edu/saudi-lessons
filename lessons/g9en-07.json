@@ -161,10 +161,10 @@
           "t": "mc",
           "q": "Which group is for cleaning?",
           "o": [
-            "cups, saucers, knives",
-            "ladder, saw, hammer",
+            "cups, saucers, knives, and forks",
+            "ladder, saw, hammer, and nails",
             "vacuum cleaner, broom, garbage can",
-            "luggage, fan, chair"
+            "luggage, fan, chair, and table"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -615,9 +615,9 @@
           "q": "A mistaken identity is:",
           "o": [
             "thinking a person is someone else",
-            "a lost passport",
-            "a wrong number",
-            "a new name"
+            "a passport that someone lost",
+            "a telephone number that is wrong",
+            "a completely new and different name"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -642,10 +642,10 @@
           "t": "mc",
           "q": "In the quiz game, you use tag questions when you are:",
           "o": [
-            "always right",
+            "always right about everything",
             "not sure of an answer",
-            "the teacher",
-            "asleep"
+            "the teacher of the whole class",
+            "asleep during the whole game"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -672,10 +672,10 @@
           "t": "mc",
           "q": "In the listening, you explain in your own words:",
           "o": [
-            "a recipe",
+            "a recipe for a very traditional Saudi dish",
             "the misunderstanding between the two men",
-            "a song",
-            "the weather"
+            "a song about two old friends from school",
+            "the weather in the two big cities"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -705,9 +705,9 @@
           "q": "A good About You answer:",
           "o": [
             "I bought shoes that I later didn't want.",
-            "I like pizza.",
-            "The bank is near.",
-            "It is Monday."
+            "I like pizza very much indeed, truly.",
+            "The bank is quite near my house, actually.",
+            "It is Monday morning today, I think."
           ],
           "a": 0,
           "lvl": "سهل",
@@ -846,9 +846,9 @@
           "t": "mc",
           "q": "What is Sean doing in Chicago?",
           "o": [
-            "He's on vacation",
-            "He works there",
-            "He's visiting family",
+            "He's on vacation with friends",
+            "He works there as a teacher",
+            "He's visiting his family there",
             "He's an exchange student"
           ],
           "a": 3,
@@ -859,10 +859,10 @@
           "t": "mc",
           "q": "What does Ted offer to do?",
           "o": [
-            "Lend him money",
-            "Drive him home",
+            "Lend him some money for food",
+            "Drive him home after the class",
             "Show Sean around the campus",
-            "Cook dinner"
+            "Cook dinner for him tonight"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -874,10 +874,10 @@
           "t": "mc",
           "q": "Gaelic is:",
           "o": [
-            "a city in Ireland",
+            "a city in the west of Ireland",
             "the traditional Irish language",
-            "a kind of food",
-            "a sport"
+            "a kind of traditional food",
+            "a very popular Irish sport"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -936,9 +936,9 @@
           "t": "mc",
           "q": "A good expression to start a conversation with a stranger:",
           "o": [
-            "Go away.",
-            "What's my name?",
-            "Give me that.",
+            "Go away, leave me alone right now, please.",
+            "What's my name again, can you tell me?",
+            "Give me that thing right now, hurry up.",
             "You aren't from around here, are you?"
           ],
           "a": 3,
@@ -1052,10 +1052,10 @@
           "t": "mc",
           "q": "How did Bobby and Eddy first meet?",
           "o": [
-            "At a garage sale",
+            "At a large garage sale in their small home town",
             "A student who confused them introduced them",
-            "In the newspaper office",
-            "At a hospital"
+            "In the office of the local city newspaper",
+            "At a hospital quite nearby"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1076,9 +1076,9 @@
           "q": "What happened when David read the newspaper?",
           "o": [
             "He realized he was their brother too",
-            "He moved to New York",
-            "He wrote a book",
-            "He called the police"
+            "He moved far away to live in New York",
+            "He wrote a whole book about their lives",
+            "He called the police about it at once"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1088,9 +1088,9 @@
           "t": "mc",
           "q": "Why were Daphne and Barbara called the Giggle twins?",
           "o": [
-            "They told jokes",
-            "They were quiet",
-            "They sang",
+            "They told very funny jokes",
+            "They were quiet all the time",
+            "They sang songs together",
             "They laughed a lot"
           ],
           "a": 3,
@@ -1104,9 +1104,9 @@
           "q": "'Heredity' means:",
           "o": [
             "what you get from your parents",
-            "your school",
-            "your friends",
-            "your house"
+            "what you learn at your school",
+            "what you earn at your work",
+            "what you find in your house"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1297,10 +1297,10 @@
           "t": "mc",
           "q": "I hadn't seen him in five years because his family had moved to the U.S. The past perfect shows:",
           "o": [
-            "a future plan",
+            "a plan for the near future",
             "the earlier of two past actions",
-            "a habit",
-            "a suggestion"
+            "a daily habit or routine",
+            "a polite suggestion or idea"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1310,10 +1310,10 @@
           "t": "mc",
           "q": "Who called Sean's name?",
           "o": [
-            "Ted",
+            "His old friend Ted",
             "His cousin Mike",
-            "A teacher",
-            "David"
+            "A teacher from school",
+            "A man named David"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1355,9 +1355,9 @@
           "t": "mc",
           "q": "'Catching up' means:",
           "o": [
-            "running fast",
-            "eating lunch",
-            "studying",
+            "running fast to catch someone",
+            "eating lunch with your friends",
+            "studying hard before an exam",
             "sharing news after a long time"
           ],
           "a": 3,
@@ -1387,10 +1387,10 @@
           "t": "mc",
           "q": "Before writing, the book asks you to take notes in:",
           "o": [
-            "a recipe card",
+            "a recipe card for cooking",
             "an event chain diagram",
-            "a map",
-            "a list of prices"
+            "a map of the local area",
+            "a list of prices and costs"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1569,10 +1569,10 @@
           "t": "mc",
           "q": "Imad can't take his stuff to college because:",
           "o": [
-            "he has no car",
+            "he doesn't own a car",
             "his room is really small",
-            "his parents said no",
-            "it's too old"
+            "his parents said no to it",
+            "it's too old to take along"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1585,9 +1585,9 @@
           "q": "Fahd suggests a garage sale so Imad can:",
           "o": [
             "get rid of old things and make money",
-            "buy pizza",
-            "find a job",
-            "clean the beach"
+            "buy pizza for all his friends",
+            "find a job near his college",
+            "clean the beach with his friends"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1646,10 +1646,10 @@
           "t": "mc",
           "q": "In the school trip plan, group D says:",
           "o": [
-            "The museum is best.",
-            "Let's stay home.",
+            "The museum is the best choice.",
+            "Let's just stay home instead.",
             "I think we should visit the zoo.",
-            "No trip."
+            "No trip this year at all."
           ],
           "a": 2,
           "lvl": "سهل",

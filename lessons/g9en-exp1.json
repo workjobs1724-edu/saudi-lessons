@@ -90,10 +90,10 @@
           "t": "mc",
           "q": "How many Siberian tigers are there in the wild?",
           "o": [
-            "About 1,900",
+            "About 1,900 in total",
             "About 400 to 500",
-            "About 5,000",
-            "Millions"
+            "About 5,000 in total",
+            "Millions of them"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -114,9 +114,9 @@
           "q": "What is a 'bamboo corridor'?",
           "o": [
             "A protected path where pandas can move freely",
-            "A bamboo house",
-            "A zoo cage",
-            "A kind of bamboo"
+            "A very large house built entirely from bamboo wood",
+            "A cage in a large city zoo",
+            "A special kind of bamboo plant"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -141,9 +141,9 @@
           "t": "mc",
           "q": "Which question matches 'She's going to meet her sister at the mall'?",
           "o": [
-            "Who is her sister?",
-            "When did she meet her?",
-            "Why is she at the mall?",
+            "Who exactly is her sister, then?",
+            "When exactly did she meet her sister last?",
+            "Why is she at the mall today?",
             "Where is she going to meet her sister?"
           ],
           "a": 3,
@@ -172,10 +172,10 @@
           "t": "mc",
           "q": "'Things you didn't use to do' needs:",
           "o": [
-            "the present perfect",
+            "the present perfect tense",
             "the future with will",
             "used to for past habits",
-            "a time clause"
+            "a time clause with when"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -345,10 +345,10 @@
           "t": "mc",
           "q": "A report about an animal should include:",
           "o": [
-            "only opinions",
+            "only personal opinions",
             "facts and reasons",
-            "a story",
-            "a poem"
+            "a made-up story",
+            "a rhyming poem"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -358,10 +358,10 @@
           "t": "mc",
           "q": "Which animal is endangered according to the review?",
           "o": [
-            "Camel",
+            "Camel of the desert",
             "Siberian tiger",
-            "Horse",
-            "Sheep"
+            "Horse on the farm",
+            "Sheep in the field"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -390,10 +390,10 @@
           "t": "mc",
           "q": "The best closing for the report:",
           "o": [
-            "The end. Bye!",
+            "The end. Goodbye everyone, and thank you all very much!",
             "For these reasons, we should protect this species.",
-            "I don't know.",
-            "Ask someone else."
+            "I don't know anything else at all.",
+            "Go and ask someone else about it."
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -422,10 +422,10 @@
           "t": "mc",
           "q": "Which is a good report title?",
           "o": [
-            "My Summer",
-            "A Funny Story",
+            "My Long Summer Holiday Trip",
+            "A Very Funny Story",
             "Save the Siberian Tiger",
-            "Cats and Dogs"
+            "Cats and Dogs Together"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -550,10 +550,10 @@
           "t": "mc",
           "q": "Why do many people take water for granted?",
           "o": [
-            "It's cheap",
-            "It cools you down",
+            "It's very cheap to buy",
+            "It cools you down fast",
             "It's easily available",
-            "It's salty"
+            "It's salty like the sea"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -575,9 +575,9 @@
           "q": "How long can people live without water?",
           "o": [
             "Less than one week",
-            "Two weeks",
-            "One month",
-            "Two months"
+            "Two full weeks or more",
+            "One whole month long",
+            "Two whole months long"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -587,9 +587,9 @@
           "t": "mc",
           "q": "What cleans the wastewater in Lima, Peru?",
           "o": [
-            "Fish",
-            "The sun",
-            "Machines",
+            "Fish living in the water",
+            "The hot sun above it",
+            "Machines in a factory",
             "Algae and small organisms"
           ],
           "a": 3,
@@ -620,9 +620,9 @@
           "q": "At Stensund Folk College, fish live in:",
           "o": [
             "recycled water",
-            "the ocean",
-            "bottles",
-            "rice fields"
+            "the open ocean nearby",
+            "small plastic bottles",
+            "the rice fields outside"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -651,10 +651,10 @@
           "t": "mc",
           "q": "A good campaign suggestion:",
           "o": [
-            "Take longer showers",
+            "Take much longer showers every single morning too",
             "Turn off the faucet while brushing your teeth",
-            "Wash cars every day",
-            "Water the street"
+            "Wash your cars every single day",
+            "Water the street in front daily"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -777,9 +777,9 @@
           "q": "What happened to the parrot?",
           "o": [
             "It was put in a cage and its wings were cut",
-            "It flew away",
-            "It learned to swim",
-            "It became free"
+            "It flew far away into the deep, dark forest at night",
+            "It learned to swim in the river",
+            "It became free and very happy"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -799,10 +799,10 @@
           "t": "mc",
           "q": "Why did they cut the trees down?",
           "o": [
-            "For paper only",
+            "For making lots of paper and nothing else",
             "They said they needed them for ranches",
-            "To build a school",
-            "For fun"
+            "To build a new school there",
+            "For fun and entertainment"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -813,9 +813,9 @@
           "q": "Who are 'they' in the song?",
           "o": [
             "People who harm nature",
-            "The animals",
-            "The teachers",
-            "The singers"
+            "The animals in the forest",
+            "The teachers at the school",
+            "The singers of the song"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -857,10 +857,10 @@
           "t": "mc",
           "q": "'Do our share' means:",
           "o": [
-            "share food",
-            "give money",
+            "sharing food with others",
+            "giving money to the poor",
             "each person does their part",
-            "divide the cake"
+            "dividing the cake equally"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -889,9 +889,9 @@
           "t": "mc",
           "q": "How can people prevent forests from being cut down?",
           "o": [
-            "Cut more trees",
-            "Build more ranches",
-            "Burn the wood",
+            "Cut down many more trees",
+            "Build many more ranches",
+            "Burn all the wood quickly",
             "Plant trees and protect forests"
           ],
           "a": 3,

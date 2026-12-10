@@ -76,9 +76,9 @@
           "q": "Bullet trains in Japan travel at ____ per hour.",
           "o": [
             "186 miles (300 km)",
-            "100 miles",
-            "500 km",
-            "60 miles"
+            "100 miles (160 km) per hour",
+            "500 km (310 miles) an hour",
+            "60 miles (96 km) per hour"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -679,9 +679,9 @@
           "t": "mc",
           "q": "The class vote is about:",
           "o": [
-            "the best restaurant",
-            "the best team",
-            "the best film",
+            "the best restaurant in the city",
+            "the best football team this year",
+            "the best film of the year",
             "which place is best for Yousef"
           ],
           "a": 3,
@@ -808,10 +808,10 @@
           "t": "mc",
           "q": "How long has Adel lived in the suburbs?",
           "o": [
-            "Six months",
+            "Only six short months",
             "About two years",
-            "Ten years",
-            "All his life"
+            "More than ten years",
+            "All of his life"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -831,10 +831,10 @@
           "t": "mc",
           "q": "What doesn't Adel like about the suburbs?",
           "o": [
-            "The neighbors",
+            "The noisy and unfriendly neighbors",
             "Commuting to college",
-            "The noise",
-            "The mall"
+            "The constant noise from the street",
+            "The crowded shopping mall nearby"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -844,10 +844,10 @@
           "t": "mc",
           "q": "Faris lives near:",
           "o": [
-            "the airport",
+            "the city's international airport",
             "the Rangers' stadium",
-            "the beach",
-            "the university"
+            "the sandy public beach area",
+            "the big university campus"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -860,9 +860,9 @@
           "q": "What doesn't Faris like about his place?",
           "o": [
             "Parking problems and noise from the games",
-            "The rent",
-            "The neighbors",
-            "The size"
+            "The very high rent he has to pay",
+            "The noisy and unfriendly neighbors",
+            "The small size of the apartment"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -889,10 +889,10 @@
           "t": "mc",
           "q": "'Run down' means:",
           "o": [
-            "very modern",
+            "very modern and brand new",
             "in need of fixing",
-            "very big",
-            "very clean"
+            "very big and very spacious",
+            "very clean and very tidy"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1037,9 +1037,9 @@
           "q": "'For 20 consecutive years' means:",
           "o": [
             "an unbroken series of years",
-            "recent years",
-            "future years",
-            "leap years"
+            "only the most recent few years",
+            "some years in the far future",
+            "only the years with leap days"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1060,9 +1060,9 @@
           "t": "mc",
           "q": "Jeddah is the gateway to:",
           "o": [
-            "Riyadh",
-            "Abha",
-            "Dammam",
+            "the capital city of Riyadh",
+            "the mountain city of Abha",
+            "the coastal city of Dammam",
             "the Holy City of Makkah"
           ],
           "a": 3,
@@ -1073,9 +1073,9 @@
           "t": "mc",
           "q": "Bayt Naseef today houses:",
           "o": [
-            "a mall",
-            "a stadium",
-            "a university",
+            "a large modern shopping mall",
+            "a big football stadium there",
+            "a brand new university",
             "a historic museum"
           ],
           "a": 3,
@@ -1118,10 +1118,10 @@
           "t": "mc",
           "q": "'A leading destination' means:",
           "o": [
-            "winning",
+            "winning every competition",
             "most important",
-            "popular only",
-            "far"
+            "popular with tourists only",
+            "far away from the city"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1268,9 +1268,9 @@
           "t": "mc",
           "q": "An asset is:",
           "o": [
-            "a problem",
-            "a plan",
-            "a person",
+            "a problem that must be solved",
+            "a plan for the far future",
+            "a person who lives there",
             "an advantage a place has"
           ],
           "a": 3,
@@ -1291,10 +1291,10 @@
           "t": "mc",
           "q": "The first paragraph of an essay:",
           "o": [
-            "sums up",
+            "sums up everything at the end",
             "presents the main idea",
-            "gives examples only",
-            "asks questions"
+            "gives only examples and lists",
+            "asks the reader many questions"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1304,9 +1304,9 @@
           "t": "mc",
           "q": "Which is an aim in the extract?",
           "o": [
-            "Saudi Arabia has oil.",
-            "Families are strong.",
-            "The location is good.",
+            "Saudi Arabia has a lot of oil reserves.",
+            "Families in the country are very strong.",
+            "The location of the country is very good.",
             "There will be more libraries and museums."
           ],
           "a": 3,
@@ -1319,9 +1319,9 @@
           "t": "mc",
           "q": "A paragraph in the body usually has:",
           "o": [
-            "a title",
-            "a rhyme",
-            "a picture",
+            "a big title at the top",
+            "a rhyme at the end",
+            "a colorful picture inside",
             "a topic sentence"
           ],
           "a": 3,
@@ -1349,10 +1349,10 @@
           "t": "mc",
           "q": "In exercise A, your chart is organized around:",
           "o": [
-            "names",
+            "the names of the famous people",
             "themes like Education and Tourism",
-            "dates",
-            "prices"
+            "the dates of important events",
+            "the prices of the products"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1381,10 +1381,10 @@
           "t": "mc",
           "q": "Your essay should include:",
           "o": [
-            "only problems",
-            "only history",
+            "only the problems facing the country",
+            "only the long history of the country",
             "how good citizens can help achieve the aims",
-            "nothing personal"
+            "nothing personal about your own life"
           ],
           "a": 2,
           "lvl": "متوسط",

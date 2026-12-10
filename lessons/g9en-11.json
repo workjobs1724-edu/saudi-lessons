@@ -101,10 +101,10 @@
           "t": "mc",
           "q": "Sabah would rather save money for:",
           "o": [
-            "a car",
+            "a brand new family car",
             "her daughter's college studies",
-            "a holiday",
-            "jewelry"
+            "a long holiday abroad",
+            "some expensive gold jewelry"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -114,9 +114,9 @@
           "t": "mc",
           "q": "Conservationists are against the resort because:",
           "o": [
-            "it is too small",
-            "it is far away",
-            "it is expensive",
+            "it is too small for all the visitors",
+            "it is too far away from the city center",
+            "it is too expensive to build now",
             "it will interfere with the environment"
           ],
           "a": 3,
@@ -130,9 +130,9 @@
           "q": "If Omar speeds, he might:",
           "o": [
             "get a ticket or have an accident",
-            "win a race",
-            "save time only",
-            "arrive early"
+            "win the race very easily indeed",
+            "save time and nothing else at all",
+            "arrive early every single time"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -159,9 +159,9 @@
           "t": "mc",
           "q": "A benefit of professional tennis for Fahd:",
           "o": [
-            "no traveling",
-            "no practice",
-            "free tickets",
+            "no traveling at all",
+            "no practice sessions",
+            "free tickets to matches",
             "meeting interesting people"
           ],
           "a": 3,
@@ -570,10 +570,10 @@
           "t": "mc",
           "q": "The Farmers' Association says people will lose:",
           "o": [
-            "their cars",
+            "their own private cars",
             "a scenic route",
-            "jobs",
-            "money"
+            "their jobs at the factory",
+            "their money in the bank"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -593,10 +593,10 @@
           "t": "mc",
           "q": "The Highway Department says the river:",
           "o": [
-            "is clean",
-            "will be cleaned",
+            "is completely clean now",
+            "will be cleaned very soon",
             "is polluted already",
-            "has no fish"
+            "has no fish at all"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -622,9 +622,9 @@
           "q": "The farmers worry that factories will:",
           "o": [
             "pollute the river",
-            "create jobs",
-            "build houses",
-            "grow crops"
+            "create many new jobs",
+            "build many new houses",
+            "grow crops on the land"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -651,10 +651,10 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "What is your address?",
-            "How old is your car?",
+            "What is your full home address, please?",
+            "How old is your car at this moment?",
             "Have you ever had to make a difficult choice?",
-            "Where is the mall?"
+            "Where exactly is the nearest shopping mall to here?"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -683,10 +683,10 @@
           "t": "mc",
           "q": "In the discussion, you give:",
           "o": [
-            "only yes or no",
-            "a song",
+            "only yes or no answers",
+            "a song about the topic",
             "reasons for your position",
-            "a list of names"
+            "a list of names and places"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -875,9 +875,9 @@
           "q": "Why might Faisal not get another chance at the airshow?",
           "o": [
             "It only happens this weekend",
-            "It's too far",
-            "It's expensive",
-            "It's secret"
+            "It's too far away to reach",
+            "It's too expensive to attend",
+            "It's a secret from the public"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -907,9 +907,9 @@
           "q": "Adel's advice: explain to Fahd and Khalid, and:",
           "o": [
             "they'll understand",
-            "they'll be angry",
-            "never call again",
-            "pay them"
+            "they'll be very angry",
+            "never call them again",
+            "pay them some money"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1060,9 +1060,9 @@
           "q": "Why couldn't Albert study after four years?",
           "o": [
             "His hands were damaged from the mines",
-            "He was too old",
-            "He had no talent",
-            "The academy closed"
+            "He was far too old to study there anymore",
+            "He had no talent for art at all",
+            "The academy had closed down for good"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1105,9 +1105,9 @@
           "q": "'To fulfill his ambition' means:",
           "o": [
             "to achieve his dream",
-            "to stop working",
-            "to leave home",
-            "to earn money"
+            "to stop working forever",
+            "to leave home at once",
+            "to earn money quickly"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1136,10 +1136,10 @@
           "t": "mc",
           "q": "By graduation, Albrecht's works were:",
           "o": [
-            "unknown",
+            "completely unknown to anyone in the world",
             "already known and earning high fees",
-            "lost",
-            "cheap"
+            "lost in a fire at the school",
+            "very cheap and almost worthless"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1244,10 +1244,10 @@
           "t": "mc",
           "q": "Your life is a result of:",
           "o": [
-            "luck only",
-            "other people",
+            "luck and nothing else",
+            "the people around you",
             "the choices you make",
-            "money"
+            "the money you have"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1268,9 +1268,9 @@
           "q": "Gerunds can act as:",
           "o": [
             "subjects, objects, and after prepositions",
-            "only subjects",
-            "only verbs",
-            "adjectives"
+            "only the subjects of long English sentences",
+            "only verbs in English sentences",
+            "adjectives placed before the nouns"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1280,10 +1280,10 @@
           "t": "mc",
           "q": "Before an important decision, you should:",
           "o": [
-            "decide fast",
+            "decide as fast as you possibly can manage",
             "list the positive and negative aspects",
-            "ask nobody",
-            "guess"
+            "ask nobody at all for their advice",
+            "guess and just hope for the best"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1326,9 +1326,9 @@
           "q": "Who can guide you in important choices?",
           "o": [
             "an older family member or a teacher",
-            "a stranger",
-            "nobody",
-            "a computer"
+            "a complete stranger on the street",
+            "nobody, just decide alone",
+            "a computer program online"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1357,10 +1357,10 @@
           "t": "mc",
           "q": "Which sentence has a gerund as an object?",
           "o": [
-            "Running is fun.",
+            "Running is fun for everyone.",
             "You will consider wearing a jacket.",
-            "Before leaving, call me.",
-            "He runs fast."
+            "Before leaving, call me please.",
+            "He runs fast every morning."
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1569,10 +1569,10 @@
           "t": "mc",
           "q": "Which shows an imaginary situation?",
           "o": [
-            "If it rains, we stay home.",
-            "Water boils at 100 degrees.",
+            "If it rains tomorrow, we will all stay at home together.",
+            "Water boils at 100 degrees always.",
             "If they built a highway, farmers would be affected.",
-            "He comes daily."
+            "He comes to visit us daily."
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1601,9 +1601,9 @@
           "t": "mc",
           "q": "Trevor never gets enough sleep. He wishes:",
           "o": [
-            "he had a job",
-            "he worked more",
-            "he was rich",
+            "he had a better job",
+            "he worked many more hours",
+            "he was very rich indeed",
             "he could sleep more"
           ],
           "a": 3,

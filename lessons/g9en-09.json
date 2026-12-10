@@ -118,10 +118,10 @@
           "t": "mc",
           "q": "The police officer saw the thief:",
           "o": [
-            "hailing a taxi",
-            "selling watches",
+            "hailing a taxi on the street",
+            "selling watches on the corner",
             "stealing the boy's backpack",
-            "waiting for a bus"
+            "waiting for a city bus"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -133,10 +133,10 @@
           "t": "mc",
           "q": "The man hailing a taxi was in a hurry because:",
           "o": [
-            "he was lost",
+            "he was completely lost in the big city",
             "he had to get to a business meeting",
-            "he was late for school",
-            "his bus left"
+            "he was very late for his school again",
+            "his bus had already left without him"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -163,9 +163,9 @@
           "t": "mc",
           "q": "What was the man doing while waiting for the bus?",
           "o": [
-            "Sleeping",
-            "Reading",
-            "Eating",
+            "Sleeping on the bench there",
+            "Reading a newspaper quietly",
+            "Eating a sandwich slowly",
             "Talking on his cell phone"
           ],
           "a": 3,
@@ -348,10 +348,10 @@
           "t": "mc",
           "q": "An efficient person is someone who:",
           "o": [
-            "speaks a lot",
-            "dresses well",
+            "speaks a lot in every meeting",
+            "dresses well for every occasion",
             "does things well and quickly",
-            "makes you laugh"
+            "makes you laugh all the time"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -441,9 +441,9 @@
           "q": "A talkative person:",
           "o": [
             "speaks a lot",
-            "is clever",
-            "is quiet",
-            "is lazy"
+            "is very clever and sharp",
+            "is quiet most of the time",
+            "is lazy and works little"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -584,9 +584,9 @@
           "t": "mc",
           "q": "A pessimistic person:",
           "o": [
-            "is always happy",
-            "gives freely",
-            "works hard",
+            "is always happy and cheerful",
+            "gives freely to everyone",
+            "works hard all the time",
             "expects bad things"
           ],
           "a": 3,
@@ -612,10 +612,10 @@
           "t": "mc",
           "q": "An absentminded person:",
           "o": [
-            "is selfish",
+            "is selfish with his money",
             "forgets things",
-            "is polite",
-            "is honest"
+            "is polite to everyone",
+            "is honest about everything"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -642,10 +642,10 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "What is your address?",
-            "How old is your house?",
+            "What is your full home address, please?",
+            "How old is your house at this moment?",
             "Have you ever ridden in a pedal cab?",
-            "What time is it?"
+            "What time is it right now, exactly?"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -794,10 +794,10 @@
           "t": "mc",
           "q": "The charity event is 'a real treat' for Lars, meaning:",
           "o": [
-            "a dessert",
+            "a kind of sweet dessert",
             "something very pleasant",
-            "a job",
-            "a problem"
+            "a difficult job to do",
+            "a serious problem to solve"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -818,9 +818,9 @@
           "q": "Tony Kramer is the editor of:",
           "o": [
             "Success magazine",
-            "a newspaper",
-            "a TV station",
-            "a book"
+            "a large daily newspaper",
+            "a famous TV station",
+            "a best-selling book"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -830,10 +830,10 @@
           "t": "mc",
           "q": "Who is with Tony?",
           "o": [
-            "a reporter",
-            "Colin Parker",
+            "a reporter from the local city newspaper",
+            "a man called Colin Parker, a writer",
             "Patrick Logan, the football player",
-            "B.W."
+            "his old friend B.W. from school"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -845,10 +845,10 @@
           "t": "mc",
           "q": "Why didn't Lars recognize Patrick Logan?",
           "o": [
-            "He was far away",
-            "He had a hat",
+            "He was too far away to see",
+            "He had a hat on his head",
             "He looks different in a suit",
-            "It was dark"
+            "It was too dark to see"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -875,10 +875,10 @@
           "t": "mc",
           "q": "Ken knows the celebrities because:",
           "o": [
-            "he is famous",
-            "he is a reporter",
+            "he is a famous person too",
+            "he is a newspaper reporter",
             "it's part of his job",
-            "he lives there"
+            "he lives in that area"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -907,10 +907,10 @@
           "t": "mc",
           "q": "A possible ending: Ken and B.W....",
           "o": [
-            "are enemies",
+            "are enemies from long ago",
             "went to college together",
-            "never met",
-            "are brothers"
+            "never met each other before",
+            "are brothers from one family"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1047,9 +1047,9 @@
           "t": "mc",
           "q": "Poor people used the small loans for:",
           "o": [
-            "cars",
-            "houses",
-            "travel",
+            "buying new cars for the family",
+            "building large houses in the city",
+            "traveling abroad for holidays",
             "their own small businesses"
           ],
           "a": 3,
@@ -1105,9 +1105,9 @@
           "t": "mc",
           "q": "J-PAL's mission is to:",
           "o": [
-            "build banks",
-            "sell bread",
-            "teach English",
+            "build brand new banks in the poorest areas of the country",
+            "sell fresh bread at very low prices to all",
+            "teach English to young children in schools",
             "reduce poverty with scientifically-based solutions"
           ],
           "a": 3,
@@ -1138,9 +1138,9 @@
           "q": "Jameel's father taught him that life is about:",
           "o": [
             "what you can do for others",
-            "money",
-            "fame",
-            "travel"
+            "the money you can make",
+            "the fame you can win",
+            "the travel you can do"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1252,9 +1252,9 @@
           "q": "The nation's real wealth is:",
           "o": [
             "the Saudi society",
-            "oil",
-            "gold",
-            "the deserts"
+            "its oil under the ground",
+            "its gold in the markets",
+            "its wide empty deserts"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1287,10 +1287,10 @@
           "t": "mc",
           "q": "Saudi Arabia aims to be the transportation center for:",
           "o": [
-            "only Asia",
+            "only the continent of Asia",
             "Europe, Africa, and Asia",
-            "the Americas",
-            "one city"
+            "the Americas north and south",
+            "one single city only"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1302,9 +1302,9 @@
           "t": "mc",
           "q": "The society is defined by:",
           "o": [
-            "its size",
-            "its weather",
-            "its cars",
+            "its size and its very large population overall",
+            "its weather throughout the whole year",
+            "its many cars on the busy roads",
             "its Islamic values and family orientation"
           ],
           "a": 3,
@@ -1332,10 +1332,10 @@
           "t": "mc",
           "q": "Many government services will be:",
           "o": [
-            "cancelled",
-            "hidden",
+            "cancelled completely without any warning",
+            "hidden far away from the public eye",
             "privatized and monitored by the state",
-            "sold abroad"
+            "sold cheaply to foreign countries"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1364,10 +1364,10 @@
           "t": "mc",
           "q": "In Writing B, students write their vision of:",
           "o": [
-            "the past",
+            "the past of their country and its kings",
             "schools or their city in the future",
-            "sports",
-            "food"
+            "their favorite sports teams and players",
+            "their favorite kinds of food to eat"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1527,10 +1527,10 @@
           "t": "mc",
           "q": "To refuse politely, say:",
           "o": [
-            "No way",
+            "No way, that will not ever happen",
             "I'm afraid that's not possible",
-            "Never",
-            "Go away"
+            "Never, just forget about it",
+            "Go away from here right now"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1555,10 +1555,10 @@
           "t": "mc",
           "q": "The bank receptionist asks the caller to leave:",
           "o": [
-            "money",
-            "a letter",
+            "some money for the account",
+            "a letter for the manager",
             "a name and phone number",
-            "a key"
+            "a key to the office"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1585,10 +1585,10 @@
           "t": "mc",
           "q": "The project asks you to research:",
           "o": [
-            "a famous singer",
-            "a sports team",
+            "a very famous pop singer",
+            "a popular football team",
             "someone who made a difference",
-            "a car"
+            "a very expensive car"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1618,9 +1618,9 @@
           "q": "A polite request with 'would like':",
           "o": [
             "I would like to book a room.",
-            "Book a room now!",
-            "Give me a room!",
-            "Room!"
+            "Book a room for me now!",
+            "Give me a room right now!",
+            "Room! Now! Quickly!"
           ],
           "a": 0,
           "lvl": "سهل",

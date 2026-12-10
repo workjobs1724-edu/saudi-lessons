@@ -78,10 +78,10 @@
           "t": "mc",
           "q": "Why did Trent continue to give blood?",
           "o": [
-            "He was paid well",
+            "He was paid very well for every single donation",
             "He thought it was the right thing to do",
-            "His boss told him to",
-            "It was a school project"
+            "His boss at work told him he had to do it",
+            "It was a project assigned by his school"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -102,9 +102,9 @@
           "q": "Who taught Ahmed to play football?",
           "o": [
             "His older brother Ali",
-            "His father",
-            "His coach",
-            "His principal"
+            "His father at home",
+            "His coach at school",
+            "His principal at school"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -114,9 +114,9 @@
           "t": "mc",
           "q": "Why did the employees gather at Sunset Beach?",
           "o": [
-            "For a football match",
-            "For a concert",
-            "For a party",
+            "For a football match there",
+            "For a concert on the beach",
+            "For a big party",
             "For a clean-up operation"
           ],
           "a": 3,
@@ -160,10 +160,10 @@
           "t": "mc",
           "q": "Sunset Beach was awarded the Blue Flag by the Foundation for ____ Education.",
           "o": [
-            "Physical",
+            "Physical Education",
             "Environmental",
-            "Higher",
-            "Special"
+            "Higher Education",
+            "Special Education"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -462,10 +462,10 @@
           "t": "mc",
           "q": "Which is correct?",
           "o": [
-            "Did you used to play?",
+            "Did you used to play with dolls?",
             "Did you use to play with dolls?",
-            "You did used to play?",
-            "Use you did to play?"
+            "You did used to play with dolls?",
+            "Use you did to play with dolls?"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -627,9 +627,9 @@
           "q": "People in Kano in 1860 didn't use to ____ in the city.",
           "o": [
             "drive cars and trucks",
-            "walk",
-            "ride camels",
-            "ride donkeys"
+            "walk in the streets",
+            "ride camels around",
+            "ride donkeys around"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -672,9 +672,9 @@
           "q": "'Mona used to teach English' means she:",
           "o": [
             "taught English in the past but not now",
-            "teaches English now",
-            "will teach English",
-            "never taught"
+            "teaches English now every day",
+            "will teach English in the future",
+            "never taught English at all"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -703,10 +703,10 @@
           "t": "mc",
           "q": "A biography is:",
           "o": [
-            "a book of maps",
-            "a kind of poem",
+            "a book of maps and places",
+            "a kind of poem or song",
             "the story of a person's life",
-            "a news ad"
+            "a news ad in a paper"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -816,10 +816,10 @@
           "t": "mc",
           "q": "How did the team start?",
           "o": [
-            "A reporter called them",
+            "A sports reporter called them about it one day",
             "The coach posted a note on the bulletin board",
-            "They met at the mall",
-            "The principal formed it"
+            "They met each other at the mall by pure chance",
+            "The school principal formed the team himself"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -839,10 +839,10 @@
           "t": "mc",
           "q": "Why did Trevor leave the other team?",
           "o": [
-            "It was too far",
+            "It was too far away from his home to reach",
             "He wasn't into the players' attitude",
-            "The coach left",
-            "It lost every game"
+            "The coach left the team after one season",
+            "It lost every single game it ever played"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -852,10 +852,10 @@
           "t": "mc",
           "q": "Why did the team change gyms?",
           "o": [
-            "The school gym burned",
+            "The school gym unfortunately burned down last year",
             "The sports center has better facilities",
-            "It was cheaper",
-            "It was nearer"
+            "It was much cheaper for them to play there",
+            "It was a lot nearer to all of their homes"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -867,10 +867,10 @@
           "t": "mc",
           "q": "'Big break' means:",
           "o": [
-            "a long rest",
-            "a broken leg",
+            "a long rest between games",
+            "a broken leg or arm",
             "important opportunity",
-            "half-time"
+            "half-time in a match"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1048,9 +1048,9 @@
           "q": "Where did King Salman go to school?",
           "o": [
             "The Princes' School in Riyadh",
-            "A school in Jeddah",
-            "A university in the U.S.",
-            "A school in Madinah"
+            "A large public school in Jeddah city",
+            "A famous university in the United States",
+            "A small school in Madinah city"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1084,9 +1084,9 @@
           "t": "mc",
           "q": "How did he help change Riyadh?",
           "o": [
-            "He built a beach",
-            "He moved the capital",
-            "He made it smaller",
+            "He built a beautiful public beach in the city",
+            "He moved the capital city to somewhere else",
+            "He made it smaller, quieter, and more peaceful",
             "He helped it develop into a major metropolis"
           ],
           "a": 3,
@@ -1099,10 +1099,10 @@
           "t": "mc",
           "q": "'Abroad' means:",
           "o": [
-            "on a boat",
-            "at home",
+            "on a boat in the sea",
+            "at home in your country",
             "in other countries",
-            "on the road"
+            "on the road somewhere"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1129,10 +1129,10 @@
           "t": "mc",
           "q": "Which sites were named UNESCO World Heritage Sites during his reign?",
           "o": [
-            "Mada'in Salih only",
+            "Mada'in Salih and no other site at all",
             "Al-Ahsa Oasis and the Hima Cultural Area",
-            "The Two Holy Mosques",
-            "Sunset Beach"
+            "The Two Holy Mosques and nothing else at all",
+            "Sunset Beach and the public parks"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1419,9 +1419,9 @@
           "q": "Which sentence is correct?",
           "o": [
             "I have lived here since I was twelve.",
-            "I live here since twelve ago.",
-            "I lived since ago.",
-            "Since ago I live here."
+            "I live here since twelve years ago.",
+            "I lived since ago many years.",
+            "Since ago I live here now."
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1579,10 +1579,10 @@
           "t": "mc",
           "q": "'The day before yesterday' means:",
           "o": [
-            "tomorrow",
-            "last week",
+            "tomorrow morning",
+            "last week sometime",
             "two days ago",
-            "today"
+            "today at noon"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1637,9 +1637,9 @@
           "t": "mc",
           "q": "The biography project ends with:",
           "o": [
-            "a quiz",
-            "a drawing",
-            "a song",
+            "a quiz about the person",
+            "a drawing of the person",
+            "a song about the person",
             "presenting it to the class"
           ],
           "a": 3,

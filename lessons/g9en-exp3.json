@@ -323,10 +323,10 @@
           "t": "mc",
           "q": "Aptitude tests help people decide on:",
           "o": [
-            "a holiday",
-            "a car",
+            "a holiday destination",
+            "a new family car",
             "a career path",
-            "a house"
+            "a big new house"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -360,8 +360,8 @@
           "q": "An average IQ score is:",
           "o": [
             "between 90 and 110",
-            "over 130",
-            "under 50",
+            "over 130 points",
+            "under 50 points",
             "exactly 100 only"
           ],
           "a": 0,
@@ -374,10 +374,10 @@
           "t": "mc",
           "q": "A score over 130 shows:",
           "o": [
-            "average ability",
+            "average ability only",
             "exceptional intelligence",
-            "low ability",
-            "nothing"
+            "very low ability",
+            "nothing special at all"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -437,9 +437,9 @@
           "q": "Famous people with high IQs include:",
           "o": [
             "authors, scientists, and race car drivers",
-            "only scientists",
-            "only actors",
-            "nobody"
+            "only great scientists and nobody else at all",
+            "only actors from Hollywood films",
+            "nobody famous at all, sadly"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -578,9 +578,9 @@
           "q": "A carpenter is someone who:",
           "o": [
             "designs chairs and tables",
-            "repairs cables",
-            "writes articles",
-            "drives races"
+            "repairs overhead cables",
+            "writes newspaper articles",
+            "drives in car races"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -591,9 +591,9 @@
           "q": "An electrician repairs:",
           "o": [
             "overhead cables",
-            "cars",
-            "teeth",
-            "roads"
+            "broken cars and trucks",
+            "people's bad teeth",
+            "damaged roads and streets"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -605,9 +605,9 @@
           "t": "mc",
           "q": "In the chant, the boy is:",
           "o": [
-            "a graduate",
-            "a teacher",
-            "a pilot",
+            "a university graduate",
+            "a teacher at school",
+            "a pilot of planes",
             "still in high school"
           ],
           "a": 3,
@@ -636,9 +636,9 @@
           "q": "'To be adept at' means:",
           "o": [
             "to be good at",
-            "to hate",
-            "to avoid",
-            "to try"
+            "to hate something deeply",
+            "to avoid something always",
+            "to try something once"
           ],
           "a": 0,
           "lvl": "متوسط",

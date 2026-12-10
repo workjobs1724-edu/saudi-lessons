@@ -315,9 +315,9 @@
           "q": "A siesta is:",
           "o": [
             "an afternoon nap",
-            "a big meal",
-            "a dance",
-            "a market"
+            "a big family meal",
+            "a traditional dance",
+            "a busy outdoor market"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -337,9 +337,9 @@
           "t": "mc",
           "q": "'Time is money' cultures see siestas as:",
           "o": [
-            "healthy",
-            "required",
-            "fun",
+            "healthy for everyone",
+            "required by the law",
+            "fun for the workers",
             "wasteful and unproductive"
           ],
           "a": 3,
@@ -365,9 +365,9 @@
           "t": "mc",
           "q": "The original concept of siesta was to:",
           "o": [
-            "avoid work",
-            "save money",
-            "eat more",
+            "avoid work in the hot afternoon hours",
+            "save money on lunch daily",
+            "eat much more food daily",
             "spend time with family and friends"
           ],
           "a": 3,
@@ -396,9 +396,9 @@
           "q": "Nappers remember learned information:",
           "o": [
             "better than non-nappers",
-            "worse",
-            "the same",
-            "never"
+            "worse than non-nappers",
+            "the same as non-nappers",
+            "never, not at all"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -568,9 +568,9 @@
           "t": "mc",
           "q": "Assimilating is the key to:",
           "o": [
-            "making money",
-            "traveling",
-            "cooking",
+            "making a lot of money",
+            "traveling around the world",
+            "cooking delicious food",
             "co-existing in harmony"
           ],
           "a": 3,
@@ -582,9 +582,9 @@
           "q": "Learning the language may seem ____ at the start.",
           "o": [
             "overwhelming",
-            "easy",
-            "funny",
-            "short"
+            "easy and simple",
+            "funny and silly",
+            "short and quick"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -597,9 +597,9 @@
           "q": "'To settle in' means:",
           "o": [
             "to feel at home",
-            "to pay a bill",
-            "to sit down",
-            "to leave"
+            "to pay a bill at once",
+            "to sit down on a chair",
+            "to leave the place forever"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -658,9 +658,9 @@
           "t": "mc",
           "q": "The writing task asks about:",
           "o": [
-            "cooking recipes",
-            "sports rules",
-            "travel tickets",
+            "cooking recipes from their old home country",
+            "rules of popular team sports",
+            "travel tickets and their prices",
             "how newcomers fit in and how locals help"
           ],
           "a": 3,

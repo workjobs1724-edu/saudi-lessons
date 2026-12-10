@@ -82,9 +82,9 @@
           "t": "mc",
           "q": "Why hasn't the boy done the dishes yet?",
           "o": [
-            "He was sleeping",
-            "He was out",
-            "He did them",
+            "He was sleeping in his room",
+            "He was out with his friends",
+            "He already did them all",
             "He was doing homework"
           ],
           "a": 3,
@@ -105,10 +105,10 @@
           "t": "mc",
           "q": "What can't the father stand?",
           "o": [
-            "Doing dishes",
+            "Doing the dirty dishes",
             "Listening to the game",
-            "Feeding fish",
-            "Homework"
+            "Feeding the pet fish",
+            "Doing his homework"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -134,9 +134,9 @@
           "q": "A common family complaint:",
           "o": [
             "Borrowing things and not asking first",
-            "Doing homework",
-            "Feeding pets",
-            "Cooking dinner"
+            "Doing homework every evening after school",
+            "Feeding the pets early every day",
+            "Cooking dinner for the whole family"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -195,10 +195,10 @@
           "t": "mc",
           "q": "'Sharing is Caring' means:",
           "o": [
-            "never share",
+            "you should never share anything",
             "sharing things with family is good",
-            "buy your own",
-            "hide your things"
+            "you should buy your own things",
+            "you should hide all your things"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -362,10 +362,10 @@
           "t": "mc",
           "q": "Turn it down. The pronoun goes:",
           "o": [
-            "at the end",
+            "at the very end of the sentence",
             "between verb and particle",
-            "at the start",
-            "nowhere"
+            "at the very start of the sentence",
+            "nowhere in the sentence"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -582,10 +582,10 @@
           "t": "mc",
           "q": "Which do the students miss from home?",
           "o": [
-            "exams",
-            "traffic",
+            "the difficult exams",
+            "the heavy traffic",
             "homemade food",
-            "noise"
+            "the constant noise"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -595,10 +595,10 @@
           "t": "mc",
           "q": "Annoying: people who don't give back:",
           "o": [
-            "money they earned",
+            "the money they earned",
             "what they borrowed",
-            "gifts",
-            "homework"
+            "the gifts they received",
+            "the homework they did"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -610,9 +610,9 @@
           "t": "mc",
           "q": "'Homemade' means:",
           "o": [
-            "expensive",
-            "bought",
-            "foreign",
+            "expensive and luxurious",
+            "bought from a store",
+            "foreign and imported",
             "made at home"
           ],
           "a": 3,
@@ -790,10 +790,10 @@
           "t": "mc",
           "q": "How long did Kareem stay?",
           "o": [
-            "One week",
-            "A year",
+            "Only one short week",
+            "A full long year",
             "Almost three months",
-            "Two days"
+            "Just two short days"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -813,10 +813,10 @@
           "t": "mc",
           "q": "Was Kareem welcome at first?",
           "o": [
-            "No, never",
-            "He was refused",
+            "No, she never wanted him",
+            "He was refused at the door",
             "Yes, Sarah was happy to help",
-            "Unknown"
+            "Nobody knows the answer"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -826,10 +826,10 @@
           "t": "mc",
           "q": "What did Kareem do with his feet?",
           "o": [
-            "Washed them",
-            "Hid them",
+            "Washed them in the bathroom",
+            "Hid them under the bed",
             "Put them on the furniture",
-            "Hurt them"
+            "Hurt them while playing"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -841,10 +841,10 @@
           "t": "mc",
           "q": "'That's a bit too much' means:",
           "o": [
-            "That's a lot of food",
+            "That is a lot of food",
             "This has gone too far",
-            "That's cheap",
-            "That's kind"
+            "That is very cheap indeed",
+            "That is very kind of you"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -871,9 +871,9 @@
           "t": "mc",
           "q": "A complaint Sarah had:",
           "o": [
-            "He cooked too well",
-            "He slept early",
-            "He read books",
+            "He cooked far too well for all of their tastes",
+            "He slept very early every single night",
+            "He read books the whole day long",
             "He used their things and never put them back"
           ],
           "a": 3,
@@ -904,9 +904,9 @@
           "q": "In Your Turn, you role-play:",
           "o": [
             "the conversation with a reply for Kareem",
-            "a cooking show",
-            "a news report",
-            "a lesson"
+            "a live cooking show on national television",
+            "a news report for the school paper",
+            "a grammar lesson in their class"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1024,9 +1024,9 @@
           "t": "mc",
           "q": "'Let out' means:",
           "o": [
-            "go outside",
-            "open a door",
-            "shout loudly",
+            "go outside the house",
+            "open the door for someone",
+            "shout as loudly as possible",
             "express yourself freely"
           ],
           "a": 3,
@@ -1047,9 +1047,9 @@
           "t": "mc",
           "q": "A complaint from the forum:",
           "o": [
-            "people who cook",
-            "people who read",
-            "people who walk",
+            "people who cook far too much food daily",
+            "people who read far too slowly",
+            "people who walk far too fast",
             "people who chew with their mouths open"
           ],
           "a": 3,
@@ -1075,9 +1075,9 @@
           "t": "mc",
           "q": "'Press 1 for A, 2 for B' complaints are about:",
           "o": [
-            "elevators",
-            "TV channels",
-            "bus stops",
+            "elevators in very tall office buildings downtown",
+            "TV channels late at night",
+            "bus stops in the city center",
             "company phone menus and being put on hold"
           ],
           "a": 3,
@@ -1105,10 +1105,10 @@
           "t": "mc",
           "q": "People should give up their seats to:",
           "o": [
-            "friends",
+            "their friends from school and college",
             "seniors and people with disabilities",
-            "children only",
-            "nobody"
+            "young children and absolutely nobody else",
+            "nobody at all, not ever"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1309,10 +1309,10 @@
           "t": "mc",
           "q": "'Inconsiderate' means:",
           "o": [
-            "very kind",
+            "very kind to everyone",
             "not thinking of others",
-            "careful",
-            "polite"
+            "careful with everything",
+            "polite to all people"
           ],
           "a": 1,
           "lvl": "سهل",

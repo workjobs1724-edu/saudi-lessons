@@ -352,10 +352,10 @@
           "t": "mc",
           "q": "Which question uses the present perfect?",
           "o": [
-            "When were you there?",
-            "Where did you go?",
+            "When were you there last?",
+            "Where did you go then?",
             "Have you ever been to France?",
-            "What did you eat?"
+            "What did you eat there?"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -568,10 +568,10 @@
           "t": "mc",
           "q": "'I've never been rock climbing' means:",
           "o": [
-            "I go often",
-            "I went yesterday",
+            "I go there very often",
+            "I went there yesterday",
             "not even one time",
-            "I will go"
+            "I will go there soon"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -606,9 +606,9 @@
           "q": "'For ages' means:",
           "o": [
             "for a very long time",
-            "for one day",
-            "for a minute",
-            "never"
+            "for one day only",
+            "for a minute only",
+            "never, not at all"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -670,9 +670,9 @@
           "q": "A good How long question for a friend:",
           "o": [
             "How long have you lived in your house?",
-            "How long is your house?",
-            "How long will you left?",
-            "How long did you left?"
+            "How long is your house from here to the end?",
+            "How long will you left it, tell me now?",
+            "How long did you left it, and when?"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -811,9 +811,9 @@
           "t": "mc",
           "q": "What has Adnan taken over?",
           "o": [
-            "A bank",
-            "A school",
-            "A shop",
+            "A bank in the city center",
+            "A school near his house",
+            "A shop in the market",
             "His father's restaurant"
           ],
           "a": 3,
@@ -824,10 +824,10 @@
           "t": "mc",
           "q": "Why did Fadi wait before settling down?",
           "o": [
-            "He was traveling",
+            "He was busy traveling all around the whole world",
             "He wanted to finish college and start a career",
-            "He was sick",
-            "He was poor"
+            "He was very sick in bed for a long time",
+            "He was too poor to get married then"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -839,10 +839,10 @@
           "t": "mc",
           "q": "'What have you been up to?' means:",
           "o": [
-            "Where do you live?",
+            "Where do you live at the moment?",
             "What are you doing these days?",
-            "How old are you?",
-            "What did you break?"
+            "How old are you these days?",
+            "What did you break this time?"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -901,10 +901,10 @@
           "t": "mc",
           "q": "In the role-play, the second topic is:",
           "o": [
-            "your favorite food",
+            "your favorite food of all time",
             "where and when you last met",
-            "the weather",
-            "the news"
+            "the weather this whole week",
+            "the latest news from today"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -1024,9 +1024,9 @@
           "t": "mc",
           "q": "When did the Lumière brothers first show films?",
           "o": [
-            "In 1933",
-            "In 1977",
-            "In 1896",
+            "In early 1933, in winter",
+            "In the summer of 1977",
+            "In late 1896, in autumn",
             "December 28, 1895"
           ],
           "a": 3,
@@ -1048,9 +1048,9 @@
           "q": "How high was the King Kong gorilla really?",
           "o": [
             "18 inches (45 cm)",
-            "18 feet",
-            "45 meters",
-            "2 meters"
+            "18 feet, about 5 meters",
+            "45 meters in total height",
+            "2 meters and a half tall"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1060,10 +1060,10 @@
           "t": "mc",
           "q": "The Star Wars crew developed a ____ camera.",
           "o": [
-            "gold",
-            "broken",
+            "gold-plated and expensive",
+            "broken and hard to fix",
             "computer-controlled",
-            "black-and-white"
+            "black-and-white and old"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1105,10 +1105,10 @@
           "t": "mc",
           "q": "'To accomplish' means:",
           "o": [
-            "to stop",
+            "to stop doing something at all",
             "to succeed in doing something",
-            "to buy",
-            "to watch"
+            "to buy something very expensive",
+            "to watch something on the screen"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1269,10 +1269,10 @@
           "t": "mc",
           "q": "'Since then, I've collected 2,000' - 'then' refers to:",
           "o": [
-            "tomorrow",
+            "tomorrow morning, early",
             "five years ago",
-            "next year",
-            "last night"
+            "next year, in the summer",
+            "last night, very late"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1282,10 +1282,10 @@
           "t": "mc",
           "q": "In the model text, why is the bike special?",
           "o": [
-            "It was a gift",
-            "It was cheap",
+            "It was a gift from his father",
+            "It was very cheap at the shop",
             "The writer paid for it himself",
-            "It is new"
+            "It is brand new and shiny"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1328,10 +1328,10 @@
           "t": "mc",
           "q": "In your writing, you should say how long you've had your possessions and:",
           "o": [
-            "their price only",
-            "their color only",
+            "their original price only",
+            "their color and size only",
             "why they are special",
-            "nothing else"
+            "nothing else at all really"
           ],
           "a": 2,
           "lvl": "سهل",
@@ -1361,9 +1361,9 @@
           "q": "In the Reading, 'These techniques' (line 6) refers to:",
           "o": [
             "techniques to amaze viewers",
-            "cafés in Paris",
-            "trains",
-            "audiences"
+            "the famous cafés in Paris city",
+            "the early trains in France",
+            "the audiences watching the show"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1527,10 +1527,10 @@
           "t": "mc",
           "q": "Which sentence is passive?",
           "o": [
-            "Technology changed our lives.",
-            "Technology changes.",
+            "Technology changed our lives completely.",
+            "Technology changes every single year now.",
             "Our lives have been changed by technology.",
-            "People use technology."
+            "People use technology every single day."
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1541,9 +1541,9 @@
           "q": "When do we leave out the agent?",
           "o": [
             "When it is not necessary",
-            "Always",
-            "Never",
-            "In questions only"
+            "Always, in every single sentence",
+            "Never, not in any sentence",
+            "Only in questions and negatives"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1586,9 +1586,9 @@
           "q": "Active of 'Was the first airplane flown by the Wright brothers?':",
           "o": [
             "Did the Wright brothers fly the first airplane?",
-            "The airplane flew.",
-            "The brothers were flown.",
-            "Did the airplane fly the brothers?"
+            "The first airplane flew all by itself.",
+            "The brothers were flown by the airplane.",
+            "Did the airplane fly the Wright brothers?"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1617,10 +1617,10 @@
           "t": "mc",
           "q": "In the project, groups present:",
           "o": [
-            "a recipe",
-            "a song",
+            "a recipe for a traditional dish",
+            "a song they wrote together in class",
             "arguments for the most important invention",
-            "a news report"
+            "a short news report from television"
           ],
           "a": 2,
           "lvl": "سهل",

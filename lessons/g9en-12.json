@@ -102,10 +102,10 @@
           "t": "mc",
           "q": "In Japan, when you receive a business card:",
           "o": [
-            "pocket it at once",
-            "fold it",
+            "pocket it right away quickly",
+            "fold it into a small square",
             "read it and comment on it",
-            "sign it"
+            "sign it with your own name"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -115,10 +115,10 @@
           "t": "mc",
           "q": "Waiters in the U.S. expect a tip of:",
           "o": [
-            "half the meal",
-            "nothing",
+            "half the price of the meal",
+            "nothing at all, ever",
             "15 percent of the meal",
-            "one dollar"
+            "one single dollar only"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -130,10 +130,10 @@
           "t": "mc",
           "q": "In Mediterranean countries, dinner is:",
           "o": [
-            "at 5 p.m.",
+            "at 5 p.m. every day",
             "late - after 9 p.m.",
-            "at noon",
-            "never"
+            "at noon, at midday",
+            "never, people don't eat dinner"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -560,10 +560,10 @@
           "t": "mc",
           "q": "In the U.S., people are expected to arrive:",
           "o": [
-            "late",
+            "late to every single event",
             "on time at all events",
-            "whenever",
-            "never"
+            "whenever they feel like it",
+            "never, not at any event"
           ],
           "a": 1,
           "lvl": "سهل",
@@ -611,9 +611,9 @@
           "t": "mc",
           "q": "Americans usually introduce themselves with:",
           "o": [
-            "titles",
-            "last names only",
-            "nicknames only",
+            "their formal titles only",
+            "their last names only",
+            "their nicknames only",
             "their first names"
           ],
           "a": 3,
@@ -673,9 +673,9 @@
           "t": "mc",
           "q": "An About You question:",
           "o": [
-            "What is 2+2?",
-            "How old is your school?",
-            "Where is the mall?",
+            "What is 2+2 exactly, tell me?",
+            "How old is your school building now?",
+            "Where is the nearest mall to your house?",
             "Have you ever lived or traveled abroad?"
           ],
           "a": 3,
@@ -815,10 +815,10 @@
           "t": "mc",
           "q": "'To get the hang of' means:",
           "o": [
-            "to hang clothes",
-            "to stop trying",
+            "to hang the clothes outside to dry them",
+            "to stop trying something completely",
             "to get used to doing something right",
-            "to give up"
+            "to give up on it immediately"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -829,9 +829,9 @@
           "q": "In China, the family name comes:",
           "o": [
             "after the first name",
-            "in the middle",
+            "in the middle of the name",
             "before the first name",
-            "nowhere"
+            "nowhere in the name"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -873,9 +873,9 @@
           "t": "mc",
           "q": "What is Edgar still learning?",
           "o": [
-            "French",
-            "cooking",
-            "driving",
+            "French for his work meetings",
+            "cooking for his colleagues",
+            "driving in the busy city",
             "Chinese for everyday situations"
           ],
           "a": 3,
@@ -906,9 +906,9 @@
           "q": "A possible ending: Edgar gave each colleague:",
           "o": [
             "a Western name",
-            "a gift",
-            "a card",
-            "a day off"
+            "an expensive gift",
+            "a greeting card",
+            "a day off work"
           ],
           "a": 0,
           "lvl": "متوسط",
@@ -1060,10 +1060,10 @@
           "t": "mc",
           "q": "In the adjustment phase, the newcomer feels:",
           "o": [
-            "angry",
+            "angry at everyone",
             "excited and welcome",
-            "rejected",
-            "bored"
+            "rejected by all",
+            "bored with everything"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1075,10 +1075,10 @@
           "t": "mc",
           "q": "In the rejection phase, the newcomer:",
           "o": [
-            "is always happy",
+            "is always happy and cheerful",
             "complains about the new country",
-            "goes home",
-            "speaks fluently"
+            "goes back home immediately",
+            "speaks the language fluently"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1105,10 +1105,10 @@
           "t": "mc",
           "q": "'A fish out of water' means:",
           "o": [
-            "swimming well",
-            "catching fish",
+            "swimming very well in the deep sea water",
+            "catching fish in the deep river",
             "feeling uncomfortable in a new place",
-            "being thirsty"
+            "being very thirsty the whole day"
           ],
           "a": 2,
           "lvl": "متوسط",
@@ -1137,9 +1137,9 @@
           "t": "mc",
           "q": "The conformist phase brings:",
           "o": [
-            "rejection",
-            "illness",
-            "departure",
+            "a feeling of total rejection",
+            "a serious and long illness",
+            "an early and sad departure",
             "a new feeling of pleasure"
           ],
           "a": 3,
@@ -1296,9 +1296,9 @@
           "t": "mc",
           "q": "'Get used to' means:",
           "o": [
-            "stop doing",
-            "hate",
-            "forget",
+            "stop doing something",
+            "hate something deeply",
+            "forget something completely",
             "become familiar with"
           ],
           "a": 3,
@@ -1324,10 +1324,10 @@
           "t": "mc",
           "q": "Which refers to a past habit that stopped?",
           "o": [
-            "be used to",
+            "be used to + noun",
             "used to + infinitive",
-            "get used to",
-            "be familiar"
+            "get used to it",
+            "be familiar with it"
           ],
           "a": 1,
           "lvl": "متوسط",
@@ -1387,9 +1387,9 @@
           "q": "Paulo Coelho says culture helps people:",
           "o": [
             "understand each other better",
-            "travel more",
-            "earn money",
-            "cook"
+            "travel to many more far places",
+            "earn much more money yearly",
+            "cook better food every day"
           ],
           "a": 0,
           "lvl": "سهل",
@@ -1539,10 +1539,10 @@
           "t": "mc",
           "q": "The past perfect shows:",
           "o": [
-            "a future action",
+            "a carefully planned action for the future",
             "an action before another past action",
-            "a habit",
-            "a wish"
+            "a daily habit or a routine",
+            "a wish about the far future"
           ],
           "a": 1,
           "lvl": "متوسط",
