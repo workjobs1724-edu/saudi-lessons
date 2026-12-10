@@ -471,9 +471,9 @@
      "q": "Don't use cell phones is ____.",
      "o": [
       "a negative imperative",
-      "a question",
-      "a greeting",
-      "advice about weather"
+      "a question about phones",
+      "a greeting in the morning",
+      "advice about the weather"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -701,10 +701,10 @@
      "t": "mc",
      "q": "Which thing would you NOT find in a backpack?",
      "o": [
-      "notebook",
+      "notebook and paper",
       "washing machine",
-      "pen",
-      "eraser"
+      "pen and pencils",
+      "eraser and ruler"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -830,9 +830,9 @@
      "q": "The Tyrannosaurus Rex is ____ years old.",
      "o": [
       "sixty-five million",
-      "three million",
-      "twelve million",
-      "one thousand"
+      "three million years",
+      "twelve million years",
+      "one thousand years"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -923,9 +923,9 @@
      "t": "mc",
      "q": "A fossil is ____.",
      "o": [
-      "a living fish",
-      "a kind of diamond",
-      "a photo",
+      "a living fish in the deep sea near the shore",
+      "a kind of expensive and beautiful diamond",
+      "an old photo of an animal in a museum",
       "the shape of an old animal or plant in rock"
      ],
      "a": 3,
@@ -1060,10 +1060,10 @@
      "t": "mc",
      "q": "The inventions are by ____.",
      "o": [
-      "Mark",
+      "Mark the engineer",
       "Leonardo da Vinci",
-      "Van Gogh",
-      "Hameed"
+      "Van Gogh the painter",
+      "Hameed the student"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1151,9 +1151,9 @@
      "q": "A man before his time means Leonardo ____.",
      "o": [
       "had ideas earlier than other people",
-      "was always late",
-      "was very old",
-      "lived in the future"
+      "was always late for everything",
+      "was very old when he died",
+      "lived in the future in films"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1346,9 +1346,9 @@
      "t": "mc",
      "q": "The skeleton is about 12 million years old. Here the is used because ____.",
      "o": [
-      "skeleton starts with s",
-      "it is plural",
-      "it is a name",
+      "the word skeleton starts with s",
+      "the skeleton is a plural noun",
+      "the skeleton is a proper name",
       "we talked about the skeleton before"
      ],
      "a": 3,
@@ -1634,9 +1634,9 @@
      "q": "Which takes the?",
      "o": [
       "the Pacific Ocean",
-      "the tennis",
+      "the tennis lesson",
       "the Fahd",
-      "the lunch"
+      "the lunch break"
      ],
      "a": 0,
      "lvl": "سهل",

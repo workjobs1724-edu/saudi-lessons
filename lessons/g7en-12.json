@@ -219,9 +219,9 @@
      "t": "mc",
      "q": "What can people do at the mall?",
      "o": [
-      "open an account",
-      "fly to places",
-      "sleep",
+      "open a new bank account",
+      "fly to different places",
+      "sleep in a quiet hotel",
       "go shopping and meet friends"
      ],
      "a": 3,
@@ -510,9 +510,9 @@
      "q": "Which shows possibility?",
      "o": [
       "You can play golf at the resort.",
-      "I can speak English.",
-      "She can read.",
-      "He can drive."
+      "I can speak English very well.",
+      "She can read many books.",
+      "He can drive a big car."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -700,10 +700,10 @@
      "t": "mc",
      "q": "Which activity is in exercise B?",
      "o": [
-      "play tennis",
-      "do karate",
+      "play tennis in the park",
+      "do karate at the gym",
       "ride a motorcycle",
-      "fly a plane"
+      "fly a small plane"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -901,9 +901,9 @@
      "q": "Are you crazy? means ____.",
      "o": [
       "You're saying something I think is strange",
-      "You are ill",
-      "You are very clever",
-      "You are right"
+      "You are ill and need to see a doctor soon",
+      "You are very clever and smart at school",
+      "You are right about everything you say"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -952,9 +952,9 @@
      "q": "In Your Turn, partner B says ____ when the first time does not work.",
      "o": [
       "I can't. I ...",
-      "Yes, always.",
-      "Never!",
-      "No way!"
+      "Yes, I always can.",
+      "Never, not at all!",
+      "No way, forget it!"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1097,9 +1097,9 @@
      "q": "Part of the vision is to share our strong culture and beautiful environment with ____.",
      "o": [
       "citizens, residents, and visitors",
-      "only citizens",
-      "only tourists",
-      "only students"
+      "only the citizens of the country",
+      "only the tourists from abroad",
+      "only the students in schools"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1147,10 +1147,10 @@
      "t": "mc",
      "q": "An example of present progressive in the text:",
      "o": [
-      "we build",
-      "we built",
+      "we build every day",
+      "we built last year",
       "we are building",
-      "we will build"
+      "we will build soon"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1441,10 +1441,10 @@
      "t": "mc",
      "q": "In the email, can shows ____.",
      "o": [
-      "ability to read",
+      "the ability to read English very well",
       "possibility: things visitors can do",
-      "a question",
-      "the past"
+      "a question about the trip to Abha",
+      "something that happened in the past"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1456,10 +1456,10 @@
      "t": "mc",
      "q": "Badria's plans use are visiting and are going because they are ____.",
      "o": [
-      "habits every day",
+      "habits they do every day",
       "plans for now and the future",
-      "things she can't do",
-      "questions"
+      "things she can't do at all",
+      "questions about the trip"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1670,10 +1670,10 @@
      "t": "mc",
      "q": "Which verbs can go with either a gerund or an infinitive?",
      "o": [
-      "enjoy, can't stand",
+      "enjoy and can't stand",
       "like, love, hate, prefer",
-      "want, would like",
-      "spend time, feel like"
+      "want and would like",
+      "spend time and feel like"
      ],
      "a": 1,
      "lvl": "متوسط",

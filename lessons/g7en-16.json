@@ -120,9 +120,9 @@
      "t": "mc",
      "q": "Saeed and his brothers drove to the beach to play ____.",
      "o": [
-      "football",
-      "tennis",
-      "basketball",
+      "football on the sand",
+      "tennis on the beach",
+      "basketball by the sea",
       "beach volleyball"
      ],
      "a": 3,
@@ -175,10 +175,10 @@
      "t": "mc",
      "q": "Did you have a test yesterday?",
      "o": [
-      "Yes, I do.",
-      "Yes, I was.",
+      "Yes, I do have one every time.",
+      "Yes, I was there yesterday.",
       "Yes, I did. / No, I didn't.",
-      "Yes, I have."
+      "Yes, I have it with me now."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -899,10 +899,10 @@
      "t": "mc",
      "q": "demanding means ____.",
      "o": [
-      "very funny",
-      "always late",
+      "very funny and kind",
+      "always late for work",
       "hard to please",
-      "very quiet"
+      "very quiet and calm"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1177,10 +1177,10 @@
      "t": "mc",
      "q": "kebabs are ____ food.",
      "o": [
-      "Japanese",
-      "Italian",
+      "Japanese and Chinese",
+      "Italian and French",
       "Middle Eastern",
-      "American"
+      "North American"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1535,10 +1535,10 @@
      "t": "mc",
      "q": "We often use ____ with the simple present.",
      "o": [
-      "yesterday, last night",
+      "yesterday and last night and last week",
       "always, usually, often, rarely, never",
-      "two years ago",
-      "last week"
+      "two years ago and then a month ago",
+      "last week and last month and last year"
      ],
      "a": 1,
      "lvl": "سهل",

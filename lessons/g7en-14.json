@@ -513,9 +513,9 @@
      "t": "mc",
      "q": "Do you want to come to a graduation party?",
      "o": [
-      "Yes. I want come.",
-      "Yes. I wanting.",
-      "Yes. I wants.",
+      "Yes. I want come now.",
+      "Yes. I wanting to come.",
+      "Yes. I wants to come.",
       "Yes. I want to come."
      ],
      "a": 3,
@@ -646,9 +646,9 @@
      "t": "mc",
      "q": "Object pronouns in normal speech are usually ____.",
      "o": [
-      "loud and slow",
-      "silent",
-      "very long",
+      "loud and very slow",
+      "silent and not heard",
+      "very long and clear",
       "unstressed and quick"
      ],
      "a": 3,
@@ -716,10 +716,10 @@
      "t": "mc",
      "q": "Which sentence has an object pronoun?",
      "o": [
-      "They see me.",
+      "They see the boys at school.",
       "I see them often.",
-      "We are friends.",
-      "He knows."
+      "We are very good friends.",
+      "He knows the answer."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -911,10 +911,10 @@
      "t": "mc",
      "q": "Which is a good ending for Saeed?",
      "o": [
-      "I hate parties.",
-      "No way! I never go out.",
+      "I hate parties and big crowds of people.",
+      "No way! I never go out in the evening.",
       "Sounds great! Can we go together?",
-      "Too bad. Bye."
+      "Too bad. Goodbye then, my friend."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1309,9 +1309,9 @@
      "t": "mc",
      "q": "The graduation party is for ____.",
      "o": [
-      "Adnan",
-      "Qassim",
-      "Amr",
+      "Adnan the engineer",
+      "Qassim the teacher",
+      "Amr the student",
       "Ahmed Al-Faisal"
      ],
      "a": 3,

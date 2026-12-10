@@ -165,9 +165,9 @@
      "q": "Who was the first person you talked to on the phone today?",
      "o": [
       "A question about next week.",
-      "A grammar rule.",
+      "A grammar rule for the past.",
       "A memory question about today.",
-      "A chant."
+      "A chant for the class."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -203,9 +203,9 @@
      "q": "What are you going to do on Monday?",
      "o": [
       "I'm going to study English and history.",
-      "I study English yesterday.",
-      "I studied tomorrow.",
-      "I going study."
+      "I study English yesterday after school.",
+      "I studied tomorrow morning at home.",
+      "I going study English and history."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -549,10 +549,10 @@
      "t": "mc",
      "q": "Which helps the order of a story?",
      "o": [
-      "and, and, and",
+      "and, and, and, and, and, and, and",
       "first, next, then, after that, finally",
-      "very, very, very",
-      "if, if, if"
+      "very, very, very, very, very, very",
+      "if, if, if, if, if, if, if, if"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -776,9 +776,9 @@
      "q": "dream means ____.",
      "o": [
       "a good plan for one's future",
-      "a light wind",
-      "a problem",
-      "a shirt"
+      "a light wind in the evening",
+      "a difficult problem to solve",
+      "a kind of soft shirt"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -827,9 +827,9 @@
      "q": "Yes or no: He doesn't have a ticket.",
      "o": [
       "No - I've got my ticket.",
-      "Yes, no ticket.",
-      "Yes, he lost it.",
-      "Yes, he forgot it."
+      "Yes, I have no ticket.",
+      "Yes, he lost his ticket.",
+      "Yes, he forgot the ticket."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -871,10 +871,10 @@
      "t": "mc",
      "q": "free means ____.",
      "o": [
-      "very busy",
+      "very busy with many things",
       "with no problems or things to do",
-      "very tired",
-      "very cold"
+      "very tired after hard work",
+      "very cold in the winter"
      ],
      "a": 1,
      "lvl": "سهل",

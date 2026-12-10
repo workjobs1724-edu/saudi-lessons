@@ -157,9 +157,9 @@
      "t": "mc",
      "q": "An EXIT sign means ____.",
      "o": [
-      "Come in.",
-      "Be quiet.",
-      "Don't touch.",
+      "Come in this way please.",
+      "Be quiet in this area.",
+      "Don't touch anything here.",
       "Go out this way."
      ],
      "a": 3,
@@ -243,10 +243,10 @@
      "t": "mc",
      "q": "The word bank has nouns (boots, fireworks), verbs (decorate, hang out), and ____.",
      "o": [
-      "adverbs",
-      "prepositions",
+      "adverbs (quickly, slowly, well, fast, hard)",
+      "prepositions (in, on, at, under, behind)",
       "adjectives (casual, formal, quiet, traditional)",
-      "numbers"
+      "numbers (one, two, three, four, five)"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -341,9 +341,9 @@
      "t": "mc",
      "q": "Some students complain that they don't use any English ____.",
      "o": [
-      "in the classroom",
-      "at school",
-      "in books",
+      "in the classroom at school",
+      "at school with friends",
+      "in their English books",
       "outside the classroom"
      ],
      "a": 3,
@@ -421,10 +421,10 @@
      "t": "mc",
      "q": "When you pick up a product, you can check the label or the ____.",
      "o": [
-      "homework",
+      "the homework for today",
       "instructions",
-      "schedule",
-      "survey"
+      "the schedule of classes",
+      "the survey questions"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -436,10 +436,10 @@
      "t": "mc",
      "q": "What is computer jargon? ____.",
      "o": [
-      "Words for food",
-      "Long films",
+      "Words for food and drinks in a big restaurant menu",
+      "Names of long films and their famous actors",
       "Special computer words like window, mouse, click, drag",
-      "School rules"
+      "Rules of the school and the classroom"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -459,10 +459,10 @@
      "t": "mc",
      "q": "Discussion: Why is it important to know English?",
      "o": [
-      "It is not important",
+      "It is not important at all for students in school today",
       "Games, the Internet, films, travel, and information are often in English",
-      "Only teachers need it",
-      "Only for tests"
+      "Only teachers really need it for their daily work in class",
+      "Only for the tests and exams at the end of the school year"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -606,10 +606,10 @@
      "t": "mc",
      "q": "We say How do you do? ____.",
      "o": [
-      "when we meet a friend",
+      "when we meet a good friend again at school",
       "when we meet someone for the first time",
-      "in an email",
-      "in class only"
+      "in an email to a teacher or a friend",
+      "in class only with the other students"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -699,9 +699,9 @@
      "q": "bus, car, train, plane, bike, motorcycle = ____.",
      "o": [
       "Transportation",
-      "Technology",
-      "Classroom",
-      "Food"
+      "Technology words",
+      "Classroom objects",
+      "Food and drink"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -911,9 +911,9 @@
      "q": "The class survey finds out ____.",
      "o": [
       "how much English classmates use",
-      "who is tallest",
-      "the homework",
-      "the test date"
+      "who is the tallest in class",
+      "the homework for tomorrow",
+      "the date of the test"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -948,9 +948,9 @@
      "t": "mc",
      "q": "Chants help students ____.",
      "o": [
-      "sleep",
-      "cook",
-      "drive",
+      "sleep well at night in their beds",
+      "cook food at home with their mothers",
+      "drive a car safely on the road",
       "remember words with rhythm"
      ],
      "a": 3,

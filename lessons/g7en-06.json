@@ -121,9 +121,9 @@
      "t": "mc",
      "q": "The washer and dryer are in the ____.",
      "o": [
-      "kitchen",
-      "bathroom",
-      "bedroom",
+      "the kitchen downstairs",
+      "the bathroom upstairs",
+      "the main bedroom",
       "laundry room"
      ],
      "a": 3,
@@ -580,10 +580,10 @@
      "t": "mc",
      "q": "In the listening you ____ the missing objects in the room.",
      "o": [
-      "sing",
+      "sing the missing words",
       "draw or write",
-      "read",
-      "count"
+      "read the missing objects",
+      "count the missing objects"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -846,10 +846,10 @@
      "t": "mc",
      "q": "Why is the bedroom Tom's favorite?",
      "o": [
-      "It has a TV",
+      "It has a big television",
       "It has his computer",
-      "It is big",
-      "It has a view"
+      "It is big and bright",
+      "It has a nice view"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -872,10 +872,10 @@
      "t": "mc",
      "q": "Which ending talks about music?",
      "o": [
-      "Because it has a huge TV.",
+      "Because it has a huge television.",
       "Because there's a great sound system.",
-      "Because there's a nice view.",
-      "Because it is small."
+      "Because there's a very nice view.",
+      "Because it is very small and quiet."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1030,10 +1030,10 @@
      "t": "mc",
      "q": "Are the cave houses cold or hot inside?",
      "o": [
-      "Very hot",
-      "Very cold",
+      "Very hot in the summer and warm in winter",
+      "Very cold in the winter and cool in summer",
       "About 19 to 20 degrees all year",
-      "Freezing"
+      "Freezing cold all the time of the year"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1063,9 +1063,9 @@
      "t": "mc",
      "q": "Who likes to live on houseboats?",
      "o": [
-      "Old people only",
-      "Farmers",
-      "Fishermen",
+      "Old people and farmers",
+      "Fishermen and sailors",
+      "Teachers and students",
       "Artists and young people"
      ],
      "a": 3,
@@ -1124,9 +1124,9 @@
      "t": "mc",
      "q": "Why are there houseboats in Amsterdam?",
      "o": [
-      "People like fishing",
-      "Boats are cheap",
-      "It rains a lot",
+      "People like fishing from their boats",
+      "Boats are cheap and easy to buy",
+      "It rains a lot in the winter",
       "There are not enough houses for everyone"
      ],
      "a": 3,
@@ -1149,9 +1149,9 @@
      "t": "mc",
      "q": "The cave houses are in ____.",
      "o": [
-      "Amsterdam",
-      "France",
-      "Italy",
+      "Amsterdam in Holland",
+      "a village in France",
+      "a town in Italy",
       "southern Spain"
      ],
      "a": 3,
@@ -1350,10 +1350,10 @@
      "t": "mc",
      "q": "The best thing in the model home is ____.",
      "o": [
-      "the big kitchen",
-      "the small bedroom",
+      "the big kitchen downstairs",
+      "the small bedroom upstairs",
       "the great view of the city",
-      "the garage"
+      "the garage for two cars"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1603,10 +1603,10 @@
      "t": "mc",
      "q": "A conjunction connects ____.",
      "o": [
-      "only verbs",
+      "only verbs together",
       "words and ideas",
-      "only nouns",
-      "questions"
+      "only nouns together",
+      "questions and answers"
      ],
      "a": 1,
      "lvl": "سهل",

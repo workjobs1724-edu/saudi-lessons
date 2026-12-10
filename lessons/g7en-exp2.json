@@ -215,9 +215,9 @@
      "q": "A difference between houses means ____.",
      "o": [
       "something not the same",
-      "something the same",
-      "a big house",
-      "a small house"
+      "something exactly the same",
+      "a very big house",
+      "a very small house"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -537,9 +537,9 @@
      "q": "Which is good information for an email to a new friend?",
      "o": [
       "My family and hobbies",
-      "My passwords",
-      "Only my name",
-      "Nothing"
+      "My passwords and bank card",
+      "Only my name and nothing else",
+      "Nothing personal at all"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -549,9 +549,9 @@
      "t": "mc",
      "q": "A hobby is ____.",
      "o": [
-      "a school subject",
-      "a job",
-      "a place",
+      "a subject you study at school every day",
+      "a job you do to earn money every month",
+      "a place you visit on the school holiday",
       "something you like doing in free time"
      ],
      "a": 3,
@@ -856,9 +856,9 @@
      "q": "Who is laughing so loud?",
      "o": [
       "The boy's brother",
-      "The mailman",
-      "The neighbor",
-      "Mr. Faisal"
+      "The mailman at the door",
+      "The neighbor next door",
+      "Mr. Faisal the teacher"
      ],
      "a": 0,
      "lvl": "متوسط",

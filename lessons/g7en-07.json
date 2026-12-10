@@ -637,10 +637,10 @@
      "t": "mc",
      "q": "You are here on a map shows ____.",
      "o": [
-      "the airport",
+      "the airport on the map",
       "your starting point",
-      "the hotel",
-      "the end"
+      "the hotel on the map",
+      "the end of the journey"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -669,9 +669,9 @@
      "t": "mc",
      "q": "Which question asks for a description?",
      "o": [
-      "Where do you live?",
-      "Is there a bank?",
-      "How far is it?",
+      "Where do you live now in the city?",
+      "Is there a bank near your house?",
+      "How far is it from here to there?",
       "What's your neighborhood like?"
      ],
      "a": 3,
@@ -806,10 +806,10 @@
      "t": "mc",
      "q": "How far away is Bedford Park?",
      "o": [
-      "About an hour",
+      "About an hour away",
       "About 15 minutes",
-      "Very far",
-      "Two hours"
+      "Very far from here",
+      "About two hours away"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -844,10 +844,10 @@
      "t": "mc",
      "q": "By subway, the park is ____ the station.",
      "o": [
-      "far from",
+      "very far away from",
       "right across from",
-      "next block from",
-      "behind"
+      "two blocks away from",
+      "right behind the"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -915,10 +915,10 @@
      "t": "mc",
      "q": "Luis says Trust me because ____.",
      "o": [
-      "he is a bus driver",
-      "he has a map",
+      "he drives a bus there every day",
+      "he has a map of the whole city",
       "he lives in that neighborhood",
-      "he works at the park"
+      "he works in the park office"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1269,9 +1269,9 @@
      "q": "It has friendly people. It = ____",
      "o": [
       "neighborhood",
-      "city",
-      "school",
-      "palace"
+      "the city center",
+      "the new school",
+      "the old palace"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1319,10 +1319,10 @@
      "t": "mc",
      "q": "In the postcard, they have modern stores. They = ____",
      "o": [
-      "the cafés",
+      "the cafés near the park",
       "traditional buildings",
-      "the schools",
-      "the gardens"
+      "the schools in the area",
+      "the gardens by the river"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1533,9 +1533,9 @@
      "t": "mc",
      "q": "Summer is ____ and ____ time of the year. (hot, dry)",
      "o": [
-      "hotter, drier",
-      "the most hot",
-      "more hot",
+      "more hot, more dry",
+      "the most hot, most dry",
+      "hotter and drier",
       "the hottest, driest"
      ],
      "a": 3,

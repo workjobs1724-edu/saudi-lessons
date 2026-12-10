@@ -122,9 +122,9 @@
      "t": "mc",
      "q": "You meet your teacher at 1:00 pm. What do you say?",
      "o": [
-      "Good morning",
-      "Good night",
-      "Goodbye",
+      "Good morning, teacher",
+      "Good night, teacher",
+      "Goodbye, teacher",
       "Good afternoon"
      ],
      "a": 3,
@@ -135,10 +135,10 @@
      "t": "mc",
      "q": "Choose the polite reply to Nice to meet you.",
      "o": [
-      "Good night",
+      "Good night and sweet dreams",
       "Nice to meet you, too",
-      "See you later",
-      "Not bad"
+      "See you later, my friend",
+      "Not bad, thanks for asking"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -682,10 +682,10 @@
      "t": "mc",
      "q": "How do you spell your last name? asks for ____.",
      "o": [
-      "your age",
+      "the name of your school",
       "the letters of your family name",
-      "your school",
-      "your friend"
+      "the age of your father",
+      "the name of your best friend"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -704,10 +704,10 @@
      "t": "mc",
      "q": "Choose the best response to What's your name?",
      "o": [
-      "Fine, thanks",
+      "Fine, thanks very much",
       "My name is Brad",
-      "Take care",
-      "Not bad"
+      "Take care, see you soon",
+      "Not bad at all today"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -868,10 +868,10 @@
      "t": "mc",
      "q": "Carlos works ____.",
      "o": [
-      "at a school",
+      "at a school in town",
       "for Rick's company",
-      "at the airport",
-      "on a plane"
+      "at the airport near here",
+      "on a plane to Spain"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -913,10 +913,10 @@
      "t": "mc",
      "q": "To check a person's name, Carlos says: ____.",
      "o": [
-      "Who are you?",
-      "What is Spain?",
+      "What is your job here?",
+      "How's it going today?",
       "Are you Rick Morgan?",
-      "How's it going?"
+      "Where are you from?"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -973,10 +973,10 @@
      "t": "mc",
      "q": "Where does the conversation happen?",
      "o": [
-      "At school",
+      "At the school library",
       "At the airport",
-      "In a museum",
-      "At home"
+      "In a history museum",
+      "At home with family"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1133,9 +1133,9 @@
      "q": "Today is my first day here means Ahmed is ____.",
      "o": [
       "a new student",
-      "a teacher",
-      "late",
-      "from Riyadh"
+      "a teacher at the school",
+      "late for his first class",
+      "a student from Riyadh city"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1162,10 +1162,10 @@
      "t": "mc",
      "q": "Omar, this is Ahmed. Here this is is used to ____.",
      "o": [
-      "say goodbye",
-      "ask a question",
+      "say goodbye to someone",
+      "ask a polite question",
       "introduce a person",
-      "tell the time"
+      "tell the time of day"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1417,9 +1417,9 @@
      "q": "Answer: Miss Amal is my English teacher. The question is: ____.",
      "o": [
       "What is your teacher's name?",
-      "Where are you from?",
-      "Are you a new student?",
-      "How are you today?"
+      "Where are you from, Miss?",
+      "Are you a new student here?",
+      "How are you doing today?"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1447,9 +1447,9 @@
      "q": "Answer: No. It's my third day at this school. The question is: ____.",
      "o": [
       "Is it your first day at this school?",
-      "What is your school's name?",
-      "Where is your school?",
-      "How are you today?"
+      "What is the name of your school?",
+      "Where is your school located exactly?",
+      "How are you doing today, my friend?"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1677,10 +1677,10 @@
      "t": "mc",
      "q": "Which greeting is formal?",
      "o": [
-      "Hi!",
+      "Hi there, how's it going?",
       "Good evening, Ms. Jones.",
-      "How's it going?",
-      "See you later"
+      "See you later, alligator!",
+      "Hey, what's up with you?"
      ],
      "a": 1,
      "lvl": "سهل",

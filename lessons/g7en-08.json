@@ -572,9 +572,9 @@
      "t": "mc",
      "q": "These days Tom is ____.",
      "o": [
-      "working in a bank",
-      "traveling",
-      "cooking",
+      "working in a big bank",
+      "traveling around the world",
+      "learning to cook food",
       "finishing high school"
      ],
      "a": 3,
@@ -623,10 +623,10 @@
      "t": "mc",
      "q": "Films about the future and space are ____.",
      "o": [
-      "documentaries",
-      "comedies",
+      "documentary films",
+      "funny comedies",
       "science fiction",
-      "cartoons"
+      "cartoons for kids"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -649,9 +649,9 @@
      "t": "mc",
      "q": "Which question is about kinds of films?",
      "o": [
-      "Who are the actors?",
-      "What are you doing?",
-      "Where is the TV?",
+      "Who are the famous actors?",
+      "What are you doing now?",
+      "Where is the new TV?",
       "What kinds of films are they?"
      ],
      "a": 3,
@@ -801,10 +801,10 @@
      "t": "mc",
      "q": "Where is Logan?",
      "o": [
-      "At home",
-      "At school",
+      "At home with his family",
+      "At school in his class",
       "At the train station",
-      "In Seattle"
+      "In Seattle with friends"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -814,10 +814,10 @@
      "t": "mc",
      "q": "What's he doing?",
      "o": [
-      "Buying food",
-      "Sleeping",
+      "Buying some food and drinks",
+      "Sleeping on a long bench",
       "Checking out the schedule",
-      "Driving"
+      "Driving his father's car"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -855,10 +855,10 @@
      "t": "mc",
      "q": "Checking out means ____.",
      "o": [
-      "buying a ticket",
+      "buying a ticket for the train",
       "looking for information",
-      "leaving",
-      "sleeping"
+      "leaving the station very quickly",
+      "sleeping in the waiting room"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -869,9 +869,9 @@
      "q": "Which ending means yes?",
      "o": [
       "Good idea! I'm packing right now.",
-      "I'm busy now.",
-      "I can't. I have to study.",
-      "No, thanks."
+      "I'm busy with work right now.",
+      "I can't. I have to study tonight.",
+      "No, thanks. Maybe another time."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1038,9 +1038,9 @@
      "t": "mc",
      "q": "Teens at the mall are chatting, talking on cell phones, or sending ____.",
      "o": [
-      "letters",
-      "emails",
-      "postcards",
+      "letters to their friends",
+      "emails to their teachers",
+      "postcards to their families",
       "text messages"
      ],
      "a": 3,
@@ -1064,10 +1064,10 @@
      "t": "mc",
      "q": "Malls are teenagers' favorite place to ____.",
      "o": [
-      "study",
-      "sleep",
+      "study for school exams",
+      "sleep in the quiet areas",
       "meet friends and socialize",
-      "work"
+      "work after school hours"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1135,10 +1135,10 @@
      "t": "mc",
      "q": "A hangout is a place to ____.",
      "o": [
-      "work",
-      "study",
+      "work on the weekend",
+      "study for the tests",
       "spend free time",
-      "sleep"
+      "sleep after school"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1160,10 +1160,10 @@
      "t": "mc",
      "q": "Which is a possible disadvantage of malls?",
      "o": [
-      "They're safe",
+      "They are safe and comfortable",
       "You can spend too much money",
-      "They're comfortable",
-      "They have restaurants"
+      "They have many good restaurants",
+      "They are open all day long"
      ],
      "a": 1,
      "lvl": "متوسط",

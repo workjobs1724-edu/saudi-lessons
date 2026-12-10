@@ -77,10 +77,10 @@
      "t": "mc",
      "q": "Who's your mother's father?",
      "o": [
-      "Your uncle",
-      "Your cousin",
+      "Your uncle Sam",
+      "Your cousin Ali",
       "Your grandfather",
-      "Your brother"
+      "Your big brother"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -880,9 +880,9 @@
      "t": "mc",
      "q": "Not really means ____.",
      "o": [
-      "Yes, a lot",
-      "Maybe",
-      "I don't know",
+      "Yes, I like it a lot",
+      "Maybe, I'm not sure",
+      "I don't know at all",
       "No, not very much"
      ],
      "a": 3,
@@ -1110,10 +1110,10 @@
      "t": "mc",
      "q": "What does Islam help families do?",
      "o": [
-      "Buy cars",
-      "Travel",
+      "Buy new cars every year",
+      "Travel to many countries",
       "Stay together",
-      "Work"
+      "Work in the same office"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1361,9 +1361,9 @@
      "t": "mc",
      "q": "My brothers' names are Fahd and Ali. The apostrophe comes after brothers because brothers is ____.",
      "o": [
-      "singular",
-      "a name",
-      "a verb",
+      "a singular noun here",
+      "a name of a person",
+      "a verb in the past",
       "plural ending in s"
      ],
      "a": 3,
@@ -1395,9 +1395,9 @@
      "q": "Who are Hameed and Noura's children?",
      "o": [
       "Sahar, Fahd, and Ali",
-      "Adel and Majida",
-      "Qassim and Amina",
-      "Ahmed and Farah"
+      "Adel, Majida, and Omar",
+      "Qassim, Amina, and Salma",
+      "Ahmed, Farah, and Noura"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1419,10 +1419,10 @@
      "t": "mc",
      "q": "A family tree shows ____.",
      "o": [
-      "animals",
-      "cities",
+      "animals on a farm",
+      "cities in a country",
       "family members",
-      "jobs"
+      "jobs in a big company"
      ],
      "a": 2,
      "lvl": "سهل",

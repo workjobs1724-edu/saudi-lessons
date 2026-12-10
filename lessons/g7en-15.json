@@ -194,10 +194,10 @@
      "t": "mc",
      "q": "Was Majed in Jeddah when he was a teenager?",
      "o": [
-      "Yes, he was.",
-      "No, he was in Jeddah.",
+      "Yes, he was in Jeddah.",
+      "No, he was in Jeddah then.",
       "No, he wasn't. He was in Riyadh.",
-      "Yes, in high school."
+      "Yes, in high school there."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -684,10 +684,10 @@
      "t": "mc",
      "q": "How was everything at the restaurant?",
      "o": [
-      "Ask about the future.",
+      "Ask about the future with will.",
       "Ask about the past with was/were.",
-      "Order food.",
-      "Pay the bill."
+      "Order food from the menu.",
+      "Pay the bill with cash."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -708,9 +708,9 @@
      "q": "Sugar Loaf is in ____.",
      "o": [
       "Rio de Janeiro",
-      "Rome",
-      "Teotihuacan",
-      "Beijing"
+      "the city of Rome",
+      "Teotihuacan, Mexico",
+      "Beijing, China"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -840,9 +840,9 @@
      "t": "mc",
      "q": "Keith Anderson was always the winner of school ____.",
      "o": [
-      "tests only",
-      "races only",
-      "games",
+      "tests and exams only",
+      "races and games only",
+      "art shows only",
       "competitions"
      ],
      "a": 3,
@@ -1122,9 +1122,9 @@
      "q": "Were Yao's parents short?",
      "o": [
       "No, they were both tall.",
-      "Yes, very short.",
-      "Only his dad.",
-      "Only his mom."
+      "Yes, very short people.",
+      "Only his dad was tall.",
+      "Only his mom was tall."
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1145,9 +1145,9 @@
      "q": "Does Yao have fans only in his home country?",
      "o": [
       "No, he has fans everywhere.",
-      "Yes, only in China.",
-      "Only in the U.S.",
-      "He has no fans."
+      "Yes, only in his country.",
+      "Only in the United States.",
+      "He has no fans at all."
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1336,9 +1336,9 @@
      "t": "mc",
      "q": "Khaled was more interested in ____ than racing.",
      "o": [
-      "football",
-      "swimming",
-      "running",
+      "playing football",
+      "swimming races",
+      "long-distance running",
       "show jumping"
      ],
      "a": 3,

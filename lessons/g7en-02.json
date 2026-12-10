@@ -111,10 +111,10 @@
      "t": "mc",
      "q": "What day is today? ____",
      "o": [
-      "It's April.",
-      "I'm seven.",
+      "It's the month of April.",
+      "I'm seven years old.",
       "Today is Saturday.",
-      "It's June tenth."
+      "It's the tenth of June."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -237,7 +237,7 @@
      "o": [
       "one hundredth",
       "one thousand",
-      "first",
+      "the first one",
       "one thousandth"
      ],
      "a": 3,
@@ -512,10 +512,10 @@
      "t": "mc",
      "q": "What is the date tomorrow? ____",
      "o": [
-      "In January.",
-      "On Mondays.",
+      "It's in the month of January.",
+      "It's on Mondays every week.",
       "It's January 20th.",
-      "I'm fifteen."
+      "I'm fifteen years old."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -892,10 +892,10 @@
      "t": "mc",
      "q": "____ = a polite reply to Thank you.",
      "o": [
-      "Guess what",
-      "Not bad",
+      "Guess what happened",
+      "Not bad, thank you",
       "You're welcome",
-      "Take care"
+      "Take care, goodbye"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -958,9 +958,9 @@
      "t": "mc",
      "q": "Dad has ____ today.",
      "o": [
-      "two meetings",
-      "a test",
-      "a trip",
+      "two important meetings today",
+      "a test and a short trip",
+      "a trip to another city",
       "a meeting and a basketball game"
      ],
      "a": 3,
@@ -1490,10 +1490,10 @@
      "t": "mc",
      "q": "How do you spell that? asks for ____.",
      "o": [
-      "your age",
-      "your city",
+      "the name of your city",
+      "your age and birthday",
       "the letters of a word",
-      "a date"
+      "the date of the holiday"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1597,9 +1597,9 @@
      "q": "Take out your pencils means ____.",
      "o": [
       "remove the pencils from your bag",
-      "put the pencils in your bag",
-      "break the pencils",
-      "draw with the pencils"
+      "put the pencils in your bag now",
+      "break the pencils into small pieces",
+      "draw a picture with the pencils"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1691,10 +1691,10 @@
      "t": "mc",
      "q": "Look at page twelve tells you to ____.",
      "o": [
-      "close the book",
+      "close the book very carefully",
       "find a page in the book",
-      "read page twenty",
-      "draw a page"
+      "read the whole book quickly",
+      "draw a page in the book"
      ],
      "a": 1,
      "lvl": "سهل",

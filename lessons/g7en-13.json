@@ -119,10 +119,10 @@
      "t": "mc",
      "q": "What clothes do I need for Jeddah in July?",
      "o": [
-      "Warm clothes. It is cold.",
-      "A heavy coat.",
+      "Warm clothes. It is cold there in July.",
+      "A heavy coat and a warm wool scarf.",
       "Light clothes. The weather is very hot.",
-      "Gloves and a scarf."
+      "Gloves, a scarf, and a thick winter hat."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -145,9 +145,9 @@
      "q": "Which are warm colors?",
      "o": [
       "red, orange, yellow",
-      "black, gray, white",
-      "blue, green",
-      "beige, brown"
+      "black, gray, and white",
+      "blue, green, and purple",
+      "beige, brown, and cream"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -385,8 +385,8 @@
      "o": [
       "I'm going to wear my uniform.",
       "I wear my uniform yesterday.",
-      "I wearing uniform.",
-      "I wears my uniform."
+      "I wearing uniform tomorrow.",
+      "I wears my uniform daily."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -494,9 +494,9 @@
      "t": "mc",
      "q": "What do you usually wear on a plane?",
      "o": [
-      "I'm going to wear a plane.",
-      "I wears a T-shirt.",
-      "I wear tomorrow.",
+      "I'm going to wear a plane tomorrow.",
+      "I wears a T-shirt always to school.",
+      "I wear tomorrow morning early.",
       "I usually wear a T-shirt and jeans."
      ],
      "a": 3,
@@ -696,10 +696,10 @@
      "t": "mc",
      "q": "What are you going to wear?",
      "o": [
-      "I wear a sweater yesterday.",
-      "I wearing jeans now.",
+      "I wear a sweater yesterday at school.",
+      "I wearing jeans right now at home.",
       "I'm going to wear a sweater and jeans.",
-      "A sweater is wear."
+      "A sweater is wear by me every day."
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -876,9 +876,9 @@
      "t": "mc",
      "q": "Josh thinks Andy is not going to need sunglasses because ____.",
      "o": [
-      "he can't see",
-      "they are expensive",
-      "it is dark in Norway",
+      "he can't see very well",
+      "they are very expensive",
+      "it is dark in Norway now",
       "he isn't going to the beach"
      ],
      "a": 3,
@@ -1132,9 +1132,9 @@
      "q": "How do people go to the falls?",
      "o": [
       "There are buses at the Iguassu Park.",
-      "By train.",
-      "By canoe.",
-      "They walk from Rio."
+      "By train from the city center.",
+      "By canoe down the river.",
+      "They walk from Rio de Janeiro."
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1177,9 +1177,9 @@
      "q": "The roaring sound of the water can be heard ____.",
      "o": [
       "several kilometers away",
-      "only at the falls",
-      "in Foz only",
-      "underwater"
+      "only right at the falls",
+      "in the town of Foz only",
+      "underwater near the boats"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1423,10 +1423,10 @@
      "t": "mc",
      "q": "Material adjectives come ____.",
      "o": [
-      "first",
-      "before opinion",
+      "first in the sentence",
+      "before the opinion",
       "last, before the noun",
-      "before size"
+      "before the size words"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1585,9 +1585,9 @@
      "t": "mc",
      "q": "Which shows a definite future arrangement?",
      "o": [
-      "He wears a suit every day.",
-      "He wore a suit last week.",
-      "He is wear a suit.",
+      "He wears a suit every day to work in the office.",
+      "He wore a suit last week at the big party.",
+      "He is wear a suit now in the classroom.",
       "He is wearing a suit to the graduation tonight."
      ],
      "a": 3,
@@ -1598,9 +1598,9 @@
      "t": "mc",
      "q": "When we use the present progressive for the future, we need ____.",
      "o": [
-      "a question mark",
-      "two verbs",
-      "an adjective",
+      "a question mark at the end of the sentence",
+      "two verbs in the same sentence together",
+      "an adjective before the noun always",
       "time expressions like tonight or tomorrow"
      ],
      "a": 3,
@@ -1636,9 +1636,9 @@
      "t": "mc",
      "q": "What are you doing tomorrow?",
      "o": [
-      "An action now",
-      "A habit",
-      "The past",
+      "An action happening right now at school",
+      "A habit repeated every day of the week",
+      "Something that happened in the past",
       "A definite arrangement in the future"
      ],
      "a": 3,
@@ -1724,10 +1724,10 @@
      "t": "mc",
      "q": "Which is a survey option?",
      "o": [
-      "Breakfast",
-      "Homework",
+      "Breakfast at home",
+      "Homework after school",
       "Fashion magazines",
-      "Midnight"
+      "Midnight snacks"
      ],
      "a": 2,
      "lvl": "سهل",

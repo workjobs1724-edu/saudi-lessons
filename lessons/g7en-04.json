@@ -754,9 +754,9 @@
      "q": "c_chen@spark.com: c _ chen is read with ____.",
      "o": [
       "an underscore",
-      "a dash",
-      "a dot",
-      "an at"
+      "a short dash",
+      "a small dot",
+      "an at sign"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -909,10 +909,10 @@
      "t": "mc",
      "q": "Is Hussain on business?",
      "o": [
-      "Yes, he is.",
+      "Yes, he is on business.",
       "No, he's on vacation.",
-      "No, he's a student.",
-      "He's a guide."
+      "No, he's a university student.",
+      "He's a tourist guide here."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -975,10 +975,10 @@
      "t": "mc",
      "q": "A shuttle is ____.",
      "o": [
-      "a plane",
+      "a kind of small plane",
       "a bus between two places",
-      "a taxi",
-      "a train to space"
+      "a taxi for the airport",
+      "a train to outer space"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1148,9 +1148,9 @@
      "q": "The darkest time of the year is on ____.",
      "o": [
       "December 21st",
-      "March 21st",
-      "June 1st",
-      "October 5th"
+      "March the twenty-first",
+      "June the first",
+      "October the fifth"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1190,9 +1190,9 @@
      "t": "mc",
      "q": "A reindeer is ____.",
      "o": [
-      "a kind of dog",
-      "a big fish",
-      "a bird",
+      "a kind of wild dog",
+      "a very big fish",
+      "a beautiful white bird",
       "a northern deer"
      ],
      "a": 3,
@@ -1397,9 +1397,9 @@
      "q": "Where does the dash go in 920-1433?",
      "o": [
       "after three numbers",
-      "after two numbers",
-      "at the start",
-      "at the end"
+      "after only two numbers",
+      "right at the very start",
+      "at the very end"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1437,10 +1437,10 @@
      "t": "mc",
      "q": "A class directory is ____.",
      "o": [
-      "a map of the school",
+      "a map of the whole school and its rooms",
       "a list of names and contact details",
-      "a museum book",
-      "a phone book of countries"
+      "a book about the museum and its art",
+      "a phone book of many countries"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -1623,10 +1623,10 @@
      "t": "mc",
      "q": "Will you be my partner? ____ (refuse politely)",
      "o": [
-      "Of course.",
-      "Sure.",
+      "Of course I will.",
+      "Sure, no problem.",
       "Sorry. I can't.",
-      "No problem."
+      "Yes, with pleasure."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1713,9 +1713,9 @@
      "t": "mc",
      "q": "A country poster needs all EXCEPT ____.",
      "o": [
-      "capital",
-      "population",
-      "main cities",
+      "the name of the capital",
+      "the size of the population",
+      "the main cities in it",
       "your favorite food"
      ],
      "a": 3,

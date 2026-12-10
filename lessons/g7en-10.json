@@ -93,9 +93,9 @@
      "t": "mc",
      "q": "What does Ben look like?",
      "o": [
-      "He wears glasses.",
-      "He's thin with black hair.",
-      "He has short brown hair.",
+      "He wears glasses and a black jacket.",
+      "He's thin with long black hair.",
+      "He has short brown hair and green eyes.",
       "He's tall with blond hair and blue eyes."
      ],
      "a": 3,
@@ -237,9 +237,9 @@
      "q": "Describe a classmate: What does she look like? ____",
      "o": [
       "She's tall and has brown eyes.",
-      "She's friendly.",
-      "She likes math.",
-      "She's a student."
+      "She's friendly and helpful.",
+      "She likes math very much.",
+      "She's a student in my class."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -639,10 +639,10 @@
      "t": "mc",
      "q": "Mr. Dobbs always wears ____.",
      "o": [
-      "glasses",
+      "glasses and a cap",
       "a jacket and tie",
-      "a uniform",
-      "a cap"
+      "a uniform every day",
+      "a cap in class"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -893,9 +893,9 @@
      "q": "Why does Faris like the math teacher?",
      "o": [
       "He explains things clearly and makes math fun.",
-      "He gives a lot of homework.",
-      "He is very strict.",
-      "He plays football."
+      "He gives a lot of homework every day.",
+      "He is very strict with all his students.",
+      "He plays football with them after class."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -942,10 +942,10 @@
      "t": "mc",
      "q": "Which is a good ending for Hashim?",
      "o": [
-      "I don't know what I want to be.",
+      "I don't know what I want to be in the future.",
       "His classes are interesting. He organizes great activities.",
-      "He makes the best sandwiches.",
-      "Traffic is bad in the morning."
+      "He makes the best sandwiches in the whole town.",
+      "Traffic is very bad in the morning every day."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -955,9 +955,9 @@
      "t": "mc",
      "q": "prefer means ____.",
      "o": [
-      "to hate something",
-      "to study hard",
-      "to teach",
+      "to hate something very much and avoid it",
+      "to study hard for an exam at night",
+      "to teach a class of young students",
       "to like one thing more than another"
      ],
      "a": 3,
@@ -1149,9 +1149,9 @@
      "q": "A club helps students ____.",
      "o": [
       "explore their interests and learn to work with others",
-      "do homework only",
-      "sleep in class",
-      "watch TV"
+      "do their homework quietly after every class",
+      "sleep during the long classes in the morning",
+      "watch TV in the afternoon after school"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1360,10 +1360,10 @@
      "t": "mc",
      "q": "What does Ali look like?",
      "o": [
-      "He's a lot of fun.",
-      "He's interested in languages.",
+      "He's a lot of fun to be with at college.",
+      "He's interested in languages and writing.",
       "He has brown eyes and curly black hair.",
-      "He wants to be a writer."
+      "He wants to be a writer of stories."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -1387,9 +1387,9 @@
      "q": "What does Ali like?",
      "o": [
       "He's interested in languages.",
-      "He has a nice smile.",
-      "He's tall and thin.",
-      "He wears glasses."
+      "He has a very nice smile and kind eyes.",
+      "He's tall and thin and wears glasses.",
+      "He wears glasses when he reads books."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1411,9 +1411,9 @@
      "t": "mc",
      "q": "Ali runs the ____ club at his college.",
      "o": [
-      "Football",
-      "Drama",
-      "Computer",
+      "Science and Math",
+      "Drama and Music",
+      "Computer Games",
       "Young Writers"
      ],
      "a": 3,
@@ -1497,9 +1497,9 @@
      "t": "mc",
      "q": "People like Ali because he is ____.",
      "o": [
-      "tall and thin",
+      "tall and very thin",
       "cheerful and friendly",
-      "a writer",
+      "a writer of stories",
       "an exchange student"
      ],
      "a": 1,

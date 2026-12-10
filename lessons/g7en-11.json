@@ -123,10 +123,10 @@
      "t": "mc",
      "q": "Jeff and Rick never drive to work because ____.",
      "o": [
-      "they don't have cars",
-      "they work at home",
+      "they don't have their own cars",
+      "they both work from home",
       "traffic is bad in the morning",
-      "the train is broken"
+      "the train is always broken"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -733,10 +733,10 @@
      "t": "mc",
      "q": "Which question uses linking?",
      "o": [
-      "He exercises every day.",
-      "They exercise.",
+      "He exercises every single day.",
+      "They exercise in the morning.",
       "Does he exercise every day?",
-      "I like exercise."
+      "I like exercise very much."
      ],
      "a": 2,
      "lvl": "سهل",
@@ -757,8 +757,8 @@
      "q": "Adam does the activity ____.",
      "o": [
       "sometimes in the morning",
-      "always at night",
-      "never on weekends",
+      "always late at night",
+      "never on the weekends",
       "usually on Saturdays"
      ],
      "a": 0,
@@ -891,10 +891,10 @@
      "t": "mc",
      "q": "Where are you off to? means ____.",
      "o": [
-      "Where do you live?",
+      "Where do you live now?",
       "Where are you going?",
-      "How are you?",
-      "What time is it?"
+      "How are you feeling today?",
+      "What time is it now?"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -969,10 +969,10 @@
      "t": "mc",
      "q": "Which is a possible ending for Ryan?",
      "o": [
-      "Traffic is bad.",
+      "Traffic is very bad today.",
       "Do they teach taekwondo?",
-      "He's a lawyer.",
-      "It's midnight."
+      "He's a lawyer in town.",
+      "It's midnight already now."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1366,10 +1366,10 @@
      "t": "mc",
      "q": "Students in Japan eat lunch ____.",
      "o": [
-      "in a restaurant",
+      "in a restaurant nearby",
       "in their homeroom",
-      "at home",
-      "on the bus"
+      "at home with family",
+      "on the school bus"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1405,10 +1405,10 @@
      "t": "mc",
      "q": "Before going home, students in Japan ____.",
      "o": [
-      "play football",
-      "watch TV",
+      "play football in the playground",
+      "watch TV in the classroom",
       "all help to clean the school",
-      "sleep"
+      "sleep in the school library"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1468,9 +1468,9 @@
      "t": "mc",
      "q": "Kaito is in the English club. That is how he met ____.",
      "o": [
-      "his teacher",
-      "Ahmed",
-      "José",
+      "his English teacher",
+      "his classmate Ahmed",
+      "his neighbor José",
       "his pen pal Saeed"
      ],
      "a": 3,
@@ -1643,10 +1643,10 @@
      "t": "mc",
      "q": "Look! The children ____ in the lake.",
      "o": [
-      "swim",
+      "swim right now",
       "are swimming",
-      "is swimming",
-      "swims"
+      "is swimming now",
+      "swims every day"
      ],
      "a": 1,
      "lvl": "سهل",

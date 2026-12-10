@@ -119,10 +119,10 @@
      "t": "mc",
      "q": "Adnan wants to become a ____.",
      "o": [
-      "tennis player",
+      "famous tennis player",
       "high-tech designer",
-      "doctor",
-      "lawyer"
+      "doctor in a hospital",
+      "lawyer in an office"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -142,9 +142,9 @@
      "t": "mc",
      "q": "People think Adnan's father is a lawyer because ____.",
      "o": [
-      "he works in a hospital",
-      "he likes to cook",
-      "he plays tennis",
+      "he works in a big hospital",
+      "he likes to cook at home",
+      "he plays tennis every week",
       "he always carries a briefcase"
      ],
      "a": 3,
@@ -157,10 +157,10 @@
      "t": "mc",
      "q": "Majid wants to become a famous ____.",
      "o": [
-      "designer",
-      "doctor",
+      "website designer",
+      "famous doctor",
       "tennis player",
-      "teacher"
+      "school teacher"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -243,9 +243,9 @@
      "t": "mc",
      "q": "What do you want to be?",
      "o": [
-      "I'm 14.",
-      "I like tennis.",
-      "Yes, I do.",
+      "I'm 14 years old this year.",
+      "I like tennis a lot these days.",
+      "Yes, I really do want that.",
       "I want to be a designer."
      ],
      "a": 3,
@@ -924,9 +924,9 @@
      "t": "mc",
      "q": "Which is a good ending for Adel to say to Steve?",
      "o": [
-      "I like sandwiches.",
-      "He's a mechanic.",
-      "Traffic is bad.",
+      "I like sandwiches very much.",
+      "He's a mechanic in town.",
+      "Traffic is bad this morning.",
       "Work as a website designer."
      ],
      "a": 3,
@@ -939,10 +939,10 @@
      "t": "mc",
      "q": "Adel wants to be a flight attendant because he likes to ____.",
      "o": [
-      "cook food",
-      "repair cars",
+      "cook food for the passengers",
+      "repair cars in the airport",
       "travel and meet different people",
-      "teach children"
+      "teach children in a school"
      ],
      "a": 2,
      "lvl": "متوسط",
@@ -1210,9 +1210,9 @@
      "q": "At the Football School, boys learn ____.",
      "o": [
       "football techniques and teamwork",
-      "how to be doctors",
-      "how to design gadgets",
-      "how to cook"
+      "how to become famous doctors",
+      "how to design new gadgets",
+      "how to cook healthy food"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -1232,10 +1232,10 @@
      "t": "mc",
      "q": "Why do Omar's parents worry?",
      "o": [
-      "Football is dangerous.",
+      "Football is a very dangerous sport for young players who play professionally.",
       "Not many people become professional players who make a lot of money.",
-      "He is too young.",
-      "He doesn't like football."
+      "He is too young to play in a professional team in a big club.",
+      "He doesn't like football very much at all and wants to stop playing."
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1290,10 +1290,10 @@
      "t": "mc",
      "q": "Discussion: Omar wants to follow his dream. His parents ____.",
      "o": [
-      "don't support him at all",
+      "don't support his dream of football at all",
       "support him but want him to go to university",
-      "want him to stop school",
-      "want him to be a doctor"
+      "want him to stop school and play football",
+      "want him to become a doctor in a hospital"
      ],
      "a": 1,
      "lvl": "متوسط",
@@ -1470,9 +1470,9 @@
      "t": "mc",
      "q": "Khalid thinks he can be a good teacher because ____.",
      "o": [
-      "his parents are rich",
-      "he likes football",
-      "he is sixteen",
+      "his parents are very rich and famous people",
+      "he likes to play football a lot with friends",
+      "he is sixteen years old and very clever",
       "he helps his younger brothers and they understand"
      ],
      "a": 3,
@@ -1538,9 +1538,9 @@
      "q": "Rewarding here means ____.",
      "o": [
       "giving a good feeling when students learn from you",
-      "paying a lot of money",
-      "very easy",
-      "very short"
+      "paying a lot of money at the end of every month",
+      "very easy to do in class every single day",
+      "very short and simple to learn and teach"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1563,7 +1563,7 @@
       "He wants to be a pilot because he's interested in planes.",
       "He wants to be a pilot so he's interested in planes.",
       "Because he's interested in planes, so he's a pilot.",
-      "He wants be pilot."
+      "He wants be pilot because planes."
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1743,9 +1743,9 @@
      "q": "Choose the correct question: Because he likes to cook.",
      "o": [
       "Why does he want to be a chef?",
-      "What does he cook?",
-      "Where does he work?",
-      "When does he cook?"
+      "What does he like to cook?",
+      "Where does he work now?",
+      "When does he cook dinner?"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1795,9 +1795,9 @@
      "q": "Because it's cold and rainy answers the question ____.",
      "o": [
       "Why do you want to stay home?",
-      "What is the weather?",
-      "Where do you live?",
-      "How are you?"
+      "What is the weather like today?",
+      "Where do you live exactly?",
+      "How are you feeling now?"
      ],
      "a": 0,
      "lvl": "متوسط",
@@ -1817,9 +1817,9 @@
      "t": "mc",
      "q": "In the project, your group decides on ____.",
      "o": [
-      "the school schedule",
-      "a football team",
-      "a chant",
+      "the new school schedule",
+      "the best football team",
+      "a chant for the class",
       "the best and worst jobs"
      ],
      "a": 3,
